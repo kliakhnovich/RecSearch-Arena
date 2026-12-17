@@ -1,0 +1,80 @@
+{
+  "seed": "www27-intact-panels-20261217",
+  "blocksSha256": "942888c392e32a8bb70cca9434713c4145239cb8ed77209d7d5bef37639aee13",
+  "frame": {
+    "Recommendation": {
+      "count": 135,
+      "sha256": "289d953c6799bf7385c0ea215e14a225309f54bfb9e57b5cd04f75c41a701871"
+    },
+    "Search": {
+      "count": 123,
+      "sha256": "afff011d2714b00a5ae41091fbe991c64a5b695c0544760a9c9926404b96ecc3"
+    },
+    "negative": {
+      "count": 474,
+      "sha256": "f90890a77d886f5651d50659356836c7288209731eb81eb1242e6f44f25a8f59"
+    }
+  },
+  "targets": [
+    {
+      "key": "G01",
+      "work": "arxiv:2607.09502",
+      "domain": "Recommendation",
+      "pdf": "https://arxiv.org/pdf/2607.09502v1"
+    },
+    {
+      "key": "G02",
+      "work": "arxiv:2602.19778",
+      "domain": "negative",
+      "pdf": "https://arxiv.org/pdf/2602.19778v5"
+    },
+    {
+      "key": "G03",
+      "work": "arxiv:2601.14460",
+      "domain": "negative",
+      "pdf": "https://arxiv.org/pdf/2601.14460v1"
+    },
+    {
+      "key": "G04",
+      "work": "arxiv:2601.17500",
+      "domain": "Search",
+      "pdf": "https://arxiv.org/pdf/2601.17500v1"
+    },
+    {
+      "key": "G05",
+      "work": "arxiv:2604.04270",
+      "domain": "Recommendation",
+      "pdf": "https://arxiv.org/pdf/2604.04270v1"
+    },
+    {
+      "key": "G06",
+      "work": "arxiv:2606.05182",
+      "domain": "Search",
+      "pdf": "https://arxiv.org/pdf/2606.05182v1"
+    },
+    {
+      "key": "G07",
+      "work": "arxiv:2606.15252",
+      "domain": "Recommendation",
+      "pdf": "https://arxiv.org/pdf/2606.15252v1"
+    },
+    {
+      "key": "G08",
+      "work": "arxiv:2603.08819",
+      "domain": "Search",
+      "pdf": "https://arxiv.org/pdf/2603.08819v4"
+    },
+    {
+      "key": "G09",
+      "work": "arxiv:2604.09492",
+      "domain": "Search",
+      "pdf": "https://arxiv.org/pdf/2604.09492v3"
+    },
+    {
+      "key": "G10",
+      "work": "arxiv:2608.03899",
+      "domain": "Recommendation",
+      "pdf": "https://arxiv.org/pdf/2608.03899v1"
+    }
+  ]
+}

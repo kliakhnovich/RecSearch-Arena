@@ -1,0 +1,467 @@
+{
+  "arxiv:2501.01242 / table 1": {
+    "decision": "excluded",
+    "page": 9,
+    "reason": "Dataset counts and sparsity."
+  },
+  "arxiv:2501.01242 / table 2": {
+    "decision": "eligible",
+    "page": 11,
+    "reason": "HydraRecUni versus Dot attention and alternatives by validation ranking quality on MovieLens and Amazon Beauty."
+  },
+  "arxiv:2501.01242 / table 3": {
+    "decision": "eligible",
+    "page": 11,
+    "reason": "HydraRecBi versus BERT4Rec and alternatives by validation ranking quality on MovieLens and Amazon Beauty."
+  },
+  "arxiv:2501.01242 / table 4": {
+    "decision": "excluded",
+    "page": 14,
+    "reason": "Attention head-count sensitivity on MovieLens."
+  },
+  "arxiv:2502.00348 / table 1": {
+    "decision": "excluded",
+    "page": 4,
+    "reason": "Overall loss statistics under different noise ratios."
+  },
+  "arxiv:2502.00348 / table 2": {
+    "decision": "excluded",
+    "page": 4,
+    "reason": "Personal loss statistics under different noise ratios."
+  },
+  "arxiv:2502.00348 / table 3": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "Interaction dataset statistics."
+  },
+  "arxiv:2502.00348 / table 4": {
+    "decision": "eligible",
+    "page": 6,
+    "reason": "PLD versus other denoisers on public benchmarks using Recall and NDCG."
+  },
+  "arxiv:2502.00348 / table 5": {
+    "decision": "eligible",
+    "page": 6,
+    "reason": "Distinct denoisers compared with Recall and NDCG on MIND-Large."
+  },
+  "arxiv:2502.00348 / table 6": {
+    "decision": "eligible",
+    "page": 6,
+    "reason": "Distinct denoisers compared using BCE on public MIND with Recall and NDCG."
+  },
+  "arxiv:2502.00348 / table 7": {
+    "decision": "excluded",
+    "page": 11,
+    "reason": "Time and space complexity."
+  },
+  "arxiv:2502.00348 / table 8": {
+    "decision": "excluded",
+    "page": 12,
+    "reason": "Adding PLD to the same contrastive denoiser isolates the contribution of the added component."
+  },
+  "arxiv:2502.00348 / table 9": {
+    "decision": "eligible",
+    "page": 12,
+    "reason": "PLD and comparator denoisers on a public benchmark with varying injected noise and Recall and NDCG."
+  },
+  "arxiv:2503.00999 / table 1": {
+    "decision": "excluded",
+    "page": 6,
+    "reason": "LastFM and Yelp dataset counts."
+  },
+  "arxiv:2503.00999 / table 2": {
+    "decision": "eligible",
+    "page": 7,
+    "reason": "FedCRS versus CRM, EAR and other recommenders on public LastFM and Yelp using SR@15. Keep success rate."
+  },
+  "arxiv:2503.00999 / table 3": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "FedCRS ablation and dialogue turns."
+  },
+  "arxiv:2503.00999 / table 4": {
+    "decision": "excluded",
+    "page": 9,
+    "reason": "Warm and cold item prediction assessed with AUC and F1 as an embedding classifier."
+  },
+  "arxiv:2504.02288 / table 1": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "Cold-start split and feature inventory."
+  },
+  "arxiv:2504.02288 / table 2": {
+    "decision": "eligible",
+    "page": 6,
+    "reason": "CEASE, FEASE and other recommenders compared on public Netflix, MovieLens and AmazonBooks by top-k quality."
+  },
+  "arxiv:2504.02288 / table 3": {
+    "decision": "eligible",
+    "page": 7,
+    "reason": "Distinct recommenders compared by HR, Recall and NDCG for cold users on public datasets."
+  },
+  "arxiv:2504.02288 / table 4": {
+    "decision": "eligible",
+    "page": 8,
+    "reason": "Distinct recommenders compared on public datasets for item diversity and cold-item ranking quality."
+  },
+  "arxiv:2504.02288 / table 5": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "Same EASE algorithm with segmented versus full Netflix training data."
+  },
+  "arxiv:2505.02120 / table i": {
+    "decision": "excluded",
+    "page": 7,
+    "reason": "Counts of behaviors in processed datasets."
+  },
+  "arxiv:2505.02120 / table ii": {
+    "decision": "eligible",
+    "page": 8,
+    "reason": "Tricolore versus MBSSL and other recommenders by HR and NDCG on WeChat Channels, Tmall and CIKM."
+  },
+  "arxiv:2505.02120 / table iii": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "Tricolore component ablation on WeChat."
+  },
+  "arxiv:2505.02120 / table iv": {
+    "decision": "excluded",
+    "page": 9,
+    "reason": "Within-method bucket-count sensitivity."
+  },
+  "arxiv:2505.02120 / table v": {
+    "decision": "eligible",
+    "page": 9,
+    "reason": "Tricolore versus MC-BPR by HR and NDCG within public WeChat behavior buckets."
+  },
+  "arxiv:2505.02120 / table vi": {
+    "decision": "eligible",
+    "page": 10,
+    "reason": "Tricolore versus distinct baselines by HR and NDCG for WeChat cold-start users."
+  },
+  "arxiv:2505.02120 / table vii": {
+    "decision": "eligible",
+    "page": 10,
+    "reason": "MC-BPR versus Tricolore on public WeChat by average recommendation popularity across smoothness settings."
+  },
+  "arxiv:2505.02120 / table viii": {
+    "decision": "excluded",
+    "page": 10,
+    "reason": "Within-method smoothness sensitivity by HR, NDCG and popularity."
+  },
+  "arxiv:2505.03336 / table 1": {
+    "decision": "eligible",
+    "page": 7,
+    "reason": "Public Steam and Amazon ranking benchmarks comparing different recommenders by HR and NDCG."
+  },
+  "arxiv:2505.03336 / table 10": {
+    "decision": "excluded",
+    "page": 17,
+    "reason": "In-context shot-count and training comparison within Llama3 constrained generation."
+  },
+  "arxiv:2505.03336 / table 11": {
+    "decision": "excluded",
+    "page": 17,
+    "reason": "Component weight sensitivity."
+  },
+  "arxiv:2505.03336 / table 12": {
+    "decision": "excluded",
+    "page": 17,
+    "reason": "Qualitative title rewrites."
+  },
+  "arxiv:2505.03336 / table 13": {
+    "decision": "excluded",
+    "page": 18,
+    "reason": "Qualitative cross-domain generations."
+  },
+  "arxiv:2505.03336 / table 14": {
+    "decision": "excluded",
+    "page": 19,
+    "reason": "Individual recommendation examples marked success or failure."
+  },
+  "arxiv:2505.03336 / table 2": {
+    "decision": "excluded",
+    "page": 7,
+    "reason": "Six proposed component variants in an ablation study."
+  },
+  "arxiv:2505.03336 / table 3": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "Control-symbol ablation."
+  },
+  "arxiv:2505.03336 / table 4": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "General-task capability benchmarks unrelated to recommendation quality."
+  },
+  "arxiv:2505.03336 / table 5": {
+    "decision": "excluded",
+    "page": 11,
+    "reason": "Dataset statistics for the three benchmarks."
+  },
+  "arxiv:2505.03336 / table 6": {
+    "decision": "excluded",
+    "page": 15,
+    "reason": "Prefix-tree construction and generation scalability."
+  },
+  "arxiv:2505.03336 / table 7": {
+    "decision": "eligible",
+    "page": 16,
+    "reason": "Cold-start HR and NDCG for Llama3-cgen and distinct proposed recommenders on public benchmarks."
+  },
+  "arxiv:2505.03336 / table 8": {
+    "decision": "eligible",
+    "page": 16,
+    "reason": "Cross-domain HR and NDCG versus Llama3-cgen on public Movies and Toys. Omit within-method ablations."
+  },
+  "arxiv:2505.03336 / table 9": {
+    "decision": "excluded",
+    "page": 16,
+    "reason": "Cost of constrained generation at inference."
+  },
+  "arxiv:2506.00828 / table 1": {
+    "decision": "excluded",
+    "page": 6,
+    "reason": "Dataset statistics for internal Meituan ad placements."
+  },
+  "arxiv:2506.00828 / table 2": {
+    "decision": "excluded",
+    "page": 7,
+    "reason": "Offline effectiveness and efficiency on internal Meituan ad-placement datasets."
+  },
+  "arxiv:2506.00828 / table 3": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "Silhouette coefficient for user clustering representations."
+  },
+  "arxiv:2506.01910 / table 1": {
+    "decision": "eligible",
+    "page": 6,
+    "reason": "GLoSS versus ID-based recommenders by ranking quality on Amazon review datasets. Keep directly benchmarked comparisons."
+  },
+  "arxiv:2506.01910 / table 2": {
+    "decision": "eligible",
+    "page": 6,
+    "reason": "GLoSS versus evaluated LLM recommenders on Amazon Recall@5. Omit paper-reported rows when their measurements are not reproduced."
+  },
+  "arxiv:2506.01910 / table 3": {
+    "decision": "eligible",
+    "page": 6,
+    "reason": "Distinct BM25 and dense retrieval methods on Amazon recommendation ranking."
+  },
+  "arxiv:2506.01910 / table 4": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "Amazon dataset statistics."
+  },
+  "arxiv:2506.01910 / table 5": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "User segment thresholds and counts."
+  },
+  "arxiv:2506.01910 / table 6": {
+    "decision": "eligible",
+    "page": 8,
+    "reason": "Recall@5 across recommenders and user segments on public Amazon categories."
+  },
+  "arxiv:2506.01910 / table 7": {
+    "decision": "eligible",
+    "page": 9,
+    "reason": "NDCG@5 across recommenders and user segments on public Amazon categories."
+  },
+  "arxiv:2506.01910 / table 8": {
+    "decision": "eligible",
+    "page": 9,
+    "reason": "LIS versus SASRec and TIGER on Amazon by Recall@5 and NDCG@5."
+  },
+  "arxiv:2507.00479 / table 1": {
+    "decision": "excluded",
+    "page": 6,
+    "reason": "ReDial and Inspired dataset statistics."
+  },
+  "arxiv:2507.00479 / table 2": {
+    "decision": "eligible",
+    "page": 7,
+    "reason": "Offline recommender ranking on ReDial by Recall."
+  },
+  "arxiv:2507.00479 / table 3": {
+    "decision": "eligible",
+    "page": 7,
+    "reason": "Offline recommender ranking on Inspired by Recall."
+  },
+  "arxiv:2507.00535 / table 1": {
+    "decision": "excluded",
+    "page": 7,
+    "reason": "Literature insights about group decision-making."
+  },
+  "arxiv:2507.00535 / table 2": {
+    "decision": "excluded",
+    "page": 9,
+    "reason": "Conceptual comparison of conversational group recommender approaches."
+  },
+  "arxiv:2507.00535 / table 3": {
+    "decision": "excluded",
+    "page": 11,
+    "reason": "Literature overview of group decision-support roles."
+  },
+  "arxiv:2507.00535 / table 4": {
+    "decision": "excluded",
+    "page": 15,
+    "reason": "Illustrative mechanisms for group choices."
+  },
+  "arxiv:2508.01265 / table 1": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "Definitions of gamification elements."
+  },
+  "arxiv:2508.01265 / table 2": {
+    "decision": "excluded",
+    "page": 13,
+    "reason": "Review inventory of prior papers and their limitations."
+  },
+  "arxiv:2508.01265 / table 3": {
+    "decision": "excluded",
+    "page": 14,
+    "reason": "Prior papers' metrics and achievements summarized from the literature."
+  },
+  "arxiv:2508.01265 / table 4": {
+    "decision": "excluded",
+    "page": 16,
+    "reason": "Literature categorization by application domain."
+  },
+  "arxiv:2508.01265 / table 5": {
+    "decision": "excluded",
+    "page": 16,
+    "reason": "Literature categorization by recommendation technique."
+  },
+  "arxiv:2508.01502 / table 1": {
+    "decision": "excluded",
+    "page": 13,
+    "reason": "Requirements elicitation technique descriptions."
+  },
+  "arxiv:2508.01502 / table 2": {
+    "decision": "excluded",
+    "page": 20,
+    "reason": "Participant education and background counts."
+  },
+  "arxiv:2509.01527 / table i": {
+    "decision": "excluded",
+    "page": 3,
+    "reason": "Descriptive inventory of web-form approaches."
+  },
+  "arxiv:2509.01527 / table ii": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "Web-form input page detection."
+  },
+  "arxiv:2509.01527 / table iii": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "Web-form field detection and correction counts."
+  },
+  "arxiv:2509.01551 / table i": {
+    "decision": "excluded",
+    "page": 7,
+    "reason": "Dataset statistics by domain."
+  },
+  "arxiv:2509.01551 / table ii": {
+    "decision": "eligible",
+    "page": 8,
+    "reason": "CDA4Rec versus competing recommenders by HR and NDCG, including ReDial."
+  },
+  "arxiv:2509.01551 / table iii": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "Inference time by model."
+  },
+  "arxiv:2509.01551 / table iv": {
+    "decision": "excluded",
+    "page": 9,
+    "reason": "CDA4Rec component ablation configurations."
+  },
+  "arxiv:2509.01551 / table v": {
+    "decision": "excluded",
+    "page": 9,
+    "reason": "CDA4Rec component-removal runs and time."
+  },
+  "arxiv:2509.01551 / table vi": {
+    "decision": "eligible",
+    "page": 10,
+    "reason": "Few-shot held-out users on public benchmarks, including ReDial, with HR and NDCG across recommenders."
+  },
+  "arxiv:2510.01606 / table 1": {
+    "decision": "excluded",
+    "page": 3,
+    "reason": "Dataset sizes and sparsity."
+  },
+  "arxiv:2510.01606 / table 2": {
+    "decision": "eligible",
+    "page": 5,
+    "reason": "Amazon review category recommendation compares distinct recommenders by Hit@10 and NDCG@10."
+  },
+  "arxiv:2510.01606 / table 3": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "Loss-function ablations on Movies&TV."
+  },
+  "arxiv:2510.01606 / table 4": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "Missing-modality sensitivity on Beauty."
+  },
+  "arxiv:2510.01606 / table 5": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "Prompt length and inference latency trade-off."
+  },
+  "arxiv:2510.01606 / table 6": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "Component ablation and efficiency for the proposed method."
+  },
+  "arxiv:2510.01606 / table 7": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "Default hyperparameters."
+  },
+  "arxiv:2510.02215 / table 1": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "Production semantic-axis positive labels and prediction loss."
+  },
+  "arxiv:2510.02215 / table 2": {
+    "decision": "excluded",
+    "page": 8,
+    "reason": "Internal production click and conversion model comparisons."
+  },
+  "arxiv:2511.00375 / table 1": {
+    "decision": "excluded",
+    "page": 4,
+    "reason": "R-squared on polymer property regression, outside recommendation and retrieval quality."
+  },
+  "arxiv:2511.00375 / table 2": {
+    "decision": "excluded",
+    "page": 6,
+    "reason": "Fusion model hyperparameters."
+  },
+  "arxiv:2512.03439 / table 1": {
+    "decision": "uncertain",
+    "page": 7,
+    "reason": "HR, Recall and NDCG compare re-rankers, but provenance and public availability of the custom movie evaluation samples are unclear."
+  },
+  "arxiv:2512.03439 / table 2": {
+    "decision": "excluded",
+    "page": 10,
+    "reason": "Example explanations and human explanation ratings."
+  },
+  "arxiv:2512.04588 / table 1": {
+    "decision": "excluded",
+    "page": 7,
+    "reason": "Dataset domains and dialogue annotation inventory."
+  },
+  "arxiv:2512.04588 / table 2": {
+    "decision": "eligible",
+    "page": 11,
+    "reason": "BARCOR versus KBRD recommendation relevance, scored offline on released simulated ReDial and other dataset dialogues. Keep recommendation relevance."
+  }
+}

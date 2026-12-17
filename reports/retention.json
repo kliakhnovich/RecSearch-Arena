@@ -1,0 +1,2616 @@
+{
+  "all": {
+    "all": {
+      "blocks": 15582,
+      "works": 898,
+      "stored": 136198,
+      "ranked": 127081,
+      "dropped": 9117,
+      "topTied": 473,
+      "topRowsLost": 947
+    },
+    "lost": {
+      "blocks": 2574,
+      "works": 196,
+      "stored": 23157,
+      "ranked": 14040,
+      "dropped": 9117,
+      "topTied": 114,
+      "topRowsLost": 947
+    },
+    "strict": {
+      "blocks": 846,
+      "works": 109,
+      "stored": 8417,
+      "ranked": 4254,
+      "dropped": 4163,
+      "topTied": 13,
+      "topRowsLost": 863
+    },
+    "partialTopTie": {
+      "blocks": 65,
+      "works": 30,
+      "stored": 491,
+      "ranked": 314,
+      "dropped": 177,
+      "topTied": 65,
+      "topRowsLost": 84
+    }
+  },
+  "Recommendation": {
+    "all": {
+      "blocks": 10355,
+      "works": 591,
+      "stored": 94188,
+      "ranked": 88834,
+      "dropped": 5354,
+      "topTied": 207,
+      "topRowsLost": 521
+    },
+    "lost": {
+      "blocks": 1492,
+      "works": 105,
+      "stored": 14525,
+      "ranked": 9171,
+      "dropped": 5354,
+      "topTied": 49,
+      "topRowsLost": 521
+    },
+    "strict": {
+      "blocks": 484,
+      "works": 50,
+      "stored": 5010,
+      "ranked": 2612,
+      "dropped": 2398,
+      "topTied": 6,
+      "topRowsLost": 493
+    },
+    "partialTopTie": {
+      "blocks": 27,
+      "works": 13,
+      "stored": 218,
+      "ranked": 162,
+      "dropped": 56,
+      "topTied": 27,
+      "topRowsLost": 28
+    },
+    "sensitivity": {
+      "original": {
+        "supported": 342,
+        "belowFive": 0,
+        "bothBeforeOnCommon": 198,
+        "bothAfter": 198,
+        "newlyBoth": 0,
+        "noLongerBoth": 0,
+        "reversals": 0,
+        "changedPairs": []
+      },
+      "keepBest": {
+        "supported": 334,
+        "belowFive": 8,
+        "bothBeforeOnCommon": 194,
+        "bothAfter": 191,
+        "newlyBoth": 0,
+        "noLongerBoth": 3,
+        "reversals": 0,
+        "changedPairs": [
+          {
+            "models": [
+              "DIN",
+              "DIEN"
+            ],
+            "before": [
+              4,
+              1,
+              6
+            ],
+            "after": [
+              3,
+              1,
+              6
+            ]
+          },
+          {
+            "models": [
+              "DIN",
+              "HSTU"
+            ],
+            "before": [
+              0,
+              0,
+              6
+            ],
+            "after": [
+              0,
+              0,
+              5
+            ]
+          },
+          {
+            "models": [
+              "DIN",
+              "DeepFM"
+            ],
+            "before": [
+              2,
+              1,
+              3
+            ],
+            "after": [
+              1,
+              1,
+              3
+            ]
+          },
+          {
+            "models": [
+              "DIN",
+              "BST"
+            ],
+            "before": [
+              2,
+              1,
+              4
+            ],
+            "after": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "models": [
+              "KBRD",
+              "UniCRS"
+            ],
+            "before": [
+              0,
+              0,
+              8
+            ],
+            "after": [
+              0,
+              0,
+              7
+            ]
+          },
+          {
+            "models": [
+              "KBRD",
+              "KGSF"
+            ],
+            "before": [
+              3,
+              0,
+              6
+            ],
+            "after": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "models": [
+              "AlphaRec",
+              "LightGCN"
+            ],
+            "before": [
+              7,
+              0,
+              0
+            ],
+            "after": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "Popularity",
+              "Random"
+            ],
+            "before": [
+              4,
+              1,
+              1
+            ],
+            "after": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "FMLP-Rec",
+              "DuoRec"
+            ],
+            "before": [
+              1,
+              0,
+              5
+            ],
+            "after": [
+              2,
+              0,
+              4
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "DuoRec"
+            ],
+            "before": [
+              3,
+              0,
+              13
+            ],
+            "after": [
+              4,
+              0,
+              12
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "GRU4Rec"
+            ],
+            "before": [
+              98,
+              4,
+              15
+            ],
+            "after": [
+              99,
+              3,
+              15
+            ]
+          },
+          {
+            "models": [
+              "VBPR",
+              "LightGCN"
+            ],
+            "before": [
+              1,
+              0,
+              16
+            ],
+            "after": [
+              0,
+              0,
+              16
+            ]
+          },
+          {
+            "models": [
+              "ItemKNN",
+              "LightGCN"
+            ],
+            "before": [
+              3,
+              1,
+              3
+            ],
+            "after": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "models": [
+              "MF",
+              "LightGCN"
+            ],
+            "before": [
+              1,
+              1,
+              9
+            ],
+            "after": [
+              1,
+              2,
+              8
+            ]
+          },
+          {
+            "models": [
+              "DeepFM",
+              "DCN"
+            ],
+            "before": [
+              2,
+              1,
+              6
+            ],
+            "after": [
+              2,
+              1,
+              5
+            ]
+          },
+          {
+            "models": [
+              "DeepFM",
+              "DCNv2"
+            ],
+            "before": [
+              5,
+              1,
+              6
+            ],
+            "after": [
+              5,
+              1,
+              5
+            ]
+          },
+          {
+            "models": [
+              "UniCRS",
+              "KGSF"
+            ],
+            "before": [
+              8,
+              0,
+              0
+            ],
+            "after": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "DuoRec",
+              "GRU4Rec"
+            ],
+            "before": [
+              8,
+              0,
+              1
+            ],
+            "after": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "DuoRec",
+              "CL4SRec"
+            ],
+            "before": [
+              10,
+              0,
+              4
+            ],
+            "after": [
+              9,
+              0,
+              5
+            ]
+          },
+          {
+            "models": [
+              "GRU4Rec",
+              "CL4SRec"
+            ],
+            "before": [
+              1,
+              1,
+              11
+            ],
+            "after": [
+              0,
+              2,
+              11
+            ]
+          },
+          {
+            "models": [
+              "KGAT",
+              "LightGCN"
+            ],
+            "before": [
+              4,
+              0,
+              2
+            ],
+            "after": [
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "models": [
+              "NGCF",
+              "LightGCN"
+            ],
+            "before": [
+              1,
+              0,
+              17
+            ],
+            "after": [
+              0,
+              1,
+              17
+            ]
+          }
+        ]
+      },
+      "keepAllRows": {
+        "supported": 306,
+        "belowFive": 36,
+        "bothBeforeOnCommon": 177,
+        "bothAfter": 173,
+        "newlyBoth": 0,
+        "noLongerBoth": 4,
+        "reversals": 1,
+        "changedPairs": [
+          {
+            "models": [
+              "Caser",
+              "SASRec"
+            ],
+            "before": [
+              1,
+              2,
+              50
+            ],
+            "after": [
+              1,
+              2,
+              47
+            ]
+          },
+          {
+            "models": [
+              "Caser",
+              "BERT4Rec"
+            ],
+            "before": [
+              6,
+              2,
+              24
+            ],
+            "after": [
+              6,
+              2,
+              23
+            ]
+          },
+          {
+            "models": [
+              "Caser",
+              "BIGRec"
+            ],
+            "before": [
+              0,
+              0,
+              7
+            ],
+            "after": [
+              0,
+              0,
+              5
+            ]
+          },
+          {
+            "models": [
+              "Caser",
+              "D3"
+            ],
+            "before": [
+              0,
+              0,
+              7
+            ],
+            "after": [
+              0,
+              0,
+              6
+            ]
+          },
+          {
+            "models": [
+              "Caser",
+              "GRU4Rec"
+            ],
+            "before": [
+              14,
+              2,
+              35
+            ],
+            "after": [
+              14,
+              2,
+              33
+            ]
+          },
+          {
+            "models": [
+              "FEARec",
+              "SASRec"
+            ],
+            "before": [
+              8,
+              1,
+              2
+            ],
+            "after": [
+              8,
+              1,
+              1
+            ]
+          },
+          {
+            "models": [
+              "DIN",
+              "DIEN"
+            ],
+            "before": [
+              4,
+              1,
+              6
+            ],
+            "after": [
+              3,
+              1,
+              6
+            ]
+          },
+          {
+            "models": [
+              "DIN",
+              "SASRec"
+            ],
+            "before": [
+              5,
+              1,
+              0
+            ],
+            "after": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "models": [
+              "DIN",
+              "DeepFM"
+            ],
+            "before": [
+              2,
+              1,
+              3
+            ],
+            "after": [
+              1,
+              1,
+              3
+            ]
+          },
+          {
+            "models": [
+              "DIN",
+              "BST"
+            ],
+            "before": [
+              2,
+              1,
+              4
+            ],
+            "after": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "models": [
+              "S³-Rec",
+              "SASRec"
+            ],
+            "before": [
+              16,
+              3,
+              6
+            ],
+            "after": [
+              15,
+              3,
+              6
+            ]
+          },
+          {
+            "models": [
+              "S³-Rec",
+              "ETEGRec"
+            ],
+            "before": [
+              0,
+              0,
+              6
+            ],
+            "after": [
+              0,
+              0,
+              5
+            ]
+          },
+          {
+            "models": [
+              "S³-Rec",
+              "BERT4Rec"
+            ],
+            "before": [
+              19,
+              1,
+              2
+            ],
+            "after": [
+              18,
+              1,
+              2
+            ]
+          },
+          {
+            "models": [
+              "S³-Rec",
+              "HGN"
+            ],
+            "before": [
+              9,
+              0,
+              0
+            ],
+            "after": [
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "S³-Rec",
+              "TIGER"
+            ],
+            "before": [
+              2,
+              0,
+              15
+            ],
+            "after": [
+              2,
+              0,
+              14
+            ]
+          },
+          {
+            "models": [
+              "SimGCL",
+              "LightGCN"
+            ],
+            "before": [
+              13,
+              1,
+              0
+            ],
+            "after": [
+              12,
+              1,
+              0
+            ]
+          },
+          {
+            "models": [
+              "KBRD",
+              "UniCRS"
+            ],
+            "before": [
+              0,
+              0,
+              8
+            ],
+            "after": [
+              0,
+              0,
+              7
+            ]
+          },
+          {
+            "models": [
+              "KBRD",
+              "KGSF"
+            ],
+            "before": [
+              3,
+              0,
+              6
+            ],
+            "after": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "models": [
+              "BiTGCF",
+              "DTCDR"
+            ],
+            "before": [
+              5,
+              0,
+              1
+            ],
+            "after": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "AlphaRec",
+              "LightGCN"
+            ],
+            "before": [
+              7,
+              0,
+              0
+            ],
+            "after": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "LLaRA",
+              "TALLRec"
+            ],
+            "before": [
+              6,
+              0,
+              0
+            ],
+            "after": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "LLaRA",
+              "SASRec"
+            ],
+            "before": [
+              6,
+              0,
+              2
+            ],
+            "after": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "LLaRA",
+              "GRU4Rec"
+            ],
+            "before": [
+              6,
+              0,
+              0
+            ],
+            "after": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "TALLRec",
+              "SASRec"
+            ],
+            "before": [
+              7,
+              0,
+              2
+            ],
+            "after": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "xDeepFM",
+              "DeepFM"
+            ],
+            "before": [
+              3,
+              1,
+              3
+            ],
+            "after": [
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "models": [
+              "xDeepFM",
+              "DCNv2"
+            ],
+            "before": [
+              2,
+              1,
+              3
+            ],
+            "after": [
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "models": [
+              "FMLP-Rec",
+              "SASRec"
+            ],
+            "before": [
+              14,
+              2,
+              5
+            ],
+            "after": [
+              13,
+              2,
+              5
+            ]
+          },
+          {
+            "models": [
+              "FMLP-Rec",
+              "DuoRec"
+            ],
+            "before": [
+              1,
+              0,
+              5
+            ],
+            "after": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "models": [
+              "FMLP-Rec",
+              "GRU4Rec"
+            ],
+            "before": [
+              15,
+              0,
+              1
+            ],
+            "after": [
+              14,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "HSTU",
+              "LC-Rec"
+            ],
+            "before": [
+              4,
+              1,
+              4
+            ],
+            "after": [
+              4,
+              1,
+              3
+            ]
+          },
+          {
+            "models": [
+              "HSTU",
+              "SASRec"
+            ],
+            "before": [
+              30,
+              0,
+              2
+            ],
+            "after": [
+              27,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "HSTU",
+              "BERT4Rec"
+            ],
+            "before": [
+              11,
+              0,
+              0
+            ],
+            "after": [
+              10,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "HSTU",
+              "TIGER"
+            ],
+            "before": [
+              14,
+              0,
+              8
+            ],
+            "after": [
+              13,
+              0,
+              6
+            ]
+          },
+          {
+            "models": [
+              "HSTU",
+              "GRU4Rec"
+            ],
+            "before": [
+              17,
+              0,
+              1
+            ],
+            "after": [
+              16,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "LC-Rec",
+              "SASRec"
+            ],
+            "before": [
+              18,
+              1,
+              2
+            ],
+            "after": [
+              16,
+              1,
+              2
+            ]
+          },
+          {
+            "models": [
+              "LC-Rec",
+              "BERT4Rec"
+            ],
+            "before": [
+              8,
+              0,
+              1
+            ],
+            "after": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "LC-Rec",
+              "HGN"
+            ],
+            "before": [
+              5,
+              0,
+              1
+            ],
+            "after": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "LC-Rec",
+              "TIGER"
+            ],
+            "before": [
+              10,
+              2,
+              5
+            ],
+            "after": [
+              9,
+              2,
+              4
+            ]
+          },
+          {
+            "models": [
+              "LC-Rec",
+              "GRU4Rec"
+            ],
+            "before": [
+              16,
+              0,
+              2
+            ],
+            "after": [
+              15,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "AutoInt",
+              "DeepFM"
+            ],
+            "before": [
+              1,
+              0,
+              8
+            ],
+            "after": [
+              1,
+              0,
+              7
+            ]
+          },
+          {
+            "models": [
+              "AutoInt",
+              "DCN"
+            ],
+            "before": [
+              0,
+              0,
+              6
+            ],
+            "after": [
+              0,
+              0,
+              5
+            ]
+          },
+          {
+            "models": [
+              "AutoInt",
+              "DCNv2"
+            ],
+            "before": [
+              1,
+              0,
+              5
+            ],
+            "after": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "models": [
+              "BPR-MF",
+              "LightGCN"
+            ],
+            "before": [
+              3,
+              0,
+              9
+            ],
+            "after": [
+              3,
+              0,
+              8
+            ]
+          },
+          {
+            "models": [
+              "LatentR3",
+              "SASRec"
+            ],
+            "before": [
+              7,
+              0,
+              0
+            ],
+            "after": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "DiffRec",
+              "LightGCN"
+            ],
+            "before": [
+              7,
+              0,
+              2
+            ],
+            "after": [
+              6,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "AgentCF",
+              "SASRec"
+            ],
+            "before": [
+              6,
+              0,
+              0
+            ],
+            "after": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "ReaRec"
+            ],
+            "before": [
+              0,
+              0,
+              9
+            ],
+            "after": [
+              0,
+              0,
+              7
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "ETEGRec"
+            ],
+            "before": [
+              1,
+              0,
+              10
+            ],
+            "after": [
+              1,
+              0,
+              8
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "UniSRec"
+            ],
+            "before": [
+              3,
+              0,
+              11
+            ],
+            "after": [
+              3,
+              0,
+              9
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "NARM"
+            ],
+            "before": [
+              6,
+              1,
+              3
+            ],
+            "after": [
+              5,
+              1,
+              2
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "DiffuRec"
+            ],
+            "before": [
+              1,
+              0,
+              12
+            ],
+            "after": [
+              1,
+              0,
+              11
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "DuoRec"
+            ],
+            "before": [
+              3,
+              0,
+              13
+            ],
+            "after": [
+              3,
+              0,
+              12
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "BERT4Rec"
+            ],
+            "before": [
+              69,
+              2,
+              23
+            ],
+            "after": [
+              64,
+              2,
+              20
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "VQ-Rec"
+            ],
+            "before": [
+              3,
+              1,
+              8
+            ],
+            "after": [
+              2,
+              1,
+              7
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "FDSA"
+            ],
+            "before": [
+              6,
+              2,
+              10
+            ],
+            "after": [
+              6,
+              2,
+              9
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "LETTER"
+            ],
+            "before": [
+              6,
+              1,
+              17
+            ],
+            "after": [
+              6,
+              1,
+              15
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "HGN"
+            ],
+            "before": [
+              14,
+              1,
+              4
+            ],
+            "after": [
+              12,
+              1,
+              4
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "BIGRec"
+            ],
+            "before": [
+              4,
+              0,
+              10
+            ],
+            "after": [
+              4,
+              0,
+              8
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "TIGER"
+            ],
+            "before": [
+              6,
+              0,
+              54
+            ],
+            "after": [
+              6,
+              0,
+              50
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "D3"
+            ],
+            "before": [
+              2,
+              0,
+              8
+            ],
+            "after": [
+              2,
+              0,
+              7
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "GRU4Rec"
+            ],
+            "before": [
+              98,
+              4,
+              15
+            ],
+            "after": [
+              92,
+              3,
+              14
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "CL4SRec"
+            ],
+            "before": [
+              5,
+              3,
+              17
+            ],
+            "after": [
+              4,
+              3,
+              16
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "P5"
+            ],
+            "before": [
+              3,
+              0,
+              3
+            ],
+            "after": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "models": [
+              "SASRec",
+              "LightGCN"
+            ],
+            "before": [
+              15,
+              5,
+              10
+            ],
+            "after": [
+              13,
+              5,
+              7
+            ]
+          },
+          {
+            "models": [
+              "ReaRec",
+              "TIGER"
+            ],
+            "before": [
+              4,
+              0,
+              3
+            ],
+            "after": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "VBPR",
+              "LightGCN"
+            ],
+            "before": [
+              1,
+              0,
+              16
+            ],
+            "after": [
+              0,
+              0,
+              16
+            ]
+          },
+          {
+            "models": [
+              "DNN",
+              "DCNv2"
+            ],
+            "before": [
+              1,
+              0,
+              5
+            ],
+            "after": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "models": [
+              "ETEGRec",
+              "BERT4Rec"
+            ],
+            "before": [
+              9,
+              0,
+              0
+            ],
+            "after": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "ETEGRec",
+              "LETTER"
+            ],
+            "before": [
+              7,
+              0,
+              2
+            ],
+            "after": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "ETEGRec",
+              "HGN"
+            ],
+            "before": [
+              7,
+              0,
+              0
+            ],
+            "after": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "ETEGRec",
+              "TIGER"
+            ],
+            "before": [
+              9,
+              0,
+              2
+            ],
+            "after": [
+              8,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "ETEGRec",
+              "GRU4Rec"
+            ],
+            "before": [
+              8,
+              0,
+              0
+            ],
+            "after": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "UniSRec",
+              "BERT4Rec"
+            ],
+            "before": [
+              8,
+              0,
+              0
+            ],
+            "after": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "UniSRec",
+              "GRU4Rec"
+            ],
+            "before": [
+              8,
+              0,
+              0
+            ],
+            "after": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "NARM",
+              "BERT4Rec"
+            ],
+            "before": [
+              5,
+              0,
+              2
+            ],
+            "after": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "NARM",
+              "SR-GNN"
+            ],
+            "before": [
+              6,
+              0,
+              1
+            ],
+            "after": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "ItemKNN",
+              "LightGCN"
+            ],
+            "before": [
+              3,
+              1,
+              3
+            ],
+            "after": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "MF",
+              "LightGCN"
+            ],
+            "before": [
+              1,
+              1,
+              9
+            ],
+            "after": [
+              1,
+              1,
+              8
+            ]
+          },
+          {
+            "models": [
+              "DeepFM",
+              "DCN"
+            ],
+            "before": [
+              2,
+              1,
+              6
+            ],
+            "after": [
+              2,
+              1,
+              3
+            ]
+          },
+          {
+            "models": [
+              "DeepFM",
+              "DCNv2"
+            ],
+            "before": [
+              5,
+              1,
+              6
+            ],
+            "after": [
+              5,
+              1,
+              3
+            ]
+          },
+          {
+            "models": [
+              "UniCRS",
+              "KGSF"
+            ],
+            "before": [
+              8,
+              0,
+              0
+            ],
+            "after": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "DuoRec",
+              "GRU4Rec"
+            ],
+            "before": [
+              8,
+              0,
+              1
+            ],
+            "after": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "DuoRec",
+              "CL4SRec"
+            ],
+            "before": [
+              10,
+              0,
+              4
+            ],
+            "after": [
+              9,
+              0,
+              4
+            ]
+          },
+          {
+            "models": [
+              "BERT4Rec",
+              "VQ-Rec"
+            ],
+            "before": [
+              2,
+              0,
+              9
+            ],
+            "after": [
+              1,
+              0,
+              8
+            ]
+          },
+          {
+            "models": [
+              "BERT4Rec",
+              "FDSA"
+            ],
+            "before": [
+              1,
+              0,
+              13
+            ],
+            "after": [
+              1,
+              0,
+              12
+            ]
+          },
+          {
+            "models": [
+              "BERT4Rec",
+              "LETTER"
+            ],
+            "before": [
+              0,
+              0,
+              14
+            ],
+            "after": [
+              0,
+              0,
+              12
+            ]
+          },
+          {
+            "models": [
+              "BERT4Rec",
+              "HGN"
+            ],
+            "before": [
+              8,
+              0,
+              6
+            ],
+            "after": [
+              7,
+              0,
+              5
+            ]
+          },
+          {
+            "models": [
+              "BERT4Rec",
+              "TIGER"
+            ],
+            "before": [
+              0,
+              0,
+              32
+            ],
+            "after": [
+              0,
+              0,
+              29
+            ]
+          },
+          {
+            "models": [
+              "BERT4Rec",
+              "GRU4Rec"
+            ],
+            "before": [
+              35,
+              1,
+              25
+            ],
+            "after": [
+              33,
+              1,
+              24
+            ]
+          },
+          {
+            "models": [
+              "BERT4Rec",
+              "CL4SRec"
+            ],
+            "before": [
+              1,
+              1,
+              12
+            ],
+            "after": [
+              1,
+              1,
+              11
+            ]
+          },
+          {
+            "models": [
+              "BERT4Rec",
+              "LightGCN"
+            ],
+            "before": [
+              3,
+              1,
+              9
+            ],
+            "after": [
+              3,
+              1,
+              8
+            ]
+          },
+          {
+            "models": [
+              "VQ-Rec",
+              "TIGER"
+            ],
+            "before": [
+              0,
+              0,
+              9
+            ],
+            "after": [
+              0,
+              0,
+              8
+            ]
+          },
+          {
+            "models": [
+              "VQ-Rec",
+              "GRU4Rec"
+            ],
+            "before": [
+              7,
+              0,
+              0
+            ],
+            "after": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "FDSA",
+              "TIGER"
+            ],
+            "before": [
+              1,
+              0,
+              10
+            ],
+            "after": [
+              0,
+              0,
+              10
+            ]
+          },
+          {
+            "models": [
+              "FDSA",
+              "GRU4Rec"
+            ],
+            "before": [
+              15,
+              0,
+              0
+            ],
+            "after": [
+              14,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "LETTER",
+              "HGN"
+            ],
+            "before": [
+              9,
+              0,
+              0
+            ],
+            "after": [
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "LETTER",
+              "TIGER"
+            ],
+            "before": [
+              19,
+              0,
+              3
+            ],
+            "after": [
+              17,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "LETTER",
+              "GRU4Rec"
+            ],
+            "before": [
+              17,
+              0,
+              1
+            ],
+            "after": [
+              16,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "NCF",
+              "LightGCN"
+            ],
+            "before": [
+              3,
+              0,
+              4
+            ],
+            "after": [
+              3,
+              0,
+              3
+            ]
+          },
+          {
+            "models": [
+              "HGN",
+              "TIGER"
+            ],
+            "before": [
+              0,
+              0,
+              15
+            ],
+            "after": [
+              0,
+              0,
+              13
+            ]
+          },
+          {
+            "models": [
+              "HGN",
+              "GRU4Rec"
+            ],
+            "before": [
+              5,
+              0,
+              10
+            ],
+            "after": [
+              5,
+              0,
+              9
+            ]
+          },
+          {
+            "models": [
+              "BIGRec",
+              "D3"
+            ],
+            "before": [
+              3,
+              0,
+              6
+            ],
+            "after": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "models": [
+              "BIGRec",
+              "GRU4Rec"
+            ],
+            "before": [
+              8,
+              0,
+              0
+            ],
+            "after": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "TIGER",
+              "GRU4Rec"
+            ],
+            "before": [
+              37,
+              1,
+              2
+            ],
+            "after": [
+              36,
+              1,
+              2
+            ]
+          },
+          {
+            "models": [
+              "D3",
+              "GRU4Rec"
+            ],
+            "before": [
+              7,
+              0,
+              0
+            ],
+            "after": [
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "GRU4Rec",
+              "CL4SRec"
+            ],
+            "before": [
+              1,
+              1,
+              11
+            ],
+            "after": [
+              0,
+              1,
+              10
+            ]
+          },
+          {
+            "models": [
+              "NGCF",
+              "LightGCN"
+            ],
+            "before": [
+              1,
+              0,
+              17
+            ],
+            "after": [
+              0,
+              0,
+              16
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "Search": {
+    "all": {
+      "blocks": 5227,
+      "works": 318,
+      "stored": 42010,
+      "ranked": 38247,
+      "dropped": 3763,
+      "topTied": 266,
+      "topRowsLost": 426
+    },
+    "lost": {
+      "blocks": 1082,
+      "works": 95,
+      "stored": 8632,
+      "ranked": 4869,
+      "dropped": 3763,
+      "topTied": 65,
+      "topRowsLost": 426
+    },
+    "strict": {
+      "blocks": 362,
+      "works": 61,
+      "stored": 3407,
+      "ranked": 1642,
+      "dropped": 1765,
+      "topTied": 7,
+      "topRowsLost": 370
+    },
+    "partialTopTie": {
+      "blocks": 38,
+      "works": 18,
+      "stored": 273,
+      "ranked": 152,
+      "dropped": 121,
+      "topTied": 38,
+      "topRowsLost": 56
+    },
+    "sensitivity": {
+      "original": {
+        "supported": 26,
+        "belowFive": 0,
+        "bothBeforeOnCommon": 16,
+        "bothAfter": 16,
+        "newlyBoth": 0,
+        "noLongerBoth": 0,
+        "reversals": 0,
+        "changedPairs": []
+      },
+      "keepBest": {
+        "supported": 26,
+        "belowFive": 0,
+        "bothBeforeOnCommon": 16,
+        "bothAfter": 16,
+        "newlyBoth": 0,
+        "noLongerBoth": 0,
+        "reversals": 0,
+        "changedPairs": [
+          {
+            "models": [
+              "all-MiniLM-L6-v2",
+              "BM25"
+            ],
+            "before": [
+              5,
+              1,
+              0
+            ],
+            "after": [
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "models": [
+              "Qwen3-Embedding-8B",
+              "Qwen3-Embedding-0.6B"
+            ],
+            "before": [
+              10,
+              0,
+              1
+            ],
+            "after": [
+              9,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "Qwen3-Embedding-8B",
+              "Qwen3-Embedding-4B"
+            ],
+            "before": [
+              6,
+              0,
+              2
+            ],
+            "after": [
+              6,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "Qwen3-Embedding-0.6B",
+              "Qwen3-Embedding-4B"
+            ],
+            "before": [
+              0,
+              0,
+              10
+            ],
+            "after": [
+              0,
+              0,
+              9
+            ]
+          },
+          {
+            "models": [
+              "E5",
+              "BM25"
+            ],
+            "before": [
+              4,
+              0,
+              2
+            ],
+            "after": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "SBERT",
+              "BM25"
+            ],
+            "before": [
+              3,
+              1,
+              2
+            ],
+            "after": [
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "models": [
+              "RankZephyr-7B",
+              "BM25"
+            ],
+            "before": [
+              3,
+              0,
+              2
+            ],
+            "after": [
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "models": [
+              "Contriever",
+              "BM25"
+            ],
+            "before": [
+              5,
+              0,
+              7
+            ],
+            "after": [
+              6,
+              0,
+              6
+            ]
+          },
+          {
+            "models": [
+              "DPR",
+              "BM25"
+            ],
+            "before": [
+              4,
+              0,
+              2
+            ],
+            "after": [
+              3,
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "keepAllRows": {
+        "supported": 19,
+        "belowFive": 7,
+        "bothBeforeOnCommon": 12,
+        "bothAfter": 12,
+        "newlyBoth": 0,
+        "noLongerBoth": 0,
+        "reversals": 0,
+        "changedPairs": [
+          {
+            "models": [
+              "Qwen3-Embedding-8B",
+              "Qwen3-Embedding-0.6B"
+            ],
+            "before": [
+              10,
+              0,
+              1
+            ],
+            "after": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "Qwen3-Embedding-8B",
+              "BM25"
+            ],
+            "before": [
+              6,
+              2,
+              0
+            ],
+            "after": [
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "models": [
+              "Qwen3-Embedding-8B",
+              "Qwen3-Embedding-4B"
+            ],
+            "before": [
+              6,
+              0,
+              2
+            ],
+            "after": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "RM3",
+              "BM25"
+            ],
+            "before": [
+              4,
+              1,
+              1
+            ],
+            "after": [
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "models": [
+              "BGE-M3",
+              "BM25"
+            ],
+            "before": [
+              10,
+              0,
+              2
+            ],
+            "after": [
+              7,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "ColBERTv2",
+              "BM25"
+            ],
+            "before": [
+              9,
+              0,
+              2
+            ],
+            "after": [
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "models": [
+              "Qwen3-Embedding-0.6B",
+              "BM25"
+            ],
+            "before": [
+              5,
+              0,
+              2
+            ],
+            "after": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "Qwen3-Embedding-0.6B",
+              "Qwen3-Embedding-4B"
+            ],
+            "before": [
+              0,
+              0,
+              10
+            ],
+            "after": [
+              0,
+              0,
+              7
+            ]
+          },
+          {
+            "models": [
+              "E5",
+              "BM25"
+            ],
+            "before": [
+              4,
+              0,
+              2
+            ],
+            "after": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "models": [
+              "SBERT",
+              "BM25"
+            ],
+            "before": [
+              3,
+              1,
+              2
+            ],
+            "after": [
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "models": [
+              "SPLADE",
+              "BM25"
+            ],
+            "before": [
+              8,
+              0,
+              0
+            ],
+            "after": [
+              5,
+              0,
+              0
+            ]
+          },
+          {
+            "models": [
+              "Contriever",
+              "BM25"
+            ],
+            "before": [
+              5,
+              0,
+              7
+            ],
+            "after": [
+              4,
+              0,
+              6
+            ]
+          },
+          {
+            "models": [
+              "SPLADE-v3",
+              "BM25"
+            ],
+            "before": [
+              5,
+              2,
+              0
+            ],
+            "after": [
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "models": [
+              "BM25",
+              "ReasonIR"
+            ],
+            "before": [
+              1,
+              0,
+              6
+            ],
+            "after": [
+              1,
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

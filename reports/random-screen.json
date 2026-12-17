@@ -1,0 +1,161 @@
+{
+  "byStatus": {
+    "no_eligible_results": {
+      "population": 552,
+      "drawn": 56,
+      "read": 56,
+      "agreement": 43,
+      "first": {
+        "excluded": 45,
+        "needs_review": 10,
+        "eligible": 1
+      },
+      "second": {
+        "excluded": 45,
+        "needs_review": 6,
+        "eligible": 5
+      },
+      "paired": {
+        "eligible/eligible": 1,
+        "excluded/eligible": 1,
+        "excluded/excluded": 40,
+        "excluded/needs_review": 4,
+        "needs_review/eligible": 3,
+        "needs_review/excluded": 5,
+        "needs_review/needs_review": 2
+      },
+      "reviewed": 20,
+      "final": {
+        "excluded": 52,
+        "needs_review": 3,
+        "eligible": 1
+      },
+      "missing": 0,
+      "bothPositive": 1,
+      "possibleMisses": 4,
+      "conditionalUpperCount95": 83
+    },
+    "extracted": {
+      "population": 667,
+      "drawn": 12,
+      "read": 12,
+      "agreement": 11,
+      "first": {
+        "eligible": 10,
+        "excluded": 2
+      },
+      "second": {
+        "eligible": 10,
+        "needs_review": 1,
+        "excluded": 1
+      },
+      "paired": {
+        "eligible/eligible": 10,
+        "excluded/excluded": 1,
+        "excluded/needs_review": 1
+      },
+      "reviewed": 12,
+      "final": {
+        "eligible": 10,
+        "excluded": 2
+      },
+      "missing": 0,
+      "bothPositive": 10
+    }
+  },
+  "restoredScores": 16,
+  "visualWorks": 3,
+  "pages": 1219,
+  "textFragments": 1222,
+  "followup": {
+    "reviewed": 36,
+    "sourcePages": {
+      "X01": "https://arxiv.org/pdf/2603.19306v1#page=7",
+      "X02": "https://arxiv.org/pdf/2604.13721v2#page=3",
+      "X04": "https://arxiv.org/pdf/2604.20065v1#page=1",
+      "X05": "https://arxiv.org/pdf/2604.22100v1#page=12",
+      "X08": "https://arxiv.org/pdf/2601.01449v1#page=5",
+      "X09": "https://arxiv.org/pdf/2604.07929v1#page=12",
+      "X10": "https://arxiv.org/pdf/2603.21564v1#page=4",
+      "X11": "https://arxiv.org/pdf/2605.00893v1#page=4",
+      "X12": "https://arxiv.org/pdf/2601.20211v1#page=10",
+      "X17": "https://arxiv.org/pdf/2606.29859v1#page=8",
+      "X18": "https://arxiv.org/pdf/2608.07434v1#page=8",
+      "X19": "https://arxiv.org/pdf/2602.10295v1#page=3",
+      "X21": "https://arxiv.org/pdf/2605.27392v1#page=7",
+      "X22": "https://arxiv.org/pdf/2604.23430v1#page=19",
+      "X24": "https://arxiv.org/pdf/2601.01094v1#page=12",
+      "X26": "https://arxiv.org/pdf/2602.10787v1#page=12",
+      "X27": "https://arxiv.org/pdf/2606.23461v3#page=7",
+      "X30": "https://arxiv.org/pdf/2606.26845v1#page=7",
+      "X35": "https://arxiv.org/pdf/2604.14510v1#page=2",
+      "X37": "https://arxiv.org/pdf/2607.00008v1#page=14",
+      "X38": "https://arxiv.org/pdf/2602.00052v2#page=13",
+      "X39": "https://arxiv.org/pdf/2603.05539v2#page=6",
+      "X43": "https://arxiv.org/pdf/2602.07526v2#page=6",
+      "X44": "https://arxiv.org/pdf/2609.19153v3#page=9",
+      "X46": "https://arxiv.org/pdf/2603.04383v2#page=5",
+      "X50": "https://arxiv.org/pdf/2601.00488v1#page=14",
+      "X51": "https://arxiv.org/pdf/2602.14793v1#page=14",
+      "X55": "https://arxiv.org/pdf/2601.20199v2#page=5",
+      "X57": "https://arxiv.org/pdf/2601.19120v3#page=5",
+      "X58": "https://arxiv.org/pdf/2608.08636v2#page=33",
+      "X59": "https://arxiv.org/pdf/2603.08655v1#page=7",
+      "X60": "https://arxiv.org/pdf/2607.18825v1#page=15",
+      "X61": "https://arxiv.org/pdf/2606.05040v2#page=4",
+      "X64": "https://arxiv.org/pdf/2601.09338v1#page=9",
+      "X65": "https://arxiv.org/pdf/2601.08611v2#page=8",
+      "X66": "https://arxiv.org/pdf/2603.20094v1#page=12"
+    },
+    "pages": 673,
+    "decisions": {
+      "excluded": 35,
+      "needs_review": 1
+    },
+    "categories": {
+      "target": 25,
+      "access": 4,
+      "design": 6,
+      "unclear": 1
+    },
+    "unresolved": [
+      "X37"
+    ],
+    "negatives": {
+      "population": 552,
+      "drawn": 56,
+      "read": 56,
+      "agreement": 43,
+      "first": {
+        "excluded": 45,
+        "needs_review": 10,
+        "eligible": 1
+      },
+      "second": {
+        "excluded": 45,
+        "needs_review": 6,
+        "eligible": 5
+      },
+      "paired": {
+        "eligible/eligible": 1,
+        "excluded/eligible": 1,
+        "excluded/excluded": 40,
+        "excluded/needs_review": 4,
+        "needs_review/eligible": 3,
+        "needs_review/excluded": 5,
+        "needs_review/needs_review": 2
+      },
+      "reviewed": 56,
+      "final": {
+        "excluded": 51,
+        "needs_review": 4,
+        "eligible": 1
+      },
+      "missing": 0,
+      "bothPositive": 1,
+      "possibleMisses": 5,
+      "conditionalUpperCount95": 96
+    }
+  },
+  "earlierTitleScreen": 3
+}

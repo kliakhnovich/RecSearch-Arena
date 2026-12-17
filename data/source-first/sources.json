@@ -1,0 +1,82 @@
+{
+  "S01": {
+    "sha256": "fb6dcdcf31b86ddf1341498ae418dcb789c3f2f2bf3a2558768f7f2b70cab049",
+    "pages": 8
+  },
+  "S02": {
+    "sha256": "c9adaeb45e8388bf7ab03d42612db56ecd4a2ad2233014e8f96885bcc4a0443f",
+    "pages": 14
+  },
+  "S03": {
+    "sha256": "397a6140e85213e26248725ac687beafa4d0e141e2ac26f7214c7fa65b1aa317",
+    "pages": 14
+  },
+  "S04": {
+    "sha256": "8b0974c0bfc09d3d655ebbd051166f6fc1119bc8fbb42af1adfec14007256b0a",
+    "pages": 6
+  },
+  "S05": {
+    "sha256": "065b36bec3fc08ce5f6118ff2c3ad99c59ce728ece419c255bdaa1980ccf69e1",
+    "pages": 16
+  },
+  "S06": {
+    "sha256": "b0936b954058922f231e2242004ee35473f8cc0e6b88d2dc17a7f439de4f447e",
+    "pages": 8
+  },
+  "S07": {
+    "sha256": "a5a9dbb3b912f5a35127e5db47228c7d9695a6a7b97e52c0d05fe003a02d37ae",
+    "pages": 10
+  },
+  "S08": {
+    "sha256": "e81d0fa27ff5fc5b5d12ad77d5511e3e41858a16ada3a1e92131f7a516642d66",
+    "pages": 17
+  },
+  "S09": {
+    "sha256": "bbc499953a7786da483cdca6716c2be8ee0f7b594f26ea8102ae575c7943637a",
+    "pages": 12
+  },
+  "S10": {
+    "sha256": "203eefa96e46e32d98ea8cb6399834873c02196771961334dc6794a1491c7df4",
+    "pages": 26
+  },
+  "S11": {
+    "sha256": "c91f7e970de2092faf5d5972e04e045835f8ef630bea735c99633ec0b56645f1",
+    "pages": 12
+  },
+  "S12": {
+    "sha256": "18e8fd8d2bfc46bbe3109fef19b7ee56292c24e5908c700ae36dbcbcc9aa772b",
+    "pages": 15
+  },
+  "S13": {
+    "sha256": "e8983439157dfee402048457204653e9f2c883c4dd574dec5b94204e8d9c44df",
+    "pages": 14
+  },
+  "S14": {
+    "sha256": "8021690655081517554dcc8a26f246fd4f0b2ab3912ed883d76938e0ac3a0a01",
+    "pages": 12
+  },
+  "S15": {
+    "sha256": "0f5a99b8f367eef4e4e899a64a63f0e8b291772c2f7e4425de42156526425207",
+    "pages": 6
+  },
+  "S16": {
+    "sha256": "f7b97a358ab4408e2f137b5eaae0e19f3a0517c6a8ba1e6f68c7783a03a38411",
+    "pages": 14
+  },
+  "S17": {
+    "sha256": "e9c43498d6a8a02a59472ee02ec4f62ba70881643655b56dba2a7510f29b672d",
+    "pages": 21
+  },
+  "S18": {
+    "sha256": "176b8876a6c1ae685f84563df99713fff3a972a014cc684cb0097f3921feb21c",
+    "pages": 11
+  },
+  "S19": {
+    "sha256": "8c762512eb212a60431e1a88dd8e9192e752dd988547d43cb4828e4f41e1d2f7",
+    "pages": 42
+  },
+  "S20": {
+    "sha256": "2609225f00a4aadf18416c88a1635f13754af78f5ac11d39cb005bcf20678f83",
+    "pages": 10
+  }
+}

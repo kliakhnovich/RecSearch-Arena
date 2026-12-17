@@ -1,0 +1,1454 @@
+{
+  "calls": [
+    {
+      "effort": "medium",
+      "inputHash": "c12610dc194469f1cb3170d635466c0e69fba99884fc624b108663a8462cf45a",
+      "key": "T01",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "bb2fbad8dbeee07a71eb41cb3a96ee30816e96ff5108b68777d1eca662601378",
+      "key": "T01",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "d84dc01542a686b1ab06f4504777d6a242ad044ea54d7372f3caf08dd39d90d6",
+      "key": "T01",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "aabee0da94d6d65193f24ae2de04d5bd4f8b7c290a23d5355837cedb628cb2f6",
+      "key": "T02",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "99e27d1b70aa085e0086a5516d4d4fa1170ebbd0e89bfc43fc32ace26be8bd42",
+      "key": "T02",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "198f90cfda0eaf5630a0376c1c5918e137c5a20f15dbc297ffbbc820acbb3cb5",
+      "key": "T02",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "471786ac6e08acdfd61cfd6d805c81e8849062b91218db6dec16267f34d3a658",
+      "key": "T03",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "c029b1c5c6ce6b230f971a245e473978ed9583844502dae645aae0eb46af297d",
+      "key": "T03",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "2be0a3e7c9b486cba97a58eac4bd68a238d57d767c26d28450489222f0633079",
+      "key": "T03",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "f32e0dbf0ea09b2b60c9608810fc9396d1a38d0d9fc91a578e60963d232d7635",
+      "key": "T04",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "82f1c988516efa81919cf67a2e8f2d68377db5a5680e171c17e361b5565c666f",
+      "key": "T04",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "b1b4399a79550b1730d012c0abd6d431682ee3475a8e3ee7c57b5c4ff2c62918",
+      "key": "T04",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "93035cf77b79baad56d21fa22e8a12c5f56754a2d3cc50d3f43005a26c6f6464",
+      "key": "T05",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "6b36107aa17fbd3956e30a921cf5a7029a8fb7eb46523591f81f044d68d30879",
+      "key": "T05",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "7e55a949e231092429c6744e91fd1f5d011ead7958586e60375623f8b9ab575b",
+      "key": "T05",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "7d8a6d6d6e9b576e7103a6584d613a53af5c74fce32de12c516b2ae24725231d",
+      "key": "T06",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "eb33767ed83af634d4963d81c3066538353218ca01c951206d3218c3532d7ed0",
+      "key": "T06",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "b376eb474535a28d7834758def209b61a6567ac4c839bf2d3eb9f6c51310466f",
+      "key": "T06",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "904674bc51fa3eab59fef54e69dea59fe914d659b7f19b0f7827d3b2c090d977",
+      "key": "T07",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "de42e57a9af941050ab6452531dbe0586c7670abf31d65f8f74cb861aaeee1c3",
+      "key": "T07",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "2cf24d956f91b99e3715ee32efca2695517171cc62d46e4da80a4c5282f878d8",
+      "key": "T07",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "d4560b934d351dfa28e611971f290b989ab09af9fe832b8193fcd608693a2bae",
+      "key": "T08",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "6abd8e4bcb8652acac31508c6f53e4741a9bf177cc98b7ab6b4938c4c7fe2f0b",
+      "key": "T08",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "acbc0dfb214a7aa03d43e80e752d87419d2015f36c8ceb4074bd11af3babd9a0",
+      "key": "T08",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "26bfd5ead89d7f8ea4450f3c37932b8c5328bd8ec5214875dbfdcc32064f2791",
+      "key": "T09",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "b93439617a86912a3e13312cd01f9914b6bb2db713be5a6251f5af57ac3b3709",
+      "key": "T09",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "16eba5ff03f6e8c080fbb6de41cb9f9578fd22fe8ed9e66a5420683d9ab4d0e8",
+      "key": "T09",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "09e16810c99e94fcd171a39bad29b1f0046a99e712e1da8faa7ddb369e8e29f5",
+      "key": "T10",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "5548d71a709d909a9d202a63aed6d7072bebe66a933d0f96e2974259812b7ad0",
+      "key": "T10",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "9ccf79c771e4cc14d5a9b3d0eb402cbf069c5291161f0ceac614e5bb065c5d0c",
+      "key": "T10",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "8dd0415ba269654469a3781babe8d865f955e7db813a23f5f69d60d3eae7f694",
+      "key": "T12",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "36adc5b18f5a47758046521892274e050e703e24ad7b4cf758aa4a195b9ceeed",
+      "key": "T12",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "fc7b6fe84be5197fdd7d876d5b036ad68cd79f6a6702977ef24e29c41da52ed9",
+      "key": "T12",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "5f652134c269d06bc11f3ab057ec86ca91fe9ea9ef411220962404e05cdf4694",
+      "key": "T13",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "99c90886fd33fbe411f15a0016e77983506d69c4672aaf8eb758534a1e515dd5",
+      "key": "T13",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "190060284e13fcf91ee601e6765ada8c8f94b0248356d5ff766bb1b77afb5d75",
+      "key": "T13",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "1ba39458fe2b6711b3a620283e1260c20acea817717eca22a6f8947bda8c1869",
+      "key": "T14",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "894050ad2381d90c6741bbdbecb88669d96bcaf5449b14921560afe8f55cc75d",
+      "key": "T14",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "a4a9f6724c196b74d7c765b72ce171dcdbabe9557c541c12cff7e6c2918724dd",
+      "key": "T14",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "7db8d9e5fcb36ab40671c79feb77052fb5ce4c0d508b8c0bb77c7e54afe7d6e1",
+      "key": "T15",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "ae27dac283aa8b9d25ce3c92365d98ef9859b4487b36fe22ef7c13c263adfcb7",
+      "key": "T15",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "447ef9318020dc66bd80088c26ace9dc901a63cde984cce44ca01a2791b4dd63",
+      "key": "T15",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "aa5c76fbb2f82b06adf05eaf17fbc72447b1c34d9581c5eb25757897c2c265aa",
+      "key": "T16",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "34e4401d102d36c13f1ca25c887866042c3d5872b306a646a2ba33501f5b4c3e",
+      "key": "T16",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "b287ba7c5c75cb22f31fc0734e8857db643efc44936f7eaaf5321253d1a9e321",
+      "key": "T16",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "48546a6040c5886e2be20bdef63d16faf3767b3215e6ca1704b2df890951ec62",
+      "key": "T17",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "dedd330c358a130c0c9814c2577233b7f53cd7db90a0837ef88dd18996b286a1",
+      "key": "T17",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "859421b45c4765eb47bb551f00f1e9e9ab6225fb79a77c216f3eb57a88855145",
+      "key": "T17",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "a5e80d5935f160893a42abbd338ff955d07d538e23e2f9572857699aad9ad37b",
+      "key": "T18",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "85b2ef83e26c451b304fb2e64a435a0f93d2267c8461e1989f55898f3ed70953",
+      "key": "T18",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "a965dfcd6501e303bc0481878d6371b12ed5691b7ebd7bba71cee75cc864b2c8",
+      "key": "T18",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "c0b492b924dc80863a71fa3da4210f0357cce500a9f5e03fb1583eb0b0058bd5",
+      "key": "T22",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "fc852b9b666be45e435b2f93b4d9e8426e2c59e033c8247638adfbe241ece330",
+      "key": "T22",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "779f55ed01b9d35ee073a82154565c6db13a1816141e2029fcd6edbdfdf2d9ce",
+      "key": "T22",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "fd7b067001eff2356e410bb2fd8df7a305ec7ec40d138917e6333b1533fc39a9",
+      "key": "T23",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "e1752b227c3f96df24a7cd595a3ccae742c5b4456644241ed7048102545c8a03",
+      "key": "T23",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "68541f8306aba4aab6fa2f9a8298dfbe2107b791e9aecca59dc7a009bb75052b",
+      "key": "T23",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "dc9c3809d6ff4ae94010304051902a96a37d3074ccc4b9b8f804033300c1f48f",
+      "key": "T24",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "aec543efed3eadfd610023cfea1f47ee3960f1c773f4d99a188d9150cdde171a",
+      "key": "T24",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "ccbc9fa747a74c9e52de18237b500e0089e1df49adc119cb7c84abd9a70bb575",
+      "key": "T24",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "c7c9a3f885f600743ba2e3cebcdd767239a0b8785350d854f2e75b6461bb6f52",
+      "key": "T25",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "f9febbc4d41c0434956de283b10717d8a582f56806c385c18813631a44494ab4",
+      "key": "T25",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "ea668ed5f41cd4013fc8c15e9c51d1f4e4cc55b10bfd1d8070628bd255409cf1",
+      "key": "T25",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "13d621ccb76ec637d91b82a0a14969371a9f36b98b8818d3103371f8c0982228",
+      "key": "T26",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "3d180f5d84aa2c8cf287005905d56a0db8fc10e1e56d9cd44e991fe71aa8096a",
+      "key": "T26",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "aa9b3eca2eece46d2b3251ea4fc155052d1a3afea6463cc40fa0243bd9d7946a",
+      "key": "T26",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "bd2e5d3355ee9dbdcc9730833bede7f04faa9cab00522131058077ec84438ff4",
+      "key": "T27",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "4647af2b2c19044cc682913b858744ba1ce51319bd4d74977814a2336160127f",
+      "key": "T27",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "41fcfa2441a2dfebdd57985d6dba1c4f9ca2d917013db38d359beb2016ac846b",
+      "key": "T27",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "58fa9a68b96e455e456c1f8dc67ad7a900d3465ec7544350899ce2a0af8c786a",
+      "key": "T30",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "f8080d447c4f8d9b52ea033cb5aaa8059ea52fbff678db03281e6943ddcbccf0",
+      "key": "T30",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "b00be5c75b24f52bac5a5d210b1f79421ee2c13e65e032416ccdb49d2f399154",
+      "key": "T30",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "903b83470d79575cc570dc9084662fd23690654a159bc1b7d2726c44408e562c",
+      "key": "T31",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "de6f54eb2ae9dfc05ef9fdaf423650b405e516b780705a0d6cb486698b35cba1",
+      "key": "T31",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "e7749a3a3cee8a44bf521a6bed2f1f55e306b6b9720516feb0d3dc4ad7d1c6f5",
+      "key": "T31",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "51ec1f3c7315b94584dbc884e535483ebea749d28da2134cf30ab32f9e8faad4",
+      "key": "T33",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "95486a7e9c5b255fd51647a58ec89474e204a093551c01991cec364291b72a12",
+      "key": "T33",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "bd7bb9dac6e57394ec277bb05b9f8dc886e19ccca6ffed13f4f9c38c540383f7",
+      "key": "T33",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "fbae7cc095e9b38e7c1710c337adc881c84c72282cd612e2d05ea84577c77406",
+      "key": "T34",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "ddeb44f952b213f61ac2a98844be69fe11fca50afa503f2dde28c0b0538d56e9",
+      "key": "T34",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "5a43a3dd5611e8369cb5cfd547d3757196b962cd46d204bff0d884a80e66825d",
+      "key": "T34",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "3becb04bbc3f9f7b008ec6773cb9d5febff4892dd0a654aeb63f37b4e452ddca",
+      "key": "T35",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "2f3352f7aac294a9816db62fc6224ba0f00426a77558314c851d1b3717fd1ac4",
+      "key": "T35",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "47f3e6a9c481a83aad7b645bf60aeefd1029ad794bbd2e097ac54998e8f02ebb",
+      "key": "T35",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "c5e3adb44c81134fc71b73c51a574a5db64a8df8c16b83238efa080951410729",
+      "key": "T36",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "e1e7a7f1690172aaa3bee0636c136742733ad3988370dddd2ea992ac552c5411",
+      "key": "T36",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "1db87da47a941e39dd0ffcd1c56154c102ff8877c81e87a90c75169b3586d269",
+      "key": "T36",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "e959e18789a97954b9f09fcaa104b88b850d8cbcd9d77b031e30eb71ca365164",
+      "key": "T38",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "adebd9d82fb835d78ef6e53461b1a16a7e277206528d5c10a3f0ecfe86aef9da",
+      "key": "T38",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "f1f256ded52e5fb43711b2fc7392d456f7e390f42101b91d0b88c4b31cff7109",
+      "key": "T38",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "e055f67690b3591c38b2a580c49c391bd99df70a7fdbbc83435631f9fc1c708f",
+      "key": "T39",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "6fa7aa5c2ce810eadf4744a1114ecc6b4a3d516bd2847f981b401ad94bdf7724",
+      "key": "T39",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "06344a0cff73a374a240e29e639e7e27edb7ffb302d5ed00372850e66201ed8c",
+      "key": "T39",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "05b054e6283b49b50d2a776e3bc61387f08f8453119afb2e5949584aca17e691",
+      "key": "T42",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "dccd31a68c24471c369344dcf4ec77a2d3cecdb1eac51b59e7918dc6dabdaa47",
+      "key": "T42",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "129b94e56fe6d223cb347a7eb17aea0209b46b26f899b4ddffbee13b7673fc64",
+      "key": "T42",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "010802ada274b13858908c519a672a57330665f74ccbf90abad8314269e2cc2a",
+      "key": "T44",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "f98bdfbfc3c0f9e8b8a5d4b8c6c454261feed938d78c430eca3aaf838a7efddb",
+      "key": "T44",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "f3c24717ceb3ddc763ad851971ed288c2b812951e4d8ad1d814041c5d0ab4e46",
+      "key": "T44",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "c5e0b666b884d172755490255f297e3969d6bea2543262a14a008e4c021a7039",
+      "key": "T45",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "9f5a8069e59885f09f009dc5681c5309d29381b197411b7696283c1aebf5d80f",
+      "key": "T45",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "287ba56dbb514045c77d80385a70068faff905c938e9e35d7f0c91e6f86aea5b",
+      "key": "T45",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "02e5a5e7c4c1c5035be0d749f53134d0242dc1e8c889464d7a623f414fbf8df2",
+      "key": "T46",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "ae08092cb478ad21a939ed1f3d8a4a7d7ca32be47a3e3ef45e4c0b5d07cc8470",
+      "key": "T46",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "31794012b588772d180c9f9b4a29518f276089c445a55bcd14d29b4466136f51",
+      "key": "T46",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "4b43b64b6b5d58939ad79524c69598d4e122a961c26ae9c0b3c8b2341f79c513",
+      "key": "T47",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "fdd2f60b533fdcffeb851d27657dc56776f98d44643254be59383c73841cd45a",
+      "key": "T47",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "8ac5eca820d82b659b60a6f01231e3567393198cc9a883a7bea20bdb9e85a29e",
+      "key": "T47",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "6a8b5d8842fd875e1fb80c98128b8f71a525ff93d20144bc7653c8632c9ab9cb",
+      "key": "T48",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "785bee077ac74695dbb524b29381ae62540a3b69d80bbbc48aae2d3d962260c1",
+      "key": "T48",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "3aee8cda9f2d0185e8a519f29264591958e1d0166a02f10cf150a7a5b3c9669b",
+      "key": "T48",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "9f9c5c646f50b554ee4c7815959e3487c08df3cc9eb77b0b7cb06838c20a00ea",
+      "key": "T50",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "df8055c54e9475936bd7e1dda62e9155a73c73b3f1379cdec76e09383c0ec9b7",
+      "key": "T50",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "85f6685deb1dd97879103151035373d0bf36ecf28e91839036fff47430bec353",
+      "key": "T50",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "3afc69be6e0ba9627268c41dc68e6ebf0d3b4c21459426ad97780d950d7a298d",
+      "key": "W01",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "9ce1477788c48bf4b6389abe87c04942710622fceabbed4e468539aa2e5b0c55",
+      "key": "W01",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "5f7575b076e9ced4d8880327af6a331d2585a7203172c5b4a5a631d0f333f5a0",
+      "key": "W01",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "0e285d00d91cd291d535a8f09e11aa973c79b956654cf44b86343c432df60153",
+      "key": "W02",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "5b909b770a08d42403899bfea9f7af639f44cc4990665a6d4d1aee02e93128ff",
+      "key": "W02",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "24730734d7b7f90b1fcd99cbef44a46e88d6e7ec68537ee299bed2e6e34ecab4",
+      "key": "W02",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "bbf864938ceba869eb99bd099e2e74998a5a57fc76abe6bb101bccc6d1e5ceee",
+      "key": "W03",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "e5e99f4d56e9114ac30c9bf5f618e2f6add83f550d30073e360d70f4c2e22e81",
+      "key": "W03",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "915dd2fccbf2af87147d5441425b051bf673842ddd943184628c50f286e8d22d",
+      "key": "W03",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "cfd24534e5162cae111778b0b8ef79e0d1236d4861a1eca634466f3f0c86085b",
+      "key": "W04",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "ee29a2f29d134d62972781e726b77077edc08e80d9333dcd6df668ac08b1421d",
+      "key": "W04",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "40712a1d2dc80785b9927fa12249a7b245cc2eb4d14a23c6bfe647626cb089ef",
+      "key": "W04",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "c0859ff51b482f0d663901deea569d159a01b783d4c8dfaff2e610760766258c",
+      "key": "W05",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "ec9e89c8aab6218ce9ef05350434e32a1334ce6b2892104eb0dea7f465f67c93",
+      "key": "W05",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "959eab166df1eed1cb45e4f2bda6f8c292dbc77f4769854fb61afded6cb2b332",
+      "key": "W05",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "62d30022dfa04bc67aed04ea5b7432da606970c5ff58c8b6ac01f5da9d448fc5",
+      "key": "W06",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "71dc2ea55229afc8f0d034b2b3f57eb209722d511c999e9d074f8b47a819dd37",
+      "key": "W06",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "b6d262ab3c8279f557c49fe83a00d02ff534639e3a4b3b4223a7c620b6718d3c",
+      "key": "W06",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "7085d57e8847aeb91ea51f83da2b5860ff3259630ca4c2a91076d106772012ca",
+      "key": "W07",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "aa89bb5d3b8b3f0e3afd3af0fa5f0aec7273d4803ce52cbac8b5fad7a5a641f4",
+      "key": "W07",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "c2d465012815a0c9562f247a8abfd23803922c8645c4f5752cdc1e74358cd1e5",
+      "key": "W07",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "31545c5bc208d27ef687e4b981ef5a3480a75476ea9228d1ca4f84f5b74030e8",
+      "key": "W08",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "6954792a481a0a57114e7e5a688f9bf59efb3fe646f580b8b124bd3f2eaf7d00",
+      "key": "W08",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "3b638921534286630f4215cebe4e351eb87967e6d78d0ca0ce26eb6fb3dfba9a",
+      "key": "W08",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "1dff98657edc1a74fdd7d28e5c18faf1fe70098ee95516a2ed992ea185c9ac0e",
+      "key": "W09",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "4a030a8c8514ce9ae07f33550605a5b607e26ba28e8cdc472550ffd2b41f9c50",
+      "key": "W09",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "59cde71466116b3e54374b7786f92d073b5d943f1ab5206791b9b19f841b8e32",
+      "key": "W09",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "d911d72bf38d9552fba303a91a1ad37abf2ddcdaa3f83381b168370c52a3c79e",
+      "key": "W10",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "A",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "medium",
+      "inputHash": "0da97306f57fe52c5d804daca4310764699da8dce1f07023af38bee9b874b38b",
+      "key": "W10",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "B",
+      "success": true,
+      "version": "www27-blind-v1"
+    },
+    {
+      "effort": "high",
+      "inputHash": "3e2a282b3095e78393e2433943fdf5fb11b97fccb795ce3631e42fe2b1538bbe",
+      "key": "W10",
+      "model": "gpt-6.2-sol",
+      "resolvedModel": null,
+      "role": "judge",
+      "success": true,
+      "version": "www27-blind-v1"
+    }
+  ],
+  "totals": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 1433088,
+    "input_tokens": 3201770,
+    "output_tokens": 162344,
+    "reasoning_output_tokens": 12666,
+    "withoutUsage": 0,
+    "calls": 144,
+    "tokens": 3364114
+  }
+}

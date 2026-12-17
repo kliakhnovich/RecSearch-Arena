@@ -1,0 +1,714 @@
+{
+  "blocks": 36,
+  "sources": 3,
+  "tables": 6,
+  "scores": 396,
+  "restored": 162,
+  "variants": 27,
+  "observations": 2178,
+  "added": 1512,
+  "distinctAddedPairs": 288,
+  "higherBest": 6,
+  "affectedWorks": 2,
+  "semanticVsIDShared": {
+    "10% of target split": {
+      "losses": 22,
+      "wins": 14
+    },
+    "Full target split": {
+      "wins": 13,
+      "losses": 23
+    }
+  },
+  "symmetricAdaptationDelta": {
+    "40%": "1.48",
+    "10%": "0.41",
+    "5%": "0.02"
+  },
+  "results": [
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Arts",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_0b55fe82038916a18678f7b8",
+      "grid": "H014c",
+      "before": [
+        "UniSRec"
+      ],
+      "after": [
+        "UniSRec"
+      ],
+      "bestBefore": "0.1990",
+      "bestAfter": "0.1990",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Pantry",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_144391571114e3d766801409",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.2491",
+      "bestAfter": "0.2491",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Software",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_19b17f39e56f9767bc7493d1",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.1882",
+      "bestAfter": "0.1882",
+      "strictlyHigher": false
+    },
+    {
+      "source": "arxiv:2604.03403",
+      "table": "Table 8",
+      "setting": "40%",
+      "dataset": "MAIR",
+      "metric": "NDCG@10",
+      "subset": "Avg",
+      "experiment": "e_1bd68a498545848b8cfc9242",
+      "grid": "H032d",
+      "before": [
+        "Qwen3-Embedding-8B"
+      ],
+      "after": [
+        "Sym. ERA (Qwen3-8B) [MAIR]"
+      ],
+      "bestBefore": "57.91",
+      "bestAfter": "59.99",
+      "strictlyHigher": true
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Arts",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_1d0f4c416f91fcdbb26e9b76",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.2077",
+      "bestAfter": "0.2077",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Games",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_1ef6cebabefaf1fb4313bca8",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.0417",
+      "bestAfter": "0.0417",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Appliances",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_210efbb3957007a79cfe1280",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.1471",
+      "bestAfter": "0.1471",
+      "strictlyHigher": false
+    },
+    {
+      "source": "arxiv:2604.14227",
+      "table": "Table 2",
+      "setting": "Qwen3-Reranker-8B",
+      "dataset": "FRESCO",
+      "metric": "NDCG@10",
+      "subset": "DEK",
+      "experiment": "e_29c9f1d3ed9bfa9f43859268",
+      "grid": "H039a",
+      "before": [
+        "TempRALM"
+      ],
+      "after": [
+        "Pareto Solution 1 (FRESCO, Qwen3-Reranker-8B)"
+      ],
+      "bestBefore": "82.73",
+      "bestAfter": "83.93",
+      "strictlyHigher": true
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Scientific",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_2e492899c26bda36155322b6",
+      "grid": "H014c",
+      "before": [
+        "UniSRec"
+      ],
+      "after": [
+        "UniSRec"
+      ],
+      "bestBefore": "0.0936",
+      "bestAfter": "0.0936",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Yelp",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_30a302b1a952119c260c64ed",
+      "grid": "H014b",
+      "before": [
+        "VQ-Rec"
+      ],
+      "after": [
+        "VQ-Rec"
+      ],
+      "bestBefore": "0.0168",
+      "bestAfter": "0.0168",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Yelp",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_3f59715e08cbf938770f767c",
+      "grid": "H014b",
+      "before": [
+        "BERT4Rec"
+      ],
+      "after": [
+        "BERT4Rec"
+      ],
+      "bestBefore": "0.0358",
+      "bestAfter": "0.0358",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Dianping",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_553cbb0bc7e72fa5f20f7b57",
+      "grid": "H014c",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.0275",
+      "bestAfter": "0.0275",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Dianping",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_55a34aa9269a126287f77031",
+      "grid": "H014c",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.0074",
+      "bestAfter": "0.0074",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Movies",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_6312876224cc1c40d8ee23bc",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.1253",
+      "bestAfter": "0.1253",
+      "strictlyHigher": false
+    },
+    {
+      "source": "arxiv:2604.14227",
+      "table": "Table 2",
+      "setting": "Qwen3-Reranker-8B",
+      "dataset": "FRESCO",
+      "metric": "MAP",
+      "subset": "DEK",
+      "experiment": "e_6a194eb8af52a94df21036e6",
+      "grid": "H039a",
+      "before": [
+        "MRAG"
+      ],
+      "after": [
+        "Pareto Solution 1 (FRESCO, Qwen3-Reranker-8B)"
+      ],
+      "bestBefore": "78.41",
+      "bestAfter": "79.20",
+      "strictlyHigher": true
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Pantry",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_79a17551ceefa01f58930bb1",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.2031",
+      "bestAfter": "0.2031",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Appliances",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_7c31332ff3b34db64a8557e6",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.1915",
+      "bestAfter": "0.1915",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Pantry",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_92db376af92029f351f08d43",
+      "grid": "H014c",
+      "before": [
+        "UniSRec"
+      ],
+      "after": [
+        "UniSRec"
+      ],
+      "bestBefore": "0.1993",
+      "bestAfter": "0.1993",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Pantry",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_9582d6673bae56c269630697",
+      "grid": "H014c",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.2364",
+      "bestAfter": "0.2364",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Movies",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_9d6dbdd3792326486ac9601f",
+      "grid": "H014b",
+      "before": [
+        "FDSA"
+      ],
+      "after": [
+        "FDSA"
+      ],
+      "bestBefore": "0.0814",
+      "bestAfter": "0.0814",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Appliances",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_9f6e4b794428113842406371",
+      "grid": "H014c",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.1348",
+      "bestAfter": "0.1348",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Appliances",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_a42fcf940bd0c486c885b861",
+      "grid": "H014c",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.1016",
+      "bestAfter": "0.1016",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Dianping",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_a627bff5ccc1e95892e90f8f",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.0574",
+      "bestAfter": "0.0574",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Software",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_b34b7f94b6afc17085d36a5b",
+      "grid": "H014b",
+      "before": [
+        "UniSRec"
+      ],
+      "after": [
+        "UniSRec"
+      ],
+      "bestBefore": "0.1042",
+      "bestAfter": "0.1042",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Scientific",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_bbd017c9dbbdb79cb1fa7a67",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.0730",
+      "bestAfter": "0.0730",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Scientific",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_bc4415db3fa14b1ed0a2cca4",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.1007",
+      "bestAfter": "0.1007",
+      "strictlyHigher": false
+    },
+    {
+      "source": "arxiv:2604.03403",
+      "table": "Table 7",
+      "setting": "10%",
+      "dataset": "MAIR",
+      "metric": "NDCG@10",
+      "subset": "Avg",
+      "experiment": "e_c4149acbb74701dc9bc83764",
+      "grid": "H032c",
+      "before": [
+        "Qwen3-Embedding-8B"
+      ],
+      "after": [
+        "Sym. ERA (Qwen3-8B) [MAIR]"
+      ],
+      "bestBefore": "57.91",
+      "bestAfter": "58.92",
+      "strictlyHigher": true
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Games",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_cc9f93d4d26c2719bdf8c46c",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.0673",
+      "bestAfter": "0.0673",
+      "strictlyHigher": false
+    },
+    {
+      "source": "arxiv:2604.14227",
+      "table": "Table 2",
+      "setting": "Qwen3-Reranker-8B",
+      "dataset": "FRESCO",
+      "metric": "MRR@10",
+      "subset": "DEK",
+      "experiment": "e_d44ddd468eb8ca32fb1b4b00",
+      "grid": "H039a",
+      "before": [
+        "MRAG"
+      ],
+      "after": [
+        "Pareto Solution 1 (FRESCO, Qwen3-Reranker-8B)"
+      ],
+      "bestBefore": "77.88",
+      "bestAfter": "79.12",
+      "strictlyHigher": true
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Arts",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_d6efb6a2d67dff62fd5d30cb",
+      "grid": "H014c",
+      "before": [
+        "VQ-Rec"
+      ],
+      "after": [
+        "VQ-Rec"
+      ],
+      "bestBefore": "0.1656",
+      "bestAfter": "0.1656",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Arts",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_e18569cfd117bef68c2bd47f",
+      "grid": "H014b",
+      "before": [
+        "UniSRec"
+      ],
+      "after": [
+        "UniSRec"
+      ],
+      "bestBefore": "0.1531",
+      "bestAfter": "0.1531",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Scientific",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_e63b2d3362bdbeb35bc1bf57",
+      "grid": "H014c",
+      "before": [
+        "FDSA"
+      ],
+      "after": [
+        "FDSA"
+      ],
+      "bestBefore": "0.0653",
+      "bestAfter": "0.0653",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 3",
+      "setting": "Full target split",
+      "dataset": "Dianping",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_f14e2b3c3ae9760b5af1cf0c",
+      "grid": "H014b",
+      "before": [
+        "RecPFN"
+      ],
+      "after": [
+        "RecPFN"
+      ],
+      "bestBefore": "0.0269",
+      "bestAfter": "0.0269",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Yelp",
+      "metric": "MRR@10",
+      "subset": "",
+      "experiment": "e_f89108126ec6f64a9d3ce3c8",
+      "grid": "H014c",
+      "before": [
+        "VQ-Rec"
+      ],
+      "after": [
+        "VQ-Rec"
+      ],
+      "bestBefore": "0.0199",
+      "bestAfter": "0.0199",
+      "strictlyHigher": false
+    },
+    {
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "setting": "10% of target split",
+      "dataset": "Yelp",
+      "metric": "HR@10",
+      "subset": "",
+      "experiment": "e_f90b6f1b1509de1a159dabdb",
+      "grid": "H014c",
+      "before": [
+        "VQ-Rec"
+      ],
+      "after": [
+        "VQ-Rec"
+      ],
+      "bestBefore": "0.0363",
+      "bestAfter": "0.0363",
+      "strictlyHigher": false
+    },
+    {
+      "source": "arxiv:2604.03403",
+      "table": "Table 6",
+      "setting": "5%",
+      "dataset": "MAIR",
+      "metric": "NDCG@10",
+      "subset": "Avg",
+      "experiment": "e_fa8c4e7edab82d26a6315a2f",
+      "grid": "H032b",
+      "before": [
+        "Qwen3-Embedding-8B"
+      ],
+      "after": [
+        "Sym. ERA (Qwen3-8B) [MAIR]"
+      ],
+      "bestBefore": "57.91",
+      "bestAfter": "58.53",
+      "strictlyHigher": true
+    }
+  ]
+}

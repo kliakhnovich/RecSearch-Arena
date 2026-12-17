@@ -1,0 +1,306 @@
+{
+  "S01": {
+    "candidates": [
+      "e_edb14b35c32b9e36b8404257"
+    ],
+    "experiment": "e_edb14b35c32b9e36b8404257",
+    "model_ids": [
+      "m_1f7368668b7945a2b164d478",
+      "m_1a5d121b17d5fee5efa78243"
+    ],
+    "excluded": [],
+    "note": "Baseline is Qwen3-Embedding-8B and Ours is the projection method."
+  },
+  "S02": {
+    "candidates": [
+      "e_f3baec0f53942d2eaf82c3fe"
+    ],
+    "experiment": "e_f3baec0f53942d2eaf82c3fe",
+    "model_ids": [
+      "m_4ed53dcff5c07d61d877b412",
+      "m_37ab5686047cf73016b460c2",
+      "m_55ebca13a5cf7f7e22891f92",
+      "m_d1554ee0a632fb3614fe412a",
+      "m_39a06d115117cbea6ae55e01",
+      "m_257b859ed8e7b35a91f3dc0c",
+      "m_666d296f293431a2d82fdc86",
+      "m_c5d88a3aabec907d7b3172e8"
+    ],
+    "excluded": [
+      "m_a8d07eed83c17dc2f68ae4ed",
+      "m_4844337c1e38bf4316997803",
+      "m_2e784ccbfc645ded8531ac87"
+    ],
+    "note": "Select common baselines and OpenOneRec-1.7B. Exclude three variants explicitly identified as 8B."
+  },
+  "S03": {
+    "candidates": [
+      "e_a994f2e13a61f1b8239fdf62",
+      "e_6d8c509f547904f039451226",
+      "e_fcbcf991c87d56d930ed6226"
+    ],
+    "experiment": null,
+    "model_ids": [
+      null,
+      null
+    ],
+    "excluded": [],
+    "note": "Three indistinguishable Beauty panels with HSTU and Transformer. No indexer label or +IntRR. No unique match."
+  },
+  "S04": {
+    "candidates": [
+      "e_be1d9952cd0abf2fd4e1edc0"
+    ],
+    "experiment": "e_be1d9952cd0abf2fd4e1edc0",
+    "model_ids": [
+      "m_cb379cf0385a86ddd3596a61",
+      "m_f73a5d8fdb476a36469c0435",
+      "m_af5148d95c000f3e26edc8f1",
+      "m_e206a1b213a3bcd8c9bb1407",
+      "m_f17540721472bb7e77c7551b",
+      "m_ffcf2b738396b803fb82c746",
+      "m_7addffe026530d2ec7e57b38",
+      "m_08c79842cf6941685b4140b9",
+      "m_e76c877bb005658cfced8e48",
+      "m_84cb8d55bdc860983aa76a76",
+      "m_fb250387f5114a24c0bcc960",
+      "m_055925e015de499f2cd5bd2f",
+      "m_842c019dab242bf6bd437306",
+      "m_2fdb9332854f7ec45ab0ba0a"
+    ],
+    "excluded": [],
+    "note": "Alpha-nDCG, October 2024 snapshot. Keep sizes distinct."
+  },
+  "S06": {
+    "candidates": [
+      "e_15c5b4b060aa9329178a75a5"
+    ],
+    "experiment": "e_15c5b4b060aa9329178a75a5",
+    "model_ids": [
+      "m_1bf4fe271aa99f9eafaf4fda",
+      "m_4e303712857463e670acbe4a",
+      "m_c3a85b6893a955c73fac7d80",
+      "m_86e688d881144fa5982437cb",
+      "m_8d16fa25d0431e20c9a177da",
+      "m_878d2032291131c01c3a4c9d",
+      "m_e1fbaee67de76f6567f4b396",
+      "m_f1f73306d17d02fbd966aae0",
+      "m_5b0561189a1dd29541491627",
+      "m_693eed3b25f7b09eea0e9dc0",
+      "m_41ec45da10cb546ec089f761",
+      "m_12edb03c32e1ca07863e8327"
+    ],
+    "excluded": [],
+    "note": "HR@1 on ML-1M. Match all printed columns."
+  },
+  "S07": {
+    "candidates": [
+      "e_868ce93a1fda50f326070a5d"
+    ],
+    "experiment": "e_868ce93a1fda50f326070a5d",
+    "model_ids": [
+      "m_f4a04bdddc0cade5f7b80f10",
+      "m_d5f47226ba2ef7ec0fc6e34a",
+      "m_5aa7b248836795b8b4d21d24",
+      "m_5812fdff7ba0bd04b1a6cb7f",
+      "m_a92f38262c37110a9c6f9544",
+      "m_c5e5ec577f3c8bfe56738d84",
+      "m_b81ed9ae196899b3f74cd546",
+      "m_72ffdb5e28d9f77ff4473486",
+      "m_0572bdef64ae7cb206b69b35"
+    ],
+    "excluded": [],
+    "note": "Amazon Toys at the first cutoff."
+  },
+  "S08": {
+    "candidates": [
+      "e_f10f33bb9e2ef679703f8ebd",
+      "e_0f718d49762557c10e1b70d2",
+      "e_9580093ebe34e1e4b9e5d5e5"
+    ],
+    "experiment": null,
+    "model_ids": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "excluded": [],
+    "note": "Three indistinguishable backbone panels combine Tables 1 and 7. No backbone in the exported conditions or row addresses. No unique match."
+  },
+  "S09": {
+    "candidates": [
+      "e_42d5f6d6d58ae5ff37e89611"
+    ],
+    "experiment": "e_42d5f6d6d58ae5ff37e89611",
+    "model_ids": [
+      "m_73924ac889af025311547ff3",
+      "m_39a68c74aa3a0935e01542e4",
+      "m_a66ba98c9469601548591aa1",
+      "m_7f6b7b206eb18565fa8799bb",
+      "m_9abb92b9397b20d99a7a0231"
+    ],
+    "excluded": [],
+    "note": "MovieLens-1M observed Recall@20. Ignore simulations."
+  },
+  "S11": {
+    "candidates": [
+      "e_e0560dc56ceacabc20987517"
+    ],
+    "experiment": "e_e0560dc56ceacabc20987517",
+    "model_ids": [
+      "m_354d011002a0b52aefd2a960",
+      "m_64508d40612f454cbbca3164",
+      "m_165bdf84860408173c872320",
+      "m_d1be2c09b698059b9e0bce2a",
+      "m_092afe130cf8dd893506259d",
+      "m_f628ca2457c5b32500f534e5",
+      "m_76b68ab63fcf6a61184f1b3d",
+      "m_952c22f2b231e44edd99cd27",
+      "m_1a0bbffd656d4d7da9816e02",
+      "m_f52a4239444ad650c45a3cf3",
+      "m_ec7424377ba0f3d8a6b2f78b",
+      null,
+      null,
+      "m_fcdac0751a30100b970e67fe"
+    ],
+    "excluded": [],
+    "note": "Amazon Beauty. FO and TPSC missing as separate labels. TPSC-FO is a distinct variant."
+  },
+  "S12": {
+    "candidates": [
+      "e_81218f43f420857051a5ed79"
+    ],
+    "experiment": "e_81218f43f420857051a5ed79",
+    "model_ids": [
+      "m_3b0a7a6c3a5653c49882730e",
+      "m_b0c0a0eb77bbc4b6c35888f9",
+      "m_28eb1ad9ccb905fd5b2dc4eb",
+      "m_f1db042a2c8d7c65fc8a39c4",
+      "m_897cd9195e45d9be9b85580f",
+      "m_ef8035512547b178f54a9b3f"
+    ],
+    "excluded": [],
+    "note": "GEM (Ours) is GEM. MS MARCO v1."
+  },
+  "S13": {
+    "candidates": [
+      "e_41d0d9d5d0897665611fa4ec"
+    ],
+    "experiment": "e_41d0d9d5d0897665611fa4ec",
+    "model_ids": [
+      "m_cb379cf0385a86ddd3596a61",
+      "m_59727b01dbe6909fde23defd",
+      null,
+      "m_f2aa5c1a0df9c643c2502652",
+      null,
+      null
+    ],
+    "excluded": [],
+    "note": "Arabic validation. The named cross-encoder is the single reranker. The three fusion rows have no match."
+  },
+  "S14": {
+    "candidates": [
+      "e_39e38a0bc09225d54ee3d09f"
+    ],
+    "experiment": "e_39e38a0bc09225d54ee3d09f",
+    "model_ids": [
+      "m_750720ce8c1c5653fba314b7",
+      "m_60bfea3b756c9d69c1dc4cb7",
+      "m_f002b7cb8ec1158dc8aa054d",
+      "m_8f8e2f3bd26910f1d8dee6a3",
+      "m_179e8d3884356172a7a3a357",
+      "m_b8a5b73c51f5b559ce410b3b",
+      "m_5005f97e752488214c766392",
+      "m_07c5135fea73830f7fdf9481",
+      "m_45fd2678a9647ee71921f07d",
+      "m_72a121b2e57b3100872855fb"
+    ],
+    "excluded": [],
+    "note": "Amazon Books, list length six. Arena assigns this reranking task to Search."
+  },
+  "S15": {
+    "candidates": [
+      "e_ee17b00d2df2870a32e05bb5"
+    ],
+    "experiment": "e_ee17b00d2df2870a32e05bb5",
+    "model_ids": [
+      "m_a66ba98c9469601548591aa1",
+      "m_750720ce8c1c5653fba314b7",
+      "m_fb9fec66826ec6cb3f9bfd7e",
+      "m_9abb92b9397b20d99a7a0231",
+      "m_f81e22557b5b11154ee0bba4",
+      "m_405ee195031ab9f2ae8c1081",
+      "m_6b3e93c81ba95e66f53dcff2",
+      "m_8d1a4019764b071d9c63c50d",
+      "m_4331160fadb146b6996c6b41",
+      "m_4913dc93e012bac19769f75e",
+      "m_ff501f0cea4736ed0d6e068e"
+    ],
+    "excluded": [],
+    "note": "First public Amazon Sports AUC panel."
+  },
+  "S17": {
+    "candidates": [
+      "e_5e6985b085c0bb2af7845fd1"
+    ],
+    "experiment": "e_5e6985b085c0bb2af7845fd1",
+    "model_ids": [
+      "m_8c0f4579b99536398f653be8",
+      "m_7f4da6cdded25163a1b6650f",
+      "m_389461062bb1a83bfaca1163",
+      "m_90cd17922d7749fab9078090",
+      "m_95c114ef4547e6af4ca6e996",
+      "m_4b9b36ff17f961b42f1930ef",
+      "m_6e976a7b6c414937930d183b",
+      "m_014e938a7dc1b26b9e6ffe04",
+      "m_f5c0fe004e89c2f559d252bf",
+      "m_e410df5c3768e573472a258d",
+      "m_fa6c960a147f4a60cf3aaf40",
+      "m_09ba259feb21c019a13b238f",
+      "m_96c89613210f143976223ec5",
+      "m_3fbb7f5344a922a5939c4cf9",
+      "m_e79ee988dcaef313efa25f27",
+      "m_22b669f65f784464a3eae353",
+      "m_15fc919b19882cc655e5e9a3",
+      "m_21254e7e2e6b4c46b8d3b7ab",
+      "m_16bc4dd6d341ce15c793311c",
+      null
+    ],
+    "excluded": [],
+    "note": "LLM-only Part I. Preserve tuning stars. GenRec has no match."
+  },
+  "S18": {
+    "candidates": [
+      "e_4c45a84f21645031c2c79fd9"
+    ],
+    "experiment": "e_4c45a84f21645031c2c79fd9",
+    "model_ids": [
+      "m_cb379cf0385a86ddd3596a61",
+      "m_39bab207f2d81a80b9551008"
+    ],
+    "excluded": [],
+    "note": "TREC Microblog Track. The reranker uses the + intent label."
+  },
+  "S19": {
+    "candidates": [
+      "e_ffcef9c1dd6b1ab448ae072c"
+    ],
+    "experiment": "e_ffcef9c1dd6b1ab448ae072c",
+    "model_ids": [
+      "m_50e0b6a9b6252f67464943ec",
+      "m_bd9bf8ca7ca0744d51d7a4c6",
+      "m_e494c601b8817e59a2b6db63",
+      "m_04f681729a2377d2d9a8be8c",
+      "m_ffb22d9731eccc1added03f4",
+      "m_57d6834e70802fb3633649c9"
+    ],
+    "excluded": [],
+    "note": "Match both GraLC configurations by original label."
+  }
+}

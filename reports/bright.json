@@ -1,0 +1,43 @@
+{
+  "linkedScores": 182,
+  "sharedModels": 8,
+  "tasks": 12,
+  "changedScores": [
+    {
+      "model": "GTE-Qwen1.5",
+      "task": "Robotics",
+      "original": 13.2,
+      "rerun": 13.1
+    },
+    {
+      "model": "Instructor-L",
+      "task": "Stack Overflow",
+      "original": 13.3,
+      "rerun": 13.4
+    },
+    {
+      "model": "Instructor-XL",
+      "task": "Stack Overflow",
+      "original": 21.2,
+      "rerun": 21.7
+    },
+    {
+      "model": "SFR-Mistral",
+      "task": "Sustainable Living",
+      "original": 19.2,
+      "rerun": 19.1
+    }
+  ],
+  "scores": 96,
+  "equalScores": 92,
+  "equalMeans": 8,
+  "pairedCoordinates": {
+    "10": 5,
+    "11": 17,
+    "12": 6
+  },
+  "directions": 336,
+  "sameDirections": 335,
+  "strictFlips": 0,
+  "tieChanges": 1
+}

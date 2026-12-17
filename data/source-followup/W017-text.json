@@ -1,0 +1,152 @@
+{
+  "panels": [
+    {
+      "label": "Figure 1",
+      "page": 1,
+      "eligible": false,
+      "reason": "Qualitative case study"
+    },
+    {
+      "label": "Figure 2",
+      "page": 2,
+      "eligible": false,
+      "reason": "Prompt"
+    },
+    {
+      "label": "Table 1",
+      "page": 3,
+      "eligible": false,
+      "reason": "Dataset statistics"
+    },
+    {
+      "label": "Table 2",
+      "page": 4,
+      "eligible": true,
+      "reason": "Recommendation quality comparison"
+    },
+    {
+      "label": "Figure 3",
+      "page": 4,
+      "eligible": true,
+      "reason": "AUC by genre weight; plotted values not recoverable from text"
+    },
+    {
+      "label": "Figure 4",
+      "page": 4,
+      "eligible": true,
+      "reason": "Genre generation variants; plotted values not recoverable from text"
+    }
+  ],
+  "blocks": [
+    {
+      "table": "Table 2",
+      "page": 4,
+      "dataset": "ML-1M",
+      "metric": "AUC",
+      "direction": "higher",
+      "rows": {
+        "MF [15] Computer’09": 0.6482,
+        "SASRec [12] ICDM’18": 0.7055,
+        "ICL [6] RecSys’23": 0.532,
+        "Prompt4NR [28] SIGIR’23": 0.7071,
+        "TALLRec [1] RecSys’23": 0.7072,
+        "CoLLM (MF) [27] TKDE’25": 0.7295,
+        "BinLLM [26] ACL’24": 0.7412,
+        "CoRA [18] AAAI’25": 0.741,
+        "Arrow": 0.7577
+      }
+    },
+    {
+      "table": "Table 2",
+      "page": 4,
+      "dataset": "ML-1M",
+      "metric": "UAUC",
+      "direction": "higher",
+      "rows": {
+        "MF [15] Computer’09": 0.6361,
+        "SASRec [12] ICDM’18": 0.6885,
+        "ICL [6] RecSys’23": 0.5268,
+        "Prompt4NR [28] SIGIR’23": 0.6739,
+        "TALLRec [1] RecSys’23": 0.6743,
+        "CoLLM (MF) [27] TKDE’25": 0.6798,
+        "BinLLM [26] ACL’24": 0.6951,
+        "CoRA [18] AAAI’25": 0.7061,
+        "Arrow": 0.7146
+      }
+    },
+    {
+      "table": "Table 2",
+      "page": 4,
+      "dataset": "ML-1M",
+      "metric": "NDCG",
+      "direction": "higher",
+      "rows": {
+        "MF [15] Computer’09": 0.8447,
+        "SASRec [12] ICDM’18": 0.8612,
+        "ICL [6] RecSys’23": 0.8102,
+        "Prompt4NR [28] SIGIR’23": 0.8541,
+        "TALLRec [1] RecSys’23": 0.8578,
+        "CoLLM (MF) [27] TKDE’25": 0.8658,
+        "BinLLM [26] ACL’24": 0.8747,
+        "CoRA [18] AAAI’25": 0.8728,
+        "Arrow": 0.8792
+      }
+    },
+    {
+      "table": "Table 2",
+      "page": 4,
+      "dataset": "Amazon-Book",
+      "metric": "AUC",
+      "direction": "higher",
+      "rows": {
+        "MF [15] Computer’09": 0.7119,
+        "SASRec [12] ICDM’18": 0.6829,
+        "ICL [6] RecSys’23": 0.482,
+        "Prompt4NR [28] SIGIR’23": 0.7224,
+        "TALLRec [1] RecSys’23": 0.7209,
+        "CoLLM (MF) [27] TKDE’25": 0.8107,
+        "BinLLM [26] ACL’24": 0.8186,
+        "CoRA [18] AAAI’25": 0.8109,
+        "Arrow": 0.8198
+      }
+    },
+    {
+      "table": "Table 2",
+      "page": 4,
+      "dataset": "Amazon-Book",
+      "metric": "UAUC",
+      "direction": "higher",
+      "rows": {
+        "MF [15] Computer’09": 0.5554,
+        "SASRec [12] ICDM’18": 0.58,
+        "ICL [6] RecSys’23": 0.4856,
+        "Prompt4NR [28] SIGIR’23": 0.5881,
+        "TALLRec [1] RecSys’23": 0.5814,
+        "CoLLM (MF) [27] TKDE’25": 0.6029,
+        "BinLLM [26] ACL’24": 0.6338,
+        "CoRA [18] AAAI’25": 0.5975,
+        "Arrow": 0.6576
+      }
+    },
+    {
+      "table": "Table 2",
+      "page": 4,
+      "dataset": "Amazon-Book",
+      "metric": "NDCG",
+      "direction": "higher",
+      "rows": {
+        "MF [15] Computer’09": 0.8194,
+        "SASRec [12] ICDM’18": 0.8244,
+        "ICL [6] RecSys’23": 0.7917,
+        "Prompt4NR [28] SIGIR’23": 0.8346,
+        "TALLRec [1] RecSys’23": 0.8361,
+        "CoLLM (MF) [27] TKDE’25": 0.8557,
+        "BinLLM [26] ACL’24": 0.858,
+        "CoRA [18] AAAI’25": 0.8413,
+        "Arrow": 0.8653
+      }
+    }
+  ],
+  "protocol": "CTR prediction on ML-1M and Amazon-Book; metrics AUC, UAUC and NDCG. LLM baselines use Vicuna-7B, LoRA and AdamW; baseline configurations follow original papers. Figure 3 compares ARM with static genre-loss weights 0.0 to 1.0 in steps of 0.2. Figure 4 compares title-only genre generation with title and genre metadata. Table 2 reports paired t-tests p ≤ 0.05.",
+  "uncertainty": "Figure 3 and Figure 4 plotted values are not extractable from plain text. Table 2 dataset heading and first metric heading are displaced in text extraction; column order follows caption and metric sequence."
+}

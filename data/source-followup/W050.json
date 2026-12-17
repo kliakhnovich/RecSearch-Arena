@@ -1,0 +1,21 @@
+{
+  "work": "doi:10.1145/3705328.3759312",
+  "url": "https://kar.kent.ac.uk/112606/1/3705328.3759312.pdf",
+  "sha256": "a4061a6a6979875220fcc5c9c20ee3adb69e7bb3329d733631d352de47086afd",
+  "edition": "repository-copy",
+  "pdfPage": 7,
+  "printedPage": 1288,
+  "table": "Table 1",
+  "dataset": "S&P 500",
+  "evaluation": "Synthetic volatility shocks, 2021–2022",
+  "reader": "Coordinator, post hoc visual and layout-text check with graph values visible",
+  "metrics": [["NDCG@10", "higher"], ["Top-10 Volatility", "lower"]],
+  "rows": [
+    ["FinBERT-Ranker", 0.421, 0.083],
+    ["GAT", 0.445, 0.077],
+    ["CausalRec", 0.458, 0.064],
+    ["FinGNN", 0.471, 0.069],
+    ["SS-GNN", 0.488, 0.057],
+    ["RicciFlowRec", 0.512, 0.041]
+  ]
+}

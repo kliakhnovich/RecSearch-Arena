@@ -1,0 +1,342 @@
+{
+  "original": {
+    "strata": {
+      "RecSys 2025 extracted": {
+        "population": 82,
+        "sampled": 5,
+        "primary": 0,
+        "editions": {
+          "unavailable": 2,
+          "linked-preprint": 2,
+          "web-text": 1
+        },
+        "weight": 16.4
+      },
+      "RecSys 2025 no_eligible_results": {
+        "population": 99,
+        "sampled": 5,
+        "primary": 1,
+        "editions": {
+          "unavailable": 2,
+          "linked-preprint": 2,
+          "repository-copy": 1
+        },
+        "weight": 19.8
+      },
+      "RecSys 2026 extracted": {
+        "population": 85,
+        "sampled": 5,
+        "primary": 2,
+        "editions": {
+          "unavailable": 1,
+          "repository-copy": 2,
+          "linked-preprint": 2
+        },
+        "weight": 17.0
+      },
+      "RecSys 2026 no_eligible_results": {
+        "population": 109,
+        "sampled": 5,
+        "primary": 0,
+        "editions": {
+          "linked-preprint": 3,
+          "unavailable": 2
+        },
+        "weight": 21.8
+      },
+      "SIGIR 2026 extracted": {
+        "population": 282,
+        "sampled": 5,
+        "primary": 0,
+        "editions": {
+          "linked-preprint": 5
+        },
+        "weight": 56.4
+      },
+      "SIGIR 2026 no_eligible_results": {
+        "population": 237,
+        "sampled": 5,
+        "primary": 2,
+        "editions": {
+          "unavailable": 2,
+          "repository-copy": 2,
+          "linked-preprint": 1
+        },
+        "weight": 47.4
+      },
+      "WSDM 2026 extracted": {
+        "population": 35,
+        "sampled": 5,
+        "primary": 0,
+        "editions": {
+          "unavailable": 4,
+          "linked-preprint": 1
+        },
+        "weight": 7.0
+      },
+      "WSDM 2026 no_eligible_results": {
+        "population": 121,
+        "sampled": 5,
+        "primary": 0,
+        "editions": {
+          "linked-preprint": 1,
+          "unavailable": 4
+        },
+        "weight": 24.2
+      },
+      "arXiv 2026 extracted": {
+        "population": 672,
+        "sampled": 5,
+        "primary": 5,
+        "editions": {
+          "arxiv": 5
+        },
+        "weight": 134.4
+      },
+      "arXiv 2026 no_eligible_results": {
+        "population": 557,
+        "sampled": 5,
+        "primary": 5,
+        "editions": {
+          "arxiv": 5
+        },
+        "weight": 111.4
+      }
+    },
+    "all": {
+      "population": 2279,
+      "sampled": 50,
+      "primary": 15,
+      "weightedAccess": 0.6044756472136902
+    },
+    "negative": {
+      "population": 1123,
+      "sampled": 25,
+      "primary": 8,
+      "weightedAccess": 0.5980409617097061
+    }
+  },
+  "followup": {
+    "strata": {
+      "RecSys 2025 extracted": {
+        "population": 82,
+        "sampled": 5,
+        "primary": 1,
+        "editions": {
+          "unavailable": 2,
+          "linked-preprint": 2,
+          "repository-copy": 1
+        },
+        "weight": 16.4
+      },
+      "RecSys 2025 no_eligible_results": {
+        "population": 99,
+        "sampled": 5,
+        "primary": 1,
+        "editions": {
+          "unavailable": 2,
+          "linked-preprint": 2,
+          "repository-copy": 1
+        },
+        "weight": 19.8
+      },
+      "RecSys 2026 extracted": {
+        "population": 85,
+        "sampled": 5,
+        "primary": 2,
+        "editions": {
+          "unavailable": 1,
+          "repository-copy": 2,
+          "linked-preprint": 2
+        },
+        "weight": 17.0
+      },
+      "RecSys 2026 no_eligible_results": {
+        "population": 109,
+        "sampled": 5,
+        "primary": 0,
+        "editions": {
+          "linked-preprint": 3,
+          "unavailable": 2
+        },
+        "weight": 21.8
+      },
+      "SIGIR 2026 extracted": {
+        "population": 282,
+        "sampled": 5,
+        "primary": 0,
+        "editions": {
+          "linked-preprint": 5
+        },
+        "weight": 56.4
+      },
+      "SIGIR 2026 no_eligible_results": {
+        "population": 237,
+        "sampled": 5,
+        "primary": 2,
+        "editions": {
+          "unavailable": 2,
+          "repository-copy": 2,
+          "linked-preprint": 1
+        },
+        "weight": 47.4
+      },
+      "WSDM 2026 extracted": {
+        "population": 35,
+        "sampled": 5,
+        "primary": 1,
+        "editions": {
+          "unavailable": 3,
+          "linked-preprint": 1,
+          "repository-copy": 1
+        },
+        "weight": 7.0
+      },
+      "WSDM 2026 no_eligible_results": {
+        "population": 121,
+        "sampled": 5,
+        "primary": 0,
+        "editions": {
+          "linked-preprint": 1,
+          "unavailable": 4
+        },
+        "weight": 24.2
+      },
+      "arXiv 2026 extracted": {
+        "population": 672,
+        "sampled": 5,
+        "primary": 5,
+        "editions": {
+          "arxiv": 5
+        },
+        "weight": 134.4
+      },
+      "arXiv 2026 no_eligible_results": {
+        "population": 557,
+        "sampled": 5,
+        "primary": 5,
+        "editions": {
+          "arxiv": 5
+        },
+        "weight": 111.4
+      }
+    },
+    "all": {
+      "population": 2279,
+      "sampled": 50,
+      "primary": 17,
+      "weightedAccess": 0.6147433084686266
+    },
+    "negative": {
+      "population": 1123,
+      "sampled": 25,
+      "primary": 8,
+      "weightedAccess": 0.5980409617097061
+    }
+  },
+  "negativeScreen": {
+    "strata": {
+      "RecSys 2025 no_eligible_results": {
+        "sampled": 5,
+        "population": 99,
+        "missed": [],
+        "clear": [
+          "W029"
+        ],
+        "unknown": [
+          "W012",
+          "W016",
+          "W018",
+          "W023"
+        ]
+      },
+      "RecSys 2026 no_eligible_results": {
+        "sampled": 5,
+        "population": 109,
+        "missed": [],
+        "clear": [],
+        "unknown": [
+          "W003",
+          "W009",
+          "W020",
+          "W021",
+          "W028"
+        ]
+      },
+      "SIGIR 2026 no_eligible_results": {
+        "sampled": 5,
+        "population": 237,
+        "missed": [],
+        "clear": [
+          "W033",
+          "W044"
+        ],
+        "unknown": [
+          "W011",
+          "W036",
+          "W045"
+        ]
+      },
+      "WSDM 2026 no_eligible_results": {
+        "sampled": 5,
+        "population": 121,
+        "missed": [],
+        "clear": [],
+        "unknown": [
+          "W001",
+          "W019",
+          "W035",
+          "W040",
+          "W048"
+        ]
+      },
+      "arXiv 2026 no_eligible_results": {
+        "sampled": 5,
+        "population": 557,
+        "missed": [],
+        "clear": [
+          "W022",
+          "W024",
+          "W025",
+          "W037",
+          "W049"
+        ],
+        "unknown": []
+      }
+    },
+    "missed": 0,
+    "unassessed": 17,
+    "weightedLower": 0.0,
+    "weightedUpper": 0.4019590382902939,
+    "hypothetical": {
+      "misses": 57,
+      "minDetection": 0.41832541049093885,
+      "worstPlacement": {
+        "RecSys 2025 no_eligible_results": 0,
+        "RecSys 2026 no_eligible_results": 0,
+        "SIGIR 2026 no_eligible_results": 0,
+        "WSDM 2026 no_eligible_results": 0,
+        "arXiv 2026 no_eligible_results": 57
+      },
+      "simpleDetection": 0.7319977801703292,
+      "simpleN95": 57
+    }
+  },
+  "pdfsRehashed": 0,
+  "W017": {
+    "text": {
+      "blocks": 6,
+      "matchedCells": 54,
+      "impliedPairOutcomes": 216
+    },
+    "visual": {
+      "blocks": 6,
+      "matchedCells": 54,
+      "impliedPairOutcomes": 216
+    }
+  },
+  "W050": {
+    "matchedCells": 12,
+    "impliedPairOutcomes": 30
+  }
+}

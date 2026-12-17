@@ -1,0 +1,162 @@
+{
+  "exampleCells": 108,
+  "blocks": 15582,
+  "flagged": 46,
+  "originalPairs": 58838,
+  "remainingPairs": 58838,
+  "changes": {
+    "affected": 110,
+    "excludedComparisons": 1450,
+    "same": 105,
+    "reversed": 4,
+    "tieChanges": 1
+  },
+  "reversals": [
+    {
+      "work": "arxiv:2601.18009",
+      "domain": "Recommendation",
+      "left": "DeepSeek few-shot-2",
+      "right": "Mistral few-shot-2",
+      "before": [
+        23,
+        27,
+        4
+      ],
+      "after": [
+        14,
+        10,
+        3
+      ]
+    },
+    {
+      "work": "arxiv:2601.18009",
+      "domain": "Recommendation",
+      "left": "Mistral 0-shot-recs-2",
+      "right": "Qwen 0-shot-recs-2",
+      "before": [
+        28,
+        24,
+        2
+      ],
+      "after": [
+        11,
+        15,
+        1
+      ]
+    },
+    {
+      "work": "arxiv:2601.18009",
+      "domain": "Recommendation",
+      "left": "Mistral few-shot-2",
+      "right": "upperBoundOnVal-1",
+      "before": [
+        31,
+        22,
+        1
+      ],
+      "after": [
+        7,
+        19,
+        1
+      ]
+    },
+    {
+      "work": "arxiv:2603.13253",
+      "domain": "Recommendation",
+      "left": "ACFR-Useru",
+      "right": "Antidote",
+      "before": [
+        19,
+        16,
+        1
+      ],
+      "after": [
+        7,
+        11,
+        0
+      ]
+    }
+  ],
+  "sources": {
+    "candidate_users": {
+      "source": "arxiv:2603.13253",
+      "table": "Table 3",
+      "page": 11,
+      "blocks": 18,
+      "basis": "The paragraph above Table 3 states that different users can be selected at equal counts.",
+      "sha256": "364461246e5077a04abd4dc3482991f1a27de5d3604d821eb9753d506f7d39b7",
+      "experimentIds": [
+        "e_108f39f66275c38a848ee2b3",
+        "e_1b76c1c4316651aaff0bd739",
+        "e_250844382b8a94282933e3b5",
+        "e_2e003a325c20dda36a77b02f",
+        "e_3b51d97130e65e0df9139a7d",
+        "e_569dcf7898ee6fd6b129d8eb",
+        "e_6174251c6ee7a73db1248aed",
+        "e_624436a442263d4b069ddb38",
+        "e_6a165817e79036a4a759639f",
+        "e_73784e0b2d82ab542009101d",
+        "e_7f04d00d3cbe5a78fc09700c",
+        "e_8f87fed6fb3b19f84633f850",
+        "e_9df546515e71c90ee5b399be",
+        "e_a451905b7548aa2604b67076",
+        "e_b8349cabbffedf269d26e2bb",
+        "e_c4d7b33edbece9fefd7c56b2",
+        "e_cd6d984b369c6e35fee46db2",
+        "e_d27bf29c5799340dd37e280a"
+      ],
+      "excludedComparisons": 180
+    },
+    "denoised_users": {
+      "source": "arxiv:2601.18009",
+      "table": "Table 3",
+      "page": 10,
+      "blocks": 27,
+      "basis": "Section on p. 8 and the denoised share column on p. 10. Only users modified by each method enter.",
+      "sha256": "9ccf91491d76515401f64f13e46dee9063385a4d78787616902f527d26a1aaf1",
+      "experimentIds": [
+        "e_0f7109b80edbe26a4a1a1f06",
+        "e_16647cca2479dddd38c242dd",
+        "e_39a69d44b14f21fbea644ac1",
+        "e_43195260d5fb3a9cf1a64e18",
+        "e_4b680de956deea970f380e32",
+        "e_4f6b73bf888c48c0ccb82031",
+        "e_635a8300880c76ac6b706314",
+        "e_67fde73bfb9ef04bb53686e0",
+        "e_6b88b2cd878a398f0bf70c4c",
+        "e_704e40f82fb591a3b445a4ad",
+        "e_7bd75e0914935f0c99b5ac2f",
+        "e_8a5751be87fa5e9747ad4069",
+        "e_8d3bf060e18e2b664ee2912c",
+        "e_9809dc838de02c5b7750db4b",
+        "e_a314afbf09eb13dad2dbd344",
+        "e_b164274aa747c24cff6bd2e0",
+        "e_b252e843f94296d18e7bb09b",
+        "e_bc8d49d4844edcc113049364",
+        "e_c788930fbd3ab7c1f44b9bcb",
+        "e_dcb4ffaf14b5d91144f85928",
+        "e_e0bd841326cfe4eeaabb5685",
+        "e_e0be44dd82c59863187ee25d",
+        "e_e69dffaa4e285affb77242b9",
+        "e_f05aa155b5856edf20abf98d",
+        "e_f3a953ab38f447d2bafa5fa2",
+        "e_f7b6a8f7ab7765c9264236b4",
+        "e_fe90390262613ced132c08e9"
+      ],
+      "excludedComparisons": 1215
+    },
+    "covered_queries": {
+      "source": "arxiv:2601.09523",
+      "table": "Table 4",
+      "page": 6,
+      "blocks": 1,
+      "metric": "NDCG|FC@10",
+      "basis": "Equation 5 on p. 15 conditions this score on the retriever covering every required time period.",
+      "sha256": "9c29a4d99397e4b6301b9800aa47289bfb61e5d49c65cf61f52c4ad4fb9e5103",
+      "experimentIds": [
+        "e_2258631735df2d8737d8a1d8"
+      ],
+      "excludedComparisons": 55
+    }
+  }
+}

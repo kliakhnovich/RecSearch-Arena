@@ -1,0 +1,61 @@
+{
+  "masked": {
+    "directed": {
+      "excluded": 15,
+      "uncertain": 5
+    },
+    "controls": {
+      "excluded": 2,
+      "eligible": 8
+    }
+  },
+  "review": [
+    "H081",
+    "H084",
+    "N03",
+    "N11",
+    "N13",
+    "N16",
+    "N18"
+  ],
+  "byReason": {
+    "scope": 12,
+    "online": 1,
+    "custom": 4,
+    "chart": 2,
+    "boundary": 1
+  },
+  "urlOnly": [
+    "N05",
+    "N15"
+  ],
+  "afterReview": {
+    "controls": {
+      "eligible": 10
+    },
+    "directed": {
+      "excluded": 20
+    }
+  },
+  "policyTest": {
+    "before": {
+      "directed": {
+        "excluded": 5
+      },
+      "controls": {
+        "excluded": 2,
+        "eligible": 1
+      }
+    },
+    "after": {
+      "directed": {
+        "uncertain": 2,
+        "excluded": 3
+      },
+      "controls": {
+        "eligible": 3
+      }
+    },
+    "scopeSha256": "4766dfe6b053770914f39c5017977c5a9597246cedb8d9f864ad33efc3e105a1"
+  }
+}

@@ -1,0 +1,1030 @@
+{
+  "S01": {
+    "status": "eligible",
+    "reason": "Baseline uses Qwen3-Embedding-8B and Ours uses a Qwen3-8B projection.",
+    "rows": [
+      {
+        "label": "Baseline",
+        "printed": "0.637",
+        "line": 4,
+        "char": 78
+      },
+      {
+        "label": "Ours",
+        "printed": "0.607",
+        "line": 6,
+        "char": 78
+      }
+    ],
+    "page": 4,
+    "table": "Table 1",
+    "dataset": "QReCC",
+    "metric": "Recall@10",
+    "direction": "higher",
+    "setting": "test split, conversational retrieval"
+  },
+  "S02": {
+    "status": "eligible",
+    "reason": "The abstract explicitly identifies three public datasets. Use common baselines and the first OpenOneRec backbone only.",
+    "rows": [
+      {
+        "label": "SASRec",
+        "printed": "0.3609",
+        "line": 5,
+        "char": 26
+      },
+      {
+        "label": "HSTU",
+        "printed": "0.4593",
+        "line": 6,
+        "char": 29
+      },
+      {
+        "label": "ReaRec",
+        "printed": "0.4121",
+        "line": 7,
+        "char": 29
+      },
+      {
+        "label": "TIGER",
+        "printed": "0.3973",
+        "line": 9,
+        "char": 29
+      },
+      {
+        "label": "LC-Rec",
+        "printed": "0.5796",
+        "line": 11,
+        "char": 29
+      },
+      {
+        "label": "ThinkOff",
+        "printed": "1.7825",
+        "line": 13,
+        "char": 28
+      },
+      {
+        "label": "ThinkOn",
+        "printed": "1.1400",
+        "line": 17,
+        "char": 27
+      },
+      {
+        "label": "LICD",
+        "printed": "1.9104",
+        "line": 18,
+        "char": 29
+      }
+    ],
+    "page": 6,
+    "table": "Table 1",
+    "dataset": "AD",
+    "metric": "Recall@5",
+    "direction": "higher",
+    "setting": "first backbone OpenOneRec-1.7B; values x100"
+  },
+  "S03": {
+    "status": "eligible",
+    "reason": "First indexer block and first backbone. Both rows use RK-Means.",
+    "rows": [
+      {
+        "label": "Transformer",
+        "printed": "0.0374",
+        "line": 8,
+        "char": 27
+      },
+      {
+        "label": "Transformer + IntRR",
+        "printed": "0.0462",
+        "line": 9,
+        "char": 27
+      }
+    ],
+    "page": 8,
+    "table": "Table 1",
+    "dataset": "Amazon Beauty",
+    "metric": "Recall@5",
+    "direction": "higher",
+    "setting": "SAC, RK-Means, Transformer"
+  },
+  "S04": {
+    "status": "eligible",
+    "reason": "The alpha prefix is essential. Retain the 2024 snapshot and all embedding sizes.",
+    "rows": [
+      {
+        "label": "BM25",
+        "printed": "0.228",
+        "line": 8,
+        "char": 32
+      },
+      {
+        "label": "Qwen3 (8B)",
+        "printed": "0.503",
+        "line": 9,
+        "char": 32
+      },
+      {
+        "label": "Qwen3 (4B)",
+        "printed": "0.501",
+        "line": 10,
+        "char": 32
+      },
+      {
+        "label": "Qwen3 (0.6B)",
+        "printed": "0.442",
+        "line": 11,
+        "char": 32
+      },
+      {
+        "label": "Stella (1.5B)",
+        "printed": "0.444",
+        "line": 13,
+        "char": 32
+      },
+      {
+        "label": "Stella (400M)",
+        "printed": "0.386",
+        "line": 14,
+        "char": 32
+      },
+      {
+        "label": "Granite-Emb.-R2",
+        "printed": "0.396",
+        "line": 15,
+        "char": 32
+      },
+      {
+        "label": "Granite-Emb.-R2 (Small)",
+        "printed": "0.393",
+        "line": 16,
+        "char": 32
+      },
+      {
+        "label": "GTE (ModernBERT-base)",
+        "printed": "0.365",
+        "line": 17,
+        "char": 32
+      },
+      {
+        "label": "GTE (large) v1.5",
+        "printed": "0.324",
+        "line": 18,
+        "char": 32
+      },
+      {
+        "label": "E5 Mistral (7B)",
+        "printed": "0.464",
+        "line": 20,
+        "char": 32
+      },
+      {
+        "label": "BGE (Gemma-2)",
+        "printed": "0.423",
+        "line": 21,
+        "char": 32
+      },
+      {
+        "label": "Jina v4",
+        "printed": "0.408",
+        "line": 22,
+        "char": 32
+      },
+      {
+        "label": "Voyage-4-nano",
+        "printed": "0.441",
+        "line": 23,
+        "char": 32
+      }
+    ],
+    "page": 4,
+    "table": "Table 2",
+    "dataset": "FreshStack LangChain 2024",
+    "metric": "alpha-nDCG@10",
+    "direction": "higher",
+    "setting": "2024 corpus snapshot"
+  },
+  "S05": {
+    "status": "excluded",
+    "reason": "Distribution estimation, correlation and online deployment in Tables 1 through 3. No public ranking benchmark.",
+    "rows": []
+  },
+  "S06": {
+    "status": "eligible",
+    "reason": "Transposed table. All twelve columns report HR at 1 on ML-1M.",
+    "rows": [
+      {
+        "label": "MostPop",
+        "printed": "0.0004",
+        "line": 6,
+        "char": 27
+      },
+      {
+        "label": "SKNN",
+        "printed": "0.1270",
+        "line": 6,
+        "char": 37
+      },
+      {
+        "label": "FPMC",
+        "printed": "0.1132",
+        "line": 6,
+        "char": 44
+      },
+      {
+        "label": "NARM",
+        "printed": "0.1692",
+        "line": 6,
+        "char": 51
+      },
+      {
+        "label": "STAMP",
+        "printed": "0.1584",
+        "line": 6,
+        "char": 65
+      },
+      {
+        "label": "GCE-GNN",
+        "printed": "0.1312",
+        "line": 6,
+        "char": 77
+      },
+      {
+        "label": "MCPRN",
+        "printed": "0.1434",
+        "line": 6,
+        "char": 89
+      },
+      {
+        "label": "HIDE",
+        "printed": "0.1498",
+        "line": 6,
+        "char": 99
+      },
+      {
+        "label": "Atten-Mixer",
+        "printed": "0.1490",
+        "line": 6,
+        "char": 110
+      },
+      {
+        "label": "NIR",
+        "printed": "0.0572",
+        "line": 6,
+        "char": 122
+      },
+      {
+        "label": "PO4ISR",
+        "printed": "0.2000",
+        "line": 6,
+        "char": 132
+      },
+      {
+        "label": "LLMGreenRec",
+        "printed": "0.2550",
+        "line": 6,
+        "char": 146
+      }
+    ],
+    "page": 7,
+    "table": "Table 1",
+    "dataset": "ML-1M",
+    "metric": "HR@1",
+    "direction": "higher",
+    "setting": "offline recommendation"
+  },
+  "S07": {
+    "status": "eligible",
+    "reason": "All quantizers on the first Toys panel. Preserve the printed tie.",
+    "rows": [
+      {
+        "label": "RQ-OPQ",
+        "printed": "0.0176",
+        "line": 10,
+        "char": 76
+      },
+      {
+        "label": "RQ-VAE",
+        "printed": "0.0164",
+        "line": 11,
+        "char": 76
+      },
+      {
+        "label": "Improved VQGAN",
+        "printed": "0.0191",
+        "line": 12,
+        "char": 76
+      },
+      {
+        "label": "GRVQ",
+        "printed": "0.0170",
+        "line": 13,
+        "char": 76
+      },
+      {
+        "label": "Rotation Trick",
+        "printed": "0.0182",
+        "line": 14,
+        "char": 76
+      },
+      {
+        "label": "SimRQ",
+        "printed": "0.0191",
+        "line": 15,
+        "char": 76
+      },
+      {
+        "label": "RQ-KMeans",
+        "printed": "0.0193",
+        "line": 16,
+        "char": 76
+      },
+      {
+        "label": "QuaSID",
+        "printed": "0.0195",
+        "line": 17,
+        "char": 76
+      },
+      {
+        "label": "AdaSID",
+        "printed": "0.0214",
+        "line": 18,
+        "char": 76
+      }
+    ],
+    "page": 7,
+    "table": "Table 2",
+    "dataset": "Toys",
+    "metric": "Recall@3",
+    "direction": "higher",
+    "setting": "offline recommendation"
+  },
+  "S08": {
+    "status": "eligible",
+    "reason": "Shared sparse baseline plus the eight methods on the first backbone. RG-S ranges from 0 to 4.",
+    "rows": [
+      {
+        "label": "BM25",
+        "printed": "0.4796",
+        "line": 3,
+        "char": 44
+      },
+      {
+        "label": "QG",
+        "printed": "0.3498",
+        "line": 4,
+        "char": 44
+      },
+      {
+        "label": "RG-YN",
+        "printed": "0.6109",
+        "line": 5,
+        "char": 44
+      },
+      {
+        "label": "RG-S(0,4)",
+        "printed": "0.5190",
+        "line": 6,
+        "char": 44
+      },
+      {
+        "label": "PAGC-YG",
+        "printed": "0.6193",
+        "line": 11,
+        "char": 44
+      },
+      {
+        "label": "RefRank-(4)",
+        "printed": "0.5576",
+        "line": 12,
+        "char": 44
+      },
+      {
+        "label": "RG-YN_role",
+        "printed": "0.6230",
+        "line": 13,
+        "char": 44
+      },
+      {
+        "label": "RankSteer-Ref",
+        "printed": "0.5936",
+        "line": 15,
+        "char": 43
+      },
+      {
+        "label": "RankSteer-Role",
+        "printed": "0.6461",
+        "line": 16,
+        "char": 43
+      }
+    ],
+    "page": 6,
+    "table": "Table 1",
+    "dataset": "TREC DL 2020",
+    "metric": "nDCG@10",
+    "direction": "higher",
+    "setting": "Llama-3.1-8B first backbone"
+  },
+  "S09": {
+    "status": "eligible",
+    "reason": "Use the first real-user column, since earlier columns summarize simulated feedback. The text defines cutoff 20.",
+    "rows": [
+      {
+        "label": "Random",
+        "printed": "0.0066",
+        "line": 10,
+        "char": 134
+      },
+      {
+        "label": "Pop",
+        "printed": "0.0216",
+        "line": 11,
+        "char": 134
+      },
+      {
+        "label": "FM",
+        "printed": "0.0353",
+        "line": 12,
+        "char": 134
+      },
+      {
+        "label": "AFN",
+        "printed": "0.0422",
+        "line": 13,
+        "char": 134
+      },
+      {
+        "label": "DeepFM",
+        "printed": "0.0429",
+        "line": 14,
+        "char": 134
+      }
+    ],
+    "page": 6,
+    "table": "Table 2",
+    "dataset": "MovieLens",
+    "metric": "Recall@20",
+    "direction": "higher",
+    "setting": "real-world held-out feedback; simulated CTR is not observed recommendation effectiveness"
+  },
+  "S10": {
+    "status": "excluded",
+    "reason": "Table 3 (p. 8) and follow-ups score end-to-end financial answers. No ranked relevance comparisons.",
+    "rows": []
+  },
+  "S11": {
+    "status": "eligible",
+    "reason": "First Amazon panel with results in percent. Keep both TPSC variants.",
+    "rows": [
+      {
+        "label": "RNS",
+        "printed": "2.43",
+        "line": 11,
+        "char": 17
+      },
+      {
+        "label": "DNS",
+        "printed": "2.56",
+        "line": 12,
+        "char": 17
+      },
+      {
+        "label": "MixGCF",
+        "printed": "2.60",
+        "line": 13,
+        "char": 17
+      },
+      {
+        "label": "DNS(M,N)",
+        "printed": "2.59",
+        "line": 14,
+        "char": 17
+      },
+      {
+        "label": "SRNS",
+        "printed": "2.59",
+        "line": 15,
+        "char": 17
+      },
+      {
+        "label": "AHNS",
+        "printed": "2.59",
+        "line": 16,
+        "char": 17
+      },
+      {
+        "label": "T-CE",
+        "printed": "2.50",
+        "line": 17,
+        "char": 17
+      },
+      {
+        "label": "R-CE",
+        "printed": "2.51",
+        "line": 18,
+        "char": 17
+      },
+      {
+        "label": "DeCA",
+        "printed": "2.46",
+        "line": 19,
+        "char": 17
+      },
+      {
+        "label": "DCF",
+        "printed": "2.50",
+        "line": 20,
+        "char": 17
+      },
+      {
+        "label": "PLD",
+        "printed": "2.27",
+        "line": 21,
+        "char": 17
+      },
+      {
+        "label": "FO",
+        "printed": "2.47",
+        "line": 22,
+        "char": 17
+      },
+      {
+        "label": "TPSC",
+        "printed": "2.75",
+        "line": 23,
+        "char": 17
+      },
+      {
+        "label": "TPSC-FO",
+        "printed": "2.83",
+        "line": 24,
+        "char": 17
+      }
+    ],
+    "page": 8,
+    "table": "Table II",
+    "dataset": "Amazon-beauty",
+    "metric": "Recall@10",
+    "direction": "higher",
+    "setting": "values in percent"
+  },
+  "S12": {
+    "status": "eligible",
+    "reason": "First benchmark uses R@100. Keep both 0.895 entries.",
+    "rows": [
+      {
+        "label": "PLAID",
+        "printed": "0.913",
+        "line": 10,
+        "char": 19
+      },
+      {
+        "label": "DESSERT",
+        "printed": "0.890",
+        "line": 11,
+        "char": 19
+      },
+      {
+        "label": "MUVERA",
+        "printed": "0.902",
+        "line": 12,
+        "char": 19
+      },
+      {
+        "label": "IGP",
+        "printed": "0.895",
+        "line": 13,
+        "char": 19
+      },
+      {
+        "label": "MVG",
+        "printed": "0.895",
+        "line": 14,
+        "char": 19
+      },
+      {
+        "label": "GEM",
+        "printed": "0.915",
+        "line": 16,
+        "char": 18
+      }
+    ],
+    "page": 10,
+    "table": "Table 2",
+    "dataset": "MSMARCO",
+    "metric": "Recall@100",
+    "direction": "higher",
+    "setting": "end-to-end retrieval"
+  },
+  "S13": {
+    "status": "eligible",
+    "reason": "Section 5 validates on Arabic Mr. TyDi. These rows compare distinct retrieval and pooling systems including BM25 and a dense retriever. The setting of the last stages is nested.",
+    "rows": [
+      {
+        "label": "BM25 only pooling",
+        "printed": "0.569",
+        "line": 38,
+        "char": 70
+      },
+      {
+        "label": "Best single bi-encoder (mMiniLM KD)",
+        "printed": "0.496",
+        "line": 39,
+        "char": 70
+      },
+      {
+        "label": "BM25 + multi bi-encoder (RRF)",
+        "printed": "0.654",
+        "line": 40,
+        "char": 70
+      },
+      {
+        "label": "+ Best single cross-encoder (mmarco-mMiniLMv2-L12-H384-v1)",
+        "printed": "0.766",
+        "line": 42,
+        "char": 71
+      },
+      {
+        "label": "+ 3 cross-encoders +RRF",
+        "printed": "0.785",
+        "line": 43,
+        "char": 71
+      },
+      {
+        "label": "+ 5 cross-encoders +RRF",
+        "printed": "0.785",
+        "line": 44,
+        "char": 71
+      }
+    ],
+    "page": 9,
+    "table": "Table 2",
+    "dataset": "Mr. TyDi",
+    "metric": "Hit@10",
+    "direction": "higher",
+    "setting": "pooling and reranking; public benchmark scope inferred from text"
+  },
+  "S14": {
+    "status": "eligible",
+    "reason": "Public Books panel. Keep all evaluator variants. Six items in the reranked list.",
+    "rows": [
+      {
+        "label": "DNN",
+        "printed": "60.28",
+        "line": 10,
+        "char": 39
+      },
+      {
+        "label": "DLCM",
+        "printed": "66.80",
+        "line": 11,
+        "char": 39
+      },
+      {
+        "label": "PRM",
+        "printed": "67.86",
+        "line": 12,
+        "char": 39
+      },
+      {
+        "label": "GoalRank",
+        "printed": "80.35",
+        "line": 13,
+        "char": 39
+      },
+      {
+        "label": "PIER",
+        "printed": "71.14",
+        "line": 14,
+        "char": 39
+      },
+      {
+        "label": "NAR4Rec",
+        "printed": "70.08",
+        "line": 15,
+        "char": 39
+      },
+      {
+        "label": "MG-E-3",
+        "printed": "68.76",
+        "line": 17,
+        "char": 39
+      },
+      {
+        "label": "MG-E-20",
+        "printed": "72.99",
+        "line": 19,
+        "char": 39
+      },
+      {
+        "label": "MG-E-100",
+        "printed": "77.21",
+        "line": 20,
+        "char": 39
+      },
+      {
+        "label": "GloRank",
+        "printed": "83.75",
+        "line": 21,
+        "char": 39
+      }
+    ],
+    "page": 6,
+    "table": "Table 2",
+    "dataset": "Amazon Books",
+    "metric": "Precision@6",
+    "direction": "higher",
+    "setting": "reranking 6 from 50 candidates"
+  },
+  "S15": {
+    "status": "eligible",
+    "reason": "First public AUC column. Exclude the relative gain and the adjacent component study.",
+    "rows": [
+      {
+        "label": "FM",
+        "printed": "0.6659",
+        "line": 44,
+        "char": 18
+      },
+      {
+        "label": "DNN",
+        "printed": "0.6695",
+        "line": 46,
+        "char": 18
+      },
+      {
+        "label": "Wide&Deep",
+        "printed": "0.6678",
+        "line": 47,
+        "char": 18
+      },
+      {
+        "label": "DeepFM",
+        "printed": "0.6747",
+        "line": 48,
+        "char": 18
+      },
+      {
+        "label": "DCN",
+        "printed": "0.6760",
+        "line": 49,
+        "char": 18
+      },
+      {
+        "label": "AutoInt",
+        "printed": "0.6730",
+        "line": 50,
+        "char": 18
+      },
+      {
+        "label": "GDCN",
+        "printed": "0.6738",
+        "line": 51,
+        "char": 18
+      },
+      {
+        "label": "MaskNet",
+        "printed": "0.6732",
+        "line": 52,
+        "char": 18
+      },
+      {
+        "label": "RankMixer",
+        "printed": "0.6736",
+        "line": 53,
+        "char": 18
+      },
+      {
+        "label": "OneTrans",
+        "printed": "0.6775",
+        "line": 54,
+        "char": 18
+      },
+      {
+        "label": "MGDIN",
+        "printed": "0.6789",
+        "line": 55,
+        "char": 17
+      }
+    ],
+    "page": 4,
+    "table": "Table 1",
+    "dataset": "Amazon Sports",
+    "metric": "AUC",
+    "direction": "higher",
+    "setting": "prediction, public Amazon reviews"
+  },
+  "S16": {
+    "status": "excluded",
+    "reason": "Table 1 (p. 6) covers coherence and narrative alignment only.",
+    "rows": []
+  },
+  "S17": {
+    "status": "eligible",
+    "reason": "Public AgentSelect benchmark and public source tasks described by the authors. Precision at 10 for Part I. Stars distinguish tuned variants.",
+    "rows": [
+      {
+        "label": "MF",
+        "printed": "0.2937",
+        "line": 9,
+        "char": 28
+      },
+      {
+        "label": "LightFM",
+        "printed": "0.3424",
+        "line": 10,
+        "char": 28
+      },
+      {
+        "label": "DNN (TFIDF)",
+        "printed": "0.3039",
+        "line": 11,
+        "char": 28
+      },
+      {
+        "label": "DNN (BGEM3)",
+        "printed": "0.2970",
+        "line": 12,
+        "char": 28
+      },
+      {
+        "label": "DNN (Bert)",
+        "printed": "0.3001",
+        "line": 13,
+        "char": 28
+      },
+      {
+        "label": "DNN (Bert*)",
+        "printed": "0.3202",
+        "line": 14,
+        "char": 28
+      },
+      {
+        "label": "TwoTower (TFIDF)",
+        "printed": "0.4063",
+        "line": 15,
+        "char": 28
+      },
+      {
+        "label": "TwoTower (BGEM3)",
+        "printed": "0.3532",
+        "line": 16,
+        "char": 28
+      },
+      {
+        "label": "NGCF",
+        "printed": "0.8777",
+        "line": 17,
+        "char": 28
+      },
+      {
+        "label": "KGAT",
+        "printed": "0.8530",
+        "line": 18,
+        "char": 28
+      },
+      {
+        "label": "LightGCN",
+        "printed": "0.8642",
+        "line": 19,
+        "char": 28
+      },
+      {
+        "label": "SimGCL",
+        "printed": "0.8050",
+        "line": 20,
+        "char": 28
+      },
+      {
+        "label": "BGE-Rerank",
+        "printed": "0.0265",
+        "line": 21,
+        "char": 28
+      },
+      {
+        "label": "BGE-Rerank*",
+        "printed": "0.1370",
+        "line": 22,
+        "char": 28
+      },
+      {
+        "label": "KaLM-v2.5",
+        "printed": "0.0170",
+        "line": 23,
+        "char": 28
+      },
+      {
+        "label": "KaLM-v2.5*",
+        "printed": "0.2850",
+        "line": 24,
+        "char": 28
+      },
+      {
+        "label": "EasyRec",
+        "printed": "0.0150",
+        "line": 25,
+        "char": 28
+      },
+      {
+        "label": "EasyRec*",
+        "printed": "0.2565",
+        "line": 26,
+        "char": 28
+      },
+      {
+        "label": "AgentRec (KaLM-v2.5*)",
+        "printed": "0.2820",
+        "line": 27,
+        "char": 28
+      },
+      {
+        "label": "GenRec",
+        "printed": "0.9215",
+        "line": 28,
+        "char": 28
+      }
+    ],
+    "page": 7,
+    "table": "Table 2",
+    "dataset": "AgentSelect Part I",
+    "metric": "Precision@10",
+    "direction": "higher",
+    "setting": "query-to-agent recommendation"
+  },
+  "S18": {
+    "status": "eligible",
+    "reason": "Skip the taxonomy. Table 5 has observed retrieval nDCG on TREC.",
+    "rows": [
+      {
+        "label": "BM25",
+        "printed": "0.4166",
+        "line": 28,
+        "char": 38
+      },
+      {
+        "label": "BM25 + intent",
+        "printed": "0.4374",
+        "line": 29,
+        "char": 38
+      }
+    ],
+    "page": 8,
+    "table": "Table 5",
+    "dataset": "TREC microblog",
+    "metric": "nDCG@10",
+    "direction": "higher",
+    "setting": "top-50 candidate retrieval and intent reranking"
+  },
+  "S19": {
+    "status": "eligible",
+    "reason": "Table 1 compares six retrieval strategies on the PubMedQA abstract benchmark. Table 2 is a separate ablation.",
+    "rows": [
+      {
+        "label": "Naive (256-token)",
+        "printed": "0.9787",
+        "line": 26,
+        "char": 45
+      },
+      {
+        "label": "Semantic Chunking",
+        "printed": "0.9802",
+        "line": 27,
+        "char": 45
+      },
+      {
+        "label": "Late Chunking",
+        "printed": "0.9768",
+        "line": 28,
+        "char": 45
+      },
+      {
+        "label": "Structure-Aware (no KG)",
+        "printed": "0.9765",
+        "line": 29,
+        "char": 45
+      },
+      {
+        "label": "GraLC-RAG (KG infusion)",
+        "printed": "0.9687",
+        "line": 30,
+        "char": 45
+      },
+      {
+        "label": "GraLC-RAG + Graph Retrieval",
+        "printed": "0.9502",
+        "line": 31,
+        "char": 45
+      }
+    ],
+    "page": 9,
+    "table": "Table 1",
+    "dataset": "PubMedQA*",
+    "metric": "MRR",
+    "direction": "higher",
+    "setting": "1000 questions, 1000 abstract corpus"
+  },
+  "S20": {
+    "status": "excluded",
+    "reason": "Table 1 (p. 5) measures agreement between systems without relevance judgments.",
+    "rows": []
+  }
+}

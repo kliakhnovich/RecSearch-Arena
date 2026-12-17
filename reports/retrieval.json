@@ -1,0 +1,214 @@
+{
+  "before": [
+    {
+      "key": "W013",
+      "source": "arxiv:2604.23336",
+      "eligible": true,
+      "rankedBlocks": 15
+    },
+    {
+      "key": "W015",
+      "source": "arxiv:2604.16349",
+      "eligible": false,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "W032",
+      "source": "arxiv:2602.09764",
+      "eligible": false,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "W034",
+      "source": "arxiv:2605.18765",
+      "eligible": true,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "W047",
+      "source": "arxiv:2604.05379",
+      "eligible": true,
+      "rankedBlocks": 50
+    },
+    {
+      "key": "X25",
+      "source": "arxiv:2601.11024",
+      "eligible": true,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "X32",
+      "source": "arxiv:2601.20234",
+      "eligible": true,
+      "rankedBlocks": 9
+    },
+    {
+      "key": "X34",
+      "source": "arxiv:2605.11145",
+      "eligible": true,
+      "rankedBlocks": 21
+    },
+    {
+      "key": "X40",
+      "source": "arxiv:2605.15905",
+      "eligible": true,
+      "rankedBlocks": 2
+    },
+    {
+      "key": "X41",
+      "source": "arxiv:2606.30473",
+      "eligible": true,
+      "rankedBlocks": 4
+    },
+    {
+      "key": "X45",
+      "source": "arxiv:2604.27674",
+      "eligible": true,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "X47",
+      "source": "arxiv:2606.14269",
+      "eligible": true,
+      "rankedBlocks": 3
+    },
+    {
+      "key": "X49",
+      "source": "arxiv:2601.21611",
+      "eligible": true,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "X52",
+      "source": "arxiv:2601.05461",
+      "eligible": true,
+      "rankedBlocks": 3
+    },
+    {
+      "key": "X54",
+      "source": "arxiv:2607.18481",
+      "eligible": false,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "X62",
+      "source": "arxiv:2601.10644",
+      "eligible": true,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "X68",
+      "source": "arxiv:2603.29875",
+      "eligible": false,
+      "rankedBlocks": 0
+    }
+  ],
+  "after": [
+    {
+      "key": "W013",
+      "source": "arxiv:2604.23336",
+      "eligible": true,
+      "rankedBlocks": 15
+    },
+    {
+      "key": "W015",
+      "source": "arxiv:2604.16349",
+      "eligible": false,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "W032",
+      "source": "arxiv:2602.09764",
+      "eligible": false,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "W034",
+      "source": "arxiv:2605.18765",
+      "eligible": true,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "W047",
+      "source": "arxiv:2604.05379",
+      "eligible": true,
+      "rankedBlocks": 50
+    },
+    {
+      "key": "X25",
+      "source": "arxiv:2601.11024",
+      "eligible": true,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "X32",
+      "source": "arxiv:2601.20234",
+      "eligible": true,
+      "rankedBlocks": 9
+    },
+    {
+      "key": "X34",
+      "source": "arxiv:2605.11145",
+      "eligible": true,
+      "rankedBlocks": 21
+    },
+    {
+      "key": "X40",
+      "source": "arxiv:2605.15905",
+      "eligible": true,
+      "rankedBlocks": 2
+    },
+    {
+      "key": "X41",
+      "source": "arxiv:2606.30473",
+      "eligible": true,
+      "rankedBlocks": 4
+    },
+    {
+      "key": "X45",
+      "source": "arxiv:2604.27674",
+      "eligible": true,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "X47",
+      "source": "arxiv:2606.14269",
+      "eligible": true,
+      "rankedBlocks": 3
+    },
+    {
+      "key": "X49",
+      "source": "arxiv:2601.21611",
+      "eligible": true,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "X52",
+      "source": "arxiv:2601.05461",
+      "eligible": true,
+      "rankedBlocks": 3
+    },
+    {
+      "key": "X54",
+      "source": "arxiv:2607.18481",
+      "eligible": false,
+      "rankedBlocks": 0
+    },
+    {
+      "key": "X62",
+      "source": "arxiv:2601.10644",
+      "eligible": true,
+      "rankedBlocks": 1
+    },
+    {
+      "key": "X68",
+      "source": "arxiv:2603.29875",
+      "eligible": false,
+      "rankedBlocks": 0
+    }
+  ],
+  "checkedScores": 50,
+  "rankedScores": 48,
+  "addedBlocks": 2,
+  "addedScores": 15
+}

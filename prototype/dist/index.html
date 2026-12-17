@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>window.arenaPublicRelease = true;</script>
+  <script defer src="paper-index.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore published comparisons in search and recommendation.">
+  <title>RecSearch-Arena — Benchmark explorer</title>
+  <link rel="stylesheet" href="style.css?v=20261217c">
+  <script defer src="recsys-2026-agents.js?v=20261216c"></script>
+  <script defer src="data.js"></script>
+  <script defer src="library-extra.js"></script>
+  <script defer src="datasets.js?v=20261215a"></script>
+  <script defer src="ranking.js?v=20261215b"></script>
+  <script defer src="ranking-cache.js?v=20261215a"></script>
+  <script defer src="papers.js?v=20261215a"></script>
+  <script defer src="filter-picker.js?v=20261215a"></script>
+  <script defer src="app.js?v=20261217i"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#rankings" aria-label="RecSearch-Arena home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>RecSearch-<span>Arena</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#rankings">Rankings</a><a href="#graph">Graph</a><a href="#analysis">Analyze</a><a href="#pairs">Pairwise</a><a href="#papers">Papers</a><a href="#models">Models</a><a href="#methodology">Methodology</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div><p class="eyebrow"><span class="active-dot"></span> PUBLISHED COMPARISONS</p>
+        <h1 id="page-title">Model rankings</h1>
+        <p id="page-description">Compare recommendation and search models under the same evaluation conditions.</p>
+        <p id="corpus-status" role="status" hidden></p></div>
+        <div class="hero-graphic" aria-hidden="true">
+          <div class="graph-grid"></div>
+          <div class="graph-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+    <div class="content" id="content"></div>
+  </main>
+  <footer><span>RecSearch-Arena</span><a href="#methodology">Ranking methodology</a></footer>
+  <dialog id="dialog"><div id="dialog-body"></div></dialog>
+</body>
+</html>

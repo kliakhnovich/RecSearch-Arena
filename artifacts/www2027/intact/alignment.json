@@ -1,0 +1,348 @@
+{
+  "G01": {
+    "labels": [
+      "RashomonLLM",
+      "Logistic Regression",
+      "Factorization Machine",
+      "Gradient-Boosted Trees",
+      "LightGBM (tuned)",
+      "Wide & Deep",
+      "FT-Transformer",
+      "DeepFM",
+      "DCNv2"
+    ],
+    "columns": [
+      {
+        "dataset": "KuaiLive",
+        "metric": "Accuracy",
+        "experiment": "e_c4937b2640ceb30db825d226"
+      },
+      {
+        "dataset": "KuaiLive",
+        "metric": "F1",
+        "experiment": "e_e013b523e6fb34ade8dad8f7"
+      },
+      {
+        "dataset": "KuaiLive",
+        "metric": "AUC",
+        "experiment": "e_767a9a08196ae5421c68cfd6"
+      }
+    ]
+  },
+  "G04": {
+    "labels": [
+      "BM25-RM3",
+      "SPLADE BERT uncased (Lowering, Uncased Voc. only)",
+      "SPLADE BERT cased (None, None)",
+      "SPLADE BERT cased (None, Uncased Voc. only)",
+      "SPLADE BERT cased (None, Cased Reg.)",
+      "SPLADE BERT cased (Lowering, None)",
+      "SPLADE BERT cased (Lowering, Uncased Voc. only)",
+      "SPLADE BERT cased (Lowering, Cased Reg.)",
+      "SPLADE DistilBERT uncased (Lowering, Uncased Voc. only)",
+      "SPLADE DistilBERT cased (None, None)",
+      "SPLADE DistilBERT cased (None, Uncased Voc. only)",
+      "SPLADE DistilBERT cased (None, Cased Reg.)",
+      "SPLADE DistilBERT cased (Lowering, None)",
+      "SPLADE DistilBERT cased (Lowering, Uncased Voc. only)",
+      "SPLADE DistilBERT cased (Lowering, Cased Reg.)"
+    ],
+    "columns": [
+      {
+        "dataset": "MS MARCO Passage Dev",
+        "metric": "MRR@10",
+        "experiment": "e_88ee0ff29d9f6145c9ddf64d"
+      },
+      {
+        "dataset": "MS MARCO Passage Dev",
+        "metric": "R@1000",
+        "experiment": "e_29f956e24daa22700db1b310"
+      },
+      {
+        "dataset": "TREC DL 2019",
+        "metric": "nDCG@10",
+        "experiment": "e_6af7538533b28d10ca8c662a"
+      },
+      {
+        "dataset": "TREC DL 2019",
+        "metric": "R@1000",
+        "experiment": "e_c04ec225037a911796028809"
+      },
+      {
+        "dataset": "TREC DL 2020",
+        "metric": "nDCG@10",
+        "experiment": "e_0147bd62d49748dd027d10f6"
+      },
+      {
+        "dataset": "TREC DL 2020",
+        "metric": "R@1000",
+        "experiment": "e_adbd50845bec9cefe6f51ce9"
+      }
+    ]
+  },
+  "G05": {
+    "labels": [
+      "MF",
+      "Autoencoder",
+      "MultVAE",
+      "LIA"
+    ],
+    "columns": [
+      {
+        "dataset": "ML100k",
+        "metric": "NDCG@20",
+        "experiment": "e_d37601ae7522f58b18652dca"
+      },
+      {
+        "dataset": "ML1M",
+        "metric": "NDCG@20",
+        "experiment": "e_1584b5c1fd4f6421c8dbc703"
+      },
+      {
+        "dataset": "Yelp",
+        "metric": "NDCG@20",
+        "experiment": "e_d2162cd905e11f6971d1487b"
+      }
+    ]
+  },
+  "G06": {
+    "labels": [
+      "Hash (non-neural)",
+      "TF-IDF",
+      "MiniLM-L6-v2 (default)",
+      "MPNet-base-v2"
+    ],
+    "columns": [
+      {
+        "dataset": "ShareGPT",
+        "metric": "Recall@5",
+        "experiment": "e_b57b52f4783c2cd081fcbb2b"
+      },
+      {
+        "dataset": "ShareGPT",
+        "metric": "Recall@10",
+        "experiment": "e_aa8c00aac40cc2694c8b790b"
+      }
+    ]
+  },
+  "G07": {
+    "labels": [
+      "DIN Pos Seq",
+      "DIN Pos Seq + TAPF",
+      "DIN Mix Seq + PB",
+      "DIN Mix Seq + TAPF",
+      "Transformer Pos Seq",
+      "Transformer Pos Seq + TAPF",
+      "Transformer Mix Seq + PB",
+      "Transformer Mix Seq + TAPF",
+      "OneTrans Pos Seq",
+      "OneTrans Pos Seq + TAPF",
+      "OneTrans Mix Seq + PB",
+      "OneTrans Mix Seq + TAPF",
+      "HyFormer Pos Seq",
+      "HyFormer Pos Seq + TAPF",
+      "HyFormer Mix Seq + PB",
+      "HyFormer Mix Seq + TAPF",
+      "MixFormer Pos Seq",
+      "MixFormer Pos Seq + TAPF",
+      "MixFormer Mix Seq + PB",
+      "MixFormer Mix Seq + TAPF"
+    ],
+    "columns": [
+      {
+        "dataset": "KuaiRec",
+        "metric": "AUC",
+        "experiment": "e_78b41c26de79d3b50540b253"
+      },
+      {
+        "dataset": "KuaiRand",
+        "metric": "AUC",
+        "experiment": "e_490bd59331fb7c32564e0998"
+      },
+      {
+        "dataset": "TAAC-2025",
+        "metric": "AUC",
+        "experiment": "e_0072d25458b08fe0b78bd222"
+      }
+    ]
+  },
+  "G08": {
+    "labels": [
+      "BM25 (–)",
+      "BM25 (Qwen3-8B)",
+      "BM25 (Rank1-7B)",
+      "PLAID-X (–)",
+      "PLAID-X (Qwen3-8B)",
+      "PLAID-X (Rank1-7B)",
+      "LSR (–)",
+      "LSR (Qwen3-8B)",
+      "LSR (Rank1-7B)",
+      "Qwen-8B Embed (–)",
+      "Qwen-8B Embed (Qwen3-8B)",
+      "Qwen-8B Embed (Rank1-7B)",
+      "3 Way RRF (–)",
+      "3 Way RRF (Qwen3-8B)",
+      "3 Way RRF (Rank1-7B)"
+    ],
+    "columns": [
+      {
+        "dataset": "TREC NeuCLIR 2024 Report Generation Pilot (NeuCLIR24)",
+        "metric": "alpha-nDCG@20",
+        "experiment": "e_d099ee6bf8c71c494ace60c4"
+      },
+      {
+        "dataset": "TREC NeuCLIR 2024 Report Generation Pilot (NeuCLIR24)",
+        "metric": "nDCG@20",
+        "experiment": "e_a06562f816e721269d98a59a"
+      },
+      {
+        "dataset": "TREC NeuCLIR 2024 Report Generation Pilot (NeuCLIR24)",
+        "metric": "StRecall@20",
+        "experiment": "e_e0d6ffd423f00ece9bac0ea4"
+      },
+      {
+        "dataset": "TREC NeuCLIR 2024 Report Generation Pilot (NeuCLIR24)",
+        "metric": "nDCG@20 (R)",
+        "experiment": "e_d087c573d2bf5bf1f840d441"
+      },
+      {
+        "dataset": "TREC RAG 2024 (RAG24, MS MARCO v2.1)",
+        "metric": "alpha-nDCG@20",
+        "experiment": "e_1851bba753177f35d903ad5a"
+      },
+      {
+        "dataset": "TREC RAG 2024 (RAG24, MS MARCO v2.1)",
+        "metric": "nDCG@20",
+        "experiment": "e_200893697316f00ee89c1a13"
+      },
+      {
+        "dataset": "TREC RAG 2024 (RAG24, MS MARCO v2.1)",
+        "metric": "StRecall@20",
+        "experiment": "e_c0604a2526999e0d20da4ab6"
+      },
+      {
+        "dataset": "TREC RAG 2024 (RAG24, MS MARCO v2.1)",
+        "metric": "nDCG@20 (R)",
+        "experiment": "e_1692ad2ac9134d06762e259e"
+      }
+    ]
+  },
+  "G09": {
+    "labels": [
+      "1st-stage (BM25)",
+      "MT5",
+      "Fixed",
+      "Greedy",
+      "BiCut",
+      "Choppy",
+      "AttnCut",
+      "MtCut",
+      "Gen-PART"
+    ],
+    "columns": [
+      {
+        "dataset": "TREC-DL 2019",
+        "metric": "MAP@100",
+        "experiment": "e_265a2e7fd47c0eb939cc72aa"
+      },
+      {
+        "dataset": "TREC-DL 2019",
+        "metric": "nDCG@10",
+        "experiment": "e_478d0ad7e9de22bdc5fa53cc"
+      },
+      {
+        "dataset": "TREC-DL 2020",
+        "metric": "MAP@100",
+        "experiment": "e_df6ec6e50208bfdbf49b829b"
+      },
+      {
+        "dataset": "TREC-DL 2020",
+        "metric": "nDCG@10",
+        "experiment": "e_7dc901125a3afa27dea51668"
+      },
+      {
+        "dataset": "COVID (BEIR)",
+        "metric": "nDCG@10",
+        "experiment": "e_62bd8a7faae8fcc865e0f410"
+      },
+      {
+        "dataset": "SciFact (BEIR)",
+        "metric": "nDCG@10",
+        "experiment": "e_f3c44421390c1322b1b7e763"
+      },
+      {
+        "dataset": "Touché-2020 (BEIR)",
+        "metric": "nDCG@10",
+        "experiment": "e_707c90eb268b9632b452d417"
+      },
+      {
+        "dataset": "DBPedia (BEIR)",
+        "metric": "nDCG@10",
+        "experiment": "e_a29ce30b4121847a27bc519f"
+      }
+    ]
+  },
+  "G10": {
+    "labels": [
+      "BERT4Rec",
+      "SASRec",
+      "LightGCN",
+      "PrepRec",
+      "LLM-RecG",
+      "UniSRec",
+      "ATLAS"
+    ],
+    "columns": [
+      {
+        "dataset": "Amazon-Beauty",
+        "metric": "HR@10",
+        "experiment": "e_abf28a70a883946814a3e112"
+      },
+      {
+        "dataset": "Amazon-Beauty",
+        "metric": "NDCG@10",
+        "experiment": "e_c2fd436d72ccc38a1b1e3a7a"
+      },
+      {
+        "dataset": "Amazon-Automotive",
+        "metric": "HR@10",
+        "experiment": "e_dddcf2b0a759b2bc943e67a8"
+      },
+      {
+        "dataset": "Amazon-Automotive",
+        "metric": "NDCG@10",
+        "experiment": "e_d65ea9b4b52304cd64548094"
+      },
+      {
+        "dataset": "Amazon-Movies & TV",
+        "metric": "HR@10",
+        "experiment": "e_d702aee6b13030ef63351f9d"
+      },
+      {
+        "dataset": "Amazon-Movies & TV",
+        "metric": "NDCG@10",
+        "experiment": "e_9c97394238db1d72d0bbb506"
+      },
+      {
+        "dataset": "Amazon-Video Games",
+        "metric": "HR@10",
+        "experiment": "e_0837cc6b072bb62e83636c4f"
+      },
+      {
+        "dataset": "Amazon-Video Games",
+        "metric": "NDCG@10",
+        "experiment": "e_54f9658a395455a1ab3c9144"
+      },
+      {
+        "dataset": "Amazon-Electronics",
+        "metric": "HR@10",
+        "experiment": "e_b9de040fdcf542bb1e15f16b"
+      },
+      {
+        "dataset": "Amazon-Electronics",
+        "metric": "NDCG@10",
+        "experiment": "e_60bc4d43f144830ed462f003"
+      }
+    ]
+  }
+}

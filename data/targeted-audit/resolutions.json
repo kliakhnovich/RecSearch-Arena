@@ -1,0 +1,9 @@
+{
+  "N03": {"decision":"excluded","page":15,"reason":"Table 2 measures network connectivity in the simulated environment."},
+  "N11": {"decision":"excluded","page":8,"reason":"Table 1 varies the solver and binarization of one allocation objective with fixed relevance estimates. Table 3 on page 11 evaluates a single recommender."},
+  "N13": {"decision":"excluded","page":8,"reason":"Tables III to VII measure the realism of simulated user responses, including item entropy and lexical diversity."},
+  "N16": {"decision":"excluded","page":13,"reason":"Table 2 and Figures 2 to 10 study explanation properties. Their utility refers to explanations."},
+  "N18": {"decision":"excluded","page":7,"reason":"Algorithm 1 is followed by the conclusion. Figure 2 illustrates regularization, and Table 1 lists notation."},
+  "H081": {"decision":"eligible","page":9,"reason":"Table 2 reports CTR prediction on public ad data. The Avazu AUC column is eligible even though an industrial dataset appears alongside it."},
+  "H084": {"decision":"eligible","page":6,"reason":"Table 1 reports recommendation performance on Amazon Book. The AUC percentages compare multiple models independently of the private services."}
+}

@@ -1,0 +1,262 @@
+{
+  "R01": {
+    "decision": "excluded",
+    "page": 6,
+    "panel": "Tables 1–2 and dataset description",
+    "reason": "Evaluation reports industrial online results on private data."
+  },
+  "R02": {
+    "decision": "excluded",
+    "page": 19,
+    "panel": "Table 5",
+    "reason": "Survey compares evaluation protocols rather than reporting original measured method scores."
+  },
+  "R03": {
+    "decision": "uncertain",
+    "page": 13,
+    "panel": "Table 2",
+    "reason": "Explanation methods are compared on utility, but the summary has no numerical quality scores; figures require closer inspection."
+  },
+  "R04": {
+    "decision": "excluded",
+    "page": 9,
+    "panel": "Table 2",
+    "reason": "CTR prediction comparison uses classification AUC and log loss."
+  },
+  "R05": {
+    "decision": "eligible",
+    "page": 7,
+    "panel": "Table 3, Douban-Book",
+    "reason": "Offline recommendation comparison on a public dataset.",
+    "methods": [
+      "LightGCN",
+      "PULSE (ours)"
+    ],
+    "scores": [
+      0.1311,
+      0.1562
+    ],
+    "dataset": "Douban-Book",
+    "metric": "Recall@20"
+  },
+  "R06": {
+    "decision": "eligible",
+    "page": 10,
+    "panel": "Table 2, Pinterest",
+    "reason": "Negative sampling methods are compared under common recommendation conditions.",
+    "methods": [
+      "RNS",
+      "PSP-NS"
+    ],
+    "scores": [
+      11.77,
+      18.03
+    ],
+    "dataset": "Pinterest",
+    "metric": "Recall@20 (%)"
+  },
+  "R07": {
+    "decision": "eligible",
+    "page": 4,
+    "panel": "Table 3, Office",
+    "reason": "Distinct recommendation models are compared on an Amazon dataset.",
+    "methods": [
+      "LightGCN",
+      "E-MMKGR"
+    ],
+    "scores": [
+      0.0767,
+      0.1061
+    ],
+    "dataset": "Amazon Office",
+    "metric": "Recall@10"
+  },
+  "R08": {
+    "decision": "eligible",
+    "page": 11,
+    "panel": "Table III, learning phase, MovieLens-1M",
+    "reason": "Offline recommendation quality comparison on public data.",
+    "methods": [
+      "PDC-FRS",
+      "FedShare"
+    ],
+    "scores": [
+      0.4662,
+      0.4773
+    ],
+    "dataset": "MovieLens-1M",
+    "metric": "HR@20"
+  },
+  "R09": {
+    "decision": "uncertain",
+    "page": 15,
+    "panel": "Table 2",
+    "reason": "Simulation reports network connectivity; no printed offline recommendation quality comparison identified."
+  },
+  "R10": {
+    "decision": "excluded",
+    "page": 1,
+    "panel": "Abstract",
+    "reason": "Results come from a live participant deployment rather than an offline public-data comparison."
+  },
+  "R11": {
+    "decision": "excluded",
+    "page": 1,
+    "panel": "Abstract",
+    "reason": "Survey of digital heritage and art, with no measured offline recommendation comparison identified."
+  },
+  "R12": {
+    "decision": "excluded",
+    "page": 6,
+    "panel": "Table 1",
+    "reason": "Public Amazon Book comparison reports classification AUC; other results use private data."
+  },
+  "R13": {
+    "decision": "excluded",
+    "page": 1,
+    "panel": "Abstract",
+    "reason": "Theoretical note on generative recommendation equivalence without measured quality comparison."
+  },
+  "R14": {
+    "decision": "eligible",
+    "page": 7,
+    "panel": "Table 1, Movielens-1M",
+    "reason": "Offline recommendation comparison of distinct negative sampling methods on public data.",
+    "methods": [
+      "Baseline (In-batch)",
+      "Cluster GOOBS"
+    ],
+    "scores": [
+      0.2253,
+      0.2415
+    ],
+    "dataset": "Movielens-1M",
+    "metric": "HR@50"
+  },
+  "R15": {
+    "decision": "excluded",
+    "page": 5,
+    "panel": "Table 3",
+    "reason": "MovieLens experiments evaluate membership inference accuracy rather than recommendation quality."
+  },
+  "R16": {
+    "decision": "uncertain",
+    "page": 11,
+    "panel": "Table 3",
+    "reason": "Recommendation quality is reported for trained models but no printed distinct-method recommendation quality comparison was established."
+  },
+  "R17": {
+    "decision": "eligible",
+    "page": 6,
+    "panel": "Table 2, ML-1M",
+    "reason": "Sequential recommendation methods are compared on a public dataset.",
+    "methods": [
+      "SASRec",
+      "FACL"
+    ],
+    "scores": [
+      0.1904,
+      0.3151
+    ],
+    "dataset": "ML-1M",
+    "metric": "HR@10"
+  },
+  "R18": {
+    "decision": "eligible",
+    "page": 6,
+    "panel": "Table 1, Movie",
+    "reason": "Recommendation methods are compared under a common holdout split.",
+    "methods": [
+      "LightGCN",
+      "AlphaFree"
+    ],
+    "scores": [
+      0.086,
+      0.1267
+    ],
+    "dataset": "Movie",
+    "metric": "Recall@20"
+  },
+  "R19": {
+    "decision": "uncertain",
+    "page": 8,
+    "panel": "Table IV",
+    "reason": "Item entropy compares conversational user simulators, but its connection to recommendation quality is unclear."
+  },
+  "R20": {
+    "decision": "uncertain",
+    "page": 2,
+    "panel": "Abstract",
+    "reason": "Claims experiments on public datasets but printed numerical recommendation comparisons were not located."
+  },
+  "R21": {
+    "decision": "excluded",
+    "page": 3,
+    "panel": "Table 1 and results figures",
+    "reason": "Empirical exploration analysis presents results in figures without printed comparison scores."
+  },
+  "R22": {
+    "decision": "excluded",
+    "page": 9,
+    "panel": "Table 1",
+    "reason": "Compares simulated diet quality before and after advice, not distinct recommendation methods."
+  },
+  "R23": {
+    "decision": "excluded",
+    "page": 6,
+    "panel": "Table 1 and dataset description",
+    "reason": "Measured ranking comparison uses Meituan user logs without established public availability."
+  },
+  "R24": {
+    "decision": "eligible",
+    "page": 7,
+    "panel": "Table 2, Baby clean setting",
+    "reason": "Distinct recommendation backbones are compared under the same evaluation setting on public Amazon data.",
+    "methods": [
+      "VBPR",
+      "FREEDOM"
+    ],
+    "scores": [
+      0.0428,
+      0.0624
+    ],
+    "dataset": "Amazon Baby",
+    "metric": "Recall@10"
+  },
+  "R25": {
+    "decision": "excluded",
+    "page": 8,
+    "panel": "Table 1",
+    "reason": "Reported experiments use industrial scenarios rather than public data."
+  },
+  "R26": {
+    "decision": "excluded",
+    "page": 8,
+    "panel": "Tables I and III",
+    "reason": "Reports grounding accuracy and reranking order changes, without printed comparative retrieval quality scores."
+  },
+  "R27": {
+    "decision": "excluded",
+    "page": 5,
+    "panel": "Table 3 and Figure 4",
+    "reason": "Reports geometric characteristics and correlations rather than comparative recommendation quality scores."
+  },
+  "R28": {
+    "decision": "excluded",
+    "page": 2,
+    "panel": "Table 1",
+    "reason": "Describes scholarly impact indicators and a service rather than an offline method quality comparison."
+  },
+  "R29": {
+    "decision": "excluded",
+    "page": 7,
+    "panel": "Table 2 and Figure 2",
+    "reason": "Printed ranking scores compare ablations; distinct baselines are compared in charts without printed scores."
+  },
+  "R30": {
+    "decision": "excluded",
+    "page": 5,
+    "panel": "Table 2 and evaluation description",
+    "reason": "The comparison uses an internal retailer catalog, not established public data."
+  }
+}

@@ -1,0 +1,675 @@
+{
+  "counts": {
+    "works": 20,
+    "panels": 128,
+    "sameLabelPageDecision": 112,
+    "sourceChecks": 51,
+    "sampledAgreements": 12,
+    "eligible": 48,
+    "unresolved": 14,
+    "missing": 20,
+    "outsideRanking": 20,
+    "negative": 9,
+    "broadEligibleInNegativeWorks": 3,
+    "negativeUnresolved": 0,
+    "worksMissingPanel": 11,
+    "sameEligibleSet": 15
+  },
+  "sampled": [
+    "arxiv:2502.00348 / figure 3",
+    "arxiv:2507.00479 / figure 3",
+    "arxiv:2510.02215 / figure 5",
+    "arxiv:2505.02120 / table i",
+    "arxiv:2503.00999 / table 1",
+    "arxiv:2502.00348 / figure 6",
+    "arxiv:2501.01242 / table 1",
+    "arxiv:2505.03336 / table 2",
+    "arxiv:2502.00348 / figure 5",
+    "arxiv:2506.00828 / figure 6",
+    "arxiv:2509.01551 / table iv",
+    "arxiv:2507.00479 / table 2"
+  ],
+  "works": {
+    "arxiv:2501.01242": {
+      "status": "extracted",
+      "layout": [
+        "table 2",
+        "table 3"
+      ],
+      "plain": [
+        "table 2",
+        "table 3",
+        "table 4"
+      ],
+      "extracted": [
+        "table 2",
+        "table 3"
+      ],
+      "ranked": [
+        "table 2",
+        "table 3"
+      ],
+      "eligible": [
+        "table 2",
+        "table 3"
+      ],
+      "uncertain": [
+        "table 4"
+      ],
+      "missing": [],
+      "outsideRanking": []
+    },
+    "arxiv:2501.02178": {
+      "status": "no_eligible_results",
+      "layout": [],
+      "plain": [],
+      "extracted": [],
+      "ranked": [],
+      "eligible": [],
+      "uncertain": [],
+      "missing": [],
+      "outsideRanking": []
+    },
+    "arxiv:2502.00348": {
+      "status": "extracted",
+      "layout": [
+        "figure 5",
+        "figure 8",
+        "table 4",
+        "table 5",
+        "table 6",
+        "table 8",
+        "table 9"
+      ],
+      "plain": [
+        "figure 5",
+        "figure 8",
+        "table 4",
+        "table 5",
+        "table 6",
+        "table 8",
+        "table 9"
+      ],
+      "extracted": [
+        "table 4",
+        "table 5",
+        "table 6",
+        "table 9"
+      ],
+      "ranked": [
+        "table 4",
+        "table 5",
+        "table 6",
+        "table 9"
+      ],
+      "eligible": [
+        "table 4",
+        "table 5",
+        "table 6",
+        "table 8",
+        "table 9"
+      ],
+      "uncertain": [
+        "figure 5",
+        "figure 8"
+      ],
+      "missing": [
+        "table 8"
+      ],
+      "outsideRanking": [
+        "table 8"
+      ]
+    },
+    "arxiv:2503.00999": {
+      "status": "extracted",
+      "layout": [
+        "figure 3",
+        "figure 4",
+        "table 2",
+        "table 3",
+        "table 4"
+      ],
+      "plain": [
+        "figure 3",
+        "figure 4",
+        "table 2",
+        "table 3",
+        "table 4"
+      ],
+      "extracted": [
+        "table 2"
+      ],
+      "ranked": [
+        "table 2"
+      ],
+      "eligible": [
+        "table 2",
+        "table 3"
+      ],
+      "uncertain": [
+        "figure 3",
+        "figure 4",
+        "table 4"
+      ],
+      "missing": [
+        "table 3"
+      ],
+      "outsideRanking": [
+        "table 3"
+      ]
+    },
+    "arxiv:2504.02288": {
+      "status": "extracted",
+      "layout": [
+        "figure 2",
+        "table 2",
+        "table 3",
+        "table 4",
+        "table 5"
+      ],
+      "plain": [
+        "figure 2",
+        "table 2",
+        "table 3",
+        "table 4",
+        "table 5"
+      ],
+      "extracted": [
+        "table 2",
+        "table 3",
+        "table 4"
+      ],
+      "ranked": [
+        "table 2",
+        "table 3",
+        "table 4"
+      ],
+      "eligible": [
+        "table 2",
+        "table 3",
+        "table 4",
+        "table 5"
+      ],
+      "uncertain": [
+        "figure 2"
+      ],
+      "missing": [
+        "table 5"
+      ],
+      "outsideRanking": [
+        "table 5"
+      ]
+    },
+    "arxiv:2505.02120": {
+      "status": "extracted",
+      "layout": [
+        "table ii",
+        "table iii",
+        "table iv",
+        "table v",
+        "table vi",
+        "table vii",
+        "table viii"
+      ],
+      "plain": [
+        "figure 5",
+        "table ii",
+        "table iii",
+        "table iv",
+        "table v",
+        "table vi",
+        "table vii",
+        "table viii"
+      ],
+      "extracted": [
+        "table ii",
+        "table v",
+        "table vi"
+      ],
+      "ranked": [
+        "table ii",
+        "table v",
+        "table vi"
+      ],
+      "eligible": [
+        "table ii",
+        "table iii",
+        "table iv",
+        "table v",
+        "table vi",
+        "table vii",
+        "table viii"
+      ],
+      "uncertain": [
+        "figure 5"
+      ],
+      "missing": [
+        "table iii",
+        "table iv",
+        "table vii",
+        "table viii"
+      ],
+      "outsideRanking": [
+        "table iii",
+        "table iv",
+        "table vii",
+        "table viii"
+      ]
+    },
+    "arxiv:2505.03336": {
+      "status": "extracted",
+      "layout": [
+        "table 1",
+        "table 10",
+        "table 11",
+        "table 2",
+        "table 3",
+        "table 7",
+        "table 8"
+      ],
+      "plain": [
+        "table 1",
+        "table 10",
+        "table 11",
+        "table 2",
+        "table 3",
+        "table 7",
+        "table 8"
+      ],
+      "extracted": [
+        "table 1",
+        "table 10",
+        "table 3",
+        "table 7",
+        "table 8"
+      ],
+      "ranked": [
+        "table 1",
+        "table 10",
+        "table 3",
+        "table 7",
+        "table 8"
+      ],
+      "eligible": [
+        "table 1",
+        "table 10",
+        "table 11",
+        "table 2",
+        "table 3",
+        "table 7",
+        "table 8"
+      ],
+      "uncertain": [],
+      "missing": [
+        "table 11",
+        "table 2"
+      ],
+      "outsideRanking": [
+        "table 11",
+        "table 2"
+      ]
+    },
+    "arxiv:2506.00828": {
+      "status": "no_eligible_results",
+      "layout": [
+        "figure 6",
+        "figure 9",
+        "table 2"
+      ],
+      "plain": [
+        "figure 1",
+        "figure 6",
+        "figure 9",
+        "table 2"
+      ],
+      "extracted": [],
+      "ranked": [],
+      "eligible": [
+        "figure 1",
+        "figure 9",
+        "table 2"
+      ],
+      "uncertain": [
+        "figure 6"
+      ],
+      "missing": [
+        "figure 1",
+        "figure 9",
+        "table 2"
+      ],
+      "outsideRanking": [
+        "figure 1",
+        "figure 9",
+        "table 2"
+      ]
+    },
+    "arxiv:2506.01910": {
+      "status": "extracted",
+      "layout": [
+        "table 1",
+        "table 2",
+        "table 3",
+        "table 6",
+        "table 7"
+      ],
+      "plain": [
+        "figure 2",
+        "table 1",
+        "table 2",
+        "table 3",
+        "table 6",
+        "table 7",
+        "table 8"
+      ],
+      "extracted": [
+        "table 1",
+        "table 6",
+        "table 7",
+        "table 8"
+      ],
+      "ranked": [
+        "table 1",
+        "table 6",
+        "table 7",
+        "table 8"
+      ],
+      "eligible": [
+        "table 1",
+        "table 2",
+        "table 3",
+        "table 6",
+        "table 7",
+        "table 8"
+      ],
+      "uncertain": [
+        "figure 2"
+      ],
+      "missing": [
+        "table 2",
+        "table 3"
+      ],
+      "outsideRanking": [
+        "table 2",
+        "table 3"
+      ]
+    },
+    "arxiv:2507.00479": {
+      "status": "extracted",
+      "layout": [
+        "figure 3",
+        "figure 4",
+        "table 2",
+        "table 3"
+      ],
+      "plain": [
+        "figure 3",
+        "figure 4",
+        "table 2",
+        "table 3"
+      ],
+      "extracted": [
+        "table 2",
+        "table 3"
+      ],
+      "ranked": [
+        "table 2",
+        "table 3"
+      ],
+      "eligible": [
+        "table 2",
+        "table 3"
+      ],
+      "uncertain": [
+        "figure 3",
+        "figure 4"
+      ],
+      "missing": [],
+      "outsideRanking": []
+    },
+    "arxiv:2507.00535": {
+      "status": "no_eligible_results",
+      "layout": [],
+      "plain": [],
+      "extracted": [],
+      "ranked": [],
+      "eligible": [],
+      "uncertain": [],
+      "missing": [],
+      "outsideRanking": []
+    },
+    "arxiv:2508.01265": {
+      "status": "no_eligible_results",
+      "layout": [],
+      "plain": [],
+      "extracted": [],
+      "ranked": [],
+      "eligible": [],
+      "uncertain": [],
+      "missing": [],
+      "outsideRanking": []
+    },
+    "arxiv:2508.01502": {
+      "status": "no_eligible_results",
+      "layout": [],
+      "plain": [],
+      "extracted": [],
+      "ranked": [],
+      "eligible": [],
+      "uncertain": [],
+      "missing": [],
+      "outsideRanking": []
+    },
+    "arxiv:2509.01527": {
+      "status": "no_eligible_results",
+      "layout": [],
+      "plain": [],
+      "extracted": [],
+      "ranked": [],
+      "eligible": [],
+      "uncertain": [],
+      "missing": [],
+      "outsideRanking": []
+    },
+    "arxiv:2509.01551": {
+      "status": "extracted",
+      "layout": [
+        "figure 6",
+        "table ii",
+        "table v",
+        "table vi"
+      ],
+      "plain": [
+        "figure 6",
+        "table ii",
+        "table v",
+        "table vi"
+      ],
+      "extracted": [
+        "table ii",
+        "table vi"
+      ],
+      "ranked": [
+        "table ii",
+        "table vi"
+      ],
+      "eligible": [
+        "table ii",
+        "table v",
+        "table vi"
+      ],
+      "uncertain": [
+        "figure 6"
+      ],
+      "missing": [
+        "table v"
+      ],
+      "outsideRanking": [
+        "table v"
+      ]
+    },
+    "arxiv:2510.01606": {
+      "status": "extracted",
+      "layout": [
+        "table 2",
+        "table 3",
+        "table 6"
+      ],
+      "plain": [
+        "table 2",
+        "table 3",
+        "table 6"
+      ],
+      "extracted": [
+        "table 2"
+      ],
+      "ranked": [
+        "table 2"
+      ],
+      "eligible": [
+        "table 2",
+        "table 3",
+        "table 6"
+      ],
+      "uncertain": [],
+      "missing": [
+        "table 3",
+        "table 6"
+      ],
+      "outsideRanking": [
+        "table 3",
+        "table 6"
+      ]
+    },
+    "arxiv:2510.02215": {
+      "status": "no_eligible_results",
+      "layout": [],
+      "plain": [
+        "figure 6",
+        "table 1",
+        "table 2"
+      ],
+      "extracted": [],
+      "ranked": [],
+      "eligible": [
+        "table 1",
+        "table 2"
+      ],
+      "uncertain": [
+        "figure 6"
+      ],
+      "missing": [
+        "table 1",
+        "table 2"
+      ],
+      "outsideRanking": [
+        "table 1",
+        "table 2"
+      ]
+    },
+    "arxiv:2511.00375": {
+      "status": "no_eligible_results",
+      "layout": [],
+      "plain": [],
+      "extracted": [],
+      "ranked": [],
+      "eligible": [],
+      "uncertain": [],
+      "missing": [],
+      "outsideRanking": []
+    },
+    "arxiv:2512.03439": {
+      "status": "extracted",
+      "layout": [
+        "table 1"
+      ],
+      "plain": [
+        "table 1"
+      ],
+      "extracted": [
+        "table 1"
+      ],
+      "ranked": [
+        "table 1"
+      ],
+      "eligible": [
+        "table 1"
+      ],
+      "uncertain": [],
+      "missing": [],
+      "outsideRanking": []
+    },
+    "arxiv:2512.04588": {
+      "status": "no_eligible_results",
+      "layout": [
+        "table 2"
+      ],
+      "plain": [
+        "table 2"
+      ],
+      "extracted": [],
+      "ranked": [],
+      "eligible": [
+        "table 2"
+      ],
+      "uncertain": [],
+      "missing": [
+        "table 2"
+      ],
+      "outsideRanking": [
+        "table 2"
+      ]
+    }
+  },
+  "scope": {
+    "numberedTables": 93,
+    "intakeByPolicy": {
+      "excluded": {
+        "excluded": 59,
+        "eligible": 4
+      },
+      "extracted": {
+        "eligible": 25,
+        "excluded": 2,
+        "uncertain": 1
+      },
+      "needs_review": {
+        "excluded": 2
+      }
+    },
+    "broadNotExtracted": {
+      "needs_review": 1,
+      "excluded": 17,
+      "outsideInventory": 2
+    },
+    "check": {
+      "arxiv:2505.02120 / table vii": {
+        "prior": "excluded",
+        "reader": "eligible"
+      },
+      "arxiv:2505.03336 / table 10": {
+        "prior": "extracted",
+        "reader": "excluded"
+      },
+      "arxiv:2505.03336 / table 3": {
+        "prior": "extracted",
+        "reader": "excluded"
+      },
+      "arxiv:2506.01910 / table 2": {
+        "prior": "excluded",
+        "reader": "eligible"
+      },
+      "arxiv:2506.01910 / table 3": {
+        "prior": "excluded",
+        "reader": "eligible"
+      },
+      "arxiv:2512.03439 / table 1": {
+        "prior": "extracted",
+        "reader": "uncertain"
+      },
+      "arxiv:2512.04588 / table 2": {
+        "prior": "excluded",
+        "reader": "eligible"
+      }
+    }
+  }
+}

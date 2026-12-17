@@ -1,0 +1,109 @@
+{
+  "column": {
+    "completeWorks": [
+      "S01",
+      "S02",
+      "S04",
+      "S06",
+      "S07",
+      "S09",
+      "S12",
+      "S14",
+      "S15",
+      "S18",
+      "S19"
+    ],
+    "strata": [
+      "Search",
+      "Recommendation"
+    ],
+    "results": {
+      "Search": {
+        "frame": 134,
+        "sampled": 8,
+        "complete": 6,
+        "lower95": 55,
+        "allocation": [
+          55
+        ],
+        "atBound": 0.05114355978787019,
+        "belowBound": 0.046467331445608
+      },
+      "Recommendation": {
+        "frame": 173,
+        "sampled": 8,
+        "complete": 5,
+        "lower95": 52,
+        "allocation": [
+          52
+        ],
+        "atBound": 0.05408071334968049,
+        "belowBound": 0.049818757174866043
+      },
+      "Both": {
+        "frame": 307,
+        "sampled": 16,
+        "complete": 11,
+        "lower95": 138,
+        "allocation": [
+          82,
+          56
+        ],
+        "atBound": 0.05205961179076697,
+        "belowBound": 0.04909237265059887
+      }
+    }
+  },
+  "panel": {
+    "completeWorks": [
+      "G01",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10"
+    ],
+    "strata": [
+      "Search",
+      "Recommendation"
+    ],
+    "results": {
+      "Search": {
+        "frame": 123,
+        "sampled": 4,
+        "complete": 4,
+        "lower95": 59,
+        "allocation": [
+          59
+        ],
+        "atBound": 0.05013157271526651,
+        "belowBound": 0.046732822022706066
+      },
+      "Recommendation": {
+        "frame": 135,
+        "sampled": 4,
+        "complete": 4,
+        "lower95": 65,
+        "allocation": [
+          65
+        ],
+        "atBound": 0.05116363953755941,
+        "belowBound": 0.0480151078737096
+      },
+      "Both": {
+        "frame": 258,
+        "sampled": 8,
+        "complete": 8,
+        "lower95": 179,
+        "allocation": [
+          90,
+          89
+        ],
+        "atBound": 0.05193129181416035,
+        "belowBound": 0.04962323440019767
+      }
+    }
+  }
+}

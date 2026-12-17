@@ -1,0 +1,162 @@
+{
+  "N01": {
+    "sha256": "cee16975f5e86e20b97def4ae99af2bbd354bf606d887a2f13d00877a1a22374",
+    "pages": 20,
+    "stamp": true,
+    "category": "scope",
+    "page": 3,
+    "reason": "Table 1 and Tables 2–6 on pp. 15–20 classify studies, datasets, protocols and mitigation strategies."
+  },
+  "N02": {
+    "sha256": "8afd7f869a2ed676ea2966daaf21f8d64cee911ebe97147e0719d1f714b85d9e",
+    "pages": 4,
+    "stamp": true,
+    "category": "online",
+    "page": 3,
+    "reason": "Figures 3–4 show deployment CTR including personalization controls and daily trends."
+  },
+  "N03": {
+    "sha256": "d0e093f0919355248d33a3c41b8a43e563d381830ba2ff96cb1aced2a6e80fc3",
+    "pages": 19,
+    "stamp": true,
+    "category": "scope",
+    "page": 10,
+    "reason": "Figures 3–9 and simulation tables vary network and opinion parameters. No offline ranking benchmark found."
+  },
+  "N04": {
+    "sha256": "a8ea961cd86297e327cf4e9f84088b2387844b18ecbfc8b7a8aafb41e899156e",
+    "pages": 11,
+    "stamp": true,
+    "category": "custom",
+    "page": 8,
+    "reason": "Tables 1–10 on pp. 8–10 report industrial Douyin and TikTok scenarios, scaling, ablations and online changes."
+  },
+  "N05": {
+    "sha256": "0dcaf38669bbb14c066a44cd8bbedc2b9d0d79358f425437e3b7ec8248437e4c",
+    "pages": 9,
+    "stamp": false,
+    "category": "scope",
+    "page": 5,
+    "reason": "Tables 3–4 measure membership inference and memorization on MovieLens. The source also occurs in the earlier pilot."
+  },
+  "N06": {
+    "sha256": "ec0d2f20a0dc36d3ffd0d6aa0b8a836f4df3f040113b955d014f4db49bf3b8e4",
+    "pages": 13,
+    "stamp": true,
+    "category": "custom",
+    "page": 6,
+    "reason": "Tables 1 and 5 use Meituan city logs. Table 6 tests general LLM abilities."
+  },
+  "N07": {
+    "sha256": "2d8683c3f53f50e0d1e47c998d838a1d158347c45a82d76b73e19c73194f7a64",
+    "pages": 10,
+    "stamp": true,
+    "category": "chart",
+    "page": 6,
+    "reason": "Figures 1 and 3 compare fairness and recommendation quality without printed point values. Table 2 is an ablation and Table 3 gives timing."
+  },
+  "N08": {
+    "sha256": "673f3f8e8f5758d0948efd6fd016c8e38f1aa2167028b6a6afce98d680f7cad1",
+    "pages": 6,
+    "stamp": true,
+    "category": "scope",
+    "page": 5,
+    "reason": "Table 3 compares geometric features of SASRec and BERT4Rec, without a ranking quality metric."
+  },
+  "N09": {
+    "sha256": "16bd3892f8268cb842cddd8982561f61f7e49439004ac4b4adb3892ba7d8d981",
+    "pages": 7,
+    "stamp": true,
+    "category": "custom",
+    "page": 5,
+    "reason": "Table 2 compares a full method and random retrieval alongside ablations on an internal H&M catalog."
+  },
+  "N10": {
+    "sha256": "ddfd6de67f22af551e0646702d04536b7b81834276ef0a3a2667bcbdeb1a740d",
+    "pages": 6,
+    "stamp": true,
+    "category": "scope",
+    "page": 2,
+    "reason": "Table 1 lists citation indicators implemented by the software."
+  },
+  "N11": {
+    "sha256": "c7d861dbec98c9d4b340a89e4364b27a67ca9a8b820664537a7057892cc3edbe",
+    "pages": 11,
+    "stamp": true,
+    "category": "boundary",
+    "page": 8,
+    "reason": "Table 1 compares allocation solvers by normalized consumer utility on Amazon Reviews. A two-tower model estimates relevance. Table 3 reports only one ranker."
+  },
+  "N12": {
+    "sha256": "23809626f1b2b2615ef3b8177f5e02c321c093484a1ffd98832337df628696f8",
+    "pages": 5,
+    "stamp": true,
+    "category": "scope",
+    "page": 4,
+    "reason": "Derivation of the training objective equivalence. No experimental score table found."
+  },
+  "N13": {
+    "sha256": "87874e9f7c3c325d36999265fb07f5b90eb02d8c58edb9e99ac96257ca9f9608",
+    "pages": 10,
+    "stamp": true,
+    "category": "scope",
+    "page": 8,
+    "reason": "Tables III–VII score user simulation, including entropy, correlation and diversity."
+  },
+  "N14": {
+    "sha256": "6f7ade4eeaeb4a1221a440adc33417b8f50f990e53c2dde89aea94c4906e5fd1",
+    "pages": 12,
+    "stamp": true,
+    "category": "scope",
+    "page": 8,
+    "reason": "Tables I–V measure grounding, changes to chunk ordering, score distributions and time within a single pipeline."
+  },
+  "N15": {
+    "sha256": "8259fba2dc057158627b22f1c820dee5fd58f9e07aad32bb25326b104744733d",
+    "pages": 13,
+    "stamp": false,
+    "category": "scope",
+    "page": 9,
+    "reason": "Table 1 compares diet index quantiles before and after the simulated intervention."
+  },
+  "N16": {
+    "sha256": "e46aa9b7381656f91b8dffc4b4bbca173e358f1d81733818e398bacfada13338",
+    "pages": 21,
+    "stamp": true,
+    "category": "scope",
+    "page": 13,
+    "reason": "Table 2 and Figures 2–10 evaluate explanations rather than ranked item relevance."
+  },
+  "N17": {
+    "sha256": "395830341b1ed623144dd29cf02c2d1ce32dabcc63cd031d9ed1f0e448de08f1",
+    "pages": 9,
+    "stamp": true,
+    "category": "chart",
+    "page": 4,
+    "reason": "Figures 1–2 show model hit rate by exploration quantile without printed point values. Table 1 gives dataset statistics."
+  },
+  "N18": {
+    "sha256": "bf8b14ea162b94015bbbd942af9fcd27c9324c91c13deaaae2f3638363c5cbf3",
+    "pages": 8,
+    "stamp": true,
+    "category": "scope",
+    "page": 7,
+    "reason": "The paper goes from Algorithm 1 to the conclusion. Table 1 defines notation and Figure 2 illustrates regularization."
+  },
+  "N19": {
+    "sha256": "8e4f6c5ce5a2ca8628510ef9b9933b36c2d947ac10cfb0b0c4a1b0da53409ab6",
+    "pages": 14,
+    "stamp": true,
+    "category": "scope",
+    "page": 10,
+    "reason": "Figures 3–5 give qualitative painting suggestions. No scored comparison found."
+  },
+  "N20": {
+    "sha256": "6cddc4409b663631520525238fd3d6b9cff163f3fd7d0da1f66c142fa84fb31c",
+    "pages": 9,
+    "stamp": true,
+    "category": "custom",
+    "page": 5,
+    "reason": "Figures 2–4 evaluate index properties on internal data. Tables 1–2 report online changes."
+  }
+}

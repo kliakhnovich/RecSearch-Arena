@@ -1,0 +1,2292 @@
+{
+  "seed": "arena-www-holdout-20261215-a",
+  "population": {
+    "arxiv Recommendation": 279,
+    "arxiv Search": 193,
+    "sigir-preprint Recommendation": 65,
+    "sigir-preprint Search": 48
+  },
+  "blocksSha256": "9b712e2d77e1f9ee79df859e45be9166a8abfd000b26457cfc5fe9df1c2dfee3",
+  "sample": [
+    {
+      "work": "arxiv:2603.07146",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.07146v1",
+      "source": "arxiv:2603.07146",
+      "table": "Table 3",
+      "page": 6,
+      "experiment": "e_5e156a27b10f0ff4c6bfbfef",
+      "key": "H001",
+      "methods": [
+        "DCTR expand groups (stella)",
+        "Dense retrieval (stella)"
+      ],
+      "printed": [
+        "votek = 5, ngroups = 5, expand groups (stella)",
+        "Baseline (stella)"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3808495",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2606.07317v2",
+      "source": "doi:10.1145/3805712.3808495",
+      "table": "Table 7",
+      "page": 4,
+      "experiment": "e_3eb3abdd7ecb0996fc9f1094",
+      "key": "H002",
+      "methods": [
+        "TIGER",
+        "Tiger+GBLA"
+      ],
+      "printed": [
+        "Tiger",
+        "Tiger+GBLA"
+      ]
+    },
+    {
+      "work": "arxiv:2603.12824",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.12824v3",
+      "source": "arxiv:2603.12824",
+      "table": "Table 9",
+      "page": 14,
+      "experiment": "e_445f452243d1a194996aaf3d",
+      "key": "H003",
+      "methods": [
+        "ColPali",
+        "Qwen3-VL-Embedding-2B"
+      ],
+      "printed": [
+        "ColPali",
+        "Teacher†"
+      ]
+    },
+    {
+      "work": "arxiv:2604.06098",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.06098v3",
+      "source": "arxiv:2604.06098",
+      "table": "Table 2",
+      "page": 12,
+      "experiment": "e_57717891b78af8450bda7694",
+      "key": "H004",
+      "methods": [
+        "Harrier OSS v1-27B Rerank",
+        "Qwen3-Embedding-4B Rerank"
+      ],
+      "printed": [
+        "Harrier OSS v1-27B Rerank",
+        "Qwen3-Embedding-4B Rerank"
+      ]
+    },
+    {
+      "work": "arxiv:2604.09439",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.09439v1",
+      "source": "arxiv:2604.09439",
+      "table": "Table 1",
+      "page": 5,
+      "experiment": "e_876645dadb94c16716485eec",
+      "key": "H005",
+      "methods": [
+        "SCEMIM-Re4",
+        "TME-PSR"
+      ],
+      "printed": [
+        "SCEMIM-Re4",
+        "TME-PSR"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3808621",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2602.17327v1",
+      "source": "doi:10.1145/3805712.3808621",
+      "table": "Table 5",
+      "page": 5,
+      "experiment": "e_662b1b383bc8e8ab3dd69e4d",
+      "key": "H006",
+      "methods": [
+        "M-MSE",
+        "MNR Top4"
+      ],
+      "printed": [
+        "M-MSE",
+        "MNR Top4"
+      ]
+    },
+    {
+      "work": "arxiv:2604.13801",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.13801v1",
+      "source": "arxiv:2604.13801",
+      "table": "Table 2",
+      "page": 6,
+      "experiment": "e_5597a0fc6e543d2021dd4586",
+      "key": "H007",
+      "methods": [
+        "KAR",
+        "PALR"
+      ],
+      "printed": [
+        "KAR(Xi et al., 2024)",
+        "PALR(Yang et al., 2023)"
+      ]
+    },
+    {
+      "work": "arxiv:2604.20845",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.20845v2",
+      "source": "arxiv:2604.20845",
+      "table": "Table II",
+      "page": 7,
+      "experiment": "e_af422586f909eaecfd43951a",
+      "key": "H008",
+      "methods": [
+        "Caser",
+        "SR-GNN"
+      ],
+      "printed": [
+        "Caser [18]",
+        "SR-GNN [19]"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809943",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2605.26717v1",
+      "source": "doi:10.1145/3805712.3809943",
+      "table": "Table 2",
+      "page": 3,
+      "experiment": "e_35aebb1fd66865d881f33bf5",
+      "key": "H009",
+      "methods": [
+        "BERT4Rec",
+        "SASRec"
+      ],
+      "printed": [
+        "BERT4Rec",
+        "SASRec"
+      ]
+    },
+    {
+      "work": "arxiv:2607.05734",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2607.05734v2",
+      "source": "arxiv:2607.05734",
+      "table": "Table 5",
+      "page": 28,
+      "experiment": "e_6d3a35c3dc1be8077ff76d4c",
+      "key": "H010",
+      "methods": [
+        "Baseline SFT",
+        "SCOReD"
+      ],
+      "printed": [
+        "Baseline",
+        "SCOReD"
+      ]
+    },
+    {
+      "work": "arxiv:2603.13301",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.13301v1",
+      "source": "arxiv:2603.13301",
+      "table": "Table 8",
+      "page": 8,
+      "experiment": "e_422dd85933f0447c35010fe3",
+      "key": "H011",
+      "methods": [
+        "MPNet",
+        "MPNet + Ministral (temp=0.7)"
+      ],
+      "printed": [
+        "No rewrite",
+        "Ministral (temp=0.7)"
+      ]
+    },
+    {
+      "work": "arxiv:2605.29507",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.29507v2",
+      "source": "arxiv:2605.29507",
+      "table": "Table 10",
+      "page": 16,
+      "experiment": "e_fe4b0a69bc091ffd6f6127e5",
+      "key": "H012",
+      "methods": [
+        "gte-base",
+        "gte-large"
+      ],
+      "printed": [
+        "gte-base (Base)",
+        "gte-large (Base)"
+      ]
+    },
+    {
+      "work": "arxiv:2602.09570",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.09570v1",
+      "source": "arxiv:2602.09570",
+      "table": "Table 1",
+      "page": 7,
+      "experiment": "e_3fa4102842bf7d9aa0960dca",
+      "key": "H013",
+      "methods": [
+        "Qwen3-0.6B (fine-tuned EN)",
+        "Qwen3-4B (fine-tuned LV)"
+      ],
+      "printed": [
+        "Qwen3-0.6B EN",
+        "Qwen3-4B LV"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809696",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2608.19735v1",
+      "source": "doi:10.1145/3805712.3809696",
+      "table": "Table 4",
+      "page": 6,
+      "experiment": "e_f89108126ec6f64a9d3ce3c8",
+      "key": "H014",
+      "methods": [
+        "FDSA",
+        "VQ-Rec"
+      ],
+      "printed": [
+        "FDSA",
+        "VQ-Rec"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3808378",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2605.10097v1",
+      "source": "doi:10.1145/3805712.3808378",
+      "table": "Section 3.5 (in-text, no table)",
+      "page": 4,
+      "experiment": "e_9bc0270c9d41f59fc78228f8",
+      "key": "H015",
+      "methods": [
+        "e5-small-v2 (LitSearch-FT)",
+        "intfloat/e5-small-v2"
+      ],
+      "printed": [
+        "e5-small-v2 fine-tuned on LitSearch",
+        "Baseline (e5-small-v2 without fine-tuning)"
+      ]
+    },
+    {
+      "work": "arxiv:2603.14635",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.14635v2",
+      "source": "arxiv:2603.14635",
+      "table": "Table 1",
+      "page": 3,
+      "experiment": "e_a914e023918cebbebff53a5e",
+      "key": "H016",
+      "methods": [
+        "BM25",
+        "BM25 + QE Gemini 2.5 Flash (No-Think)"
+      ],
+      "printed": [
+        "No Enhancement (BM25 only)",
+        "Flash (No-Think)"
+      ]
+    },
+    {
+      "work": "arxiv:2602.09448",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.09448v4",
+      "source": "arxiv:2602.09448",
+      "table": "Table 2",
+      "page": 4,
+      "experiment": "e_6cd44c7f100a2d7479fabd27",
+      "key": "H017",
+      "methods": [
+        "DRAMA",
+        "SAP"
+      ],
+      "printed": [
+        "DRAMA (Q/Doc=1)",
+        "SAP (Q/Doc=1)"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809687",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2604.27306v1",
+      "source": "doi:10.1145/3805712.3809687",
+      "table": "Figure 3",
+      "page": 7,
+      "experiment": "e_8809b9ecc50c3590fc620af8",
+      "key": "H018",
+      "methods": [
+        "BM25",
+        "NuggetIndex-Active"
+      ],
+      "printed": [
+        "BM25-Passage",
+        "NuggetIndex-Active"
+      ]
+    },
+    {
+      "work": "arxiv:2601.18579",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.18579v2",
+      "source": "arxiv:2601.18579",
+      "table": "Table 5",
+      "page": 9,
+      "experiment": "e_a339120a87ca41cb0510aa1c",
+      "key": "H019",
+      "methods": [
+        "GraFine",
+        "IRCoT"
+      ],
+      "printed": [
+        "GraFine (Ours)",
+        "IRCoT + Vector Search"
+      ]
+    },
+    {
+      "work": "arxiv:2602.00730",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.00730v1",
+      "source": "arxiv:2602.00730",
+      "table": "Table 2",
+      "page": 7,
+      "experiment": "e_4a3505c2129b7c9ce86d21d5",
+      "key": "H020",
+      "methods": [
+        "FREEDOM (MR)",
+        "SMORE (MR)"
+      ],
+      "printed": [
+        "FREEDOM+MR",
+        "SMORE+MR"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809560",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2604.04038v3",
+      "source": "doi:10.1145/3805712.3809560",
+      "table": "Table 2",
+      "page": 7,
+      "experiment": "e_e94da9fffa74225158b7e61e",
+      "key": "H021",
+      "methods": [
+        "DHEN",
+        "FLAME"
+      ],
+      "printed": [
+        "DHEN",
+        "FLAME"
+      ]
+    },
+    {
+      "work": "arxiv:2602.05975",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.05975v2",
+      "source": "arxiv:2602.05975",
+      "table": "Table 4",
+      "page": 8,
+      "experiment": "e_8f9d6365aa3d697745dfa4fd",
+      "key": "H022",
+      "methods": [
+        "ReasonIR",
+        "gte-Qwen2-7B-instruct"
+      ],
+      "printed": [
+        "ReasonIR",
+        "gte-Qwen"
+      ]
+    },
+    {
+      "work": "arxiv:2603.02653",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.02653v1",
+      "source": "arxiv:2603.02653",
+      "table": "Table 3",
+      "page": 7,
+      "experiment": "e_a704818f707554ae5f417f0b",
+      "key": "H023",
+      "methods": [
+        "AlphaFree",
+        "LightGCN"
+      ],
+      "printed": [
+        "AlphaFree",
+        "LightGCN"
+      ]
+    },
+    {
+      "work": "arxiv:2605.24556",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.24556v1",
+      "source": "arxiv:2605.24556",
+      "table": "Table 4",
+      "page": 7,
+      "experiment": "e_aa282a8fca15234f9552c708",
+      "key": "H024",
+      "methods": [
+        "Embed-Base-Amharic",
+        "Re-rank-Medium-Amharic"
+      ],
+      "printed": [
+        "Embed-Base-Amharic",
+        "+ Re-rank-Medium-Amharic"
+      ]
+    },
+    {
+      "work": "arxiv:2607.15696",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2607.15696v1",
+      "source": "arxiv:2607.15696",
+      "table": "Table 9",
+      "page": 21,
+      "experiment": "e_e9b5f1a9f88c804c20dc893a",
+      "key": "H025",
+      "methods": [
+        "Qwen3-Embedding-4B",
+        "e5-mistral-7b-instruct"
+      ],
+      "printed": [
+        "Base Retriever",
+        "Base Retriever"
+      ]
+    },
+    {
+      "work": "arxiv:2602.03713",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.03713v1",
+      "source": "arxiv:2602.03713",
+      "table": "Table 2",
+      "page": 7,
+      "experiment": "e_3033535a0381aa234674f03b",
+      "key": "H026",
+      "methods": [
+        "MQL4GRec",
+        "MSCGRec"
+      ],
+      "printed": [
+        "MQL4GRec",
+        "MSCGRec"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809630",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2604.08011v4",
+      "source": "doi:10.1145/3805712.3809630",
+      "table": "Table 3",
+      "page": 7,
+      "experiment": "e_1eca7b6fed5c2ad8e16955af",
+      "key": "H027",
+      "methods": [
+        "AFN",
+        "DeepFM"
+      ],
+      "printed": [
+        "AFN",
+        "DeepFM"
+      ]
+    },
+    {
+      "work": "arxiv:2601.10837",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.10837v1",
+      "source": "arxiv:2601.10837",
+      "table": "Table 3",
+      "page": 4,
+      "experiment": "e_d13b42ce1b640c94ab24af84",
+      "key": "H028",
+      "methods": [
+        "TIGER (BLaIR-Base)",
+        "TIGER (EncodeRec-22M)"
+      ],
+      "printed": [
+        "Blair-Base",
+        "EncodeRec-22M"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3808477",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2602.23978v2",
+      "source": "doi:10.1145/3805712.3808477",
+      "table": "Figure 3 / Sec. 3.4 (values quoted from text)",
+      "page": 4,
+      "experiment": "e_6d98abe7830532bbc240fea0",
+      "key": "H029",
+      "methods": [
+        "SA2CRQ",
+        "TIGER"
+      ],
+      "printed": [
+        "SA2CRQ (w/o aug)",
+        "TIGER (w/o aug)"
+      ]
+    },
+    {
+      "work": "arxiv:2604.01417",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.01417v1",
+      "source": "arxiv:2604.01417",
+      "table": "Table 2",
+      "page": 6,
+      "experiment": "e_96fe655bda17ee7050759086",
+      "key": "H030",
+      "methods": [
+        "Query2Doc (CoT)",
+        "RM3"
+      ],
+      "printed": [
+        "Query2Doc (CoT)",
+        "BM25 + RM3"
+      ]
+    },
+    {
+      "work": "arxiv:2601.18251",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.18251v1",
+      "source": "arxiv:2601.18251",
+      "table": "Table 3",
+      "page": 7,
+      "experiment": "e_921ee9c73226c4febecf4843",
+      "key": "H031",
+      "methods": [
+        "DIN",
+        "GenCI"
+      ],
+      "printed": [
+        "DIN",
+        "GenCI"
+      ]
+    },
+    {
+      "work": "arxiv:2604.03403",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.03403v2",
+      "source": "arxiv:2604.03403",
+      "table": "Table 2",
+      "page": 6,
+      "experiment": "e_1a097aaa2f3e77ed5a9610c0",
+      "key": "H032",
+      "methods": [
+        "Qwen3-Embedding-8B",
+        "text-embedding-3-small"
+      ],
+      "printed": [
+        "Zero-shot (Qwen3-8B)",
+        "Zero-shot (OpenAI-small)"
+      ]
+    },
+    {
+      "work": "arxiv:2603.21018",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.21018v1",
+      "source": "arxiv:2603.21018",
+      "table": "Table 1",
+      "page": 4,
+      "experiment": "e_68653a39815b3adfdf2ef62d",
+      "key": "H033",
+      "methods": [
+        "DSL-R1 (Qwen3-4B + GRPO)",
+        "DSL-R1 (Qwen3-8B + GRPO)"
+      ],
+      "printed": [
+        "Qwen3-4B + GRPO",
+        "Qwen3-8B + GRPO"
+      ]
+    },
+    {
+      "work": "arxiv:2601.05649",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.05649v1",
+      "source": "arxiv:2601.05649",
+      "table": "Table 2",
+      "page": 9,
+      "experiment": "e_0086ab785d8e43fc4fabb4f3",
+      "key": "H034",
+      "methods": [
+        "ANCE + RDIME (SWC-DIME)",
+        "Contriever + LLM-DIME Top-k 0.8"
+      ],
+      "printed": [
+        "ANCE uSWC RDIME",
+        "Contriever uLLM Top-k 0.8"
+      ]
+    },
+    {
+      "work": "arxiv:2602.03223",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.03223v1",
+      "source": "arxiv:2602.03223",
+      "table": "Table 2",
+      "page": 7,
+      "experiment": "e_3979073ef541ccdef7e7784b",
+      "key": "H035",
+      "methods": [
+        "DLRM",
+        "EFD"
+      ],
+      "printed": [
+        "DLRM",
+        "EFD"
+      ]
+    },
+    {
+      "work": "arxiv:2602.13573",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.13573v2",
+      "source": "arxiv:2602.13573",
+      "table": "Table 1",
+      "page": 5,
+      "experiment": "e_fea4754f2161c7cd319a0645",
+      "key": "H036",
+      "methods": [
+        "ETEGRec",
+        "RPG"
+      ],
+      "printed": [
+        "ETEGRec",
+        "RPG"
+      ]
+    },
+    {
+      "work": "arxiv:2602.08917",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.08917v2",
+      "source": "arxiv:2602.08917",
+      "table": "Table 2",
+      "page": 8,
+      "experiment": "e_3c74e2076cb7ccc2cb8e16a5",
+      "key": "H037",
+      "methods": [
+        "BM25",
+        "Two-LLM QE (Refine)"
+      ],
+      "printed": [
+        "BM25",
+        "Two-LLM QE (Refine)"
+      ]
+    },
+    {
+      "work": "arxiv:2607.26500",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2607.26500v1",
+      "source": "arxiv:2607.26500",
+      "table": "Table 1",
+      "page": 6,
+      "experiment": "e_5c7cb6c62c512642426018ba",
+      "key": "H038",
+      "methods": [
+        "HSTU",
+        "OneRec"
+      ],
+      "printed": [
+        "HSTU",
+        "OneRec"
+      ]
+    },
+    {
+      "work": "arxiv:2604.14227",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.14227v1",
+      "source": "arxiv:2604.14227",
+      "table": "Table 6",
+      "page": 18,
+      "experiment": "e_7c0c92795afd729a4ee85de3",
+      "key": "H039",
+      "methods": [
+        "MRAG",
+        "RankGPT (LLaMA 3.2-3B-Instruct)"
+      ],
+      "printed": [
+        "MRAG (Siyue et al., 2024)",
+        "Base Model"
+      ]
+    },
+    {
+      "work": "arxiv:2607.18609",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2607.18609v1",
+      "source": "arxiv:2607.18609",
+      "table": "Table 1",
+      "page": 7,
+      "experiment": "e_9cdea8c945a3d264fe4f3b84",
+      "key": "H040",
+      "methods": [
+        "KBRD",
+        "SASRec"
+      ],
+      "printed": [
+        "KBRD",
+        "SASRec"
+      ]
+    },
+    {
+      "work": "arxiv:2604.22180",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.22180v1",
+      "source": "arxiv:2604.22180",
+      "table": "Table II",
+      "page": 7,
+      "experiment": "e_63c9e6110127b72a6d204b8a",
+      "key": "H041",
+      "methods": [
+        "BM25",
+        "ListT5-3B"
+      ],
+      "printed": [
+        "BM25",
+        "ListT5-3B"
+      ]
+    },
+    {
+      "work": "arxiv:2603.10409",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.10409v1",
+      "source": "arxiv:2603.10409",
+      "table": "Table 2",
+      "page": 7,
+      "experiment": "e_60d288364977571dbb7f29b3",
+      "key": "H042",
+      "methods": [
+        "DGI",
+        "UniSearch"
+      ],
+      "printed": [
+        "DGI (Ours)",
+        "UniSearch"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3808549",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2604.27037v1",
+      "source": "doi:10.1145/3805712.3808549",
+      "table": "Table 1",
+      "page": 6,
+      "experiment": "e_e68b01b0f0c7b46abe0d4674",
+      "key": "H043",
+      "methods": [
+        "BE-Base",
+        "Hypencoder"
+      ],
+      "printed": [
+        "BE-Base (R)",
+        "Hypencoder (R)"
+      ]
+    },
+    {
+      "work": "arxiv:2604.16330",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.16330v1",
+      "source": "arxiv:2604.16330",
+      "table": "Table 5",
+      "page": 5,
+      "experiment": "e_b5eaee363c18514d96438025",
+      "key": "H044",
+      "methods": [
+        "BM25",
+        "all-MiniLM-L6-v2"
+      ],
+      "printed": [
+        "BM25 (Title+Obj)",
+        "Dense (Title+Obj)"
+      ]
+    },
+    {
+      "work": "arxiv:2602.11664",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.11664v2",
+      "source": "arxiv:2602.11664",
+      "table": "Table 2",
+      "page": 9,
+      "experiment": "e_153bfac2136328486508fa35",
+      "key": "H045",
+      "methods": [
+        "APG",
+        "IntTravel"
+      ],
+      "printed": [
+        "APG",
+        "IntTravel"
+      ]
+    },
+    {
+      "work": "arxiv:2606.10621",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2606.10621v2",
+      "source": "arxiv:2606.10621",
+      "table": "Table 1",
+      "page": 5,
+      "experiment": "e_ff049ab06e9619d69a907dd5",
+      "key": "H046",
+      "methods": [
+        "HyDE (Qwen3-8B)",
+        "QUESTER (Qwen3-4B)"
+      ],
+      "printed": [
+        "HyDE",
+        "QUESTER"
+      ]
+    },
+    {
+      "work": "arxiv:2606.27980",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2606.27980v2",
+      "source": "arxiv:2606.27980",
+      "table": "Table 10",
+      "page": 15,
+      "experiment": "e_11634364415c8efc4e7d1533",
+      "key": "H047",
+      "methods": [
+        "E5-base",
+        "E5-small"
+      ],
+      "printed": [
+        "E5-base",
+        "E5-small"
+      ]
+    },
+    {
+      "work": "arxiv:2603.02725",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.02725v1",
+      "source": "arxiv:2603.02725",
+      "table": "Table 1",
+      "page": 6,
+      "experiment": "e_8451f2a6e3c27ac1e81a66a9",
+      "key": "H048",
+      "methods": [
+        "BiTGCF",
+        "S2CDR"
+      ],
+      "printed": [
+        "BiTGCF",
+        "S2CDR"
+      ]
+    },
+    {
+      "work": "arxiv:2605.11662",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.11662v1",
+      "source": "arxiv:2605.11662",
+      "table": "Table 1",
+      "page": 5,
+      "experiment": "e_30659d547a330cedafbf0244",
+      "key": "H049",
+      "methods": [
+        "LLMEmb+GAA (BERT4Rec)",
+        "RCL+HSU (GRU4Rec)"
+      ],
+      "printed": [
+        "LLMEmb +GAA (BERT4Rec)",
+        "RCL +HSU (GRU4Rec)"
+      ]
+    },
+    {
+      "work": "arxiv:2602.10606",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.10606v3",
+      "source": "arxiv:2602.10606",
+      "table": "Table 1",
+      "page": 6,
+      "experiment": "e_434d9bed9c31ccd1dc4bbf1c",
+      "key": "H050",
+      "methods": [
+        "S-DPO",
+        "SASRec"
+      ],
+      "printed": [
+        "S-DPO",
+        "SASRec"
+      ]
+    },
+    {
+      "work": "arxiv:2603.04986",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.04986v1",
+      "source": "arxiv:2603.04986",
+      "table": "Table 2",
+      "page": 8,
+      "experiment": "e_5c50f1c824c37a37e0bc2393",
+      "key": "H051",
+      "methods": [
+        "Attention",
+        "HyperG (CVAE)"
+      ],
+      "printed": [
+        "Attn. (Base)",
+        "+HyperG (Ours)"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809980",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2607.17457v1",
+      "source": "doi:10.1145/3805712.3809980",
+      "table": "Table 2",
+      "page": 3,
+      "experiment": "e_1c242ae8a972c82ffbc56fe4",
+      "key": "H052",
+      "methods": [
+        "Matryoshka Hypencoder (d=128)",
+        "Matryoshka Hypencoder (d=256)"
+      ],
+      "printed": [
+        "MH d=128",
+        "MH d=256"
+      ]
+    },
+    {
+      "work": "arxiv:2605.18774",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.18774v1",
+      "source": "arxiv:2605.18774",
+      "table": "Table A7",
+      "page": 20,
+      "experiment": "e_370cb5aa37eb006d72d85225",
+      "key": "H053",
+      "methods": [
+        "M3DocDep",
+        "Structure-based chunking"
+      ],
+      "printed": [
+        "M3DocDep",
+        "Structure-based"
+      ]
+    },
+    {
+      "work": "arxiv:2602.12278",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.12278v1",
+      "source": "arxiv:2602.12278",
+      "table": "Table 2",
+      "page": 8,
+      "experiment": "e_c046e8f23f7723cd8bc8bc1a",
+      "key": "H054",
+      "methods": [
+        "AttentionRetriever-Qwen-2.5 3B",
+        "DPR"
+      ],
+      "printed": [
+        "Qwen-2.5 3B",
+        "DPR"
+      ]
+    },
+    {
+      "work": "arxiv:2602.12041",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.12041v1",
+      "source": "arxiv:2602.12041",
+      "table": "Table 3",
+      "page": 8,
+      "experiment": "e_e6f249517ca756f58e4fa66a",
+      "key": "H055",
+      "methods": [
+        "MC-MLCC",
+        "RankMixer"
+      ],
+      "printed": [
+        "MC-MLCC (ours)",
+        "RankMixer"
+      ]
+    },
+    {
+      "work": "arxiv:2603.23533",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.23533v4",
+      "source": "arxiv:2603.23533",
+      "table": "Table 11",
+      "page": 17,
+      "experiment": "e_27f47c34f644ccb573a83c26",
+      "key": "H056",
+      "methods": [
+        "CR",
+        "P"
+      ],
+      "printed": [
+        "CR",
+        "P"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809887",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2603.28124v1",
+      "source": "doi:10.1145/3805712.3809887",
+      "table": "Table 1",
+      "page": 4,
+      "experiment": "e_7b7e57b65d53e369138dba70",
+      "key": "H057",
+      "methods": [
+        "MBGen",
+        "TIGER"
+      ],
+      "printed": [
+        "MBGen",
+        "TIGER"
+      ]
+    },
+    {
+      "work": "arxiv:2603.20283",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.20283v1",
+      "source": "arxiv:2603.20283",
+      "table": "Table 2",
+      "page": 9,
+      "experiment": "e_e1b56647cc6429e4ba0a29ae",
+      "key": "H058",
+      "methods": [
+        "FedMF",
+        "MF"
+      ],
+      "printed": [
+        "FedMF",
+        "MF"
+      ]
+    },
+    {
+      "work": "arxiv:2601.01997",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.01997v1",
+      "source": "arxiv:2601.01997",
+      "table": "Table 4",
+      "page": 11,
+      "experiment": "e_07718800fa7566a5618681ad",
+      "key": "H059",
+      "methods": [
+        "ChatGPT-4",
+        "Random"
+      ],
+      "printed": [
+        "ChatGPT-4",
+        "Random"
+      ]
+    },
+    {
+      "work": "arxiv:2607.24803",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2607.24803v1",
+      "source": "arxiv:2607.24803",
+      "table": "Table 2",
+      "page": 5,
+      "experiment": "e_25df1b3f6c1c800b68868883",
+      "key": "H060",
+      "methods": [
+        "BM25",
+        "SciClaimSeekers"
+      ],
+      "printed": [
+        "BM25",
+        "Hybrid + Qwen2.5-14B rerank (submitted)"
+      ]
+    },
+    {
+      "work": "arxiv:2602.08837",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.08837v1",
+      "source": "arxiv:2602.08837",
+      "table": "Table 1",
+      "page": 6,
+      "experiment": "e_534f77e8053fbe859d4c7fd0",
+      "key": "H061",
+      "methods": [
+        "AgentCF",
+        "iAgent"
+      ],
+      "printed": [
+        "AgentCF",
+        "iAgent"
+      ]
+    },
+    {
+      "work": "arxiv:2601.00926",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.00926v1",
+      "source": "arxiv:2601.00926",
+      "table": "Table 1",
+      "page": 9,
+      "experiment": "e_31027ac4aa1e4459e1a97958",
+      "key": "H062",
+      "methods": [
+        "CoT",
+        "Reflexion"
+      ],
+      "printed": [
+        "CoT (chain-of-thought)",
+        "Reflexion"
+      ]
+    },
+    {
+      "work": "arxiv:2601.15673",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.15673v2",
+      "source": "arxiv:2601.15673",
+      "table": "Table 1",
+      "page": 4,
+      "experiment": "e_26730528ac9998fd5dff13c5",
+      "key": "H063",
+      "methods": [
+        "DreamRec",
+        "GRU4Rec"
+      ],
+      "printed": [
+        "DreamRec",
+        "GRU4Rec"
+      ]
+    },
+    {
+      "work": "arxiv:2605.10527",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.10527v1",
+      "source": "arxiv:2605.10527",
+      "table": "Table 1",
+      "page": 6,
+      "experiment": "e_51ddb2863abb6d2cb6d9fef1",
+      "key": "H064",
+      "methods": [
+        "DCDR",
+        "GoalRank"
+      ],
+      "printed": [
+        "DCDR",
+        "GoalRank"
+      ]
+    },
+    {
+      "work": "arxiv:2603.24958",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.24958v1",
+      "source": "arxiv:2603.24958",
+      "table": "Table 3",
+      "page": 7,
+      "experiment": "e_78ae3cb003d6653a4c75fccb",
+      "key": "H065",
+      "methods": [
+        "Cold Start",
+        "K-Means Clustering"
+      ],
+      "printed": [
+        "Cold Start",
+        "K-Means Clustering"
+      ]
+    },
+    {
+      "work": "arxiv:2602.10321",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.10321v1",
+      "source": "arxiv:2602.10321",
+      "table": "Table 10 (Group 2)",
+      "page": 12,
+      "experiment": "e_f67ce20824f3321366dbbac6",
+      "key": "H066",
+      "methods": [
+        "Mistral-7B-Instruct-v0.3 + BM25",
+        "Qwen2.5-72B-Instruct-AWQ"
+      ],
+      "printed": [
+        "BM25",
+        "Qwen 2.5 72B Instruct (4-bit)"
+      ]
+    },
+    {
+      "work": "arxiv:2604.20763",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.20763v1",
+      "source": "arxiv:2604.20763",
+      "table": "Table 10",
+      "page": 20,
+      "experiment": "e_7100ac5aee095bb676596a27",
+      "key": "H067",
+      "methods": [
+        "RRF (k=60)",
+        "text-embedding-3-large"
+      ],
+      "printed": [
+        "Hybrid",
+        "Dense"
+      ]
+    },
+    {
+      "work": "arxiv:2602.21099",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.21099v1",
+      "source": "arxiv:2602.21099",
+      "table": "Table 2",
+      "page": 7,
+      "experiment": "e_6efe113f9b39b2d26db1fc2b",
+      "key": "H068",
+      "methods": [
+        "SGL+RLMRec-Gen",
+        "SimGCL+KAR"
+      ],
+      "printed": [
+        "SGL+RLMRec-Gen",
+        "SimGCL+KAR"
+      ]
+    },
+    {
+      "work": "arxiv:2605.26578",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.26578v2",
+      "source": "arxiv:2605.26578",
+      "table": "Table 3",
+      "page": 6,
+      "experiment": "e_47e949c8b1848baaddcd0989",
+      "key": "H069",
+      "methods": [
+        "TinyLlama-NoPE (ME)",
+        "TinyLlama-NoPE (MU)"
+      ],
+      "printed": [
+        "TinyLlama-NoPE (ME)",
+        "TinyLlama-NoPE (MU)"
+      ]
+    },
+    {
+      "work": "arxiv:2602.07207",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.07207v1",
+      "source": "arxiv:2602.07207",
+      "table": "Table 3",
+      "page": 6,
+      "experiment": "e_519933dbeb20818ca64a2f11",
+      "key": "H070",
+      "methods": [
+        "MuSTRec-S",
+        "VBPR"
+      ],
+      "printed": [
+        "MuSTRec-S",
+        "VBPR"
+      ]
+    },
+    {
+      "work": "arxiv:2604.16350",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.16350v1",
+      "source": "arxiv:2604.16350",
+      "table": "Table 1",
+      "page": 13,
+      "experiment": "e_da3f3ed8d57d7754d94185dc",
+      "key": "H071",
+      "methods": [
+        "GraphRAG (GPT)",
+        "LightRAG (GPT)"
+      ],
+      "printed": [
+        "GraphRAG (GPT)",
+        "LightRAG (GPT)"
+      ]
+    },
+    {
+      "work": "arxiv:2604.05113",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.05113v1",
+      "source": "arxiv:2604.05113",
+      "table": "Table 1",
+      "page": 5,
+      "experiment": "e_1b311684035bece7358f821e",
+      "key": "H072",
+      "methods": [
+        "D2LR",
+        "TIGER"
+      ],
+      "printed": [
+        "D2LR",
+        "Tiger"
+      ]
+    },
+    {
+      "work": "arxiv:2607.05970",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2607.05970v1",
+      "source": "arxiv:2607.05970",
+      "table": "Table 1",
+      "page": 3,
+      "experiment": "e_a40c843ab789ab84847e1fec",
+      "key": "H073",
+      "methods": [
+        "Profile Gen",
+        "Profile Title Gen"
+      ],
+      "printed": [
+        "Profile Gen",
+        "Profile Gen + title"
+      ]
+    },
+    {
+      "work": "arxiv:2604.00242",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.00242v1",
+      "source": "arxiv:2604.00242",
+      "table": "Table 1",
+      "page": 4,
+      "experiment": "e_0f7adc47c028f0d45850cf46",
+      "key": "H074",
+      "methods": [
+        "ColBERT",
+        "FGR-ColBERT"
+      ],
+      "printed": [
+        "ColBERT",
+        "FGR-ColBERT"
+      ]
+    },
+    {
+      "work": "arxiv:2602.11453",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.11453v4",
+      "source": "arxiv:2602.11453",
+      "table": "Table 2",
+      "page": 7,
+      "experiment": "e_e82313d61cff3a34bae3d0df",
+      "key": "H075",
+      "methods": [
+        "DiffusionRank",
+        "XGBoost"
+      ],
+      "printed": [
+        "DiffusionRank",
+        "XGBoost"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809622",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2603.07725v1",
+      "source": "doi:10.1145/3805712.3809622",
+      "table": "Table 1",
+      "page": 7,
+      "experiment": "e_3c7a5d7a31d31713611c7963",
+      "key": "H076",
+      "methods": [
+        "D3",
+        "VRec-1Step"
+      ],
+      "printed": [
+        "D3",
+        "VRec-1Step"
+      ]
+    },
+    {
+      "work": "arxiv:2501.02173",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2501.02173v2",
+      "source": "arxiv:2501.02173",
+      "table": "Table 5",
+      "page": 9,
+      "experiment": "e_cd7c9168cf2925d7a35d13bd",
+      "key": "H077",
+      "methods": [
+        "OptiRAG-Rec FM-retriever",
+        "OptiRAG-Rec GCN-retriever"
+      ],
+      "printed": [
+        "FM-retriever",
+        "GCN-retriever"
+      ]
+    },
+    {
+      "work": "arxiv:2604.20848",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.20848v1",
+      "source": "arxiv:2604.20848",
+      "table": "Table 2",
+      "page": 5,
+      "experiment": "e_0bbdecdcc0bb7b708fe83426",
+      "key": "H078",
+      "methods": [
+        "KGIN",
+        "MATRAG"
+      ],
+      "printed": [
+        "KGIN",
+        "MATRAG"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809852",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2602.18613v2",
+      "source": "doi:10.1145/3805712.3809852",
+      "table": "Section 3, Complementary TREC-DL evaluation (in-text, no numbered table)",
+      "page": 4,
+      "experiment": "e_6304426bed631b6c97932136",
+      "key": "H079",
+      "methods": [
+        "GPT-5.4-mini",
+        "ms-marco-MiniLM-L6-v2"
+      ],
+      "printed": [
+        "GPT",
+        "CrossEncoder"
+      ]
+    },
+    {
+      "work": "arxiv:2608.02477",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2608.02477v1",
+      "source": "arxiv:2608.02477",
+      "table": "Table 2",
+      "page": 6,
+      "experiment": "e_ed5a54bb6346d6f04c088b39",
+      "key": "H080",
+      "methods": [
+        "MACRec",
+        "UnpairGR"
+      ],
+      "printed": [
+        "MACRec",
+        "UnpairGR"
+      ]
+    },
+    {
+      "work": "arxiv:2605.24986",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.24986v1",
+      "source": "arxiv:2605.24986",
+      "table": "Table 2",
+      "page": 9,
+      "experiment": "e_daad2ce29117b7925bd48f20",
+      "key": "H081",
+      "methods": [
+        "AutoInt",
+        "DGenCTR"
+      ],
+      "printed": [
+        "AutoInt",
+        "DGenCTR"
+      ]
+    },
+    {
+      "work": "arxiv:2604.20847",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.20847v1",
+      "source": "arxiv:2604.20847",
+      "table": "Table 4",
+      "page": 8,
+      "experiment": "e_b08b5982977b78a61ec8a8af",
+      "key": "H082",
+      "methods": [
+        "FREEDOM",
+        "LGMRec"
+      ],
+      "printed": [
+        "FREEDOM",
+        "LGMRec"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3808629",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2603.18516v2",
+      "source": "doi:10.1145/3805712.3808629",
+      "table": "Table 6",
+      "page": 7,
+      "experiment": "e_5c727c6481b04849b3068b0d",
+      "key": "H083",
+      "methods": [
+        "Search-R1",
+        "Search-o1"
+      ],
+      "printed": [
+        "Search-R1",
+        "Search-o1"
+      ]
+    },
+    {
+      "work": "arxiv:2602.08559",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.08559v1",
+      "source": "arxiv:2602.08559",
+      "table": "Table 1",
+      "page": 6,
+      "experiment": "e_d0c99eb8193ac4e58b069a0b",
+      "key": "H084",
+      "methods": [
+        "DIN",
+        "QARM V2"
+      ],
+      "printed": [
+        "DIN",
+        "QARM V2"
+      ]
+    },
+    {
+      "work": "arxiv:2601.06992",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.06992v2",
+      "source": "arxiv:2601.06992",
+      "table": "Table 1",
+      "page": 8,
+      "experiment": "e_48c65f3d8b9067fbaabec167",
+      "key": "H085",
+      "methods": [
+        "FinCARDS",
+        "FinCARDS (Stage 1+Stage 2)"
+      ],
+      "printed": [
+        "Stage 1+Stage 2+Stage 3",
+        "Stage 1+Stage 2"
+      ]
+    },
+    {
+      "work": "arxiv:2605.25330",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.25330v2",
+      "source": "arxiv:2605.25330",
+      "table": "Table 4",
+      "page": 8,
+      "experiment": "e_c800016798e9051f03435a1e",
+      "key": "H086",
+      "methods": [
+        "LETTER",
+        "RK-Means"
+      ],
+      "printed": [
+        "LETTER",
+        "RK-Means"
+      ]
+    },
+    {
+      "work": "arxiv:2601.15930",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.15930v2",
+      "source": "arxiv:2601.15930",
+      "table": "Table 2",
+      "page": 6,
+      "experiment": "e_656d8ec836d3e32a6f88d4b3",
+      "key": "H087",
+      "methods": [
+        "BIGRec",
+        "SASRec"
+      ],
+      "printed": [
+        "Text-Grounded",
+        "SASRec"
+      ]
+    },
+    {
+      "work": "arxiv:2602.02827",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.02827v2",
+      "source": "arxiv:2602.02827",
+      "table": "Table 14",
+      "page": 22,
+      "experiment": "e_80850aeed95e2a8edb131355",
+      "key": "H088",
+      "methods": [
+        "Col-Bandit",
+        "Full ColBERT"
+      ],
+      "printed": [
+        "Col-Bandit (cov. 40%)",
+        "Full ColBERT (cov. 100%)"
+      ]
+    },
+    {
+      "work": "arxiv:2511.03155",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2511.03155v1",
+      "source": "arxiv:2511.03155",
+      "table": "Table 3",
+      "page": 7,
+      "experiment": "e_40cefd0ef3496578a9b9aa5d",
+      "key": "H089",
+      "methods": [
+        "SASRec",
+        "TIGER"
+      ],
+      "printed": [
+        "SASRec",
+        "TIGER"
+      ]
+    },
+    {
+      "work": "arxiv:2603.03770",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.03770v1",
+      "source": "arxiv:2603.03770",
+      "table": "Table 3",
+      "page": 7,
+      "experiment": "e_f1e80bdd3de715f9bc10520a",
+      "key": "H090",
+      "methods": [
+        "COLD",
+        "HAP"
+      ],
+      "printed": [
+        "COLD",
+        "HAP"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3808566",
+      "domain": "Search",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2604.03676v1",
+      "source": "doi:10.1145/3805712.3808566",
+      "table": "Table 3",
+      "page": 4,
+      "experiment": "e_627c1207b46dcd637ba39c41",
+      "key": "H091",
+      "methods": [
+        "Nomic",
+        "RaDeR"
+      ],
+      "printed": [
+        "Nomic",
+        "RaDeR"
+      ]
+    },
+    {
+      "work": "arxiv:2601.18213",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.18213v1",
+      "source": "arxiv:2601.18213",
+      "table": "Table 1",
+      "page": 3,
+      "experiment": "e_98591dd7b7beb1e880cf31c5",
+      "key": "H092",
+      "methods": [
+        "FPMC",
+        "STOSA"
+      ],
+      "printed": [
+        "FPMC",
+        "STOSA"
+      ]
+    },
+    {
+      "work": "arxiv:2604.20849",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.20849v1",
+      "source": "arxiv:2604.20849",
+      "table": "Table 1",
+      "page": 19,
+      "experiment": "e_f9867ee24c300a113c501578",
+      "key": "H093",
+      "methods": [
+        "bge",
+        "embedding_retrieval_noctx"
+      ],
+      "printed": [
+        "bge",
+        "embedding_retrieval_noctx"
+      ]
+    },
+    {
+      "work": "arxiv:2601.17057",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.17057v1",
+      "source": "arxiv:2601.17057",
+      "table": "Table 3",
+      "page": 6,
+      "experiment": "e_3d43cd09e9bf29022ee9cbc5",
+      "key": "H094",
+      "methods": [
+        "FMLP+FACL",
+        "FMLP+RCL"
+      ],
+      "printed": [
+        "FMLP+FACL",
+        "FMLP+RCL"
+      ]
+    },
+    {
+      "work": "arxiv:2605.21967",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.21967v1",
+      "source": "arxiv:2605.21967",
+      "table": "Table 1",
+      "page": 6,
+      "experiment": "e_078c1cc65ccacfde445b4470",
+      "key": "H095",
+      "methods": [
+        "ReRe",
+        "SASRec"
+      ],
+      "printed": [
+        "ReRe",
+        "SASRec"
+      ]
+    },
+    {
+      "work": "arxiv:2607.00448",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2607.00448v3",
+      "source": "arxiv:2607.00448",
+      "table": "Table 1",
+      "page": 7,
+      "experiment": "e_4148918ebe1cdb5e939dcf7f",
+      "key": "H096",
+      "methods": [
+        "ANCE",
+        "CBNS"
+      ],
+      "printed": [
+        "ANCE",
+        "CBNS"
+      ]
+    },
+    {
+      "work": "arxiv:2602.20877",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.20877v1",
+      "source": "arxiv:2602.20877",
+      "table": "Table 3",
+      "page": 4,
+      "experiment": "e_c8d6ba8cbd067713d8a44b14",
+      "key": "H097",
+      "methods": [
+        "BM3",
+        "FREEDOM"
+      ],
+      "printed": [
+        "BM3",
+        "FREEDOM"
+      ]
+    },
+    {
+      "work": "arxiv:2605.29630",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2605.29630v1",
+      "source": "arxiv:2605.29630",
+      "table": "Uncaptioned “embed × vw” table in §A.4.2 (p. 19)",
+      "page": 19,
+      "experiment": "e_7c98a9555564451e0cfa2d24",
+      "key": "H098",
+      "methods": [
+        "HashTrigram-256",
+        "all-MiniLM-L6-v2 (vector_weight=0.5)"
+      ],
+      "printed": [
+        "hash 0.3 (overall)",
+        "ST 0.5 (overall)"
+      ]
+    },
+    {
+      "work": "arxiv:2603.15634",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.15634v1",
+      "source": "arxiv:2603.15634",
+      "table": "Table 3",
+      "page": 7,
+      "experiment": "e_cd9d7a8f841d7d22ea4ff4ba",
+      "key": "H099",
+      "methods": [
+        "DeepSeek-OCR",
+        "ICAE"
+      ],
+      "printed": [
+        "DeepSeek-OCR",
+        "ICAE"
+      ]
+    },
+    {
+      "work": "arxiv:2601.14720",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.14720v2",
+      "source": "arxiv:2601.14720",
+      "table": "Table 5",
+      "page": 11,
+      "experiment": "e_41d1f45fcc01a35b8b7d808e",
+      "key": "H100",
+      "methods": [
+        "DSL",
+        "GBSR"
+      ],
+      "printed": [
+        "DSL",
+        "GBSR"
+      ]
+    },
+    {
+      "work": "arxiv:2503.01305",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2503.01305v1",
+      "source": "arxiv:2503.01305",
+      "table": "Table 3",
+      "page": 5,
+      "experiment": "e_09ff37591090e6b89d7d38f5",
+      "key": "H101",
+      "methods": [
+        "HHP",
+        "MD"
+      ],
+      "printed": [
+        "HHP",
+        "MD"
+      ]
+    },
+    {
+      "work": "arxiv:2601.08363",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.08363v2",
+      "source": "arxiv:2601.08363",
+      "table": "Table 3",
+      "page": 11,
+      "experiment": "e_b6e89ab0a63602c1614f6293",
+      "key": "H102",
+      "methods": [
+        "KaLM-Embedding-Gemma3-12B-2511",
+        "Qwen3-Embedding-4B"
+      ],
+      "printed": [
+        "KaLM-Embedding-12B",
+        "Qwen3-Embedding-4B"
+      ]
+    },
+    {
+      "work": "arxiv:2601.04019",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.04019v1",
+      "source": "arxiv:2601.04019",
+      "table": "Table 1",
+      "page": 6,
+      "experiment": "e_99759648e91bcdf84909b1c5",
+      "key": "H103",
+      "methods": [
+        "ItemKNN",
+        "UserKNN"
+      ],
+      "printed": [
+        "Item-KNN",
+        "User-KNN"
+      ]
+    },
+    {
+      "work": "arxiv:2606.07972",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2606.07972v2",
+      "source": "arxiv:2606.07972",
+      "table": "Table 1",
+      "page": 9,
+      "experiment": "e_2599d73a3e9cc7364c49ce42",
+      "key": "H104",
+      "methods": [
+        "Markov",
+        "OneFeed"
+      ],
+      "printed": [
+        "Markov",
+        "OneFeed"
+      ]
+    },
+    {
+      "work": "arxiv:2601.08497",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.08497v1",
+      "source": "arxiv:2601.08497",
+      "table": "Table 3",
+      "page": 12,
+      "experiment": "e_2930ee88fd6370eace02f778",
+      "key": "H105",
+      "methods": [
+        "NARM",
+        "SR-GNN"
+      ],
+      "printed": [
+        "NARM",
+        "SR-GNN"
+      ]
+    },
+    {
+      "work": "arxiv:2604.16576",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.16576v1",
+      "source": "arxiv:2604.16576",
+      "table": "Table 4",
+      "page": 12,
+      "experiment": "e_e8c5a878c5ca2e51e8cca7a6",
+      "key": "H106",
+      "methods": [
+        "Contriever",
+        "DIVER"
+      ],
+      "printed": [
+        "Contriever",
+        "DIVER"
+      ]
+    },
+    {
+      "work": "arxiv:2604.05204",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.05204v2",
+      "source": "arxiv:2604.05204",
+      "table": "Table 1",
+      "page": 15,
+      "experiment": "e_438e590a67f79202c8c5e88b",
+      "key": "H107",
+      "methods": [
+        "EsdRank",
+        "Word-Entity Duet"
+      ],
+      "printed": [
+        "EsdRank",
+        "Word-Entity Duet"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809756",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2508.00570v3",
+      "source": "doi:10.1145/3805712.3809756",
+      "table": "Table 2",
+      "page": 7,
+      "experiment": "e_90f1c519dcb6e6daf5258d58",
+      "key": "H108",
+      "methods": [
+        "MiaSRec",
+        "ProfileRec"
+      ],
+      "printed": [
+        "MiaSRec",
+        "ProfileRec"
+      ]
+    },
+    {
+      "work": "arxiv:2607.24846",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2607.24846v1",
+      "source": "arxiv:2607.24846",
+      "table": "Table 3",
+      "page": 3,
+      "experiment": "e_eee5ac64a3574d5af930bfdf",
+      "key": "H109",
+      "methods": [
+        "bm25_qmr",
+        "qemb_twotower_8b"
+      ],
+      "printed": [
+        "Hybrid lexical–dense",
+        "8B five-fold RRF"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809709",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2601.18146v2",
+      "source": "doi:10.1145/3805712.3809709",
+      "table": "Table 1",
+      "page": 8,
+      "experiment": "e_d93b60611ad91c18bbb6a219",
+      "key": "H110",
+      "methods": [
+        "GPT-Oss-20B (Think)",
+        "Qwen3-4B (Random)"
+      ],
+      "printed": [
+        "Think",
+        "Random"
+      ]
+    },
+    {
+      "work": "arxiv:2603.11610",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.11610v1",
+      "source": "arxiv:2603.11610",
+      "table": "Table III",
+      "page": 11,
+      "experiment": "e_63707e92a6516e361016b447",
+      "key": "H111",
+      "methods": [
+        "CDCGNNFed",
+        "PDC-FRS"
+      ],
+      "printed": [
+        "CDCGNNFed",
+        "PDC-FRS"
+      ]
+    },
+    {
+      "work": "arxiv:2604.15101",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2604.15101v1",
+      "source": "arxiv:2604.15101",
+      "table": "Table II",
+      "page": 5,
+      "experiment": "e_1226dccc00eebf64adba3c04",
+      "key": "H112",
+      "methods": [
+        "LambdaMART (LightGBM)",
+        "LambdaMART (RankLib)"
+      ],
+      "printed": [
+        "LambdaMART (Lightgbm)",
+        "LambdaMART (RankLib)"
+      ]
+    },
+    {
+      "work": "arxiv:2601.03496",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2601.03496v1",
+      "source": "arxiv:2601.03496",
+      "table": "Table 7",
+      "page": 14,
+      "experiment": "e_dc5325b3f1cd3a667ea28a24",
+      "key": "H113",
+      "methods": [
+        "BGE-M3",
+        "Qwen3-Embedding"
+      ],
+      "printed": [
+        "BGE-M3",
+        "Qwen3-Embedding"
+      ]
+    },
+    {
+      "work": "arxiv:2603.00416",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.00416v2",
+      "source": "arxiv:2603.00416",
+      "table": "Table 1",
+      "page": 4,
+      "experiment": "e_e98c6a66cd50053329de1d1f",
+      "key": "H114",
+      "methods": [
+        "Caser (Adam)",
+        "MiniOneRec (1.5B, Muon)"
+      ],
+      "printed": [
+        "Caser (Adam)",
+        "MiniOneRec (1.5B, Muon)"
+      ]
+    },
+    {
+      "work": "arxiv:2603.01710",
+      "domain": "Search",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.01710v1",
+      "source": "arxiv:2603.01710",
+      "table": "Table 2",
+      "page": 7,
+      "experiment": "e_6aa2982684f1bdc1d9ffd1f0",
+      "key": "H115",
+      "methods": [
+        "Kanon 2 Embedder",
+        "Text Embedding 3 Large"
+      ],
+      "printed": [
+        "Kanon 2 Embedder",
+        "Text Embedding 3 Large"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809862",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2604.23197v1",
+      "source": "doi:10.1145/3805712.3809862",
+      "table": "Table 1",
+      "page": 4,
+      "experiment": "e_452e25d52f148f689bacb933",
+      "key": "H116",
+      "methods": [
+        "FNW",
+        "TRACE"
+      ],
+      "printed": [
+        "FNW",
+        "TRACE"
+      ]
+    },
+    {
+      "work": "doi:10.1145/3805712.3809546",
+      "domain": "Recommendation",
+      "cohort": "sigir-preprint",
+      "pdf": "https://arxiv.org/pdf/2605.07314v1",
+      "source": "doi:10.1145/3805712.3809546",
+      "table": "Table 2",
+      "page": 8,
+      "experiment": "e_dcd0b4879f9710516d0e6afc",
+      "key": "H117",
+      "methods": [
+        "CIKGRec",
+        "KGAT"
+      ],
+      "printed": [
+        "CIKGRec",
+        "KGAT"
+      ]
+    },
+    {
+      "work": "arxiv:2602.18206",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.18206v1",
+      "source": "arxiv:2602.18206",
+      "table": "Table 5",
+      "page": 13,
+      "experiment": "e_2dc1337d8fa68964ffc8dc13",
+      "key": "H118",
+      "methods": [
+        "AHNS",
+        "DCF"
+      ],
+      "printed": [
+        "AHNS",
+        "DCF"
+      ]
+    },
+    {
+      "work": "arxiv:2602.16034",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2602.16034v1",
+      "source": "arxiv:2602.16034",
+      "table": "Table 5",
+      "page": 7,
+      "experiment": "e_64793612b34bab71a21e3ca8",
+      "key": "H119",
+      "methods": [
+        "FeDecider",
+        "FedGCDR"
+      ],
+      "printed": [
+        "FeDecider",
+        "FedGCDR"
+      ]
+    },
+    {
+      "work": "arxiv:2603.13730",
+      "domain": "Recommendation",
+      "cohort": "arxiv",
+      "pdf": "https://arxiv.org/pdf/2603.13730v1",
+      "source": "arxiv:2603.13730",
+      "table": "Table 1",
+      "page": 4,
+      "experiment": "e_de5ec83c8e1f73ab053b1e74",
+      "key": "H120",
+      "methods": [
+        "GCE-GNN",
+        "R3-REC"
+      ],
+      "printed": [
+        "GCE-GNN",
+        "R3-REC"
+      ]
+    }
+  ]
+}

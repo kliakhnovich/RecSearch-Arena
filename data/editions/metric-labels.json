@@ -1,0 +1,104 @@
+{
+  "priorBlocksSha256": "583006a758d689803b7d032ee5f9b723d9ea70c6cfc5436286a26d06cbdbb49d",
+  "blocksSha256": "d55a4cbf9894ead4b63e22a5394eba8092b5d3abb5389403a15c4f88bd8bb51b",
+  "sources": {
+    "arxiv:2601.18251": {
+      "version": "2601.18251v1",
+      "pdfSha256": "135bec8bdec935e1ef772af4d5bd0071e7c2e77ff540feaf3aaa3b771eb5850f",
+      "page": 6,
+      "lines": [
+        5,
+        6,
+        12,
+        13,
+        64
+      ],
+      "evidence": "Both review subsets use the linked Amazon Reviews 2023 collection. Table 3 on page 7 lists both metrics for each subset."
+    },
+    "arxiv:2604.14972": {
+      "version": "2604.14972v2",
+      "pdfSha256": "94e9ada892faac09555319e79e120ad21a4f421782147e6c5b4c408013e48873",
+      "page": 18,
+      "lines": [
+        7,
+        20,
+        21
+      ],
+      "evidence": "Appendix A.1 identifies MovieTV as Amazon movies and TV with InstructRec splits. No collection year assigned. Table 3 is on page 8."
+    }
+  },
+  "edits": [
+    {
+      "source": "arxiv:2604.14972",
+      "table": "Table 3",
+      "page": 8,
+      "reported": "MovieTV",
+      "metric": "HR@3",
+      "previous": "MovieTV",
+      "current": "Amazon Movies and TV",
+      "previousId": "e_125835130256d85c1357b299",
+      "currentId": "e_b4f3b10c07e0229a2a1d14ae",
+      "cells": 9
+    },
+    {
+      "source": "arxiv:2604.14972",
+      "table": "Table 3",
+      "page": 8,
+      "reported": "MovieTV",
+      "metric": "NDCG@3",
+      "previous": "MovieTV",
+      "current": "Amazon Movies and TV",
+      "previousId": "e_bd2191ff4273d13d250641fd",
+      "currentId": "e_63d740ee8f72bb8c96a854af",
+      "cells": 9
+    },
+    {
+      "source": "arxiv:2604.14972",
+      "table": "Table 3",
+      "page": 8,
+      "reported": "MovieTV",
+      "metric": "HR@5",
+      "previous": "MovieTV",
+      "current": "Amazon Movies and TV",
+      "previousId": "e_ab06f52d8e305d7318ea9202",
+      "currentId": "e_0c5c78d83dba7a46408cc9f9",
+      "cells": 9
+    },
+    {
+      "source": "arxiv:2604.14972",
+      "table": "Table 3",
+      "page": 8,
+      "reported": "MovieTV",
+      "metric": "NDCG@5",
+      "previous": "MovieTV",
+      "current": "Amazon Movies and TV",
+      "previousId": "e_1712966663ff2ac16fe54bf3",
+      "currentId": "e_1206189fa41231abb11a09e5",
+      "cells": 9
+    },
+    {
+      "source": "arxiv:2601.18251",
+      "table": "Table 3",
+      "page": 7,
+      "reported": "Amazon-Fashion",
+      "metric": "LogLoss",
+      "previous": "Amazon Fashion",
+      "current": "Amazon 2023 Fashion",
+      "previousId": "e_8b67e72747084d4d8b6c7abc",
+      "currentId": "e_54c16f4edfd5e61b344d60ab",
+      "cells": 16
+    },
+    {
+      "source": "arxiv:2601.18251",
+      "table": "Table 3",
+      "page": 7,
+      "reported": "Amazon-Instrument",
+      "metric": "LogLoss",
+      "previous": "Amazon Musical Instruments",
+      "current": "Amazon 2023 Musical Instruments",
+      "previousId": "e_921ee9c73226c4febecf4843",
+      "currentId": "e_431324b3df3e7230f4e33219",
+      "cells": 16
+    }
+  ]
+}

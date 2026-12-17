@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this version of RecSearch-Arena and the original papers whose evidence you use."
+title: "RecSearch-Arena: Published Comparisons in Recommendation and Search"
+type: dataset
+repository-code: "https://github.com/kliakhnovich/RecSearch-Arena"
+authors:
+  - {"given-names": "Kiryl", "family-names": "Liakhnovich", "affiliation": "T-Bank"}
+  - {"given-names": "Oleg", "family-names": "Lashinin", "affiliation": "T-Bank"}
+version: "v1.0.1-www2027"
+keywords:
+  - recommender systems
+  - information retrieval
+  - evidence synthesis
+
+date-released: 2026-12-17
+url: "https://recsearch-arena.com/"

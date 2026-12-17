@@ -1,0 +1,252 @@
+[
+  {
+    "key": "W001",
+    "title": "PushGen: Push Notifications Generation with LLM",
+    "url": "https://doi.org/10.1145/3773966.3779373"
+  },
+  {
+    "key": "W002",
+    "title": "RPE4Rec: Enhancing Dynamic Node Retrieval with Efficient Relative Position Encoding for Recommendation Systems",
+    "url": "https://doi.org/10.1145/3773966.3778006"
+  },
+  {
+    "key": "W003",
+    "title": "PinDCO: Whole-Page Aware Dynamic Creative Optimization at Scale",
+    "url": "https://doi.org/10.1145/3773078.3831871"
+  },
+  {
+    "key": "W004",
+    "title": "A New Query Expansion Approach for Enhancing Information Retrieval via Agent-Mediated Dialogic Inquiry",
+    "url": "https://doi.org/10.1145/3773966.3779360"
+  },
+  {
+    "key": "W005",
+    "title": "CoverageBench: Evaluating Information Coverage across Tasks and Domains",
+    "url": "https://doi.org/10.1145/3805712.3808625"
+  },
+  {
+    "key": "W006",
+    "title": "LLM-EDT: Large Language Models Enhanced Cross-domain Sequential Recommendation with Dual-phase Training",
+    "url": "https://doi.org/10.1145/3805712.3809748"
+  },
+  {
+    "key": "W007",
+    "title": "Rethinking Subjective Features in Recommender Systems: Personal Views Over Aggregated Values",
+    "url": "https://doi.org/10.1145/3705328.3759316"
+  },
+  {
+    "key": "W008",
+    "title": "Test-Time Alignment with State Space Model for Tracking User Interest Shifts in Sequential Recommendation",
+    "url": "https://doi.org/10.1145/3705328.3748060"
+  },
+  {
+    "key": "W009",
+    "title": "IDProxy: CTR Prediction with Multimodal LLMs for Cold-Start Recommendation at Xiaohongshu",
+    "url": "https://doi.org/10.1145/3773078.3831874"
+  },
+  {
+    "key": "W010",
+    "title": "In-Batch Negatives Can Silently Cripple LLM-Encoded Sequential Recommenders",
+    "url": "https://doi.org/10.1145/3773078.3841255"
+  },
+  {
+    "key": "W011",
+    "title": "F2-Gen: An Open-Source Web Platform for Scenario-Driven Financial Fraud Data Simulation",
+    "url": "https://doi.org/10.1145/3805712.3808582"
+  },
+  {
+    "key": "W012",
+    "title": "Cold Starting a New Content Type: A Case Study with Netflix Live",
+    "url": "https://doi.org/10.1145/3705328.3748112"
+  },
+  {
+    "key": "W013",
+    "title": "Efficient Rationale-based Retrieval: On-policy Distillation from Generative Rerankers based on JEPA",
+    "url": "https://arxiv.org/pdf/2604.23336v3"
+  },
+  {
+    "key": "W014",
+    "title": "MEG-RAG: Quantifying Multi-modal Evidence Grounding for Evidence Selection in RAG",
+    "url": "https://doi.org/10.1145/3805712.3809947"
+  },
+  {
+    "key": "W015",
+    "title": "Benchmarking Real-Time Question Answering via Executable Code Workflows",
+    "url": "https://arxiv.org/pdf/2604.16349v2"
+  },
+  {
+    "key": "W016",
+    "title": "Affect-aware Cross-Domain Recommendation for Art Therapy via Music Preference Elicitation",
+    "url": "https://doi.org/10.1145/3705328.3748084"
+  },
+  {
+    "key": "W017",
+    "title": "ARROW: Adaptive Reasoning for LLM-based Recommendation with Explainability",
+    "url": "https://doi.org/10.1145/3773966.3779396"
+  },
+  {
+    "key": "W018",
+    "title": "Fifth Workshop on Recommender Systems for Human Resources",
+    "url": "https://doi.org/10.1145/3705328.3748499"
+  },
+  {
+    "key": "W019",
+    "title": "Large Language Model Judged Self-Training for Named Entity Recognition",
+    "url": "https://doi.org/10.1145/3773966.3778009"
+  },
+  {
+    "key": "W020",
+    "title": "Aligning Algorithms with Axiology: Operationalizing Journalistic Values in News Recommender Systems",
+    "url": "https://doi.org/10.1145/3773078.3831943"
+  },
+  {
+    "key": "W021",
+    "title": "Personalized Fashion Discovery via Session Trajectories and Soft Negatives",
+    "url": "https://doi.org/10.1145/3773078.3841292"
+  },
+  {
+    "key": "W022",
+    "title": "SciDef: Datasets and Tools for Automated Definition Extraction from Scientific Literature with LLMs",
+    "url": "https://arxiv.org/pdf/2602.05413v2"
+  },
+  {
+    "key": "W023",
+    "title": "APS Explorer: Navigating Algorithm Performance Spaces for Informed Dataset Selection",
+    "url": "https://doi.org/10.1145/3705328.3759342"
+  },
+  {
+    "key": "W024",
+    "title": "Behavioral Intelligence Platforms: From Event Streams to Autonomous Insight via Probabilistic Journey Graphs, Behavioral Knowledge Extraction, and Grounded Language Generation",
+    "url": "https://arxiv.org/pdf/2604.22762v2"
+  },
+  {
+    "key": "W025",
+    "title": "Do Deployment Constraints Make LLMs Hallucinate Citations? An Empirical Study across Four Models and Five Prompting Regimes",
+    "url": "https://arxiv.org/pdf/2603.07287v1"
+  },
+  {
+    "key": "W026",
+    "title": "Just Ask for Music (JAM): Multimodal and Personalized Natural Language Music Recommendation",
+    "url": "https://doi.org/10.1145/3705328.3748020"
+  },
+  {
+    "key": "W027",
+    "title": "Bridge the Unseen Gap: Enhancing Non-overlapping Cross-domain CTR Prediction via Profile Retrieval",
+    "url": "https://doi.org/10.1145/3773078.3831834"
+  },
+  {
+    "key": "W028",
+    "title": "From Click Modeling to Offline and Off-Policy Evaluation in Carousel Recommendation",
+    "url": "https://doi.org/10.1145/3773078.3831937"
+  },
+  {
+    "key": "W029",
+    "title": "Beyond Algorithms: Reclaiming the Interdisciplinary Roots of Recommender Systems (BEYOND 2025)",
+    "url": "https://doi.org/10.1145/3705328.3747998"
+  },
+  {
+    "key": "W030",
+    "title": "Combining Structural and Textual Knowledge for Knowledge Graph Link Prediction via Large Language Models",
+    "url": "https://doi.org/10.1145/3773966.3777934"
+  },
+  {
+    "key": "W031",
+    "title": "Improving Rare Medication Recommendation with Counterfactual Data Augmentation and Large Language Models",
+    "url": "https://doi.org/10.1145/3773078.3831753"
+  },
+  {
+    "key": "W032",
+    "title": "Self-Supervised Learning as Discrete Communication",
+    "url": "https://arxiv.org/pdf/2602.09764v2"
+  },
+  {
+    "key": "W033",
+    "title": "WISE: A Multimodal Search Engine for Visual Scenes, Audio, Objects, Faces, Speech, and Metadata",
+    "url": "https://doi.org/10.1145/3805712.3808375"
+  },
+  {
+    "key": "W034",
+    "title": "STAR: Semantic-Tuned and Tail-Adaptive Retriever for Graph-Augmented Generation",
+    "url": "https://arxiv.org/pdf/2605.18765v1"
+  },
+  {
+    "key": "W035",
+    "title": "SHIELD: A Framework for Online Conversational AI System for Self-Regulated Learning at Emergency Communications Centers",
+    "url": "https://doi.org/10.1145/3773966.3779411"
+  },
+  {
+    "key": "W036",
+    "title": "GATHER: Convergence-Centric Hyper-Entity Retrieval for Zero-Shot Cell-Type Annotation",
+    "url": "https://doi.org/10.1145/3805712.3809935"
+  },
+  {
+    "key": "W037",
+    "title": "When Attention Becomes Exposure in Generative Search",
+    "url": "https://arxiv.org/pdf/2601.01750v1"
+  },
+  {
+    "key": "W038",
+    "title": "When Modalities Go Missing: Early Fusion for Multimodal Recommendation",
+    "url": "https://doi.org/10.1145/3773966.3779385"
+  },
+  {
+    "key": "W039",
+    "title": "A Voronoi Cell Formulation for Principled Token Pruning in Late-Interaction Retrieval Models",
+    "url": "https://doi.org/10.1145/3805712.3809726"
+  },
+  {
+    "key": "W040",
+    "title": "Federated Watermarking of Deep Neural Networks with Distributed Verification",
+    "url": "https://doi.org/10.1145/3773966.3777930"
+  },
+  {
+    "key": "W041",
+    "title": "TReB: A Comprehensive Benchmark for Evaluating Table Reasoning Capabilities of Large Language Models",
+    "url": "https://doi.org/10.1145/3805712.3808617"
+  },
+  {
+    "key": "W042",
+    "title": "On Inherited Popularity Bias in Cold-Start Item Recommendation",
+    "url": "https://doi.org/10.1145/3705328.3748035"
+  },
+  {
+    "key": "W043",
+    "title": "Generative Spatiotemporal Intent Sequence Recommendation via Implicit Reasoning in Amap",
+    "url": "https://doi.org/10.1145/3773078.3831861"
+  },
+  {
+    "key": "W044",
+    "title": "LLM-UP: SIGIR 2026 Workshop on LLM-powered User Profiling for Search and Recommendation",
+    "url": "https://doi.org/10.1145/3805712.3808652"
+  },
+  {
+    "key": "W045",
+    "title": "TM-Bench: Benchmarking Large Language Models on Low-Resource Traditional Mongolian",
+    "url": "https://doi.org/10.1145/3805712.3808632"
+  },
+  {
+    "key": "W046",
+    "title": "WorkRB: A Community-Driven Evaluation Framework for AI in the Work Domain",
+    "url": "https://doi.org/10.1145/3773078.3831737"
+  },
+  {
+    "key": "W047",
+    "title": "Retrieve-then-Adapt: Test-Time Retrieval-Augmentation for Sequential Recommendation",
+    "url": "https://arxiv.org/pdf/2604.05379v2"
+  },
+  {
+    "key": "W048",
+    "title": "Code LLMs Still Fall Short of Top Programmers: Evaluating Algorithmic Code Generation Through Computational Thinking",
+    "url": "https://doi.org/10.1145/3773966.3778008"
+  },
+  {
+    "key": "W049",
+    "title": "CrossTraffic: An Open-Source Framework for Reproducible and Executable Transportation Analysis and Knowledge Management",
+    "url": "https://arxiv.org/pdf/2604.16316v1"
+  },
+  {
+    "key": "W050",
+    "title": "RicciFlowRec: A Geometric Root Cause Recommender Using Ricci Curvature on Financial Graphs",
+    "url": "https://doi.org/10.1145/3705328.3759312"
+  }
+]

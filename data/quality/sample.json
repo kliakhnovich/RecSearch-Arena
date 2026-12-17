@@ -1,0 +1,604 @@
+{
+  "seed": "www2027-arena-01",
+  "sourcePacketSha256": "3470f041d778fd2d7deb98ad5c4bba8eaebd19b489ae500406b84dd5eb0cc640",
+  "sample": [
+    {
+      "source": "arxiv:2601.04768",
+      "table": "Table 2",
+      "url": "https://arxiv.org/pdf/2601.04768#page=6",
+      "venue": "arXiv",
+      "key": "T01",
+      "cohort": "regression",
+      "page": 6,
+      "pdf": "https://arxiv.org/pdf/2601.04768v1"
+    },
+    {
+      "source": "arxiv:2601.00567",
+      "table": "Table 5",
+      "url": "https://arxiv.org/pdf/2601.00567#page=19",
+      "venue": "arXiv",
+      "key": "T02",
+      "cohort": "regression",
+      "page": 19,
+      "pdf": "https://arxiv.org/pdf/2601.00567v2"
+    },
+    {
+      "source": "arxiv:2607.25329",
+      "table": "Table 2",
+      "url": "https://arxiv.org/pdf/2607.25329#page=6",
+      "venue": "arXiv",
+      "key": "T03",
+      "cohort": "regression",
+      "page": 6,
+      "pdf": "https://arxiv.org/pdf/2607.25329v1"
+    },
+    {
+      "source": "arxiv:2601.17787",
+      "table": "Table 3",
+      "url": "https://arxiv.org/pdf/2601.17787#page=7",
+      "venue": "arXiv",
+      "key": "T04",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://arxiv.org/pdf/2601.17787v2"
+    },
+    {
+      "source": "doi:10.1145/3805712.3809680",
+      "table": "Table 3",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809680#page=8",
+      "venue": "SIGIR",
+      "key": "T05",
+      "cohort": "table",
+      "page": 8,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809680"
+    },
+    {
+      "source": "doi:10.1145/3773078.3831815",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831815#page=4",
+      "venue": "RecSys",
+      "key": "T06",
+      "cohort": "table",
+      "page": 4,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831815"
+    },
+    {
+      "source": "doi:10.1145/3773966.3777926",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777926#page=7",
+      "venue": "WSDM",
+      "key": "T07",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777926"
+    },
+    {
+      "source": "sda:www2024",
+      "table": "Table 2",
+      "url": "https://assets.amazon.science/fa/79/da1c83ed483187947dcb4e047285/rethinking-sequential-relationships-improving-sequential-recommenders-with-inter-sequence-data-augmentation.pdf#page=4",
+      "venue": "WWW Companion",
+      "key": "T08",
+      "cohort": "table",
+      "page": 4,
+      "pdf": "https://assets.amazon.science/fa/79/da1c83ed483187947dcb4e047285/rethinking-sequential-relationships-improving-sequential-recommenders-with-inter-sequence-data-augmentation.pdf"
+    },
+    {
+      "source": "arxiv:2008.07873",
+      "table": "Table 2",
+      "url": "https://arxiv.org/pdf/2008.07873#page=8",
+      "venue": "CIKM",
+      "key": "T09",
+      "cohort": "table",
+      "page": 8,
+      "pdf": "https://arxiv.org/pdf/2008.07873"
+    },
+    {
+      "source": "arxiv:2601.19276",
+      "table": "Table 3.4",
+      "url": "https://arxiv.org/pdf/2601.19276#page=7",
+      "venue": "arXiv",
+      "key": "T10",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://arxiv.org/pdf/2601.19276v1"
+    },
+    {
+      "source": "doi:10.1145/3805712.3809874",
+      "table": "Table 1",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809874#page=4",
+      "venue": "SIGIR",
+      "key": "T11",
+      "cohort": "table",
+      "page": 4,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809874"
+    },
+    {
+      "source": "doi:10.1145/3773078.3831838",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831838#page=3",
+      "venue": "RecSys",
+      "key": "T12",
+      "cohort": "table",
+      "page": 3,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831838",
+      "alternate": "https://arxiv.org/pdf/2608.14429v1"
+    },
+    {
+      "source": "doi:10.1145/3773966.3777925",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777925#page=5",
+      "venue": "WSDM",
+      "key": "T13",
+      "cohort": "table",
+      "page": 5,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777925"
+    },
+    {
+      "source": "arxiv:2603.22335",
+      "table": "Table 3",
+      "url": "https://arxiv.org/pdf/2603.22335#page=18",
+      "venue": "arXiv",
+      "key": "T14",
+      "cohort": "table",
+      "page": 18,
+      "pdf": "https://arxiv.org/pdf/2603.22335v2"
+    },
+    {
+      "source": "doi:10.1145/3805712.3808658",
+      "table": "Table 4",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3808658#page=6",
+      "venue": "SIGIR",
+      "key": "T15",
+      "cohort": "table",
+      "page": 6,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3808658",
+      "alternate": "https://arxiv.org/pdf/2602.16990v2"
+    },
+    {
+      "source": "doi:10.1145/3705328.3748075",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3705328.3748075#page=7",
+      "venue": "RecSys",
+      "key": "T16",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3705328.3748075",
+      "alternate": "https://arxiv.org/pdf/2403.13574v2"
+    },
+    {
+      "source": "doi:10.1145/3773966.3777938",
+      "table": "Table 3",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777938#page=6",
+      "venue": "WSDM",
+      "key": "T17",
+      "cohort": "table",
+      "page": 6,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777938"
+    },
+    {
+      "source": "arxiv:2606.04603",
+      "table": "Table 1",
+      "url": "https://arxiv.org/pdf/2606.04603#page=4",
+      "venue": "arXiv",
+      "key": "T18",
+      "cohort": "table",
+      "page": 4,
+      "pdf": "https://arxiv.org/pdf/2606.04603v1"
+    },
+    {
+      "source": "doi:10.1145/3805712.3809593",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809593#page=8",
+      "venue": "SIGIR",
+      "key": "T19",
+      "cohort": "table",
+      "page": 8,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809593"
+    },
+    {
+      "source": "doi:10.1145/3773078.3831799",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831799#page=4",
+      "venue": "RecSys",
+      "key": "T20",
+      "cohort": "table",
+      "page": 4,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831799"
+    },
+    {
+      "source": "doi:10.1145/3773966.3777974",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777974#page=7",
+      "venue": "WSDM",
+      "key": "T21",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777974"
+    },
+    {
+      "source": "arxiv:2604.17259",
+      "table": "Table 3",
+      "url": "https://arxiv.org/pdf/2604.17259#page=7",
+      "venue": "arXiv",
+      "key": "T22",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://arxiv.org/pdf/2604.17259v1"
+    },
+    {
+      "source": "doi:10.1145/3805712.3809693",
+      "table": "Table 3",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809693#page=7",
+      "venue": "SIGIR",
+      "key": "T23",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809693"
+    },
+    {
+      "source": "doi:10.1145/3773078.3831824",
+      "table": "Table 1",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831824#page=7",
+      "venue": "RecSys",
+      "key": "T24",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831824"
+    },
+    {
+      "source": "doi:10.1145/3773966.3777970",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777970#page=7",
+      "venue": "WSDM",
+      "key": "T25",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777970",
+      "alternate": "https://arxiv.org/pdf/2502.08309v2"
+    },
+    {
+      "source": "arxiv:2603.13277",
+      "table": "Table 1",
+      "url": "https://arxiv.org/pdf/2603.13277#page=7",
+      "venue": "arXiv",
+      "key": "T26",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://arxiv.org/pdf/2603.13277v1"
+    },
+    {
+      "source": "doi:10.1145/3805712.3809629",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809629#page=7",
+      "venue": "SIGIR",
+      "key": "T27",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809629",
+      "alternate": "https://arxiv.org/pdf/2512.14047v2"
+    },
+    {
+      "source": "doi:10.1145/3773078.3831795",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831795#page=7",
+      "venue": "RecSys",
+      "key": "T28",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831795"
+    },
+    {
+      "source": "doi:10.1145/3773966.3778004",
+      "table": "Table 4",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3778004#page=6",
+      "venue": "WSDM",
+      "key": "T29",
+      "cohort": "table",
+      "page": 6,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3778004"
+    },
+    {
+      "source": "arxiv:2607.24542",
+      "table": "Table 4",
+      "url": "https://arxiv.org/pdf/2607.24542#page=11",
+      "venue": "arXiv",
+      "key": "T30",
+      "cohort": "table",
+      "page": 11,
+      "pdf": "https://arxiv.org/pdf/2607.24542v2"
+    },
+    {
+      "source": "doi:10.1145/3805712.3809607",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809607#page=8",
+      "venue": "SIGIR",
+      "key": "T31",
+      "cohort": "table",
+      "page": 8,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809607",
+      "alternate": "https://arxiv.org/pdf/2605.00670v1"
+    },
+    {
+      "source": "doi:10.1145/3705328.3748156",
+      "table": "Table 3",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3705328.3748156#page=3",
+      "venue": "RecSys",
+      "key": "T32",
+      "cohort": "table",
+      "page": 3,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3705328.3748156"
+    },
+    {
+      "source": "doi:10.1145/3773966.3778012",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3778012#page=7",
+      "venue": "WSDM",
+      "key": "T33",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3778012",
+      "alternate": "https://arxiv.org/pdf/2512.24246v1"
+    },
+    {
+      "source": "arxiv:2603.25126",
+      "table": "Table 2",
+      "url": "https://arxiv.org/pdf/2603.25126#page=6",
+      "venue": "arXiv",
+      "key": "T34",
+      "cohort": "table",
+      "page": 6,
+      "pdf": "https://arxiv.org/pdf/2603.25126v2"
+    },
+    {
+      "source": "doi:10.1145/3805712.3809939",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809939#page=5",
+      "venue": "SIGIR",
+      "key": "T35",
+      "cohort": "table",
+      "page": 5,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809939",
+      "alternate": "https://arxiv.org/pdf/2607.08540v1"
+    },
+    {
+      "source": "doi:10.1145/3705328.3748159",
+      "table": "Table 13 (column Baseline)",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3705328.3748159#page=8",
+      "venue": "RecSys",
+      "key": "T36",
+      "cohort": "table",
+      "page": 8,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3705328.3748159",
+      "alternate": "https://arxiv.org/pdf/2507.13525v1"
+    },
+    {
+      "source": "doi:10.1145/3773966.3777947",
+      "table": "Table 1",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777947#page=6",
+      "venue": "WSDM",
+      "key": "T37",
+      "cohort": "table",
+      "page": 6,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3777947"
+    },
+    {
+      "source": "arxiv:2608.03647",
+      "table": "Table 2",
+      "url": "https://arxiv.org/pdf/2608.03647#page=8",
+      "venue": "arXiv",
+      "key": "T38",
+      "cohort": "table",
+      "page": 8,
+      "pdf": "https://arxiv.org/pdf/2608.03647v1"
+    },
+    {
+      "source": "doi:10.1145/3805712.3809952",
+      "table": "Table 1",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809952#page=4",
+      "venue": "SIGIR",
+      "key": "T39",
+      "cohort": "table",
+      "page": 4,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809952",
+      "alternate": "https://arxiv.org/pdf/2604.27599v1"
+    },
+    {
+      "source": "doi:10.1145/3773078.3831797",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831797#page=7",
+      "venue": "RecSys",
+      "key": "T40",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773078.3831797"
+    },
+    {
+      "source": "doi:10.1145/3773966.3779358",
+      "table": "Table 1",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3779358#page=4",
+      "venue": "WSDM",
+      "key": "T41",
+      "cohort": "table",
+      "page": 4,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3779358"
+    },
+    {
+      "source": "arxiv:2607.24862",
+      "table": "Table 6",
+      "url": "https://arxiv.org/pdf/2607.24862#page=7",
+      "venue": "arXiv",
+      "key": "T42",
+      "cohort": "table",
+      "page": 7,
+      "pdf": "https://arxiv.org/pdf/2607.24862v1"
+    },
+    {
+      "source": "doi:10.1145/3805712.3809734",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809734#page=5",
+      "venue": "SIGIR",
+      "key": "T43",
+      "cohort": "table",
+      "page": 5,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3809734"
+    },
+    {
+      "source": "doi:10.1145/3705328.3759324",
+      "table": "Figure 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3705328.3759324#page=5",
+      "venue": "RecSys",
+      "key": "T44",
+      "cohort": "table",
+      "page": 5,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3705328.3759324"
+    },
+    {
+      "source": "doi:10.1145/3773966.3778001",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3778001#page=8",
+      "venue": "WSDM",
+      "key": "T45",
+      "cohort": "table",
+      "page": 8,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3778001"
+    },
+    {
+      "source": "arxiv:2603.12368",
+      "table": "Table 1",
+      "url": "https://arxiv.org/pdf/2603.12368#page=5",
+      "venue": "arXiv",
+      "key": "T46",
+      "cohort": "table",
+      "page": 5,
+      "pdf": "https://arxiv.org/pdf/2603.12368v1"
+    },
+    {
+      "source": "doi:10.1145/3805712.3808561",
+      "table": "Table 1",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3805712.3808561#page=4",
+      "venue": "SIGIR",
+      "key": "T47",
+      "cohort": "table",
+      "page": 4,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3805712.3808561",
+      "alternate": "https://arxiv.org/pdf/2604.09982v2"
+    },
+    {
+      "source": "doi:10.1145/3705328.3748039",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3705328.3748039#page=3",
+      "venue": "RecSys",
+      "key": "T48",
+      "cohort": "table",
+      "page": 3,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3705328.3748039"
+    },
+    {
+      "source": "doi:10.1145/3773966.3779400",
+      "table": "Table 2",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3773966.3779400#page=4",
+      "venue": "WSDM",
+      "key": "T49",
+      "cohort": "table",
+      "page": 4,
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3773966.3779400"
+    },
+    {
+      "source": "arxiv:2609.35782",
+      "table": "Table 4 (Panel B)",
+      "url": "https://arxiv.org/pdf/2609.35782#page=5",
+      "venue": "arXiv",
+      "key": "T50",
+      "cohort": "table",
+      "page": 5,
+      "pdf": "https://arxiv.org/pdf/2609.35782v1"
+    },
+    {
+      "key": "W01",
+      "source": "arxiv:2601.08275",
+      "cohort": "work",
+      "stratum": "extracted",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2601.08275v1"
+    },
+    {
+      "key": "W02",
+      "source": "arxiv:2601.14123",
+      "cohort": "work",
+      "stratum": "no_eligible_results",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2601.14123v1"
+    },
+    {
+      "key": "W03",
+      "source": "arxiv:2601.20316",
+      "cohort": "work",
+      "stratum": "extracted",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2601.20316v1"
+    },
+    {
+      "key": "W04",
+      "source": "arxiv:2601.21912",
+      "cohort": "work",
+      "stratum": "extracted",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2601.21912v1"
+    },
+    {
+      "key": "W05",
+      "source": "arxiv:2602.08543",
+      "cohort": "work",
+      "stratum": "extracted",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2602.08543v2"
+    },
+    {
+      "key": "W06",
+      "source": "arxiv:2602.10024",
+      "cohort": "work",
+      "stratum": "extracted",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2602.10024v2"
+    },
+    {
+      "key": "W07",
+      "source": "arxiv:2602.23999",
+      "cohort": "work",
+      "stratum": "no_eligible_results",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2602.23999v2"
+    },
+    {
+      "key": "W08",
+      "source": "arxiv:2603.18011",
+      "cohort": "work",
+      "stratum": "no_eligible_results",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2603.18011v1"
+    },
+    {
+      "key": "W09",
+      "source": "arxiv:2606.10120",
+      "cohort": "work",
+      "stratum": "no_eligible_results",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2606.10120v2"
+    },
+    {
+      "key": "W10",
+      "source": "arxiv:2607.03421",
+      "cohort": "work",
+      "stratum": "no_eligible_results",
+      "venue": "arXiv",
+      "pdf": "https://arxiv.org/pdf/2607.03421v1"
+    }
+  ],
+  "rules": [
+    "Readers receive a PDF page and setup or an entire work, with no extraction or other answers.",
+    "Read named baselines and full methods under comparable settings. Exclude ablations, incompatible runs and unreported values.",
+    "Require an exact source and a resolved layout to compare. Count alternate versions and unassessed cases separately.",
+    "Keep regression cases separate. Report coverage and unresolved cases before and after corrections.",
+    "Draw adjudication controls by SHA-256 of the fixed seed and key, at least ten percent of agreed tables rounded up."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "seed": "www-source-first-20261216-a",
+  "blocksSha256": "db239e8c6de0d85b51a17ac6b81964fc69ceb98f48418a2b3a3dff952db1a976",
+  "frame": {
+    "Recommendation": {
+      "count": 173,
+      "sha256": "8e59fa796081d9f83027ca33c4c2f618efd26199f223891a9971e507382f3ffe"
+    },
+    "Search": {
+      "count": 134,
+      "sha256": "c9182543d74efc4af1b46eb490ff9eb8832ce4ab2378f0c0caef804b62e51b54"
+    },
+    "negative": {
+      "count": 479,
+      "sha256": "cea04acf20f1670ea666bd3aa2a6e88142aa2a6cb3d5e1986d366c730f41cdb7"
+    }
+  },
+  "targets": [
+    {
+      "key": "S01",
+      "work": "arxiv:2603.08429",
+      "group": "Search",
+      "url": "https://arxiv.org/pdf/2603.08429v1"
+    },
+    {
+      "key": "S02",
+      "work": "arxiv:2602.16587",
+      "group": "Recommendation",
+      "url": "https://arxiv.org/pdf/2602.16587v3"
+    },
+    {
+      "key": "S03",
+      "work": "arxiv:2602.20704",
+      "group": "Recommendation",
+      "url": "https://arxiv.org/pdf/2602.20704v1"
+    },
+    {
+      "key": "S04",
+      "work": "arxiv:2603.04532",
+      "group": "Search",
+      "url": "https://arxiv.org/pdf/2603.04532v1"
+    },
+    {
+      "key": "S05",
+      "work": "arxiv:2603.14422",
+      "group": "negative",
+      "url": "https://arxiv.org/pdf/2603.14422v1"
+    },
+    {
+      "key": "S06",
+      "work": "arxiv:2603.11025",
+      "group": "Recommendation",
+      "url": "https://arxiv.org/pdf/2603.11025v1"
+    },
+    {
+      "key": "S07",
+      "work": "arxiv:2604.23522",
+      "group": "Recommendation",
+      "url": "https://arxiv.org/pdf/2604.23522v1"
+    },
+    {
+      "key": "S08",
+      "work": "arxiv:2602.03422",
+      "group": "Search",
+      "url": "https://arxiv.org/pdf/2602.03422v2"
+    },
+    {
+      "key": "S09",
+      "work": "arxiv:2601.04554",
+      "group": "Recommendation",
+      "url": "https://arxiv.org/pdf/2601.04554v1"
+    },
+    {
+      "key": "S10",
+      "work": "arxiv:2603.04403",
+      "group": "negative",
+      "url": "https://arxiv.org/pdf/2603.04403v1"
+    },
+    {
+      "key": "S11",
+      "work": "arxiv:2602.18288",
+      "group": "Recommendation",
+      "url": "https://arxiv.org/pdf/2602.18288v1"
+    },
+    {
+      "key": "S12",
+      "work": "arxiv:2603.20336",
+      "group": "Search",
+      "url": "https://arxiv.org/pdf/2603.20336v1"
+    },
+    {
+      "key": "S13",
+      "work": "arxiv:2604.00731",
+      "group": "Search",
+      "url": "https://arxiv.org/pdf/2604.00731v1"
+    },
+    {
+      "key": "S14",
+      "work": "arxiv:2604.25291",
+      "group": "Search",
+      "url": "https://arxiv.org/pdf/2604.25291v1"
+    },
+    {
+      "key": "S15",
+      "work": "arxiv:2603.12586",
+      "group": "Recommendation",
+      "url": "https://arxiv.org/pdf/2603.12586v1"
+    },
+    {
+      "key": "S16",
+      "work": "arxiv:2603.29661",
+      "group": "negative",
+      "url": "https://arxiv.org/pdf/2603.29661v1"
+    },
+    {
+      "key": "S17",
+      "work": "arxiv:2603.03761",
+      "group": "Recommendation",
+      "url": "https://arxiv.org/pdf/2603.03761v2"
+    },
+    {
+      "key": "S18",
+      "work": "arxiv:2601.17601",
+      "group": "Search",
+      "url": "https://arxiv.org/pdf/2601.17601v2"
+    },
+    {
+      "key": "S19",
+      "work": "arxiv:2603.22633",
+      "group": "Search",
+      "url": "https://arxiv.org/pdf/2603.22633v1"
+    },
+    {
+      "key": "S20",
+      "work": "arxiv:2604.22760",
+      "group": "negative",
+      "url": "https://arxiv.org/pdf/2604.22760v1"
+    }
+  ]
+}

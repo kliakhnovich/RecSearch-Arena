@@ -1,0 +1,257 @@
+{
+  "arxiv:2501.01242 / table 1": {
+    "decision": "excluded",
+    "page": 9,
+    "reason": "Summarizes dataset sizes and sparsity."
+  },
+  "arxiv:2501.01242 / table 4": {
+    "decision": "uncertain",
+    "page": 14,
+    "reason": "HydraRecBi head and width variants share MovieLens-1M and cutoff 10, but varying sequence lengths are not mapped to the reported results."
+  },
+  "arxiv:2502.00348 / figure 3": {
+    "decision": "excluded",
+    "page": 4,
+    "reason": "Plots user-level interaction loss distributions for five users."
+  },
+  "arxiv:2502.00348 / figure 5": {
+    "decision": "uncertain",
+    "page": 7,
+    "reason": "PLD, DCF and other methods share Recall@20 or NDCG@20 within each backbone, dataset and noise ratio, but points are unlabeled."
+  },
+  "arxiv:2502.00348 / figure 6": {
+    "decision": "excluded",
+    "page": 7,
+    "reason": "Checks simulated sampling probabilities against theory and standard sampling for selected MIND users."
+  },
+  "arxiv:2502.00348 / figure 8": {
+    "decision": "uncertain",
+    "page": 8,
+    "reason": "PLD pool-size and temperature variants share MIND Recall@20 and NDCG@20 within each noise condition, with unlabeled points."
+  },
+  "arxiv:2502.00348 / table 8": {
+    "decision": "eligible",
+    "page": 12,
+    "reason": "DCCF and DCCF with PLD have paired Recall and NDCG scores at cutoffs 20 and 50."
+  },
+  "arxiv:2503.00999 / figure 3": {
+    "decision": "uncertain",
+    "page": 8,
+    "reason": "FedCRS and CRIF are compared within each dataset, including shared-embedding SR@15, but the bars have no exact value labels."
+  },
+  "arxiv:2503.00999 / figure 4": {
+    "decision": "uncertain",
+    "page": 8,
+    "reason": "FedCRS privacy-budget configurations are compared at fixed dataset and metric in each curve, with values available only as plotted markers."
+  },
+  "arxiv:2503.00999 / table 1": {
+    "decision": "excluded",
+    "page": 6,
+    "reason": "Counts users, items, interactions and attributes in LastFM and Yelp."
+  },
+  "arxiv:2503.00999 / table 3": {
+    "decision": "eligible",
+    "page": 8,
+    "reason": "FedCRS and embedding ablations report SR@15 and average turns on the same LastFM and Yelp evaluations."
+  },
+  "arxiv:2503.00999 / table 4": {
+    "decision": "uncertain",
+    "page": 9,
+    "reason": "Ensemble Avg and DCN have matched warm and cold columns, but the paper does not explain the ensemble or evaluation protocol for these datasets."
+  },
+  "arxiv:2504.02288 / figure 2": {
+    "decision": "uncertain",
+    "page": 9,
+    "reason": "FEASE and FEASE-I are paired with joint-optimization variants on Netflix at cutoff 20, with unlabeled trade-off coordinates."
+  },
+  "arxiv:2504.02288 / table 5": {
+    "decision": "eligible",
+    "page": 8,
+    "reason": "EASE and EASE(full) use different training segmentation and report matching Netflix test metrics and cutoffs within each cohort."
+  },
+  "arxiv:2505.02120 / figure 5": {
+    "decision": "uncertain",
+    "page": 10,
+    "reason": "Tricolore smoothness variants are plotted on a WeChat top-10 accuracy-popularity score, without exact labels for the combined scores."
+  },
+  "arxiv:2505.02120 / table i": {
+    "decision": "excluded",
+    "page": 7,
+    "reason": "Lists WeChat, Tmall and CIKM interaction counts and densities by behavior."
+  },
+  "arxiv:2505.02120 / table iii": {
+    "decision": "eligible",
+    "page": 8,
+    "reason": "Tricolore and component-removal variants report HR and NDCG at 5 and 10 on WeChat Channels."
+  },
+  "arxiv:2505.02120 / table iv": {
+    "decision": "eligible",
+    "page": 9,
+    "reason": "Two- and three-bucket Tricolore configurations report WeChat HR and NDCG at identical cutoffs."
+  },
+  "arxiv:2505.02120 / table vii": {
+    "decision": "eligible",
+    "page": 10,
+    "reason": "MC-BPR and Tricolore report average recommendation-list popularity at top 10 on WeChat Channels at matched smoothness settings."
+  },
+  "arxiv:2505.02120 / table viii": {
+    "decision": "eligible",
+    "page": 10,
+    "reason": "Four Tricolore negative-sampling smoothness settings report HR and NDCG at 5 and 10 on WeChat Channels."
+  },
+  "arxiv:2505.03336 / table 11": {
+    "decision": "eligible",
+    "page": 17,
+    "reason": "Reward-weight configurations report Steam HR and NDCG at 5 and 10 with other training settings fixed."
+  },
+  "arxiv:2505.03336 / table 12": {
+    "decision": "excluded",
+    "page": 17,
+    "reason": "Illustrates title rewriting with individual examples and no measured recommendation outcomes."
+  },
+  "arxiv:2505.03336 / table 13": {
+    "decision": "excluded",
+    "page": 18,
+    "reason": "Presents a qualitative cross-domain generation example, without a numerical method comparison."
+  },
+  "arxiv:2505.03336 / table 14": {
+    "decision": "excluded",
+    "page": 19,
+    "reason": "Two selected before-and-after title-rewriting cases show individual hits and misses as symbols, without numerical results over an evaluation set."
+  },
+  "arxiv:2505.03336 / table 2": {
+    "decision": "eligible",
+    "page": 7,
+    "reason": "RecLM v0 through full report HR and NDCG at 5 and 10 within the same Steam, Movies and Toys evaluations."
+  },
+  "arxiv:2506.00828 / figure 1": {
+    "decision": "eligible",
+    "page": 2,
+    "reason": "Subpanel (c) reports exact single-slot click log loss with and without item features, an identifiable feature ablation."
+  },
+  "arxiv:2506.00828 / figure 6": {
+    "decision": "uncertain",
+    "page": 8,
+    "reason": "Breaker cluster-count variants share Recall and AER within each scenario, with unlabeled scores."
+  },
+  "arxiv:2506.00828 / figure 9": {
+    "decision": "eligible",
+    "page": 9,
+    "reason": "The online comparisons pair Breaker with DeepFM or LightGBM within scenario, with exact aggregate conversion lifts in the text and unlabeled daily values."
+  },
+  "arxiv:2506.00828 / table 2": {
+    "decision": "eligible",
+    "page": 7,
+    "reason": "Breaker and named baselines report Recall@1 and AER in the same scenario, alongside time and parameter counts."
+  },
+  "arxiv:2506.01910 / figure 2": {
+    "decision": "uncertain",
+    "page": 3,
+    "reason": "LIS-BM25, SASRec and TIGER have exact Recall@5 labels, but SASRec and TIGER scores are imported and matching evaluation details are unclear."
+  },
+  "arxiv:2506.01910 / table 2": {
+    "decision": "eligible",
+    "page": 6,
+    "reason": "GLoSS-1B, -3B and -8B share the full-catalog Recall@5 and NDCG@5 evaluation. Protocol equivalence for imported baselines is unverified."
+  },
+  "arxiv:2506.01910 / table 3": {
+    "decision": "eligible",
+    "page": 6,
+    "reason": "BM25, e5-small-v2 and e5-base-v2 report Recall@5 and NDCG@5 at each fixed GLoSS generator size and dataset."
+  },
+  "arxiv:2506.01910 / table 8": {
+    "decision": "eligible",
+    "page": 9,
+    "reason": "LIS-BM25 and both LIS-e5 variants share per-dataset Recall@5 and NDCG@5 evaluation. SASRec and TIGER results are imported."
+  },
+  "arxiv:2507.00479 / figure 1": {
+    "decision": "excluded",
+    "page": 2,
+    "reason": "Illustrates dialogue and item sparsity with examples rather than evaluating recommendation methods."
+  },
+  "arxiv:2507.00479 / figure 3": {
+    "decision": "uncertain",
+    "page": 8,
+    "reason": "DACRS and five component-removal variants share Recall@10 within ReDial and Inspired, but exact ablation values are not printed."
+  },
+  "arxiv:2507.00479 / figure 4": {
+    "decision": "uncertain",
+    "page": 9,
+    "reason": "DACRS hyperparameter variants share Recall@10 within each dataset, but only plotted points are provided."
+  },
+  "arxiv:2507.00479 / table 2": {
+    "decision": "eligible",
+    "page": 7,
+    "reason": "DACRS, KGSF, MESE and other recommenders report Recall, NDCG and MRR at matching cutoffs on ReDial."
+  },
+  "arxiv:2508.01265 / table 2": {
+    "decision": "excluded",
+    "page": 13,
+    "reason": "Summarizes study approaches and limitations, including study sizes and durations."
+  },
+  "arxiv:2508.01265 / table 4": {
+    "decision": "excluded",
+    "page": 16,
+    "reason": "Classifies reviewed papers by application domain."
+  },
+  "arxiv:2508.01265 / table 5": {
+    "decision": "excluded",
+    "page": 16,
+    "reason": "Classifies reviewed papers by recommendation technique."
+  },
+  "arxiv:2509.01551 / figure 6": {
+    "decision": "uncertain",
+    "page": 9,
+    "reason": "RARec, TransRec, LSC4Rec and CDA4Rec are compared on HR@10 within each history bucket, with individual scores available only as bar heights."
+  },
+  "arxiv:2509.01551 / table iv": {
+    "decision": "excluded",
+    "page": 9,
+    "reason": "Defines CDA4Rec ablation configurations v1–v7. Their recommendation results appear in a different table."
+  },
+  "arxiv:2509.01551 / table v": {
+    "decision": "eligible",
+    "page": 9,
+    "reason": "CDA4Rec, LSC4Rec and component variants report HR@10 for each of the same four datasets."
+  },
+  "arxiv:2510.01606 / table 3": {
+    "decision": "eligible",
+    "page": 5,
+    "reason": "Full DynMM-Explain-LLMRec and loss-removal variants report Hit@10 and NDCG@10 on Movies&TV."
+  },
+  "arxiv:2510.01606 / table 4": {
+    "decision": "excluded",
+    "page": 5,
+    "reason": "One model is tested with different modalities withheld at inference on Beauty, changing the evaluation inputs."
+  },
+  "arxiv:2510.01606 / table 6": {
+    "decision": "eligible",
+    "page": 5,
+    "reason": "A-LLMRec and incremental module variants report Movies&TV Hit@10 and NDCG@10 under the shared ablation protocol."
+  },
+  "arxiv:2510.02215 / figure 5": {
+    "decision": "excluded",
+    "page": 6,
+    "reason": "Shows how attention-weight distributions change during training, a model diagnostic rather than a recommendation outcome."
+  },
+  "arxiv:2510.02215 / figure 6": {
+    "decision": "uncertain",
+    "page": 9,
+    "reason": "Compares Model A with C2AL against its own baseline by user bucket. Most points are unlabeled and the printed tail delta differs from the axis."
+  },
+  "arxiv:2510.02215 / table 1": {
+    "decision": "eligible",
+    "page": 8,
+    "reason": "Each Model C cohort-definition row gives exact normalized-entropy changes against its corresponding baseline, alongside descriptive label ratios."
+  },
+  "arxiv:2510.02215 / table 2": {
+    "decision": "eligible",
+    "page": 8,
+    "reason": "Each column gives an exact normalized-entropy change for C2AL versus the same production ranking model trained without it."
+  },
+  "arxiv:2512.04588 / table 2": {
+    "decision": "eligible",
+    "page": 11,
+    "reason": "Within each dataset and simulator column, named systems such as BARCOR and KBRD have mean recommendation relevance scores over simulated dialogues."
+  }
+}

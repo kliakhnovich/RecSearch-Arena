@@ -1,0 +1,259 @@
+{
+  "survey": "https://github.com/YuFan-Microsoft/RecSysSummer/blob/7c1a0e1e1fd8c20f0f95dc2320d322ef584256ad/docs/Amazon-2023_Code.md",
+  "surveySha256": "8dd503cbaa4a9b80613cc819bc57de4b6e8c77d0d229cae5e3b33def17dc3a54",
+  "collection": "https://amazon-reviews-2023.github.io/",
+  "priorBlocksSha256": "53e46e9c4c56e6de6b3d1535f96a4fdf308b60cbd4d5d8fee12a83c51a3c615f",
+  "blocksSha256": "61258e120bfbb1c9e43e036cc19aaaedba80de56e4b255a5903e9a1326a9863b",
+  "sources": [
+    {
+      "source": "arxiv:2603.02653",
+      "surveyLine": 17,
+      "listedVersion": "2603.02653v1",
+      "version": "2603.02653v1",
+      "pdfSha256": "4c2e150796355f555a46d8ddb5a57e26f99baef10f256a3f62142af37ec635aa",
+      "page": 10,
+      "referencePage": 9,
+      "reference": 14,
+      "note": "Keep Movie and Book undated. The authors took these two preprocessed datasets from AlphaRec. The other categories already carry the year.",
+      "labels": []
+    },
+    {
+      "source": "doi:10.1145/3705328.3748044",
+      "surveyLine": 31,
+      "listedVersion": "2507.17112v1",
+      "version": "2507.17112v1",
+      "pdfSha256": "0b22f43a8981d84e026d14bcfad0d83662b16a50d497c69c9bd336a36e3b519e",
+      "page": 6,
+      "referencePage": 10,
+      "reference": 11,
+      "note": "Footnote 2 links to the Amazon Reviews 2023 site. Keep both domain names and the target as printed in Table 3.",
+      "labels": [
+        {
+          "reported": "Amazon Elec&Cloth (target Cloth)",
+          "previous": "Amazon Elec&Cloth (target Cloth)",
+          "current": "Amazon 2023 Elec&Cloth (target Cloth)",
+          "inferred": true,
+          "blocks": 4
+        },
+        {
+          "reported": "Amazon Elec&Cloth (target Elec)",
+          "previous": "Amazon Elec&Cloth (target Elec)",
+          "current": "Amazon 2023 Elec&Cloth (target Elec)",
+          "inferred": true,
+          "blocks": 4
+        },
+        {
+          "reported": "Amazon Sport&Cloth (target Cloth)",
+          "previous": "Amazon Sport&Cloth (target Cloth)",
+          "current": "Amazon 2023 Sport&Cloth (target Cloth)",
+          "inferred": true,
+          "blocks": 4
+        },
+        {
+          "reported": "Amazon Sport&Cloth (target Sport)",
+          "previous": "Amazon Sport&Cloth (target Sport)",
+          "current": "Amazon 2023 Sport&Cloth (target Sport)",
+          "inferred": true,
+          "blocks": 4
+        }
+      ]
+    },
+    {
+      "source": "doi:10.1145/3805712.3809942",
+      "surveyLine": 45,
+      "listedVersion": "2511.15141v2",
+      "version": "2511.15141v2",
+      "pdfSha256": "9afbca46befdc7b4d376bec6889fc2449cf2d2792eb905c68443ebe99caf9620",
+      "page": 3,
+      "referencePage": 5,
+      "reference": 3,
+      "note": "The datasets paragraph names four domains and identifies the latest release via Hou et al.",
+      "labels": [
+        {
+          "reported": "Amazon Reviews (Arts, Crafts & Sewing)",
+          "previous": "Amazon Arts, Crafts and Sewing",
+          "current": "Amazon 2023 Arts, Crafts and Sewing",
+          "inferred": true,
+          "blocks": 10
+        },
+        {
+          "reported": "Amazon Reviews (Beauty & Personal Care)",
+          "previous": "Amazon Beauty and Personal Care",
+          "current": "Amazon 2023 Beauty and Personal Care",
+          "inferred": true,
+          "blocks": 10
+        },
+        {
+          "reported": "Amazon Reviews (Sports & Outdoors)",
+          "previous": "Amazon Sports and Outdoors",
+          "current": "Amazon 2023 Sports and Outdoors",
+          "inferred": true,
+          "blocks": 10
+        },
+        {
+          "reported": "Amazon Reviews (Toys & Games)",
+          "previous": "Amazon Toys and Games",
+          "current": "Amazon 2023 Toys and Games",
+          "inferred": true,
+          "blocks": 10
+        }
+      ]
+    },
+    {
+      "source": "doi:10.1145/3705328.3748077",
+      "surveyLine": 50,
+      "listedVersion": "2501.19232v2",
+      "version": "2501.19232v2",
+      "pdfSha256": "49c9e085b7b44c922015b41d504b29891d2f1e32e651ed171f84d821447ebdc2",
+      "page": 6,
+      "referencePage": 9,
+      "reference": 14,
+      "note": "The three Amazon categories share one reference to Hou et al. Steam is separate.",
+      "labels": [
+        {
+          "reported": "Amazon Industrial & Scientific",
+          "previous": "Amazon Industrial and Scientific",
+          "current": "Amazon 2023 Industrial and Scientific",
+          "inferred": true,
+          "blocks": 2
+        },
+        {
+          "reported": "Amazon Musical Instruments",
+          "previous": "Amazon Musical Instruments",
+          "current": "Amazon 2023 Musical Instruments",
+          "inferred": true,
+          "blocks": 2
+        },
+        {
+          "reported": "Amazon Video Games",
+          "previous": "Amazon Video Games",
+          "current": "Amazon 2023 Video Games",
+          "inferred": true,
+          "blocks": 2
+        }
+      ]
+    },
+    {
+      "source": "doi:10.1145/3805712.3809952",
+      "surveyLine": 62,
+      "listedVersion": "2604.27599v1",
+      "version": "2604.27599v1",
+      "pdfSha256": "ee55902e8fe8d0091a37297f1b5889e97bbc5c9e7da092b41e9837078dae9b7c",
+      "page": 3,
+      "referencePage": 5,
+      "reference": 11,
+      "note": "The authors attribute Amazon Books to Hou et al. MovieLens-32M is separate.",
+      "labels": [
+        {
+          "reported": "Amazon Books",
+          "previous": "Amazon Books",
+          "current": "Amazon 2023 Books",
+          "inferred": true,
+          "blocks": 14
+        }
+      ]
+    },
+    {
+      "source": "arxiv:2602.09445",
+      "surveyLine": 64,
+      "listedVersion": "2602.09445v1",
+      "version": "2602.09445v1",
+      "pdfSha256": "bde64bb7c5920a3663675ae0a1dd1717c6a591e0db39e4ecec121f3a810e02ce",
+      "page": 5,
+      "referencePage": 9,
+      "reference": 9,
+      "note": "The datasets paragraph explicitly gives the year and all four domains.",
+      "labels": [
+        {
+          "reported": "Arts, Crafts & Sewing",
+          "previous": "Arts, Crafts & Sewing",
+          "current": "Amazon 2023 Arts, Crafts and Sewing",
+          "inferred": false,
+          "blocks": 6
+        },
+        {
+          "reported": "Beauty & Personal Care",
+          "previous": "Beauty & Personal Care",
+          "current": "Amazon 2023 Beauty and Personal Care",
+          "inferred": false,
+          "blocks": 4
+        },
+        {
+          "reported": "Sports & Outdoors",
+          "previous": "Sports & Outdoors",
+          "current": "Amazon 2023 Sports and Outdoors",
+          "inferred": false,
+          "blocks": 6
+        },
+        {
+          "reported": "Toys & Games",
+          "previous": "Toys & Games",
+          "current": "Amazon 2023 Toys and Games",
+          "inferred": false,
+          "blocks": 6
+        }
+      ]
+    },
+    {
+      "source": "arxiv:2602.12612",
+      "surveyLine": 73,
+      "listedVersion": "2602.12612v1",
+      "version": "2602.12612v3",
+      "pdfSha256": "ba9a249b4c0c59b99d62629fdd190c1f19d88ce167900ddd1cc3588e2185fab8",
+      "page": 6,
+      "referencePage": 13,
+      "reference": 18,
+      "note": "The datasets paragraph names CDs, Electronics and Office with a shared citation to Hou et al. It spells the collection Amzaon.",
+      "labels": [
+        {
+          "reported": "Amazon CDs",
+          "previous": "Amazon CDs and Vinyl",
+          "current": "Amazon 2023 CDs and Vinyl",
+          "inferred": true,
+          "blocks": 8
+        },
+        {
+          "reported": "Amazon Electronics",
+          "previous": "Amazon Electronics",
+          "current": "Amazon 2023 Electronics",
+          "inferred": true,
+          "blocks": 8
+        },
+        {
+          "reported": "Amazon Office",
+          "previous": "Amazon Office Products",
+          "current": "Amazon 2023 Office Products",
+          "inferred": true,
+          "blocks": 2
+        }
+      ]
+    },
+    {
+      "source": "arxiv:2601.17787",
+      "surveyLine": 79,
+      "listedVersion": "2601.17787v1",
+      "version": "2601.17787v2",
+      "pdfSha256": "3633100ed8430bed0ba98f5575d2807508aa9e6c4265b45692cf6d844c33cad5",
+      "page": 6,
+      "referencePage": 11,
+      "reference": 13,
+      "note": "The text labels Musical Instruments as Amazon 23 on pages 2 and 7. Both categories cite Hou et al. on page 6.",
+      "labels": [
+        {
+          "reported": "Industrial and Scientific",
+          "previous": "Industrial and Scientific",
+          "current": "Amazon 2023 Industrial and Scientific",
+          "inferred": true,
+          "blocks": 4
+        },
+        {
+          "reported": "Musical Instruments",
+          "previous": "Musical Instruments",
+          "current": "Amazon 2023 Musical Instruments",
+          "inferred": false,
+          "blocks": 4
+        }
+      ]
+    }
+  ]
+}

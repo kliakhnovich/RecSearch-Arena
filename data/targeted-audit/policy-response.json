@@ -1,0 +1,80 @@
+{
+  "P01": {
+    "decision": "needs_review",
+    "page": 6,
+    "panel": "Table 1 and dataset description",
+    "reason": "The evaluated Shanghai and Beijing user logs are from Meituan; public availability is not established."
+  },
+  "P02": {
+    "decision": "eligible",
+    "page": 9,
+    "panel": "Table 2, Criteo AUC column",
+    "reason": "Offline CTR prediction compares distinct methods on public Criteo data.",
+    "methods": [
+      "DeepFM",
+      "DCN"
+    ],
+    "scores": [
+      0.7692,
+      0.7703
+    ],
+    "dataset": "Criteo",
+    "metric": "AUC"
+  },
+  "P03": {
+    "decision": "needs_review",
+    "page": 6,
+    "panel": "Figure 1, fairness-accuracy curves",
+    "reason": "Public-dataset method comparisons are plotted, but exact comparison scores are not printed and cannot be estimated from the chart."
+  },
+  "P04": {
+    "decision": "excluded",
+    "page": 1,
+    "panel": "Abstract, deployment study",
+    "reason": "The reported comparison is a live deployment rather than an offline public-dataset evaluation."
+  },
+  "P05": {
+    "decision": "excluded",
+    "page": 1,
+    "panel": "Abstract",
+    "reason": "The experiments assess training-data memorization and membership inference, not recommendation or search performance."
+  },
+  "P06": {
+    "decision": "excluded",
+    "page": 5,
+    "panel": "Table 3, geometric features",
+    "reason": "The reported geometric analysis does not compare recommendation or search performance."
+  },
+  "P07": {
+    "decision": "eligible",
+    "page": 7,
+    "panel": "Table 3, Douban-Book R@10 column",
+    "reason": "Offline recommendation comparisons evaluate distinct methods on public data.",
+    "methods": [
+      "LightGCN",
+      "SGL"
+    ],
+    "scores": [
+      0.0866,
+      0.0894
+    ],
+    "dataset": "Douban-Book",
+    "metric": "Recall@10"
+  },
+  "P08": {
+    "decision": "eligible",
+    "page": 6,
+    "panel": "Table 1, AUC row",
+    "reason": "Offline comparisons evaluate methods on the public Amazon Book dataset.",
+    "methods": [
+      "DIN",
+      "SIM-hard"
+    ],
+    "scores": [
+      67.69,
+      67.15
+    ],
+    "dataset": "Amazon Book",
+    "metric": "AUC (%)"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "byEdition": {
+    "alternate": {
+      "exactExamples": 8,
+      "excluded": 3,
+      "extracted": 8,
+      "missedPositiveWorks": 0,
+      "negativeRecords": 7,
+      "panels": 11,
+      "positive": 6,
+      "ranked": 8,
+      "readerPanelAgreement": 15,
+      "readerWorkAgreement": 17,
+      "works": 17
+    },
+    "pinned": {
+      "exactExamples": 6,
+      "excluded": 1,
+      "extracted": 6,
+      "missedPositiveWorks": 0,
+      "negativeRecords": 5,
+      "panels": 7,
+      "positive": 3,
+      "ranked": 4,
+      "readerPanelAgreement": 7,
+      "readerWorkAgreement": 9,
+      "works": 10
+    },
+    "repository": {
+      "exactExamples": 2,
+      "extracted": 2,
+      "missedPositiveWorks": 0,
+      "negativeRecords": 3,
+      "panels": 2,
+      "positive": 2,
+      "ranked": 1,
+      "readerPanelAgreement": 5,
+      "readerWorkAgreement": 5,
+      "works": 5
+    },
+    "textOnly": {
+      "exactExamples": 1,
+      "extracted": 1,
+      "missedPositiveWorks": 0,
+      "negativeRecords": 0,
+      "panels": 1,
+      "positive": 1,
+      "ranked": 1,
+      "readerPanelAgreement": 1,
+      "readerWorkAgreement": 1,
+      "works": 1
+    }
+  },
+  "panels": {
+    "W001": {},
+    "W003": {},
+    "W004": {
+      "Table 2": "exact",
+      "Table 3": "excluded"
+    },
+    "W005": {
+      "Table 2": "exact",
+      "Table 3": "exact"
+    },
+    "W006": {
+      "Table 2": "exact",
+      "Table 8": "excluded",
+      "Table 9": "excluded"
+    },
+    "W009": {},
+    "W013": {
+      "Figure 6": "exact",
+      "Table 2": "exact",
+      "Table 4": "exact",
+      "Table 6": "excluded"
+    },
+    "W014": {},
+    "W015": {},
+    "W016": {},
+    "W022": {},
+    "W023": {},
+    "W024": {},
+    "W025": {},
+    "W026": {
+      "Table 2": "exact"
+    },
+    "W027": {
+      "Table 1": "exact"
+    },
+    "W028": {},
+    "W029": {},
+    "W031": {},
+    "W032": {},
+    "W033": {},
+    "W034": {
+      "Table 2": "exact"
+    },
+    "W036": {},
+    "W037": {},
+    "W039": {
+      "Table 1": "exact",
+      "Table 3": "exact"
+    },
+    "W041": {},
+    "W042": {
+      "Table 2": "exact"
+    },
+    "W043": {},
+    "W044": {},
+    "W046": {
+      "Table 2": "exact"
+    },
+    "W047": {
+      "Table 3": "exact",
+      "Table 4": "exact"
+    },
+    "W049": {},
+    "W050": {
+      "Table 1": "exact"
+    }
+  },
+  "read": 33,
+  "readingsSha256": "ca51232d57fb4aaab2fd20c1961ae500d9496f9fbfc417e37d9095b3a7e33101",
+  "sample": 50,
+  "unavailable": [
+    "W002",
+    "W007",
+    "W008",
+    "W010",
+    "W011",
+    "W012",
+    "W017",
+    "W018",
+    "W019",
+    "W020",
+    "W021",
+    "W030",
+    "W035",
+    "W038",
+    "W040",
+    "W045",
+    "W048"
+  ]
+}

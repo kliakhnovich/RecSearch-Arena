@@ -1,0 +1,501 @@
+{
+  "Recommendation": {
+    "all": {
+      "works": 591,
+      "labels": {
+        "literal": 67865,
+        "other": 19960,
+        "citation": 1009
+      },
+      "scores": 88834,
+      "supported": 342,
+      "lost": 0,
+      "disputed": 198,
+      "reversals": 0,
+      "changes": [],
+      "matched": {
+        "works": 91,
+        "panels": 28398,
+        "datasetSwitch": 0.14796623462784225,
+        "cutoffSwitch": 0.03505122547177099,
+        "difference": 0.11291500915607125,
+        "work95": [
+          0.0974968666312468,
+          0.12811542054649344
+        ]
+      }
+    },
+    "cited": {
+      "works": 522,
+      "labels": {
+        "literal": 67515,
+        "citation": 1003
+      },
+      "scores": 68518,
+      "supported": 267,
+      "lost": 75,
+      "disputed": 149,
+      "reversals": 0,
+      "changes": [
+        {
+          "models": [
+            "D3",
+            "S-DPO"
+          ],
+          "before": {
+            "works": 7,
+            "left": 3,
+            "right": 4,
+            "tied": 0
+          },
+          "after": {
+            "works": 6,
+            "left": 3,
+            "right": 3,
+            "tied": 0
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "DCNv2",
+            "DeepFM"
+          ],
+          "before": {
+            "works": 12,
+            "left": 6,
+            "right": 5,
+            "tied": 1
+          },
+          "after": {
+            "works": 7,
+            "left": 3,
+            "right": 3,
+            "tied": 1
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "DIF-SR",
+            "NOVA"
+          ],
+          "before": {
+            "works": 6,
+            "left": 3,
+            "right": 3,
+            "tied": 0
+          },
+          "after": {
+            "works": 5,
+            "left": 3,
+            "right": 2,
+            "tied": 0
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "DIN",
+            "DeepFM"
+          ],
+          "before": {
+            "works": 6,
+            "left": 2,
+            "right": 3,
+            "tied": 1
+          },
+          "after": {
+            "works": 5,
+            "left": 2,
+            "right": 2,
+            "tied": 1
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "GRU4Rec",
+            "LightGCN"
+          ],
+          "before": {
+            "works": 13,
+            "left": 6,
+            "right": 6,
+            "tied": 1
+          },
+          "after": {
+            "works": 11,
+            "left": 4,
+            "right": 6,
+            "tied": 1
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "GRU4Rec",
+            "P5-CID"
+          ],
+          "before": {
+            "works": 6,
+            "left": 3,
+            "right": 3,
+            "tied": 0
+          },
+          "after": {
+            "works": 5,
+            "left": 2,
+            "right": 3,
+            "tied": 0
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "HSTU",
+            "LC-Rec"
+          ],
+          "before": {
+            "works": 9,
+            "left": 4,
+            "right": 4,
+            "tied": 1
+          },
+          "after": {
+            "works": 6,
+            "left": 1,
+            "right": 4,
+            "tied": 1
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "ItemKNN",
+            "LightGCN"
+          ],
+          "before": {
+            "works": 7,
+            "left": 3,
+            "right": 3,
+            "tied": 1
+          },
+          "after": {
+            "works": 5,
+            "left": 3,
+            "right": 2,
+            "tied": 0
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "LightGCN",
+            "NCF"
+          ],
+          "before": {
+            "works": 7,
+            "left": 4,
+            "right": 3,
+            "tied": 0
+          },
+          "after": {
+            "works": 6,
+            "left": 3,
+            "right": 3,
+            "tied": 0
+          },
+          "change": "tie"
+        }
+      ],
+      "matched": {
+        "works": 79,
+        "panels": 19564,
+        "datasetSwitch": 0.16439613742369766,
+        "cutoffSwitch": 0.03540900282347867,
+        "difference": 0.12898713460021896,
+        "work95": [
+          0.10657847141732307,
+          0.15376700175962288
+        ]
+      }
+    },
+    "literal": {
+      "works": 514,
+      "labels": {
+        "literal": 67446
+      },
+      "scores": 67446,
+      "supported": 259,
+      "lost": 83,
+      "disputed": 144,
+      "reversals": 1,
+      "changes": [
+        {
+          "models": [
+            "D3",
+            "S-DPO"
+          ],
+          "before": {
+            "works": 7,
+            "left": 3,
+            "right": 4,
+            "tied": 0
+          },
+          "after": {
+            "works": 6,
+            "left": 3,
+            "right": 3,
+            "tied": 0
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "DCNv2",
+            "DeepFM"
+          ],
+          "before": {
+            "works": 12,
+            "left": 6,
+            "right": 5,
+            "tied": 1
+          },
+          "after": {
+            "works": 7,
+            "left": 3,
+            "right": 3,
+            "tied": 1
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "DIF-SR",
+            "NOVA"
+          ],
+          "before": {
+            "works": 6,
+            "left": 3,
+            "right": 3,
+            "tied": 0
+          },
+          "after": {
+            "works": 5,
+            "left": 3,
+            "right": 2,
+            "tied": 0
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "DIN",
+            "DeepFM"
+          ],
+          "before": {
+            "works": 6,
+            "left": 2,
+            "right": 3,
+            "tied": 1
+          },
+          "after": {
+            "works": 5,
+            "left": 2,
+            "right": 2,
+            "tied": 1
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "GRU4Rec",
+            "LightGCN"
+          ],
+          "before": {
+            "works": 13,
+            "left": 6,
+            "right": 6,
+            "tied": 1
+          },
+          "after": {
+            "works": 11,
+            "left": 4,
+            "right": 6,
+            "tied": 1
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "GRU4Rec",
+            "P5-CID"
+          ],
+          "before": {
+            "works": 6,
+            "left": 3,
+            "right": 3,
+            "tied": 0
+          },
+          "after": {
+            "works": 5,
+            "left": 2,
+            "right": 3,
+            "tied": 0
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "HSTU",
+            "LC-Rec"
+          ],
+          "before": {
+            "works": 9,
+            "left": 4,
+            "right": 4,
+            "tied": 1
+          },
+          "after": {
+            "works": 6,
+            "left": 1,
+            "right": 4,
+            "tied": 1
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "ItemKNN",
+            "LightGCN"
+          ],
+          "before": {
+            "works": 7,
+            "left": 3,
+            "right": 3,
+            "tied": 1
+          },
+          "after": {
+            "works": 5,
+            "left": 3,
+            "right": 2,
+            "tied": 0
+          },
+          "change": "tie"
+        },
+        {
+          "models": [
+            "LightGCN",
+            "NCF"
+          ],
+          "before": {
+            "works": 7,
+            "left": 4,
+            "right": 3,
+            "tied": 0
+          },
+          "after": {
+            "works": 5,
+            "left": 2,
+            "right": 3,
+            "tied": 0
+          },
+          "change": "reversal"
+        }
+      ],
+      "matched": {
+        "works": 78,
+        "panels": 19433,
+        "datasetSwitch": 0.1640571174591747,
+        "cutoffSwitch": 0.0349821658074164,
+        "difference": 0.12907495165175825,
+        "work95": [
+          0.10609429845230482,
+          0.15466748817592832
+        ]
+      }
+    }
+  },
+  "Search": {
+    "all": {
+      "works": 318,
+      "labels": {
+        "other": 17161,
+        "literal": 21054,
+        "citation": 32
+      },
+      "scores": 38247,
+      "supported": 26,
+      "lost": 0,
+      "disputed": 16,
+      "reversals": 0,
+      "changes": []
+    },
+    "cited": {
+      "works": 228,
+      "labels": {
+        "literal": 20506,
+        "citation": 30
+      },
+      "scores": 20536,
+      "supported": 14,
+      "lost": 12,
+      "disputed": 11,
+      "reversals": 0,
+      "changes": [
+        {
+          "models": [
+            "BM25",
+            "SBERT"
+          ],
+          "before": {
+            "works": 6,
+            "left": 2,
+            "right": 3,
+            "tied": 1
+          },
+          "after": {
+            "works": 5,
+            "left": 2,
+            "right": 2,
+            "tied": 1
+          },
+          "change": "tie"
+        }
+      ]
+    },
+    "literal": {
+      "works": 227,
+      "labels": {
+        "literal": 20506
+      },
+      "scores": 20506,
+      "supported": 14,
+      "lost": 12,
+      "disputed": 11,
+      "reversals": 0,
+      "changes": [
+        {
+          "models": [
+            "BM25",
+            "SBERT"
+          ],
+          "before": {
+            "works": 6,
+            "left": 2,
+            "right": 3,
+            "tied": 1
+          },
+          "after": {
+            "works": 5,
+            "left": 2,
+            "right": 2,
+            "tied": 1
+          },
+          "change": "tie"
+        }
+      ]
+    }
+  }
+}

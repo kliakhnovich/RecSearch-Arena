@@ -1,0 +1,147 @@
+{
+  "graph": "942888c392e32a8bb70cca9434713c4145239cb8ed77209d7d5bef37639aee13",
+  "experimentsInControls": {
+    "G02": 0,
+    "G03": 0
+  },
+  "total": {
+    "columns": 43,
+    "cells": 459,
+    "pairs": 2676,
+    "matched": 459,
+    "exact": 459,
+    "recovered": 2676,
+    "correct": 2676,
+    "reversed": 0,
+    "tieChanges": 0,
+    "sourceTies": 11
+  },
+  "equalWorkFractions": {
+    "matched": 1.0,
+    "exact": 1.0,
+    "recovered": 1.0,
+    "correct": 1.0
+  },
+  "papers": {
+    "G01": {
+      "counts": {
+        "columns": 3,
+        "cells": 27,
+        "pairs": 108,
+        "matched": 27,
+        "exact": 27,
+        "recovered": 108,
+        "correct": 108,
+        "reversed": 0,
+        "tieChanges": 0,
+        "sourceTies": 2
+      },
+      "issues": []
+    },
+    "G04": {
+      "counts": {
+        "columns": 6,
+        "cells": 90,
+        "pairs": 630,
+        "matched": 90,
+        "exact": 90,
+        "recovered": 630,
+        "correct": 630,
+        "reversed": 0,
+        "tieChanges": 0,
+        "sourceTies": 1
+      },
+      "issues": []
+    },
+    "G05": {
+      "counts": {
+        "columns": 3,
+        "cells": 12,
+        "pairs": 18,
+        "matched": 12,
+        "exact": 12,
+        "recovered": 18,
+        "correct": 18,
+        "reversed": 0,
+        "tieChanges": 0,
+        "sourceTies": 0
+      },
+      "issues": []
+    },
+    "G06": {
+      "counts": {
+        "columns": 2,
+        "cells": 8,
+        "pairs": 12,
+        "matched": 8,
+        "exact": 8,
+        "recovered": 12,
+        "correct": 12,
+        "reversed": 0,
+        "tieChanges": 0,
+        "sourceTies": 0
+      },
+      "issues": []
+    },
+    "G07": {
+      "counts": {
+        "columns": 3,
+        "cells": 60,
+        "pairs": 570,
+        "matched": 60,
+        "exact": 60,
+        "recovered": 570,
+        "correct": 570,
+        "reversed": 0,
+        "tieChanges": 0,
+        "sourceTies": 1
+      },
+      "issues": []
+    },
+    "G08": {
+      "counts": {
+        "columns": 8,
+        "cells": 120,
+        "pairs": 840,
+        "matched": 120,
+        "exact": 120,
+        "recovered": 840,
+        "correct": 840,
+        "reversed": 0,
+        "tieChanges": 0,
+        "sourceTies": 5
+      },
+      "issues": []
+    },
+    "G09": {
+      "counts": {
+        "columns": 8,
+        "cells": 72,
+        "pairs": 288,
+        "matched": 72,
+        "exact": 72,
+        "recovered": 288,
+        "correct": 288,
+        "reversed": 0,
+        "tieChanges": 0,
+        "sourceTies": 2
+      },
+      "issues": []
+    },
+    "G10": {
+      "counts": {
+        "columns": 10,
+        "cells": 70,
+        "pairs": 210,
+        "matched": 70,
+        "exact": 70,
+        "recovered": 210,
+        "correct": 210,
+        "reversed": 0,
+        "tieChanges": 0,
+        "sourceTies": 0
+      },
+      "issues": []
+    }
+  }
+}

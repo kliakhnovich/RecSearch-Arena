@@ -1,0 +1,107 @@
+{
+  "source": "arxiv:2603.03761",
+  "table": "Table 2",
+  "page": 7,
+  "model": "AgentRec",
+  "modelId": "m_16bc4dd6d341ce15c793311c",
+  "label": "AgentRec (KaLM-v2.5*)",
+  "evidence": "https://arxiv.org/pdf/2603.03761v2#page=19",
+  "pdfSha256": "e9c43498d6a8a02a59472ee02ec4f62ba70881643655b56dba2a7510f29b672d",
+  "testSample": 1000,
+  "otherMethods": "full test set",
+  "candidatesPerQuery": 1000,
+  "beforeSha256": "db239e8c6de0d85b51a17ac6b81964fc69ceb98f48418a2b3a3dff952db1a976",
+  "afterSha256": "8c10611c459d33d53b19a7b04a445e70d343a48805099bc6c7f73c2ae8f4f2af",
+  "excluded": [
+    {
+      "experiment": "e_0f0798129c2eeeec0efdb5df",
+      "dataset": "AGENTSELECT Part III (compositional agents)",
+      "metric": "F1@10",
+      "score": 0.568
+    },
+    {
+      "experiment": "e_1cb242befaf50a95d54b3ec9",
+      "dataset": "AGENTSELECT Part I (LLM-only agents)",
+      "metric": "Recall@10",
+      "score": 0.292
+    },
+    {
+      "experiment": "e_54a6206ac8a2484d44b32305",
+      "dataset": "AGENTSELECT Part III (compositional agents)",
+      "metric": "Recall@10",
+      "score": 0.852
+    },
+    {
+      "experiment": "e_5da4edc737a079f05ac549b5",
+      "dataset": "AGENTSELECT Part III (compositional agents)",
+      "metric": "NDCG@10",
+      "score": 0.8118
+    },
+    {
+      "experiment": "e_5e6985b085c0bb2af7845fd1",
+      "dataset": "AGENTSELECT Part I (LLM-only agents)",
+      "metric": "Precision@10",
+      "score": 0.282
+    },
+    {
+      "experiment": "e_7106b6c37e6010fe9c8289a5",
+      "dataset": "AGENTSELECT Part III (compositional agents)",
+      "metric": "MRR@10",
+      "score": 0.8353
+    },
+    {
+      "experiment": "e_7dc1d526e97b5fc6ae7a6e4a",
+      "dataset": "AGENTSELECT Part II (toolkit-only agents)",
+      "metric": "Recall@10",
+      "score": 0.97
+    },
+    {
+      "experiment": "e_8e3c091ee742912cda1794da",
+      "dataset": "AGENTSELECT Part II (toolkit-only agents)",
+      "metric": "NDCG@10",
+      "score": 0.8859
+    },
+    {
+      "experiment": "e_a05f91be4c07a7f9c0666edd",
+      "dataset": "AGENTSELECT Part II (toolkit-only agents)",
+      "metric": "MRR@10",
+      "score": 0.8584
+    },
+    {
+      "experiment": "e_a1cfe196bdcee7238b6bc237",
+      "dataset": "AGENTSELECT Part II (toolkit-only agents)",
+      "metric": "F1@10",
+      "score": 0.1764
+    },
+    {
+      "experiment": "e_a7393e3d848a8b57cc5345dc",
+      "dataset": "AGENTSELECT Part III (compositional agents)",
+      "metric": "Precision@10",
+      "score": 0.426
+    },
+    {
+      "experiment": "e_becf72807142178eef350894",
+      "dataset": "AGENTSELECT Part I (LLM-only agents)",
+      "metric": "MRR@10",
+      "score": 0.3805
+    },
+    {
+      "experiment": "e_c18d0327660c50aed46d4b59",
+      "dataset": "AGENTSELECT Part I (LLM-only agents)",
+      "metric": "F1@10",
+      "score": 0.2858
+    },
+    {
+      "experiment": "e_c9e6d03b6d3b22c9d95df876",
+      "dataset": "AGENTSELECT Part II (toolkit-only agents)",
+      "metric": "Precision@10",
+      "score": 0.097
+    },
+    {
+      "experiment": "e_d0d7c8c701f0b688f9b4ec24",
+      "dataset": "AGENTSELECT Part I (LLM-only agents)",
+      "metric": "NDCG@10",
+      "score": 0.2732
+    }
+  ]
+}

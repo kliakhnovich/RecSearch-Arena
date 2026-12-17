@@ -1,0 +1,2590 @@
+[
+  {
+    "title": "A Control Function Framework for Mitigating Position Bias in Learning to Rank Systems",
+    "track": "Long Papers",
+    "pdfStart": 47,
+    "pdfEnd": 57,
+    "printedStart": 1,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831824"
+  },
+  {
+    "title": "A Redundancy Reduction Approach for Controllable Sequential Recommendations",
+    "track": "Long Papers",
+    "pdfStart": 58,
+    "pdfEnd": 67,
+    "printedStart": 12,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 2,
+    "extractedPdfPage": 63,
+    "doi": "10.1145/3773078.3831830"
+  },
+  {
+    "title": "Adaptive Retraining of Recommender Systems via Reinforcement Learning",
+    "track": "Long Papers",
+    "pdfStart": 68,
+    "pdfEnd": 77,
+    "printedStart": 22,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831804"
+  },
+  {
+    "title": "Addressing Cross-Stage Decoupling of Semantic and Collaborative Signals in Generative Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 78,
+    "pdfEnd": 87,
+    "printedStart": 32,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831736"
+  },
+  {
+    "title": "Automated Selection-based Mixture-of-Experts with Dual-stage Input–Target Pattern Learning for Sequential Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 88,
+    "pdfEnd": 98,
+    "printedStart": 42,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831791"
+  },
+  {
+    "title": "Beyond Fixed Depths and Widths: Optimizing Textual Decoding Tries in LLM-based Generative Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 99,
+    "pdfEnd": 111,
+    "printedStart": 53,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 1,
+    "extractedPdfPage": 105,
+    "doi": "10.1145/3773078.3831786"
+  },
+  {
+    "title": "Bilateral Intent-Enhanced Sequential Recommendation with Embedding Perturbation-Based Contrastive Learning",
+    "track": "Long Papers",
+    "pdfStart": 112,
+    "pdfEnd": 121,
+    "printedStart": 66,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831827"
+  },
+  {
+    "title": "BiLPR: Bidirectional Teacher-Student Agent Interaction for Context-Aware Learning Path Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 122,
+    "pdfEnd": 131,
+    "printedStart": 76,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831772"
+  },
+  {
+    "title": "Bridge the Unseen Gap: Enhancing Non-overlapping Cross-domain CTR Prediction via Profile Retrieval",
+    "track": "Long Papers",
+    "pdfStart": 132,
+    "pdfEnd": 141,
+    "printedStart": 86,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831834"
+  },
+  {
+    "title": "Calibrating User Preferences for Cross-Domain Recommendation via Target-Guided Representation Mapping",
+    "track": "Long Papers",
+    "pdfStart": 142,
+    "pdfEnd": 150,
+    "printedStart": 96,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831755"
+  },
+  {
+    "title": "Coarse-to-Fine Long-term Interest Modeling for Generative Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 151,
+    "pdfEnd": 160,
+    "printedStart": 105,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 2,
+    "extractedPdfPage": 157,
+    "doi": "10.1145/3773078.3831769"
+  },
+  {
+    "title": "CoFiRec: Coarse-to-Fine Tokenization for Generative Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 161,
+    "pdfEnd": 170,
+    "printedStart": 115,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 1,
+    "extractedPdfPage": 166,
+    "doi": "10.1145/3773078.3831740"
+  },
+  {
+    "title": "CONGA: Continual Neural Gated Architecture for Long-History Sequential Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 171,
+    "pdfEnd": 180,
+    "printedStart": 125,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 4,
+    "extractedPdfPage": 178,
+    "doi": "10.1145/3773078.3831761"
+  },
+  {
+    "title": "Consensus vs. Dissent: Dynamic LLM Modeling of Subjective Preferences in Group Recommenders",
+    "track": "Long Papers",
+    "pdfStart": 181,
+    "pdfEnd": 190,
+    "printedStart": 135,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831775"
+  },
+  {
+    "title": "Dart: Adaptive Tweedie Objective Mitigates the σ Escape Route in Cross-Platform Popularity Prediction",
+    "track": "Long Papers",
+    "pdfStart": 191,
+    "pdfEnd": 199,
+    "printedStart": 145,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831839"
+  },
+  {
+    "title": "Decoupled Learning and Selection in Slate Recommendation for Privacy and Stability Under Noisy Scores",
+    "track": "Long Papers",
+    "pdfStart": 200,
+    "pdfEnd": 208,
+    "printedStart": 154,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831836"
+  },
+  {
+    "title": "Do We Care About Personalization and Explainability? An Interview Study with News Recommendation Engineers",
+    "track": "Long Papers",
+    "pdfStart": 209,
+    "pdfEnd": 218,
+    "printedStart": 163,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831744"
+  },
+  {
+    "title": "Do We Really Need LLMs to Augment All? A Selective Augmentation Framework with Lightweight Language Models for Multimodal CTR Prediction",
+    "track": "Long Papers",
+    "pdfStart": 219,
+    "pdfEnd": 227,
+    "printedStart": 173,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831810"
+  },
+  {
+    "title": "DP-Rec: Towards Dynamic Patching for Efficient Long-Sequence Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 228,
+    "pdfEnd": 237,
+    "printedStart": 182,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 3,
+    "extractedPdfPage": 234,
+    "doi": "10.1145/3773078.3831823"
+  },
+  {
+    "title": "DPGFlow: Decoupled Preference Guided Flow Matching for Cross Domain Sequential Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 238,
+    "pdfEnd": 246,
+    "printedStart": 192,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831749"
+  },
+  {
+    "title": "DPGR: Dual-Domain Spatiotemporal Generative Retrieval for Intent-Aware Local Life Service Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 247,
+    "pdfEnd": 257,
+    "printedStart": 201,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 1,
+    "extractedPdfPage": 254,
+    "doi": "10.1145/3773078.3831742"
+  },
+  {
+    "title": "Empowering Cross-Domain Sequential Recommendation with Hybrid Tokenization and Serial- Parallel Decoding",
+    "track": "Long Papers",
+    "pdfStart": 258,
+    "pdfEnd": 267,
+    "printedStart": 212,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831777"
+  },
+  {
+    "title": "FASC: A Feature Aspect-Level Sentiment Consistency Framework for Explainable Recommendation Evaluation",
+    "track": "Long Papers",
+    "pdfStart": 268,
+    "pdfEnd": 277,
+    "printedStart": 222,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831792"
+  },
+  {
+    "title": "FiCoRec: Fine-Grained Contrastive Learning with Dual Aggregation for Sequential Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 278,
+    "pdfEnd": 287,
+    "printedStart": 232,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831797"
+  },
+  {
+    "title": "From Constraint to Control: Modeling Expected Fairness in Ranking Systems",
+    "track": "Long Papers",
+    "pdfStart": 288,
+    "pdfEnd": 296,
+    "printedStart": 242,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831808"
+  },
+  {
+    "title": "GateBoxGCN: Hard-Soft Gated Box Embeddings with Graph Convolution for Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 297,
+    "pdfEnd": 306,
+    "printedStart": 251,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831765"
+  },
+  {
+    "title": "Generalized Position-Based Model: Rethinking Position Weights in Ranking Off-Policy Evaluation",
+    "track": "Long Papers",
+    "pdfStart": 307,
+    "pdfEnd": 316,
+    "printedStart": 261,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831731"
+  },
+  {
+    "title": "Generating Personalized Images for Sparse-Interaction Users with Uncertainty-Aware Retrieval and Dense Knowledge Guidance",
+    "track": "Long Papers",
+    "pdfStart": 317,
+    "pdfEnd": 326,
+    "printedStart": 271,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831767"
+  },
+  {
+    "title": "Give the Long-tail More SPACE: Promoting Provider Fairness in Next POI Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 327,
+    "pdfEnd": 336,
+    "printedStart": 281,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831832"
+  },
+  {
+    "title": "GSPRec: On Improving Item Representations in Graph Signal Processing for Collaborative Filtering",
+    "track": "Long Papers",
+    "pdfStart": 337,
+    "pdfEnd": 345,
+    "printedStart": 291,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831790"
+  },
+  {
+    "title": "GTP: Mitigating Popularity Bias in PLM-based Sequential Recommendation via Group-Aware Token Pruning",
+    "track": "Long Papers",
+    "pdfStart": 346,
+    "pdfEnd": 355,
+    "printedStart": 300,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831805"
+  },
+  {
+    "title": "Hamiltonian Spectral-Temporal Dissipative Dynamics for Sequential Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 356,
+    "pdfEnd": 365,
+    "printedStart": 310,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 2,
+    "extractedPdfPage": 361,
+    "doi": "10.1145/3773078.3831793"
+  },
+  {
+    "title": "Improving Rare Medication Recommendation with Counterfactual Data Augmentation and Large Language Models",
+    "track": "Long Papers",
+    "pdfStart": 366,
+    "pdfEnd": 374,
+    "printedStart": 320,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831753"
+  },
+  {
+    "title": "Information-Aware Long Sequence Compression for Sequential Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 375,
+    "pdfEnd": 384,
+    "printedStart": 329,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 2,
+    "extractedPdfPage": 381,
+    "doi": "10.1145/3773078.3831795"
+  },
+  {
+    "title": "Inverse Theory of Mind Modeling for Content Recommendation: From Web Browsing to Dynamic Intelligent Interfaces",
+    "track": "Long Papers",
+    "pdfStart": 385,
+    "pdfEnd": 395,
+    "printedStart": 339,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831787"
+  },
+  {
+    "title": "Learning Sparse Representations of Multimodal Content for Enhanced Cold Item Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 396,
+    "pdfEnd": 405,
+    "printedStart": 350,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831760"
+  },
+  {
+    "title": "MaskPoison: Intent-Guided Poisoning Attacks on Sequential Recommendation via Masked Discrete Diffusion",
+    "track": "Long Papers",
+    "pdfStart": 406,
+    "pdfEnd": 415,
+    "printedStart": 360,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831778"
+  },
+  {
+    "title": "Membership Inference Attacks on In-Context Learning Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 416,
+    "pdfEnd": 425,
+    "printedStart": 370,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831733"
+  },
+  {
+    "title": "MODE: Mutual Optimality in Direct Effects of Reciprocal Recommendations in Matching Markets",
+    "track": "Long Papers",
+    "pdfStart": 426,
+    "pdfEnd": 435,
+    "printedStart": 380,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831764"
+  },
+  {
+    "title": "Not All Branches Are Equal: Adaptive Semantic ID Construction for Generative Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 436,
+    "pdfEnd": 445,
+    "printedStart": 390,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831756"
+  },
+  {
+    "title": "On Reranking Space for Multi-Tenant Retrieval with Adapted Queries",
+    "track": "Long Papers",
+    "pdfStart": 446,
+    "pdfEnd": 455,
+    "printedStart": 400,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831781"
+  },
+  {
+    "title": "On the Convergent Validity of Offline Evaluation Designs for Recommender Systems",
+    "track": "Long Papers",
+    "pdfStart": 456,
+    "pdfEnd": 464,
+    "printedStart": 410,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831818"
+  },
+  {
+    "title": "Probabilistic Residual Learning for Online Recommendations",
+    "track": "Long Papers",
+    "pdfStart": 465,
+    "pdfEnd": 473,
+    "printedStart": 419,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831754"
+  },
+  {
+    "title": "Purifying Interaction Sequences: Topology-Aware Spectral Denoising for Side-Information Integrated Sequential Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 474,
+    "pdfEnd": 482,
+    "printedStart": 428,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831773"
+  },
+  {
+    "title": "RecRec: Latent Interests Recursive Reasoning for Sequential Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 483,
+    "pdfEnd": 492,
+    "printedStart": 437,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 3,
+    "extractedPdfPage": 489,
+    "doi": "10.1145/3773078.3831821"
+  },
+  {
+    "title": "Reducing Perceived Polarization through Affect-Balanced News Reframing",
+    "track": "Long Papers",
+    "pdfStart": 493,
+    "pdfEnd": 502,
+    "printedStart": 447,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831751"
+  },
+  {
+    "title": "Residual Dominance as a Structural Account of Last-Item Reliance in Causal Self-Attention Recommenders",
+    "track": "Long Papers",
+    "pdfStart": 503,
+    "pdfEnd": 512,
+    "printedStart": 457,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831798"
+  },
+  {
+    "title": "Safety-Aware Next-POI Recommendation with Large Language Models",
+    "track": "Long Papers",
+    "pdfStart": 513,
+    "pdfEnd": 522,
+    "printedStart": 467,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831783"
+  },
+  {
+    "title": "SAGE: Sequence-level Adaptive Gradient Evolution for Generative Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 523,
+    "pdfEnd": 531,
+    "printedStart": 477,
+    "arenaStatus": "evidence only",
+    "extractedTable": 1,
+    "extractedPdfPage": 528,
+    "doi": "10.1145/3773078.3831745"
+  },
+  {
+    "title": "Simulating Diverse User Behavioral Stereotypes for Evaluating Agentic Conversational Recommenders",
+    "track": "Long Papers",
+    "pdfStart": 532,
+    "pdfEnd": 541,
+    "printedStart": 486,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831840"
+  },
+  {
+    "title": "SPEAR: Selection-aware Personalized End-to-end Adaptive Rewriting and Retrieval for Community Search",
+    "track": "Long Papers",
+    "pdfStart": 542,
+    "pdfEnd": 552,
+    "printedStart": 496,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831757"
+  },
+  {
+    "title": "Stabilizing Stability and Plasticity in Graph-based Continual Recommender System",
+    "track": "Long Papers",
+    "pdfStart": 553,
+    "pdfEnd": 562,
+    "printedStart": 507,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831837"
+  },
+  {
+    "title": "TAGRec: Tailness-Aware Gate for Sequential Recommendation under Long-Tailed Distributions",
+    "track": "Long Papers",
+    "pdfStart": 563,
+    "pdfEnd": 571,
+    "printedStart": 517,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831762"
+  },
+  {
+    "title": "The Cost of Continuous Time: Diagnosing Solver Sensitivity in Recommenders and Mitigating It via Training-Free Routing",
+    "track": "Long Papers",
+    "pdfStart": 572,
+    "pdfEnd": 579,
+    "printedStart": 526,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831774"
+  },
+  {
+    "title": "The Utility of LLMs in Recommender Systems Explanation Evaluation",
+    "track": "Long Papers",
+    "pdfStart": 580,
+    "pdfEnd": 589,
+    "printedStart": 534,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831835"
+  },
+  {
+    "title": "There’s Something About You: Epistemic Recommendation for Latent Interest Discovery",
+    "track": "Long Papers",
+    "pdfStart": 590,
+    "pdfEnd": 599,
+    "printedStart": 544,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831822"
+  },
+  {
+    "title": "Topology-Aware Tokenization for Generative Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 600,
+    "pdfEnd": 609,
+    "printedStart": 554,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831780"
+  },
+  {
+    "title": "Towards welfare-oriented recommendations in activity-travel behavior",
+    "track": "Long Papers",
+    "pdfStart": 610,
+    "pdfEnd": 619,
+    "printedStart": 564,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831788"
+  },
+  {
+    "title": "TRACE: Targeted Ranking-Aware Counterfactual Explanation for Sequential Recommendation",
+    "track": "Long Papers",
+    "pdfStart": 620,
+    "pdfEnd": 629,
+    "printedStart": 574,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 1,
+    "extractedPdfPage": 624,
+    "doi": "10.1145/3773078.3831796"
+  },
+  {
+    "title": "TSMOO: Solving Multi-Objective Experimentation with Constrained Thompson Sampling",
+    "track": "Long Papers",
+    "pdfStart": 630,
+    "pdfEnd": 638,
+    "printedStart": 584,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831812"
+  },
+  {
+    "title": "UniRec: A Unified Expressive-Aligned Generative Recommendation Framework for E-commerce",
+    "track": "Long Papers",
+    "pdfStart": 639,
+    "pdfEnd": 647,
+    "printedStart": 593,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831776"
+  },
+  {
+    "title": "When attention is bounded, structure matters: personalizing recommendation explanations under time constraints",
+    "track": "Long Papers",
+    "pdfStart": 648,
+    "pdfEnd": 656,
+    "printedStart": 602,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831820"
+  },
+  {
+    "title": "When Do Contrastive Explanations Really Matter in Recommender Systems?",
+    "track": "Long Papers",
+    "pdfStart": 657,
+    "pdfEnd": 667,
+    "printedStart": 611,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831752"
+  },
+  {
+    "title": "Zero-Observation User Reactivation with Gap-Driven Dimensional Gating",
+    "track": "Long Papers",
+    "pdfStart": 668,
+    "pdfEnd": 676,
+    "printedStart": 622,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831771"
+  },
+  {
+    "title": "A Causal Transformer Multi-Touch Attribution with Dual Debiasing and Explainable Visualization for Advertising Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 677,
+    "pdfEnd": 681,
+    "printedStart": 631,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831779"
+  },
+  {
+    "title": "Assessing Sentiment Semantics in KG-Based Explainable Recommender Systems",
+    "track": "Short Papers",
+    "pdfStart": 682,
+    "pdfEnd": 687,
+    "printedStart": 636,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831784"
+  },
+  {
+    "title": "Beyond Index-Only RoPE: Integrating Time and Order for Generative Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 688,
+    "pdfEnd": 692,
+    "printedStart": 642,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831831"
+  },
+  {
+    "title": "BookForYou: Leveraging BART-Generated Narrative Tropes for Content-Based Book Recommendations",
+    "track": "Short Papers",
+    "pdfStart": 693,
+    "pdfEnd": 698,
+    "printedStart": 647,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831814"
+  },
+  {
+    "title": "Candidate Retrieval for Provider Fairness under Severe Recommendation Imbalance",
+    "track": "Short Papers",
+    "pdfStart": 699,
+    "pdfEnd": 703,
+    "printedStart": 653,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831819"
+  },
+  {
+    "title": "Choosing What Matters: Query-Aware Multimodal Routing for Conversational Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 704,
+    "pdfEnd": 709,
+    "printedStart": 658,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831803"
+  },
+  {
+    "title": "Comparability for Recommendation Model Evaluation and Selection from a Multi-stakeholder Perspective",
+    "track": "Short Papers",
+    "pdfStart": 710,
+    "pdfEnd": 715,
+    "printedStart": 664,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831816"
+  },
+  {
+    "title": "Covariance-Aware Newton-Schulz Orthogonalization for Noise-Robust Sequential Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 716,
+    "pdfEnd": 720,
+    "printedStart": 670,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831766"
+  },
+  {
+    "title": "Distribution-Level Contrastive Supervision for Generative Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 721,
+    "pdfEnd": 725,
+    "printedStart": 675,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831770"
+  },
+  {
+    "title": "Dual Conditional Diffusion for Generative Cross-Domain Recommendation via Disentangled Knowledge Transfer",
+    "track": "Short Papers",
+    "pdfStart": 726,
+    "pdfEnd": 730,
+    "printedStart": 680,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831811"
+  },
+  {
+    "title": "GradSup: Gradient Superposition for Personalised and Scalable LLM Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 731,
+    "pdfEnd": 736,
+    "printedStart": 685,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831758"
+  },
+  {
+    "title": "Hierarchical GTV Estimation: Bridging the Gap between Container-Level Ranking and Item-Level Conversion",
+    "track": "Short Papers",
+    "pdfStart": 737,
+    "pdfEnd": 742,
+    "printedStart": 691,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831759"
+  },
+  {
+    "title": "Impression Share Prediction: An Offline Evaluation Task for Ranking Systems",
+    "track": "Short Papers",
+    "pdfStart": 743,
+    "pdfEnd": 747,
+    "printedStart": 697,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831809"
+  },
+  {
+    "title": "Interaction Modality and Trust: Investigating System-Driven Conversational Recommendation and Faceted Search",
+    "track": "Short Papers",
+    "pdfStart": 748,
+    "pdfEnd": 753,
+    "printedStart": 702,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831813"
+  },
+  {
+    "title": "LLM-as-a-Judge for Evaluating System Responses in Conversational Music Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 754,
+    "pdfEnd": 760,
+    "printedStart": 708,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831800"
+  },
+  {
+    "title": "On the Way to Explainable Course Recommendation: Enriching Graph-Based Modeling with Sequential Signals",
+    "track": "Short Papers",
+    "pdfStart": 761,
+    "pdfEnd": 767,
+    "printedStart": 715,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831826"
+  },
+  {
+    "title": "Personalized Recommendation Tool Learning via Autonomous Language Agents",
+    "track": "Short Papers",
+    "pdfStart": 768,
+    "pdfEnd": 773,
+    "printedStart": 722,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831794"
+  },
+  {
+    "title": "Position Bias Undermines Preference Consistency in Listwise LLM-Based Reranking",
+    "track": "Short Papers",
+    "pdfStart": 774,
+    "pdfEnd": 778,
+    "printedStart": 728,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831801"
+  },
+  {
+    "title": "PriCoRec: A Privacy-Aware Cloud–Device Collaborative Framework for Ad Recommendation under Feature Constraints",
+    "track": "Short Papers",
+    "pdfStart": 779,
+    "pdfEnd": 783,
+    "printedStart": 733,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831838"
+  },
+  {
+    "title": "Probing the LLMs for Generating User Profile of Session-based Social Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 784,
+    "pdfEnd": 788,
+    "printedStart": 738,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831732"
+  },
+  {
+    "title": "Scaling LLM-Enhanced Linear Autoencoders to Industrial-Size Catalogs",
+    "track": "Short Papers",
+    "pdfStart": 789,
+    "pdfEnd": 793,
+    "printedStart": 743,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831815"
+  },
+  {
+    "title": "Structure-Preserving Projection for Mitigating Modality Bias in LLM-Based Sequential Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 794,
+    "pdfEnd": 799,
+    "printedStart": 748,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831768"
+  },
+  {
+    "title": "Support Gap: Selecting Fixed-K Candidate Sets for Retained Personalized Headroom",
+    "track": "Short Papers",
+    "pdfStart": 800,
+    "pdfEnd": 803,
+    "printedStart": 754,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831828"
+  },
+  {
+    "title": "Surface Matching in Skill Recommenders: Incomplete Evaluation Hides Simplicity Bias",
+    "track": "Short Papers",
+    "pdfStart": 804,
+    "pdfEnd": 808,
+    "printedStart": 758,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831842"
+  },
+  {
+    "title": "Towards Efficient Hyperbolic Representation Learning for Recommender Systems",
+    "track": "Short Papers",
+    "pdfStart": 809,
+    "pdfEnd": 814,
+    "printedStart": 763,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831789"
+  },
+  {
+    "title": "Uncertainty-Aware Gated Context Fusion for Next POI Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 815,
+    "pdfEnd": 819,
+    "printedStart": 769,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831799"
+  },
+  {
+    "title": "Understanding ID-Text Complementarity in Sequential Recommendation",
+    "track": "Short Papers",
+    "pdfStart": 820,
+    "pdfEnd": 824,
+    "printedStart": 774,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831739"
+  },
+  {
+    "title": "When Fixed-Candidate Offline Evaluation Changes Model Selection in Two-Stage Recommenders",
+    "track": "Short Papers",
+    "pdfStart": 825,
+    "pdfEnd": 829,
+    "printedStart": 779,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831829"
+  },
+  {
+    "title": "A Position Paper on Recommender Systems in the Era of Autonomous Agents",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 830,
+    "pdfEnd": 834,
+    "printedStart": 784,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831734"
+  },
+  {
+    "title": "Backward and Inward: From Preferences to Personalization and the Safety Crisis Within Conversational Recommender Systems",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 835,
+    "pdfEnd": 840,
+    "printedStart": 789,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831802"
+  },
+  {
+    "title": "Beyond Passive Preference Inference: User-Governed Preference Memory and Calibrated Initiative in Recommender Systems",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 841,
+    "pdfEnd": 846,
+    "printedStart": 795,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831841"
+  },
+  {
+    "title": "Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 847,
+    "pdfEnd": 853,
+    "printedStart": 801,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831806"
+  },
+  {
+    "title": "EachMovie: archaeology of a first latent recommender system",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 854,
+    "pdfEnd": 858,
+    "printedStart": 808,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831738"
+  },
+  {
+    "title": "Forward and Outward: From Aggregate to Individual and Towards Human Understanding in Conversational Recommendation",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 859,
+    "pdfEnd": 864,
+    "printedStart": 813,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831807"
+  },
+  {
+    "title": "From Side Information and Knowledge Graphs to Large Language Models: Two Decades of Knowledge Integration in Recommender Systems",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 865,
+    "pdfEnd": 871,
+    "printedStart": 819,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831782"
+  },
+  {
+    "title": "From User–Item Edges to Exposure Allocation: Matching Evidence to Platform-Level Recommender Claims",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 872,
+    "pdfEnd": 876,
+    "printedStart": 826,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831833"
+  },
+  {
+    "title": "Some People Are Worth Recommending For: Twenty Years of Progress, Gaps, and Opportunities For and With Children at RecSys",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 877,
+    "pdfEnd": 883,
+    "printedStart": 831,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831735"
+  },
+  {
+    "title": "The Underrated Catalyst: Advancing Critiquing Towards Steerable and Next-Generation LLM Recommendations",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 884,
+    "pdfEnd": 889,
+    "printedStart": 838,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831763"
+  },
+  {
+    "title": "Towards the Human-Centered Study of Recommender System Providers",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 890,
+    "pdfEnd": 895,
+    "printedStart": 844,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831817"
+  },
+  {
+    "title": "User-Controlled Intent Layers for LLM-Mediated Personalization: A Research Agenda for Recommender Systems",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 896,
+    "pdfEnd": 901,
+    "printedStart": 850,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831743"
+  },
+  {
+    "title": "Who Are We Recommending To? Recommender Systems in the Agentic Web",
+    "track": "Past, Present and Future Papers",
+    "pdfStart": 902,
+    "pdfEnd": 906,
+    "printedStart": 856,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831785"
+  },
+  {
+    "title": "Are We Really Making Progress in Group Recommendation? Unmasking the Tie-Breaking Illusion",
+    "track": "Reproducibility Papers",
+    "pdfStart": 907,
+    "pdfEnd": 915,
+    "printedStart": 861,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831853"
+  },
+  {
+    "title": "Attacking and Defending Multi-Agent Collaborative Filtering Systems Through Connectivity",
+    "track": "Reproducibility Papers",
+    "pdfStart": 916,
+    "pdfEnd": 925,
+    "printedStart": 870,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831748"
+  },
+  {
+    "title": "Personalised Drug Recommender Systems based on Electronic Health Records: Reproducibility and External Validity",
+    "track": "Reproducibility Papers",
+    "pdfStart": 926,
+    "pdfEnd": 935,
+    "printedStart": 880,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831844"
+  },
+  {
+    "title": "We’ve Already Been There: A Study of Data Leakage in Ephemeral Group Recommender Systems",
+    "track": "Reproducibility Papers",
+    "pdfStart": 936,
+    "pdfEnd": 944,
+    "printedStart": 890,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831857"
+  },
+  {
+    "title": "Resource Papers Binge Watch: Reproducible Multimodal Benchmark Datasets for Large-Scale Movie Recommendation on MovieLens-10M and 20M",
+    "track": "Reproducibility Papers",
+    "pdfStart": 945,
+    "pdfEnd": 949,
+    "printedStart": 899,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831852"
+  },
+  {
+    "title": "hoploy: a Plugin-Based Inference Layer for Path-Based Explainable Recommendation over Knowledge Graphs",
+    "track": "Reproducibility Papers",
+    "pdfStart": 950,
+    "pdfEnd": 955,
+    "printedStart": 904,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831856"
+  },
+  {
+    "title": "JTH: A Dataset for Evaluating Cold-Start and Temporal Dynamics in Job Recommendation",
+    "track": "Reproducibility Papers",
+    "pdfStart": 956,
+    "pdfEnd": 960,
+    "printedStart": 910,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831846"
+  },
+  {
+    "title": "τ-Rec: A Verifiable Benchmark for Agentic Recommender Systems",
+    "track": "Reproducibility Papers",
+    "pdfStart": 961,
+    "pdfEnd": 965,
+    "printedStart": 915,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831847"
+  },
+  {
+    "title": "scikit-rec: A Unified, Extensible Recommendation Library with scikit-rec-agent, a Conversational Interface",
+    "track": "Reproducibility Papers",
+    "pdfStart": 966,
+    "pdfEnd": 972,
+    "printedStart": 920,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831851"
+  },
+  {
+    "title": "WatchLens: A Configurable Platform for Online Video Recommendation Experiments",
+    "track": "Reproducibility Papers",
+    "pdfStart": 973,
+    "pdfEnd": 978,
+    "printedStart": 927,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831858"
+  },
+  {
+    "title": "WorkRB: A Community-Driven Evaluation Framework for AI in the Work Domain",
+    "track": "Reproducibility Papers",
+    "pdfStart": 979,
+    "pdfEnd": 984,
+    "printedStart": 933,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831737"
+  },
+  {
+    "title": "A Framework for Value-Aligned Modeling and Robust Experimentation",
+    "track": "Industry Track",
+    "pdfStart": 985,
+    "pdfEnd": 996,
+    "printedStart": 939,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831893"
+  },
+  {
+    "title": "A Self-Triggered Agentic Push Recommendation System",
+    "track": "Industry Track",
+    "pdfStart": 997,
+    "pdfEnd": 1006,
+    "printedStart": 951,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831932"
+  },
+  {
+    "title": "A Unified Generative Re-ranking Framework with Adaptive Multi-objective Fusion",
+    "track": "Industry Track",
+    "pdfStart": 1007,
+    "pdfEnd": 1015,
+    "printedStart": 961,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831879"
+  },
+  {
+    "title": "Advancing Relevance Measurement with Vision–Language Models for Web-Scale Search",
+    "track": "Industry Track",
+    "pdfStart": 1016,
+    "pdfEnd": 1021,
+    "printedStart": 970,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831891"
+  },
+  {
+    "title": "Alignment + Accuracy: The Cascade Reward Representation for Preranking",
+    "track": "Industry Track",
+    "pdfStart": 1022,
+    "pdfEnd": 1030,
+    "printedStart": 976,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831885"
+  },
+  {
+    "title": "Attending to the Core: Core-Task Attention for Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1031,
+    "pdfEnd": 1039,
+    "printedStart": 985,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831902"
+  },
+  {
+    "title": "Bootstrapping Conversational Recommendation Agents At Spotify: Synthetic Data Generation and Self-Improvement Loops",
+    "track": "Industry Track",
+    "pdfStart": 1040,
+    "pdfEnd": 1049,
+    "printedStart": 994,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831910"
+  },
+  {
+    "title": "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music",
+    "track": "Industry Track",
+    "pdfStart": 1050,
+    "pdfEnd": 1057,
+    "printedStart": 1004,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831876"
+  },
+  {
+    "title": "Building a User Foundation Model for the Open Web",
+    "track": "Industry Track",
+    "pdfStart": 1058,
+    "pdfEnd": 1066,
+    "printedStart": 1012,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831931"
+  },
+  {
+    "title": "CAPTS: Channel-Aware, Preference-Aligned Trigger Selection for Multi-Channel Item-to-Item Retrieval",
+    "track": "Industry Track",
+    "pdfStart": 1067,
+    "pdfEnd": 1075,
+    "printedStart": 1021,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831883"
+  },
+  {
+    "title": "ConAlign: Conditional Alignment Framework for Balancing Biased and Unbiased Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1076,
+    "pdfEnd": 1084,
+    "printedStart": 1030,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831873"
+  },
+  {
+    "title": "DART - Drift Aware Ranking with forecasTing and uncertainty",
+    "track": "Industry Track",
+    "pdfStart": 1085,
+    "pdfEnd": 1093,
+    "printedStart": 1039,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831908"
+  },
+  {
+    "title": "DRanker: A Transformer-Based Multi-Task Ranking Model for the Disney+ Homepage",
+    "track": "Industry Track",
+    "pdfStart": 1094,
+    "pdfEnd": 1102,
+    "printedStart": 1048,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831875"
+  },
+  {
+    "title": "EGR: Embedding-Native Generative Retrieval with a Shared LLM",
+    "track": "Industry Track",
+    "pdfStart": 1103,
+    "pdfEnd": 1109,
+    "printedStart": 1057,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831916"
+  },
+  {
+    "title": "Embedding Subspace Partitioning for Dynamic Multi-Objective Retrieval",
+    "track": "Industry Track",
+    "pdfStart": 1110,
+    "pdfEnd": 1119,
+    "printedStart": 1064,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831892"
+  },
+  {
+    "title": "Entity Representation Learning Through Onsite-Offsite Graph for Pinterest Ads",
+    "track": "Industry Track",
+    "pdfStart": 1120,
+    "pdfEnd": 1127,
+    "printedStart": 1074,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831926"
+  },
+  {
+    "title": "FLUID: From Ephemeral IDs to Multimodal Semantic Codes for Billion-Scale Livestreaming Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1128,
+    "pdfEnd": 1137,
+    "printedStart": 1082,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831918"
+  },
+  {
+    "title": "From Exploitation to Balance: Efficient Retargeting Recommendation via DPO-Guided Slot Allocation",
+    "track": "Industry Track",
+    "pdfStart": 1138,
+    "pdfEnd": 1146,
+    "printedStart": 1092,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831888"
+  },
+  {
+    "title": "From M Passes to One: A MapReduce-Style Bootstrap for Pointwise Off-Policy Evaluation in Production Recommenders",
+    "track": "Industry Track",
+    "pdfStart": 1147,
+    "pdfEnd": 1155,
+    "printedStart": 1101,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831911"
+  },
+  {
+    "title": "From Placements to Pages: Modeling Recommendation Module Interactions with Sequential Transformer Neural Bandits",
+    "track": "Industry Track",
+    "pdfStart": 1156,
+    "pdfEnd": 1164,
+    "printedStart": 1110,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831913"
+  },
+  {
+    "title": "Generative Spatiotemporal Intent Sequence Recommendation via Implicit Reasoning in Amap",
+    "track": "Industry Track",
+    "pdfStart": 1165,
+    "pdfEnd": 1173,
+    "printedStart": 1119,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831861"
+  },
+  {
+    "title": "GenPage: Towards End-to-End Generative Homepage Construction at Netflix",
+    "track": "Industry Track",
+    "pdfStart": 1174,
+    "pdfEnd": 1183,
+    "printedStart": 1128,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831915"
+  },
+  {
+    "title": "GRIP: Generation and Reasoning for User Profile Completion",
+    "track": "Industry Track",
+    "pdfStart": 1184,
+    "pdfEnd": 1193,
+    "printedStart": 1138,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831924"
+  },
+  {
+    "title": "Guess Where You Go: Generative Next Point-of-Interest Recommendation in Amap",
+    "track": "Industry Track",
+    "pdfStart": 1194,
+    "pdfEnd": 1203,
+    "printedStart": 1148,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831863"
+  },
+  {
+    "title": "Heterogeneous Ranking in Industrial-Scale Recommender Systems: A Case Study",
+    "track": "Industry Track",
+    "pdfStart": 1204,
+    "pdfEnd": 1212,
+    "printedStart": 1158,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831848"
+  },
+  {
+    "title": "HIPA-Net: Heterogeneous Intent Projection Alignment for Feedback Calibration in CVR Prediction",
+    "track": "Industry Track",
+    "pdfStart": 1213,
+    "pdfEnd": 1222,
+    "printedStart": 1167,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831909"
+  },
+  {
+    "title": "Hybrid Retrieval and Multimodal Reranking for Item-to-Item Recommendation in a C2C Marketplace",
+    "track": "Industry Track",
+    "pdfStart": 1223,
+    "pdfEnd": 1229,
+    "printedStart": 1177,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831894"
+  },
+  {
+    "title": "Hypothesis-Driven Shelf Generation for Personalised Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1230,
+    "pdfEnd": 1238,
+    "printedStart": 1184,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831914"
+  },
+  {
+    "title": "IDProxy: CTR Prediction with Multimodal LLMs for Cold-Start Recommendation at Xiaohongshu",
+    "track": "Industry Track",
+    "pdfStart": 1239,
+    "pdfEnd": 1244,
+    "printedStart": 1193,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831874"
+  },
+  {
+    "title": "Interest Sequence for User Modeling in Industrial Short-Form Video Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1245,
+    "pdfEnd": 1251,
+    "printedStart": 1199,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831901"
+  },
+  {
+    "title": "Learned Cross-Task Relationships in Multi-Task Models",
+    "track": "Industry Track",
+    "pdfStart": 1252,
+    "pdfEnd": 1260,
+    "printedStart": 1206,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831878"
+  },
+  {
+    "title": "LLM Reasoning for Subjective Tasks: Failure Modes, Mitigation, and Dynamic Reasoning Routing",
+    "track": "Industry Track",
+    "pdfStart": 1261,
+    "pdfEnd": 1268,
+    "printedStart": 1215,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831929"
+  },
+  {
+    "title": "LLM-Based Re-Ranking for Real Estate Search",
+    "track": "Industry Track",
+    "pdfStart": 1269,
+    "pdfEnd": 1277,
+    "printedStart": 1223,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831907"
+  },
+  {
+    "title": "LLM-Based User Personas for Recommendations at Scale",
+    "track": "Industry Track",
+    "pdfStart": 1278,
+    "pdfEnd": 1287,
+    "printedStart": 1232,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831903"
+  },
+  {
+    "title": "LO-FAR: A Cost-Aware Local Filter for Sparse Feature Ranking in Industrial Ad Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1288,
+    "pdfEnd": 1297,
+    "printedStart": 1242,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831906"
+  },
+  {
+    "title": "Long-term User Engagement Optimization through Model-agnostic Downstream Rewards Learning",
+    "track": "Industry Track",
+    "pdfStart": 1298,
+    "pdfEnd": 1307,
+    "printedStart": 1252,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831912"
+  },
+  {
+    "title": "M2R: End-to-End Implicit Scenario Discovery for Multi-Scenario and Multi-Crowd Ranking at Taobao",
+    "track": "Industry Track",
+    "pdfStart": 1308,
+    "pdfEnd": 1317,
+    "printedStart": 1262,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831882"
+  },
+  {
+    "title": "MDGR: Masked Diffusion Generative Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1318,
+    "pdfEnd": 1327,
+    "printedStart": 1272,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 1,
+    "extractedPdfPage": 1323,
+    "doi": "10.1145/3773078.3831862"
+  },
+  {
+    "title": "Melo: A Production LLM-Powered Music Recommendation Agent",
+    "track": "Industry Track",
+    "pdfStart": 1328,
+    "pdfEnd": 1336,
+    "printedStart": 1282,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831935"
+  },
+  {
+    "title": "Mend the Measurement Gap: Latent User Preference Modeling for Short-Form Video Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1337,
+    "pdfEnd": 1343,
+    "printedStart": 1291,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831923"
+  },
+  {
+    "title": "MESH: Scaling Up Retrieval with Heterogeneous Content Unification",
+    "track": "Industry Track",
+    "pdfStart": 1344,
+    "pdfEnd": 1352,
+    "printedStart": 1298,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831925"
+  },
+  {
+    "title": "MoR: An Adaptive Retrieval Allocation Balancing Long-Term Interest and Short-Term Evidence",
+    "track": "Industry Track",
+    "pdfStart": 1353,
+    "pdfEnd": 1359,
+    "printedStart": 1307,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831920"
+  },
+  {
+    "title": "Mosaic: A Fleet of User Embedding Specialists for Recommendation at Meta",
+    "track": "Industry Track",
+    "pdfStart": 1360,
+    "pdfEnd": 1369,
+    "printedStart": 1314,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831897"
+  },
+  {
+    "title": "Multi-Objective Ranking for Live-Streaming: Balancing Fresh and Delayed Signals with Segment-Aware Targeting",
+    "track": "Industry Track",
+    "pdfStart": 1370,
+    "pdfEnd": 1378,
+    "printedStart": 1324,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831867"
+  },
+  {
+    "title": "Multi-Probe Zero Collision Hash (MPZCH): Mitigating Embedding Collisions and Enhancing Model Freshness in Large-Scale Recommenders",
+    "track": "Industry Track",
+    "pdfStart": 1379,
+    "pdfEnd": 1388,
+    "printedStart": 1333,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831866"
+  },
+  {
+    "title": "Multilingual Semantic Retrieval for Apple Music Search",
+    "track": "Industry Track",
+    "pdfStart": 1389,
+    "pdfEnd": 1397,
+    "printedStart": 1343,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831917"
+  },
+  {
+    "title": "NextGen: A Multi-Objective Generative Re-ranking Framework for Taobao Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1398,
+    "pdfEnd": 1406,
+    "printedStart": 1352,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831881"
+  },
+  {
+    "title": "Personalizing Incremental Video Search with Hybrid Text and ID Embeddings",
+    "track": "Industry Track",
+    "pdfStart": 1407,
+    "pdfEnd": 1415,
+    "printedStart": 1361,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831896"
+  },
+  {
+    "title": "PinDCO: Whole-Page Aware Dynamic Creative Optimization at Scale",
+    "track": "Industry Track",
+    "pdfStart": 1416,
+    "pdfEnd": 1424,
+    "printedStart": 1370,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831871"
+  },
+  {
+    "title": "PLAIN: An Explainable Generative Search System Enhanced by Multi-granularity Semantic Alignment",
+    "track": "Industry Track",
+    "pdfStart": 1425,
+    "pdfEnd": 1434,
+    "printedStart": 1379,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831884"
+  },
+  {
+    "title": "POEM: Partial-Order Enhanced Real-Time Sequential Modeling for Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1435,
+    "pdfEnd": 1443,
+    "printedStart": 1389,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831872"
+  },
+  {
+    "title": "Progressive Alignment of Recommender Foundation Model through Multi-Phase Post-Training",
+    "track": "Industry Track",
+    "pdfStart": 1444,
+    "pdfEnd": 1452,
+    "printedStart": 1398,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831870"
+  },
+  {
+    "title": "PROMISE: Process Reward Models for Unlocking Test-Time Scaling Laws in Generative Recommendations",
+    "track": "Industry Track",
+    "pdfStart": 1453,
+    "pdfEnd": 1462,
+    "printedStart": 1407,
+    "arenaStatus": "evidence only",
+    "extractedTable": 1,
+    "extractedPdfPage": 1457,
+    "doi": "10.1145/3773078.3831741"
+  },
+  {
+    "title": "RankGraph-2: Lifecycle Co-Design for Billion-Node Graph Learning in Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1463,
+    "pdfEnd": 1472,
+    "printedStart": 1417,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831843"
+  },
+  {
+    "title": "RECAP: Feedback-Driven Streaming Semantic User Profiles for Short-Video Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1473,
+    "pdfEnd": 1482,
+    "printedStart": 1427,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831930"
+  },
+  {
+    "title": "RecEvolve: A Knowledge-Driven Autonomous Agent System for Recommender Systems",
+    "track": "Industry Track",
+    "pdfStart": 1483,
+    "pdfEnd": 1488,
+    "printedStart": 1437,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831898"
+  },
+  {
+    "title": "REEF: Real-time end-to-end Explore-Exploit framework for e-commerce Feeds",
+    "track": "Industry Track",
+    "pdfStart": 1489,
+    "pdfEnd": 1498,
+    "printedStart": 1443,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831934"
+  },
+  {
+    "title": "Sample Is Feature: Beyond Item-Level, Toward Sample-Level Tokens for Unified Large Recommender Models",
+    "track": "Industry Track",
+    "pdfStart": 1499,
+    "pdfEnd": 1507,
+    "printedStart": 1453,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831746"
+  },
+  {
+    "title": "Self-Evolving Recommendation System: End-To-End Autonomous Model Optimization With LLM Agents",
+    "track": "Industry Track",
+    "pdfStart": 1508,
+    "pdfEnd": 1516,
+    "printedStart": 1462,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831919"
+  },
+  {
+    "title": "SequenceO1: End-to-End Ultra-Long (100K) Sequence Modeling in Recommendation with Low-Rank Caching",
+    "track": "Industry Track",
+    "pdfStart": 1517,
+    "pdfEnd": 1526,
+    "printedStart": 1471,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831864"
+  },
+  {
+    "title": "Shape Your Feed: An LLM-based Agentic System for Conversational Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1527,
+    "pdfEnd": 1536,
+    "printedStart": 1481,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831877"
+  },
+  {
+    "title": "SMART: LLM-Augmented Hybrid Retrieval for Dynamic Product Ads",
+    "track": "Industry Track",
+    "pdfStart": 1537,
+    "pdfEnd": 1545,
+    "printedStart": 1491,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831922"
+  },
+  {
+    "title": "Soft Curriculum Learning for Optimizing Fresh and Generalized Recommendations",
+    "track": "Industry Track",
+    "pdfStart": 1546,
+    "pdfEnd": 1551,
+    "printedStart": 1500,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831904"
+  },
+  {
+    "title": "Space Efficient Item Embeddings for Large Recommender Systems",
+    "track": "Industry Track",
+    "pdfStart": 1552,
+    "pdfEnd": 1560,
+    "printedStart": 1506,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831890"
+  },
+  {
+    "title": "Structuring and Tokenizing Distributed User Interest Context for Generative Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1561,
+    "pdfEnd": 1570,
+    "printedStart": 1515,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831928"
+  },
+  {
+    "title": "The Text on the Creative: An Under-Exploited Ranking Modality for Short-Form Video Ads",
+    "track": "Industry Track",
+    "pdfStart": 1571,
+    "pdfEnd": 1579,
+    "printedStart": 1525,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831887"
+  },
+  {
+    "title": "Token Factory: Efficiently Integrating Diverse Signals into Large Recommendation Models",
+    "track": "Industry Track",
+    "pdfStart": 1580,
+    "pdfEnd": 1587,
+    "printedStart": 1534,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831865"
+  },
+  {
+    "title": "Tokens are All You Need: Dual-purpose Semantic IDs]Tokens are All You Need: Dual-purpose Semantic IDs for Achieving LLM-Level I/O Efficiency in Recommendation Systems",
+    "track": "Industry Track",
+    "pdfStart": 1588,
+    "pdfEnd": 1595,
+    "printedStart": 1542,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831900"
+  },
+  {
+    "title": "Towards Full Candidate Interaction: A Comprehensive Comparison Network for Better Route Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1596,
+    "pdfEnd": 1604,
+    "printedStart": 1550,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831869"
+  },
+  {
+    "title": "Towards Generalizable and Efficient Large-Scale Generative Recommenders",
+    "track": "Industry Track",
+    "pdfStart": 1605,
+    "pdfEnd": 1612,
+    "printedStart": 1559,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831905"
+  },
+  {
+    "title": "Towards Reliable Social A/B Testing: Spillover-Contained Clustering with Robust Post-Experiment Analysis",
+    "track": "Industry Track",
+    "pdfStart": 1613,
+    "pdfEnd": 1621,
+    "printedStart": 1567,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831886"
+  },
+  {
+    "title": "TransAct V2: Production System for Lifelong User Sequence Modeling at Scale",
+    "track": "Industry Track",
+    "pdfStart": 1622,
+    "pdfEnd": 1631,
+    "printedStart": 1576,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831868"
+  },
+  {
+    "title": "TSSR-Beta: Enhancing Billion-Scale E-Commerce Semantic Retrieval via Representation-Level Interaction",
+    "track": "Industry Track",
+    "pdfStart": 1632,
+    "pdfEnd": 1640,
+    "printedStart": 1586,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831933"
+  },
+  {
+    "title": "TubiFM: Unified Item, Carousel, and Search Ranking for Streaming Discovery",
+    "track": "Industry Track",
+    "pdfStart": 1641,
+    "pdfEnd": 1650,
+    "printedStart": 1595,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831899"
+  },
+  {
+    "title": "Uncertainty-Aware Reward Modeling: A Large-Scale Case Study in Video Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1651,
+    "pdfEnd": 1658,
+    "printedStart": 1605,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831895"
+  },
+  {
+    "title": "UniPinRec: Unifying Generative Retrieval and Ranking at Pinterest Scale",
+    "track": "Industry Track",
+    "pdfStart": 1659,
+    "pdfEnd": 1668,
+    "printedStart": 1613,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831921"
+  },
+  {
+    "title": "UNIQUE: A Unified Retrieval and Ranking System for Large-Scale Feed Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1669,
+    "pdfEnd": 1677,
+    "printedStart": 1623,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 2,
+    "extractedPdfPage": 1674,
+    "doi": "10.1145/3773078.3831936"
+  },
+  {
+    "title": "UniShare: A Unified Framework for Joint Video and Receiver Recommendation in Social Sharing",
+    "track": "Industry Track",
+    "pdfStart": 1678,
+    "pdfEnd": 1686,
+    "printedStart": 1632,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831889"
+  },
+  {
+    "title": "UniTraj: Cross-Domain Long-Sequence Modeling for Commercial Recommendation",
+    "track": "Industry Track",
+    "pdfStart": 1687,
+    "pdfEnd": 1699,
+    "printedStart": 1641,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831825"
+  },
+  {
+    "title": "Versioned Late Materialization for Ultra-Long Sequence Training in Recommendation Systems at Scale",
+    "track": "Industry Track",
+    "pdfStart": 1700,
+    "pdfEnd": 1708,
+    "printedStart": 1654,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831845"
+  },
+  {
+    "title": "WHALE: A Scalable Unified Model for Recommendation with Wukong-HSTU Architecture",
+    "track": "Industry Track",
+    "pdfStart": 1709,
+    "pdfEnd": 1718,
+    "printedStart": 1663,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831927"
+  },
+  {
+    "title": "Which LLM to Fine-Tune? Agent-Driven Model Selection at Scale",
+    "track": "Industry Track",
+    "pdfStart": 1719,
+    "pdfEnd": 1727,
+    "printedStart": 1673,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831880"
+  },
+  {
+    "title": "Blended User Embeddings for Steerable Matrix Factorization",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1728,
+    "pdfEnd": 1730,
+    "printedStart": 1682,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841260"
+  },
+  {
+    "title": "Calibrating Recommendations on Ordinal Attributes",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1731,
+    "pdfEnd": 1733,
+    "printedStart": 1685,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841248"
+  },
+  {
+    "title": "CoSID: Concept-Conditioned Semantic-ID Decoding for Efficient Generative Recommendation",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1734,
+    "pdfEnd": 1737,
+    "printedStart": 1688,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841283"
+  },
+  {
+    "title": "Cross-Spectrum Candidate Set Analysis for Popularity-Aware Recommendation",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1738,
+    "pdfEnd": 1740,
+    "printedStart": 1692,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841293"
+  },
+  {
+    "title": "Deadweight Loss in Recommendation Systems",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1741,
+    "pdfEnd": 1743,
+    "printedStart": 1695,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841267"
+  },
+  {
+    "title": "Do Sequential Recommendation Benchmarks Really Require Higher-Order Sequence Modelling?",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1744,
+    "pdfEnd": 1747,
+    "printedStart": 1698,
+    "arenaStatus": "included in ranking",
+    "extractedTable": 1,
+    "extractedPdfPage": 1745,
+    "doi": "10.1145/3773078.3841266"
+  },
+  {
+    "title": "Do SID Alignments Help Generative Recommendation? A Research and Practice Note on OpenOneRec Diagnostics",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1748,
+    "pdfEnd": 1750,
+    "printedStart": 1702,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841246"
+  },
+  {
+    "title": "Don’t Waste the Last Token: A Quantizer-Agnostic Quality Boost from Semantic ID Collision Resolution",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1751,
+    "pdfEnd": 1754,
+    "printedStart": 1705,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841287"
+  },
+  {
+    "title": "End-to-End User and Item Embeddings: Specializing Retrieval Representations for Ranking",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1755,
+    "pdfEnd": 1757,
+    "printedStart": 1709,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841256"
+  },
+  {
+    "title": "Exploring Revealed Behavior and Stated Profiles in Longitudinal News Recommendation",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1758,
+    "pdfEnd": 1760,
+    "printedStart": 1712,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841262"
+  },
+  {
+    "title": "How Faithful Is the Reasoning of LLM Recommenders? A Counterfactual Audit",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1761,
+    "pdfEnd": 1763,
+    "printedStart": 1715,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841294"
+  },
+  {
+    "title": "In-Batch Negatives Can Silently Cripple LLM-Encoded Sequential Recommenders",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1764,
+    "pdfEnd": 1766,
+    "printedStart": 1718,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841255"
+  },
+  {
+    "title": "Intent-Description Anchoring Bias in LLM-as-a-Judge Evaluation of Recommender Systems",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1767,
+    "pdfEnd": 1769,
+    "printedStart": 1721,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841257"
+  },
+  {
+    "title": "Monte Carlo Power Analysis for Small-System A/B Trials: Detecting Differences in Newsletter Engagement",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1770,
+    "pdfEnd": 1772,
+    "printedStart": 1724,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841270"
+  },
+  {
+    "title": "More Test Users, More Overconfidence: Seed Variance in Sequential Recommender Tests",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1773,
+    "pdfEnd": 1776,
+    "printedStart": 1727,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841281"
+  },
+  {
+    "title": "Music Discovery Quality and the Value of Familiarity",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1777,
+    "pdfEnd": 1779,
+    "printedStart": 1731,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841296"
+  },
+  {
+    "title": "Pairwise Ranking Outperforms Single-Action RL for Offline Explanation Selection: A Practical Lesson",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1780,
+    "pdfEnd": 1782,
+    "printedStart": 1734,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841274"
+  },
+  {
+    "title": "PCP-Decoding: Training-Free Personalized Category-Relative Popularity Calibration for Generative Retrieval",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1783,
+    "pdfEnd": 1785,
+    "printedStart": 1737,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841288"
+  },
+  {
+    "title": "Personalized Fashion Discovery via Session Trajectories and Soft Negatives",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1786,
+    "pdfEnd": 1788,
+    "printedStart": 1740,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841292"
+  },
+  {
+    "title": "Predicting Custom-Feed Returns for New Bluesky Posts: A Prospective Study",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1789,
+    "pdfEnd": 1791,
+    "printedStart": 1743,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841263"
+  },
+  {
+    "title": "Repetition Is Not Enough: Evaluating Repeat Recommendations Through Utility and Timing",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1792,
+    "pdfEnd": 1794,
+    "printedStart": 1746,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841286"
+  },
+  {
+    "title": "Revisiting the Assumptions of Shared-Account Sequential Recommendation",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1795,
+    "pdfEnd": 1797,
+    "printedStart": 1749,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841282"
+  },
+  {
+    "title": "Scaling Sequence Learning under Production Latency Constraints",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1798,
+    "pdfEnd": 1800,
+    "printedStart": 1752,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841247"
+  },
+  {
+    "title": "SERA: A Multi-Dimensional Evaluation Framework for Retail Agentic Shopping Assistants",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1801,
+    "pdfEnd": 1803,
+    "printedStart": 1755,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841258"
+  },
+  {
+    "title": "Should I Be Polite to My LLM Relevance Judge? Tone as a Severity Operating-Point Shift",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1804,
+    "pdfEnd": 1806,
+    "printedStart": 1758,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841249"
+  },
+  {
+    "title": "Sparse Autoencoders as Semantic Domain Adapters for Recommender Systems",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1807,
+    "pdfEnd": 1809,
+    "printedStart": 1761,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841253"
+  },
+  {
+    "title": "The Illusion of Control: Commensurability, Concentration, and Correlation in Multi-Objective Recommendation",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1810,
+    "pdfEnd": 1812,
+    "printedStart": 1764,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841251"
+  },
+  {
+    "title": "Towards Dynamic Relationship Schema Discovery for Complementary News Recommendation",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1813,
+    "pdfEnd": 1815,
+    "printedStart": 1767,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841261"
+  },
+  {
+    "title": "Training seeds and model-selection stability in recommender-system evaluation",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1816,
+    "pdfEnd": 1818,
+    "printedStart": 1770,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841289"
+  },
+  {
+    "title": "What Price Fairness? Evaluating Energy – Fairness – Accuracy Trade-off in Recommender Systems",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1819,
+    "pdfEnd": 1822,
+    "printedStart": 1773,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841290"
+  },
+  {
+    "title": "When Should Recommender Systems Not Act?",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1823,
+    "pdfEnd": 1825,
+    "printedStart": 1777,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841277"
+  },
+  {
+    "title": "Whose Posts Get Ranked: Identical-Text Exposure Gaps in Bluesky Custom Feeds",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1826,
+    "pdfEnd": 1828,
+    "printedStart": 1780,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841250"
+  },
+  {
+    "title": "Why Do CF and Review Models Disagree? User-Specific Rating–Review Scale Gaps",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1829,
+    "pdfEnd": 1831,
+    "printedStart": 1783,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841285"
+  },
+  {
+    "title": "Your 5-Core Train Split May Not Be 5-Core: Core Filtering and Temporal Splitting Do Not Commute",
+    "track": "Research and Practice Notes",
+    "pdfStart": 1832,
+    "pdfEnd": 1835,
+    "printedStart": 1786,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841280"
+  },
+  {
+    "title": "AutoRecLab: An Autonomous Recommender Systems Lab",
+    "track": "Demonstrations",
+    "pdfStart": 1836,
+    "pdfEnd": 1838,
+    "printedStart": 1790,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841273"
+  },
+  {
+    "title": "COMPRESSO: Espresso-Style Sparse Representation Learning for Interpretable Recommender Systems",
+    "track": "Demonstrations",
+    "pdfStart": 1839,
+    "pdfEnd": 1841,
+    "printedStart": 1793,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841254"
+  },
+  {
+    "title": "Conversational Recommendation over Live E-Commerce Catalogues with Self-Refreshing Retrieval",
+    "track": "Demonstrations",
+    "pdfStart": 1842,
+    "pdfEnd": 1844,
+    "printedStart": 1796,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841297"
+  },
+  {
+    "title": "CORGI: Communal Feed Governance for Bluesky",
+    "track": "Demonstrations",
+    "pdfStart": 1845,
+    "pdfEnd": 1847,
+    "printedStart": 1799,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841278"
+  },
+  {
+    "title": "FINALLY: A Dataset Recommender for RecSys Experiments",
+    "track": "Demonstrations",
+    "pdfStart": 1848,
+    "pdfEnd": 1850,
+    "printedStart": 1802,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841276"
+  },
+  {
+    "title": "Fusion AutoEncoder: Feature-Grounded Embeddings for Products with Mixed Structured Attributes",
+    "track": "Demonstrations",
+    "pdfStart": 1851,
+    "pdfEnd": 1853,
+    "printedStart": 1805,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841259"
+  },
+  {
+    "title": "GroupRec: A Unified Toolkit for Reproducible and Inspectable Group Recommendation Research",
+    "track": "Demonstrations",
+    "pdfStart": 1854,
+    "pdfEnd": 1856,
+    "printedStart": 1808,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841268"
+  },
+  {
+    "title": "How Would You Like Your Recommendations? p-book, a Self-Recommending Living Book That Teaches How Recommender Systems Work",
+    "track": "Demonstrations",
+    "pdfStart": 1857,
+    "pdfEnd": 1859,
+    "printedStart": 1811,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841269"
+  },
+  {
+    "title": "Loom: LLM-Powered Naturally Embedded Recommendation",
+    "track": "Demonstrations",
+    "pdfStart": 1860,
+    "pdfEnd": 1862,
+    "printedStart": 1814,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841284"
+  },
+  {
+    "title": "Lumi: An LLM-Grounded System for Safety-Aware POI Recommendations",
+    "track": "Demonstrations",
+    "pdfStart": 1863,
+    "pdfEnd": 1865,
+    "printedStart": 1817,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841252"
+  },
+  {
+    "title": "Perseus: A Demo of Modular Personalization over Heterogeneous Event Sequences",
+    "track": "Demonstrations",
+    "pdfStart": 1866,
+    "pdfEnd": 1868,
+    "printedStart": 1820,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841295"
+  },
+  {
+    "title": "ReBait: From Clickbait to Informed Choice in Live News Recommendation Feeds",
+    "track": "Demonstrations",
+    "pdfStart": 1869,
+    "pdfEnd": 1871,
+    "printedStart": 1823,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841264"
+  },
+  {
+    "title": "Scikit-Rank: Scikit-learn-Compatible Neural Ranking Models for Tabular Recommender Systems",
+    "track": "Demonstrations",
+    "pdfStart": 1872,
+    "pdfEnd": 1874,
+    "printedStart": 1826,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841291"
+  },
+  {
+    "title": "SeqPack: Interactive Composable Sequence Compression for Real-time Recommender Systems",
+    "track": "Demonstrations",
+    "pdfStart": 1875,
+    "pdfEnd": 1877,
+    "printedStart": 1829,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841279"
+  },
+  {
+    "title": "StreamlitRecommenders: Towards Recommendation Inspectability as a New Reproducibility Standard",
+    "track": "Demonstrations",
+    "pdfStart": 1878,
+    "pdfEnd": 1880,
+    "printedStart": 1832,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841275"
+  },
+  {
+    "title": "Tasteprint: Cross-Platform Recommendation Agent",
+    "track": "Demonstrations",
+    "pdfStart": 1881,
+    "pdfEnd": 1883,
+    "printedStart": 1835,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841271"
+  },
+  {
+    "title": "ValueVet: Auditing Recommender Systems for Fairness and Value Alignment Using Constitutional AI Principles",
+    "track": "Demonstrations",
+    "pdfStart": 1884,
+    "pdfEnd": 1886,
+    "printedStart": 1838,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841265"
+  },
+  {
+    "title": "WiseFood: A Multi-Task Conversational Recommender for Trustworthy, Integrated, and Personalized Dietary Guidance",
+    "track": "Demonstrations",
+    "pdfStart": 1887,
+    "pdfEnd": 1889,
+    "printedStart": 1841,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841272"
+  },
+  {
+    "title": "13th Joint Workshop on Interfaces and Human Decision Making for Recommender Systems (IntRS’26)",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1890,
+    "pdfEnd": 1892,
+    "printedStart": 1844,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831726"
+  },
+  {
+    "title": "Beyond Algorithms: A Workshop on the Interdisciplinarity of Recommender Systems (BEYOND 2026)",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1893,
+    "pdfEnd": 1894,
+    "printedStart": 1847,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831720"
+  },
+  {
+    "title": "CONSEQUENCES ’26 — The 5th Workshop on Causality, Counterfactuals and Sequential Decision-Making for Recommender Systems",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1895,
+    "pdfEnd": 1897,
+    "printedStart": 1849,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831716"
+  },
+  {
+    "title": "Methodology First: Rethinking Research Assessment in RecSys (FRAME)",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1898,
+    "pdfEnd": 1900,
+    "printedStart": 1852,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831717"
+  },
+  {
+    "title": "MuRS 2026: 4th Music Recommender Systems Workshop",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1901,
+    "pdfEnd": 1903,
+    "printedStart": 1855,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831718"
+  },
+  {
+    "title": "Online and Adaptive Recommender System",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1904,
+    "pdfEnd": 1906,
+    "printedStart": 1858,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831719"
+  },
+  {
+    "title": "RecSys Challenge 2026: Conversational Music Recommendation",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1907,
+    "pdfEnd": 1909,
+    "printedStart": 1861,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3841245"
+  },
+  {
+    "title": "RecTemp: Temporal Reasoning in Recommendation Systems",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1910,
+    "pdfEnd": 1912,
+    "printedStart": 1864,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831724"
+  },
+  {
+    "title": "Second International Workshop on Data Quality-Aware Multimodal Recommendation (DaQuaMRec)",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1913,
+    "pdfEnd": 1915,
+    "printedStart": 1867,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831729"
+  },
+  {
+    "title": "Sixth Workshop on Recommender Systems for Human Resources (RecSys in HR 2026)",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1916,
+    "pdfEnd": 1918,
+    "printedStart": 1870,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831730"
+  },
+  {
+    "title": "The 10th Workshop on Recommenders in Tourism (RecTour) 2026",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1919,
+    "pdfEnd": 1921,
+    "printedStart": 1873,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831722"
+  },
+  {
+    "title": "The Second AltRecSys Workshop on Reimagining Recommender Systems Research & Practice",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1922,
+    "pdfEnd": 1924,
+    "printedStart": 1876,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831723"
+  },
+  {
+    "title": "The Third Workshop on Agentic and Generative AI for E-Commerce",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1925,
+    "pdfEnd": 1927,
+    "printedStart": 1879,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831721"
+  },
+  {
+    "title": "Third International Workshop on Recommender Systems for Sustainability and Social Good (RecSoGood 2026)",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1928,
+    "pdfEnd": 1930,
+    "printedStart": 1882,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831725"
+  },
+  {
+    "title": "Unified Search and Recommendation Workshop",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1931,
+    "pdfEnd": 1933,
+    "printedStart": 1885,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831728"
+  },
+  {
+    "title": "Workshop on Context-Aware Recommender Systems",
+    "track": "Workshops and Challenge",
+    "pdfStart": 1934,
+    "pdfEnd": 1936,
+    "printedStart": 1888,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831727"
+  },
+  {
+    "title": "Beyond Searching a Village: Learning to Recommend Diverse and Successful Collaborative Teams",
+    "track": "Tutorials",
+    "pdfStart": 1937,
+    "pdfEnd": 1939,
+    "printedStart": 1891,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831859"
+  },
+  {
+    "title": "Cognitive Biases in Recommender Systems",
+    "track": "Tutorials",
+    "pdfStart": 1940,
+    "pdfEnd": 1942,
+    "printedStart": 1894,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831860"
+  },
+  {
+    "title": "Composing Agents, Compounding Risks: A Tutorial on Robustness and Alignment in Multi-Agent Recommender Systems",
+    "track": "Tutorials",
+    "pdfStart": 1943,
+    "pdfEnd": 1945,
+    "printedStart": 1897,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831750"
+  },
+  {
+    "title": "Continuous Automated Reproducibility: Practical Tools and Workflows for Repeatable and Reproducible Research",
+    "track": "Tutorials",
+    "pdfStart": 1946,
+    "pdfEnd": 1947,
+    "printedStart": 1900,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831854"
+  },
+  {
+    "title": "Recommender Systems and Sustainability: Bridging Algorithmic Design and Societal Impact",
+    "track": "Tutorials",
+    "pdfStart": 1948,
+    "pdfEnd": 1950,
+    "printedStart": 1902,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831849"
+  },
+  {
+    "title": "Recommender Systems in Delivery Platforms: Challenges, Solutions and Learnings",
+    "track": "Tutorials",
+    "pdfStart": 1951,
+    "pdfEnd": 1953,
+    "printedStart": 1905,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831850"
+  },
+  {
+    "title": "Reward Optimizing Recommender Systems",
+    "track": "Tutorials",
+    "pdfStart": 1954,
+    "pdfEnd": 1956,
+    "printedStart": 1908,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831747"
+  },
+  {
+    "title": "Transformer-based Sequential Recommender Systems",
+    "track": "Tutorials",
+    "pdfStart": 1957,
+    "pdfEnd": 1958,
+    "printedStart": 1911,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831855"
+  },
+  {
+    "title": "A Design-Space Approach to Robust Agentic Conversational Recommendation",
+    "track": "Doctoral Symposium",
+    "pdfStart": 1959,
+    "pdfEnd": 1965,
+    "printedStart": 1913,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831946"
+  },
+  {
+    "title": "Aligning Algorithms with Axiology: Operationalizing Journalistic Values in News Recommender Systems",
+    "track": "Doctoral Symposium",
+    "pdfStart": 1966,
+    "pdfEnd": 1971,
+    "printedStart": 1920,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831943"
+  },
+  {
+    "title": "Discover Weakly No More: User-Centric Design Criteria for Discovery in Music Recommendation",
+    "track": "Doctoral Symposium",
+    "pdfStart": 1972,
+    "pdfEnd": 1977,
+    "printedStart": 1926,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831939"
+  },
+  {
+    "title": "From Click Modeling to Offline and Off-Policy Evaluation in Carousel Recommendation",
+    "track": "Doctoral Symposium",
+    "pdfStart": 1978,
+    "pdfEnd": 1984,
+    "printedStart": 1932,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831937"
+  },
+  {
+    "title": "Human Value in Recommendations: Towards Improved Evaluation Measures",
+    "track": "Doctoral Symposium",
+    "pdfStart": 1985,
+    "pdfEnd": 1991,
+    "printedStart": 1939,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831938"
+  },
+  {
+    "title": "Teaching Recommenders to Listen: Bidirectional Natural-Language Control for Personalized News",
+    "track": "Doctoral Symposium",
+    "pdfStart": 1992,
+    "pdfEnd": 1997,
+    "printedStart": 1946,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831940"
+  },
+  {
+    "title": "Toward Human-Aligned Recommender Systems via Cognitive and Behavioral User Modeling",
+    "track": "Doctoral Symposium",
+    "pdfStart": 1998,
+    "pdfEnd": 2003,
+    "printedStart": 1952,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831942"
+  },
+  {
+    "title": "Transparency and Control for Provider-side Recommendation Interfaces",
+    "track": "Doctoral Symposium",
+    "pdfStart": 2004,
+    "pdfEnd": 2009,
+    "printedStart": 1958,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831941"
+  },
+  {
+    "title": "Unbiased Recommender Systems with Implicit Feedback",
+    "track": "Doctoral Symposium",
+    "pdfStart": 2010,
+    "pdfEnd": 2016,
+    "printedStart": 1964,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831945"
+  },
+  {
+    "title": "What Reasoning Should a Recommender Have? Designing Reasoning for Inference-Time Scaling in Recommendation",
+    "track": "Doctoral Symposium",
+    "pdfStart": 2017,
+    "pdfEnd": 2022,
+    "printedStart": 1971,
+    "arenaStatus": "indexed",
+    "doi": "10.1145/3773078.3831944"
+  }
+]

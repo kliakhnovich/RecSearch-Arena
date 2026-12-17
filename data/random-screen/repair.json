@@ -1,0 +1,137 @@
+{
+  "source": "arxiv:2604.12099",
+  "key": "X56",
+  "previousWork": {
+    "work_id": "arxiv:2604.12099",
+    "title": "The Effect of Document Selection on Query-focused Text Analysis",
+    "domains": [],
+    "versions": [
+      {
+        "id": "arxiv:2604.12099",
+        "title": "The Effect of Document Selection on Query-focused Text Analysis",
+        "venue": "arXiv",
+        "year": 2026,
+        "status": "no_eligible_results",
+        "url": "https://arxiv.org/abs/2604.12099",
+        "library_id": null,
+        "pending": false,
+        "partial": false
+      }
+    ]
+  },
+  "priorWorksSha256": "6b29ff7184474e22067b2be51a4899f5c98cf4542f89898ea5b18c02485127a8",
+  "blocksSha256": "53e46e9c4c56e6de6b3d1535f96a4fdf308b60cbd4d5d8fee12a83c51a3c615f",
+  "priorBlocksSha256": "3ffa9a7bf6e05d9ffbdea9e8a4d4037d758e90c965ec9af4e251ba5832ac46c9",
+  "firstTranscription": {
+    "page": 5,
+    "figure": "Figure 1",
+    "metrics": [
+      "Precision@20",
+      "Recall@1000"
+    ],
+    "values": {
+      "QryExp": [
+        0.581,
+        0.553
+      ],
+      "Hybrid+MMR": [
+        0.058,
+        0.6
+      ],
+      "Hybrid+CE": [
+        0.602,
+        0.6
+      ],
+      "Hybrid-Wt": [
+        0.631,
+        0.6
+      ],
+      "Hybrid-RRF": [
+        0.575,
+        0.565
+      ],
+      "Hybrid": [
+        0.631,
+        0.6
+      ],
+      "SBERT": [
+        0.426,
+        0.497
+      ],
+      "BM25": [
+        0.464,
+        0.485
+      ]
+    }
+  },
+  "secondTranscription": [
+    {
+      "label": "QryExp",
+      "model": "KeyBERT query expansion (Rangreji et al.)",
+      "values": [
+        "0.581",
+        "0.553"
+      ]
+    },
+    {
+      "label": "Hybrid+MMR",
+      "model": "Hybrid + MMR (Rangreji et al.)",
+      "values": [
+        "0.058",
+        "0.600"
+      ]
+    },
+    {
+      "label": "Hybrid+CE",
+      "model": "Hybrid + cross-encoder (Rangreji et al.)",
+      "values": [
+        "0.602",
+        "0.600"
+      ]
+    },
+    {
+      "label": "Hybrid-Wt",
+      "model": "Hybrid weighted fusion (Rangreji et al.)",
+      "values": [
+        "0.631",
+        "0.600"
+      ]
+    },
+    {
+      "label": "Hybrid-RRF",
+      "model": "Hybrid RRF (Rangreji et al.)",
+      "values": [
+        "0.575",
+        "0.565"
+      ]
+    },
+    {
+      "label": "Hybrid",
+      "model": "Hybrid simple sum (Rangreji et al.)",
+      "values": [
+        "0.631",
+        "0.600"
+      ]
+    },
+    {
+      "label": "SBERT",
+      "model": "SBERT",
+      "values": [
+        "0.426",
+        "0.497"
+      ]
+    },
+    {
+      "label": "BM25",
+      "model": "BM25",
+      "values": [
+        "0.464",
+        "0.485"
+      ]
+    }
+  ],
+  "blockMetrics": [
+    "Precision@20",
+    "Recall@1000"
+  ]
+}

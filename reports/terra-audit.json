@@ -1,0 +1,16 @@
+{
+  "Recommendation": {
+    "blocks": 18750,
+    "blockPairs": 744968,
+    "workPairs": 56398,
+    "differences": 0,
+    "terraPapers": 328
+  },
+  "Search": {
+    "blocks": 5490,
+    "blockPairs": 209969,
+    "workPairs": 21216,
+    "differences": 0,
+    "terraPapers": 10
+  }
+}

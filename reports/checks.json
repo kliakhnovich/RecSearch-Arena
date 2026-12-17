@@ -1,0 +1,1695 @@
+{
+  "details": {
+    "H001": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.228,
+        0.413
+      ],
+      "direction": "higher",
+      "dataset": "BEAVER",
+      "metric": "Capped Recall@25",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H002": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.0402,
+        0.0384
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Toys and Games",
+      "metric": "Recall@5",
+      "withLocator": "exact"
+    },
+    "H003": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        85.4,
+        88.4
+      ],
+      "direction": "higher",
+      "dataset": "InfoVQA (ViDoRe v1)",
+      "metric": "NDCG@5",
+      "withLocator": "exact"
+    },
+    "H004": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.242,
+        0.297
+      ],
+      "direction": "higher",
+      "dataset": "NormasTCU",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H005": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.0271,
+        0.0339
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Movies and TV",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H006": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        38.7,
+        26.6
+      ],
+      "direction": "higher",
+      "dataset": "MIRACL-HN (ind)",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H007": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.6015,
+        0.6115
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Music",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H008": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        22.51,
+        25.19
+      ],
+      "direction": "higher",
+      "dataset": "CA",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H009": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0942,
+        0.0848
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Arts, Crafts and Sewing",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H010": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        0.6523,
+        0.6557
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Beauty Pretrain",
+      "metric": "HR@1",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H011": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.5,
+        0.448
+      ],
+      "direction": "higher",
+      "dataset": "FiQA-2018",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H012": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        37,
+        41.2
+      ],
+      "direction": "higher",
+      "dataset": "BRIGHT",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H013": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        94.27,
+        95.59
+      ],
+      "direction": "higher",
+      "dataset": "LEMUR (EN test split)",
+      "metric": "Acc@1",
+      "withLocator": "exact"
+    },
+    "H014": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0114,
+        0.0199
+      ],
+      "direction": "higher",
+      "dataset": "Yelp",
+      "metric": "MRR@10",
+      "withLocator": "exact"
+    },
+    "H015": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.358,
+        0.273
+      ],
+      "direction": "higher",
+      "dataset": "LitSearch",
+      "metric": "MRR@10",
+      "withLocator": "exact"
+    },
+    "H016": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        33.76,
+        58.56
+      ],
+      "direction": "higher",
+      "dataset": "BRIGHT",
+      "metric": "Recall@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H017": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        9.43,
+        9.49
+      ],
+      "direction": "higher",
+      "dataset": "BRIGHT (average of 12 datasets)",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H018": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.185,
+        0.272
+      ],
+      "direction": "higher",
+      "dataset": "RAVine (nuggetized MS MARCO v2.1)",
+      "metric": "Vital Nugget Recall",
+      "withLocator": "exact"
+    },
+    "H019": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        35.1,
+        31.4
+      ],
+      "direction": "higher",
+      "dataset": "SciFact-G",
+      "metric": "Capped Recall@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H020": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0218,
+        0.0244
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Electronics",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H021": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0242,
+        0.0268
+      ],
+      "direction": "higher",
+      "dataset": "Yelp",
+      "metric": "NDCG@5",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H022": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        19.79,
+        27.82
+      ],
+      "direction": "higher",
+      "dataset": "SAGE (Avg. across 4 domains)",
+      "metric": "Weighted Recall",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H023": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0922,
+        0.0438
+      ],
+      "direction": "higher",
+      "dataset": "Amazon 2023 Video",
+      "metric": "Recall@20",
+      "withLocator": "exact"
+    },
+    "H024": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.774,
+        0.805
+      ],
+      "direction": "higher",
+      "dataset": "Amharic Passage Retrieval Dataset V2",
+      "metric": "MRR@10",
+      "withLocator": "exact"
+    },
+    "H025": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        42.22,
+        34.07
+      ],
+      "direction": "higher",
+      "dataset": "MTDTool",
+      "metric": "Completeness@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H026": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0148,
+        0.0204
+      ],
+      "direction": "higher",
+      "dataset": "Amazon 2023 Beauty and Personal Care",
+      "metric": "Recall@5",
+      "withLocator": "exact"
+    },
+    "H027": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.1638,
+        0.1604
+      ],
+      "direction": "lower",
+      "dataset": "Alibaba",
+      "metric": "LogLoss",
+      "withLocator": "exact"
+    },
+    "H028": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0149,
+        0.0204
+      ],
+      "direction": "higher",
+      "dataset": "Amazon 2018 Sports and Outdoors",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H029": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.401,
+        0.339
+      ],
+      "direction": "higher",
+      "dataset": "MS300K",
+      "metric": "Recall@100",
+      "withLocator": "exact"
+    },
+    "H030": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.372,
+        0.302
+      ],
+      "direction": "higher",
+      "dataset": "TREC DL 2020",
+      "metric": "MAP@1000",
+      "withLocator": "exact"
+    },
+    "H031": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.3894,
+        0.3849
+      ],
+      "direction": "lower",
+      "dataset": "Amazon Musical Instruments",
+      "metric": "LogLoss",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H032": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        57.91,
+        36.74
+      ],
+      "direction": "higher",
+      "dataset": "MAIR",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H033": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        74.8,
+        77.4
+      ],
+      "direction": "higher",
+      "dataset": "ArxivQA (ViDoRe subset)",
+      "metric": "NDCG@5",
+      "withLocator": "exact"
+    },
+    "H034": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.185,
+        0.261
+      ],
+      "direction": "higher",
+      "dataset": "DL-HARD",
+      "metric": "AP",
+      "withLocator": "exact"
+    },
+    "H035": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.4674,
+        0.4663
+      ],
+      "direction": "lower",
+      "dataset": "Criteo",
+      "metric": "LogLoss",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H036": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.035,
+        0.0436
+      ],
+      "direction": "higher",
+      "dataset": "Amazon 2014 Beauty",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H037": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        31.8,
+        39.14
+      ],
+      "direction": "higher",
+      "dataset": "DBpedia-Entity",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H038": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.0506,
+        0.1923
+      ],
+      "direction": "higher",
+      "dataset": "Kwai26",
+      "metric": "WT Recall@512",
+      "withLocator": "exact"
+    },
+    "H039": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        17.31,
+        13.25
+      ],
+      "direction": "higher",
+      "dataset": "FRESCO",
+      "metric": "MRR@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H040": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0501,
+        0.0178
+      ],
+      "direction": "higher",
+      "dataset": "TG-ReDial",
+      "metric": "Recall@50",
+      "withLocator": "exact"
+    },
+    "H041": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.5058,
+        0.718
+      ],
+      "direction": "higher",
+      "dataset": "TREC DL 2019",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H042": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.6265,
+        0.418
+      ],
+      "direction": "higher",
+      "dataset": "AOL4PS",
+      "metric": "NDCG@5",
+      "withLocator": "exact"
+    },
+    "H043": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.796,
+        0.813
+      ],
+      "direction": "higher",
+      "dataset": "TREC DL 2019 & 2020",
+      "metric": "Recall@1000",
+      "withLocator": "exact"
+    },
+    "H044": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.175,
+        0.281
+      ],
+      "direction": "higher",
+      "dataset": "SR4CS-25",
+      "metric": "MAP",
+      "withLocator": "exact"
+    },
+    "H045": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.2779,
+        0.246
+      ],
+      "direction": "lower",
+      "dataset": "IntTravel",
+      "metric": "CIR",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H046": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        33.9,
+        47.7
+      ],
+      "direction": "higher",
+      "dataset": "Touché-2020",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H047": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.6402,
+        0.6407
+      ],
+      "direction": "higher",
+      "dataset": "FinanceBench",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H048": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.2578,
+        0.3172
+      ],
+      "direction": "higher",
+      "dataset": "Douban: Movie & Book",
+      "metric": "HR@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H049": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.4531,
+        0.4296
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Fashion",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H050": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.1033,
+        0.0769
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Office Products",
+      "metric": "NDCG@3",
+      "withLocator": "exact"
+    },
+    "H051": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "sameWinner",
+      "expected": [
+        0.4492,
+        0.4995
+      ],
+      "direction": "higher",
+      "dataset": "MovieLens-10M",
+      "metric": "NDCG@5",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H052": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.725,
+        0.728
+      ],
+      "direction": "higher",
+      "dataset": "TREC DL 2020",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H053": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        0.5325,
+        0.4345
+      ],
+      "direction": "higher",
+      "dataset": "DUDE, MP-DocVQA, CUAD, MOAMOB (macro-average)",
+      "metric": "nDCG@1-4 (macro avg)",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H054": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.7037,
+        0.502
+      ],
+      "direction": "higher",
+      "dataset": "HotpotQA",
+      "metric": "F1",
+      "withLocator": "exact"
+    },
+    "H055": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.6596,
+        0.6555
+      ],
+      "direction": "higher",
+      "dataset": "TaobaoAds",
+      "metric": "AUC",
+      "withLocator": "exact"
+    },
+    "H056": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        34,
+        36.2
+      ],
+      "direction": "higher",
+      "dataset": "FreshStack (Laravel, Angular, YOLO)",
+      "metric": "Precision@1024t",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H057": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        47.57,
+        45.92
+      ],
+      "direction": "higher",
+      "dataset": "Tmall",
+      "metric": "Recall@10",
+      "withLocator": "exact"
+    },
+    "H058": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0176,
+        0.0286
+      ],
+      "direction": "higher",
+      "dataset": "Yelp",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H059": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.3465,
+        0
+      ],
+      "direction": "higher",
+      "dataset": "Last.fm",
+      "metric": "Recall@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H060": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        0.4584,
+        0.5836
+      ],
+      "direction": "higher",
+      "dataset": "CLEF CheckThat! 2026 Task 1, English (source retrieval for scientific web claims)",
+      "metric": "HR@1",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H061": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.3318,
+        0.3553
+      ],
+      "direction": "higher",
+      "dataset": "Amazon 2018 CDs and Vinyl",
+      "metric": "NDCG@5",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H062": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.92,
+        0.9
+      ],
+      "direction": "higher",
+      "dataset": "BankFAQs",
+      "metric": "Acc@5",
+      "withLocator": "exact"
+    },
+    "H063": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        4.11,
+        1.23
+      ],
+      "direction": "higher",
+      "dataset": "KuaiRec",
+      "metric": "NDCG@20",
+      "withLocator": "exact"
+    },
+    "H064": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        79.6,
+        80.15
+      ],
+      "direction": "higher",
+      "dataset": "MovieLens-1M",
+      "metric": "F1@6",
+      "withLocator": "exact"
+    },
+    "H065": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.1791,
+        0.1778
+      ],
+      "direction": "lower",
+      "dataset": "Taobao",
+      "metric": "LogLoss",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H066": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.1515,
+        0.3438
+      ],
+      "direction": "higher",
+      "dataset": "TREC ToT 2025",
+      "metric": "MAP@10",
+      "withLocator": "exact"
+    },
+    "H067": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        0.872,
+        0.795
+      ],
+      "direction": "higher",
+      "dataset": "BEIR (NFCorpus)",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H068": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0578,
+        0.0536
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Office Products",
+      "metric": "NDCG@20",
+      "withLocator": "exact"
+    },
+    "H069": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.418,
+        0.462
+      ],
+      "direction": "higher",
+      "dataset": "SQuAD-PosQ",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H070": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        7.99,
+        3.48
+      ],
+      "direction": "higher",
+      "dataset": "Amazon 2014 Electronics",
+      "metric": "HR@20",
+      "withLocator": "exact"
+    },
+    "H071": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        55.9,
+        71.5
+      ],
+      "direction": "higher",
+      "dataset": "HotpotQA",
+      "metric": "Recall@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H072": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.153,
+        0.137
+      ],
+      "direction": "higher",
+      "dataset": "Office",
+      "metric": "HR@10",
+      "withLocator": "exact"
+    },
+    "H073": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        0.374,
+        0.4878
+      ],
+      "direction": "higher",
+      "dataset": "ACORDAR 2.0 (pilot subset)",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H074": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        98,
+        97.12
+      ],
+      "direction": "higher",
+      "dataset": "MS MARCO",
+      "metric": "Recall@50",
+      "withLocator": "exact"
+    },
+    "H075": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        0.7333,
+        0.7273
+      ],
+      "direction": "higher",
+      "dataset": "Istella-S",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H076": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.0996,
+        0.1067
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Musical Instruments",
+      "metric": "Recall@5",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H077": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        73.17,
+        90.34
+      ],
+      "direction": "higher",
+      "dataset": "Movies and TV",
+      "metric": "AUC",
+      "withLocator": "exact"
+    },
+    "H078": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.198,
+        0.289
+      ],
+      "direction": "higher",
+      "dataset": "Yelp",
+      "metric": "MRR",
+      "withLocator": "exact"
+    },
+    "H079": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.743,
+        0.691
+      ],
+      "direction": "higher",
+      "dataset": "TREC-DL 2021-2023",
+      "metric": "Precision@3",
+      "withLocator": "exact"
+    },
+    "H080": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.1137,
+        0.1268
+      ],
+      "direction": "higher",
+      "dataset": "Instruments (missing 75%, IO)",
+      "metric": "HR@10",
+      "withLocator": "exact"
+    },
+    "H081": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.7748,
+        0.7947
+      ],
+      "direction": "higher",
+      "dataset": "Avazu",
+      "metric": "AUC",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H082": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.2456,
+        0.2311
+      ],
+      "direction": "higher",
+      "dataset": "Music4All",
+      "metric": "MRR@10",
+      "withLocator": "exact"
+    },
+    "H083": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        3.27,
+        2.49
+      ],
+      "direction": "higher",
+      "dataset": "TRQA-Wiki1",
+      "metric": "Recall (accumulated over all intermediate steps)",
+      "withLocator": "exact"
+    },
+    "H084": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        67.69,
+        70.33
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Books",
+      "metric": "AUC",
+      "withLocator": "exact"
+    },
+    "H085": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        78.69,
+        73.09
+      ],
+      "direction": "higher",
+      "dataset": "FinAgentBench",
+      "metric": "MAP@10",
+      "withLocator": "exact"
+    },
+    "H086": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0804,
+        0.133
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Industrial and Scientific",
+      "metric": "HR@10",
+      "withLocator": "exact"
+    },
+    "H087": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.66,
+        1.026
+      ],
+      "direction": "higher",
+      "dataset": "Amazon 2023 Cell Phones and Accessories",
+      "metric": "Recall@10",
+      "withLocator": "exact"
+    },
+    "H088": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.5,
+        0.51
+      ],
+      "direction": "higher",
+      "dataset": "BEIR + REAL-MM-RAG (9-corpus mean)",
+      "metric": "NDCG@1",
+      "withLocator": "exact"
+    },
+    "H089": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0659,
+        0.5541
+      ],
+      "direction": "higher",
+      "dataset": "Tmall",
+      "metric": "HR@5",
+      "withLocator": "exact"
+    },
+    "H090": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.9803,
+        0.9878
+      ],
+      "direction": "higher",
+      "dataset": "ToutiaoRec",
+      "metric": "AUC",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H091": {
+      "cohort": "sigir-preprint",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        15.7,
+        17
+      ],
+      "direction": "higher",
+      "dataset": "BRIGHT (Sustainable Living)",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H092": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.0446,
+        0.0449
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Beauty",
+      "metric": "1st_HR@5",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H093": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.222,
+        0.138
+      ],
+      "direction": "higher",
+      "dataset": "HotpotQA (HtmlRAG evaluation suite)",
+      "metric": "Helpful citation ratio",
+      "withLocator": "exact"
+    },
+    "H094": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.1582,
+        0.1528
+      ],
+      "direction": "higher",
+      "dataset": "MovieLens-20M",
+      "metric": "NDCG@5",
+      "withLocator": "exact"
+    },
+    "H095": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0162,
+        0.0128
+      ],
+      "direction": "higher",
+      "dataset": "Amazon 2023 Musical Instruments",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H096": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0288,
+        0.0271
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Grocery and Gourmet Food",
+      "metric": "HR@50",
+      "withLocator": "exact"
+    },
+    "H097": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0706,
+        0.093
+      ],
+      "direction": "higher",
+      "dataset": "Amazon 2014 Office Products",
+      "metric": "Recall@10",
+      "withLocator": "exact"
+    },
+    "H098": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.95,
+        0.95
+      ],
+      "direction": "higher",
+      "dataset": "LongMemEval-S",
+      "metric": "HR@10",
+      "withLocator": "exact"
+    },
+    "H099": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        0.0269,
+        0.0577
+      ],
+      "direction": "higher",
+      "dataset": "LoCoMo",
+      "metric": "MRR@5",
+      "withLocator": "exact"
+    },
+    "H100": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.06,
+        0.0679
+      ],
+      "direction": "higher",
+      "dataset": "Epinions",
+      "metric": "Recall@20",
+      "withLocator": "exact"
+    },
+    "H101": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.836,
+        0.753
+      ],
+      "direction": "higher",
+      "dataset": "RYM",
+      "metric": "HD@20",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H102": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        55.48,
+        60.76
+      ],
+      "direction": "higher",
+      "dataset": "PosIR",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H103": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.2183,
+        0.2192
+      ],
+      "direction": "higher",
+      "dataset": "MIND-small",
+      "metric": "MRR",
+      "withLocator": "exact"
+    },
+    "H104": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.1015,
+        0.1024
+      ],
+      "direction": "higher",
+      "dataset": "MovieLens-1M",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H105": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        26.34,
+        23.71
+      ],
+      "direction": "higher",
+      "dataset": "Tmall",
+      "metric": "Precision@10",
+      "withLocator": "exact"
+    },
+    "H106": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "exact",
+      "expected": [
+        66.7,
+        64.4
+      ],
+      "direction": "higher",
+      "dataset": "TREC DL 2020",
+      "metric": "NDCG@10",
+      "withLocator": "exact"
+    },
+    "H107": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        0.202,
+        0.235
+      ],
+      "direction": "higher",
+      "dataset": "Robust04",
+      "metric": "NDCG@20",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H108": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.0301,
+        0.0413
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Beauty",
+      "metric": "HR@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H109": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.4639,
+        0.6619
+      ],
+      "direction": "higher",
+      "dataset": "TalkPlayData-Challenge (public test split)",
+      "metric": "Recall@100",
+      "withLocator": "exact"
+    },
+    "H110": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        44.45,
+        30.99
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Video Games",
+      "metric": "Recall@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H111": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0588,
+        0.0569
+      ],
+      "direction": "higher",
+      "dataset": "Fashion",
+      "metric": "HR@20",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H112": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        0.9102,
+        0.8783
+      ],
+      "direction": "higher",
+      "dataset": "Yahoo! C14B",
+      "metric": "MAP@1",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H113": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "sameWinner",
+      "expected": [
+        0.332,
+        0.528
+      ],
+      "direction": "higher",
+      "dataset": "STELLA (cross-lingual: queries in ko/id/th/fr/zh/ja, English passages)",
+      "metric": "NDCG@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H114": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "unresolved",
+      "expected": [
+        0.0997,
+        0.156
+      ],
+      "direction": "higher",
+      "dataset": "Amazon Office Products",
+      "metric": "Recall@10",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H115": {
+      "cohort": "arxiv",
+      "domain": "Search",
+      "first": "unresolved",
+      "expected": [
+        86,
+        52
+      ],
+      "direction": "higher",
+      "dataset": "Legal RAG Bench",
+      "metric": "Retrieval accuracy",
+      "followup": "exact",
+      "withLocator": "exact"
+    },
+    "H116": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.5697,
+        0.637
+      ],
+      "direction": "higher",
+      "dataset": "Criteo Conversion Logs",
+      "metric": "PR-AUC",
+      "withLocator": "exact"
+    },
+    "H117": {
+      "cohort": "sigir-preprint",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.0889,
+        0.0865
+      ],
+      "direction": "higher",
+      "dataset": "Book-Crossing",
+      "metric": "NDCG@50",
+      "withLocator": "exact"
+    },
+    "H118": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        2.43,
+        2.19
+      ],
+      "direction": "higher",
+      "dataset": "Epinions",
+      "metric": "Precision@30",
+      "withLocator": "exact"
+    },
+    "H119": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.1078,
+        0.031
+      ],
+      "direction": "higher",
+      "dataset": "GoodReads-Comics",
+      "metric": "HR@10",
+      "withLocator": "exact"
+    },
+    "H120": {
+      "cohort": "arxiv",
+      "domain": "Recommendation",
+      "first": "exact",
+      "expected": [
+        0.2237,
+        0.548
+      ],
+      "direction": "higher",
+      "dataset": "Bundle",
+      "metric": "HR@5",
+      "withLocator": "exact"
+    }
+  },
+  "arxiv": {
+    "first": {
+      "targets": 100,
+      "resolved": 73,
+      "exact": 71,
+      "winner": 73,
+      "unresolved": 27,
+      "differentWinner": 0
+    },
+    "withLocator": {
+      "targets": 100,
+      "resolved": 100,
+      "exact": 100,
+      "winner": 100,
+      "unresolved": 0,
+      "differentWinner": 0
+    },
+    "repeatExact": {
+      "targets": 9,
+      "resolved": 9,
+      "exact": 9,
+      "winner": 9,
+      "unresolved": 0,
+      "differentWinner": 0
+    },
+    "byDomain": {
+      "Search": {
+        "targets": 50,
+        "resolved": 32,
+        "exact": 31,
+        "winner": 32,
+        "unresolved": 18,
+        "differentWinner": 0
+      },
+      "Recommendation": {
+        "targets": 50,
+        "resolved": 41,
+        "exact": 40,
+        "winner": 41,
+        "unresolved": 9,
+        "differentWinner": 0
+      }
+    }
+  },
+  "sigir-preprint": {
+    "first": {
+      "targets": 20,
+      "resolved": 17,
+      "exact": 17,
+      "winner": 17,
+      "unresolved": 3,
+      "differentWinner": 0
+    },
+    "withLocator": {
+      "targets": 20,
+      "resolved": 20,
+      "exact": 20,
+      "winner": 20,
+      "unresolved": 0,
+      "differentWinner": 0
+    },
+    "repeatExact": {
+      "targets": 2,
+      "resolved": 2,
+      "exact": 2,
+      "winner": 2,
+      "unresolved": 0,
+      "differentWinner": 0
+    },
+    "byDomain": {
+      "Search": {
+        "targets": 10,
+        "resolved": 10,
+        "exact": 10,
+        "winner": 10,
+        "unresolved": 0,
+        "differentWinner": 0
+      },
+      "Recommendation": {
+        "targets": 10,
+        "resolved": 7,
+        "exact": 7,
+        "winner": 7,
+        "unresolved": 3,
+        "differentWinner": 0
+      }
+    }
+  }
+}

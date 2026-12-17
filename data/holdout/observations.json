@@ -1,0 +1,2746 @@
+{
+  "H001": {
+    "blockIndex": 14118,
+    "sha256": "62e700ffc8aad8b52b6c63ec276f03cb6b822bc66bf2bfcc0cac3091c8be611f",
+    "page": 6,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "BEAVER",
+      "reported_metric": "Capped Recall@25",
+      "methods": [
+        "votek = 5, ngroups = 5, expand groups (stella)",
+        "Baseline (stella)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.228,
+        0.413
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.228,
+        0.413
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 6
+  },
+  "H002": {
+    "blockIndex": 15365,
+    "sha256": "dde07b8f715508335a05b17c682fd1ace4be799b215ab8c6923b9751347303c7",
+    "page": 4,
+    "prompt": {
+      "table": "Table 7",
+      "reported_dataset": "Amazon Toys",
+      "reported_metric": "Recall@5",
+      "methods": [
+        "Tiger",
+        "Tiger+GBLA"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0402,
+        0.0384
+      ],
+      "direction": "higher"
+    }
+  },
+  "H003": {
+    "blockIndex": 14254,
+    "sha256": "cf9bd0d07a12af22c99a23620383db50a4c48a3512c3a5152b5bd29b5ed96b39",
+    "page": 14,
+    "prompt": {
+      "table": "Table 9",
+      "reported_dataset": "InfoVQA (ViDoRe v1)",
+      "reported_metric": "NDCG@5",
+      "methods": [
+        "ColPali",
+        "Teacher†"
+      ]
+    },
+    "first": {
+      "values": [
+        85.4,
+        88.4
+      ],
+      "direction": "higher"
+    }
+  },
+  "H004": {
+    "blockIndex": 11182,
+    "sha256": "26009b5470ad87cc45ae1ed7c3b8df27931e03020f7f0ec3c711a977727a6240",
+    "page": 12,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "NormasTCU",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "Harrier OSS v1-27B Rerank",
+        "Qwen3-Embedding-4B Rerank"
+      ]
+    },
+    "first": {
+      "values": [
+        0.242,
+        0.297
+      ],
+      "direction": "higher"
+    }
+  },
+  "H005": {
+    "blockIndex": 1861,
+    "sha256": "2299fb60d4a94106f4faca6b4f77b4dd7d3b728f5388ed6dcfeb5177efbd70b9",
+    "page": 5,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon Movies",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "SCEMIM-Re4",
+        "TME-PSR"
+      ]
+    },
+    "first": {
+      "unresolved": "Recommendation and explanation both report NDCG@10"
+    },
+    "followup": {
+      "values": [
+        0.0271,
+        0.0339
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 5
+  },
+  "H006": {
+    "blockIndex": 13756,
+    "sha256": "41bcc8c85e2755ba60212436bd72e963284fee9ead12c4f3f2bb1729e0d10f37",
+    "page": 5,
+    "prompt": {
+      "table": "Table 5",
+      "reported_dataset": "MIRACL-HN (ind)",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "M-MSE",
+        "MNR Top4"
+      ]
+    },
+    "first": {
+      "values": [
+        38.7,
+        26.6
+      ],
+      "direction": "higher"
+    }
+  },
+  "H007": {
+    "blockIndex": 1909,
+    "sha256": "4029b2b8aeef4e1eacad024919c1fa9731546d47bcef43f54ce7d0d77c8c0300",
+    "page": 6,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Amazon Music",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "KAR(Xi et al., 2024)",
+        "PALR(Yang et al., 2023)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.6015,
+        0.6115
+      ],
+      "direction": "higher"
+    }
+  },
+  "H008": {
+    "blockIndex": 5006,
+    "sha256": "d94ef5cc6f391a959cffb1ca70d5ea110a6c1f6dd0543c70dd9072dca0ee6683",
+    "page": 7,
+    "prompt": {
+      "table": "Table II",
+      "reported_dataset": "CA",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "Caser [18]",
+        "SR-GNN [19]"
+      ]
+    },
+    "first": {
+      "values": [
+        22.51,
+        25.19
+      ],
+      "direction": "higher"
+    }
+  },
+  "H009": {
+    "blockIndex": 3007,
+    "sha256": "fcc99d911228fc3280a3401fb72895dd62389c37ea03528d76019dbf8cb60563",
+    "page": 3,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Amazon Arts",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "BERT4Rec",
+        "SASRec"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0942,
+        0.0848
+      ],
+      "direction": "higher"
+    }
+  },
+  "H010": {
+    "blockIndex": 12590,
+    "sha256": "f9feb77cb72ee5a49f884ada400d190e44acf1119eaf5dd8548ecbed8158a185",
+    "page": 28,
+    "prompt": {
+      "table": "Table 5",
+      "reported_dataset": "Amazon Beauty Pretrain",
+      "reported_metric": "Hit@1",
+      "methods": [
+        "Baseline",
+        "SCOReD"
+      ]
+    },
+    "first": {
+      "unresolved": "Dataset not identified on page"
+    },
+    "followup": {
+      "values": [
+        0.6523,
+        0.6557
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 28
+  },
+  "H011": {
+    "blockIndex": 14063,
+    "sha256": "05a404fea08c790b3df573b1f07cb8acf489d97756636ec2b5c289cefcae28c4",
+    "page": 8,
+    "prompt": {
+      "table": "Table 8",
+      "reported_dataset": "FiQA-2018",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "No rewrite",
+        "Ministral (temp=0.7)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.5,
+        0.448
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.5,
+        0.448
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 8
+  },
+  "H012": {
+    "blockIndex": 12211,
+    "sha256": "15b506392807746c0304f179886c78fcc2590d5f755f9a991ac2d48683d2ca9b",
+    "page": 16,
+    "prompt": {
+      "table": "Table 10",
+      "reported_dataset": "BRIGHT",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "gte-base (Base)",
+        "gte-large (Base)"
+      ]
+    },
+    "first": {
+      "values": [
+        37.0,
+        41.2
+      ],
+      "direction": "higher"
+    }
+  },
+  "H013": {
+    "blockIndex": 13286,
+    "sha256": "04e1fe84373685ec03919eea113de400f3be428eac967ed84775e307a361cde0",
+    "page": 7,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "LEMUR (EN test split)",
+      "reported_metric": "Acc@1",
+      "methods": [
+        "Qwen3-0.6B EN",
+        "Qwen3-4B LV"
+      ]
+    },
+    "first": {
+      "values": [
+        94.27,
+        95.59
+      ],
+      "direction": "higher"
+    }
+  },
+  "H014": {
+    "blockIndex": 8970,
+    "sha256": "2387cb1bc5e87102ba370b93a307694e22e807d7eea72bdbdbd6cbf10ff385e1",
+    "page": 6,
+    "prompt": {
+      "table": "Table 4",
+      "reported_dataset": "Yelp",
+      "reported_metric": "MRR@10",
+      "methods": [
+        "FDSA",
+        "VQ-Rec"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0114,
+        0.0199
+      ],
+      "direction": "higher"
+    }
+  },
+  "H015": {
+    "blockIndex": 15377,
+    "sha256": "dfdd035b8de69b43b7fcba628195d46f141d415d71bbed38ad9068151fa8efab",
+    "page": 4,
+    "prompt": {
+      "table": "Section 3.5 (in-text, no table)",
+      "reported_dataset": "LitSearch",
+      "reported_metric": "MRR@10",
+      "methods": [
+        "e5-small-v2 fine-tuned on LitSearch",
+        "Baseline (e5-small-v2 without fine-tuning)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.358,
+        0.273
+      ],
+      "direction": "higher"
+    }
+  },
+  "H016": {
+    "blockIndex": 10575,
+    "sha256": "09d8fc4eb84b0d65c330bd2f6073f9d1fbfe28145ff766be2468a5b9f3363dd6",
+    "page": 3,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "BRIGHT",
+      "reported_metric": "Recall@10",
+      "methods": [
+        "No Enhancement (BM25 only)",
+        "Flash (No-Think)"
+      ]
+    },
+    "first": {
+      "unresolved": "Dataset not identified in table or page"
+    },
+    "followup": {
+      "values": [
+        33.76,
+        58.56
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 3
+  },
+  "H017": {
+    "blockIndex": 13228,
+    "sha256": "d6e90edc6da303bc44a33afa0d991f1b55a4bbb5056449c6ada6853a4907caa3",
+    "page": 4,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "BRIGHT (average of 12 datasets)",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "DRAMA (Q/Doc=1)",
+        "SAP (Q/Doc=1)"
+      ]
+    },
+    "first": {
+      "unresolved": "Retriever backbone unspecified"
+    },
+    "followup": {
+      "values": [
+        9.43,
+        9.49
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 4
+  },
+  "H018": {
+    "blockIndex": 14682,
+    "sha256": "70c6a15eab018d97e3bd91df426a431a0c00f799823882b7c233814d18a7c4ee",
+    "page": 7,
+    "prompt": {
+      "table": "Figure 3",
+      "reported_dataset": "RAVine (nuggetized MS MARCO v2.1)",
+      "reported_metric": "Vital Nugget Recall",
+      "methods": [
+        "BM25-Passage",
+        "NuggetIndex-Active"
+      ]
+    },
+    "first": {
+      "values": [
+        0.185,
+        0.272
+      ],
+      "direction": "higher"
+    }
+  },
+  "H019": {
+    "blockIndex": 12765,
+    "sha256": "9b63903fec89d24d13d042005e9c0669894fe90db89c4d9acc8ee88c8090348a",
+    "page": 9,
+    "prompt": {
+      "table": "Table 5",
+      "reported_dataset": "SciFact-G",
+      "reported_metric": "Capped Recall@10",
+      "methods": [
+        "GraFine (Ours)",
+        "IRCoT + Vector Search"
+      ]
+    },
+    "first": {
+      "unresolved": "Table labels metric Recall@10, capped condition not stated"
+    },
+    "followup": {
+      "values": [
+        35.1,
+        31.4
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 9
+  },
+  "H020": {
+    "blockIndex": 4599,
+    "sha256": "01b56a8b4cdf2d32501f69aa25799548ea5ca20c14080c841aebab7c7edb9889",
+    "page": 7,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Amazon Electronics",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "FREEDOM+MR",
+        "SMORE+MR"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0218,
+        0.0244
+      ],
+      "direction": "higher"
+    }
+  },
+  "H021": {
+    "blockIndex": 1691,
+    "sha256": "f3df7f2ebbd4a802cedea157fafb8fde0804b99daa6f00c50634e3cd5a684cb0",
+    "page": 7,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Yelp",
+      "reported_metric": "NDCG@5",
+      "methods": [
+        "DHEN",
+        "FLAME"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0242,
+        0.0268
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.0242,
+        0.0268
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 7
+  },
+  "H022": {
+    "blockIndex": 13117,
+    "sha256": "0f72476f522c614505d8690ec445fa01df4aeb388106dff9d7f82cb995c88421",
+    "page": 8,
+    "prompt": {
+      "table": "Table 4",
+      "reported_dataset": "SAGE (Avg. across 4 domains)",
+      "reported_metric": "Weighted Recall",
+      "methods": [
+        "ReasonIR",
+        "gte-Qwen"
+      ]
+    },
+    "first": {
+      "unresolved": "Before or after corpus scaling unspecified"
+    },
+    "followup": {
+      "values": [
+        19.79,
+        27.82
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 8
+  },
+  "H023": {
+    "blockIndex": 6033,
+    "sha256": "4c2e150796355f555a46d8ddb5a57e26f99baef10f256a3f62142af37ec635aa",
+    "page": 7,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "Video",
+      "reported_metric": "Recall@20",
+      "methods": [
+        "AlphaFree",
+        "LightGCN"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0922,
+        0.0438
+      ],
+      "direction": "higher"
+    }
+  },
+  "H024": {
+    "blockIndex": 12121,
+    "sha256": "ef2acfa1099832963e77d80bd3e129cd2349312df9d28ef1f2f129e94e927a32",
+    "page": 7,
+    "prompt": {
+      "table": "Table 4",
+      "reported_dataset": "Amharic Passage Retrieval Dataset V2",
+      "reported_metric": "MRR@10",
+      "methods": [
+        "Embed-Base-Amharic",
+        "+ Re-rank-Medium-Amharic"
+      ]
+    },
+    "first": {
+      "values": [
+        0.774,
+        0.805
+      ],
+      "direction": "higher"
+    }
+  },
+  "H025": {
+    "blockIndex": 12647,
+    "sha256": "1bc05eff7d1a5bf4bc0d4b6f81a94b1530fc622a999256fc6bc0f853f076d139",
+    "page": 21,
+    "prompt": {
+      "table": "Table 9",
+      "reported_dataset": "MTDTool",
+      "reported_metric": "Completeness@10",
+      "methods": [
+        "Base Retriever",
+        "Base Retriever"
+      ]
+    },
+    "first": {
+      "unresolved": "Retriever and domain unspecified"
+    },
+    "followup": {
+      "values": [
+        42.22,
+        34.07
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 21
+  },
+  "H026": {
+    "blockIndex": 4810,
+    "sha256": "977842a24c367f6c295a156cd3d54e31327f5c201f173ffd07378ffcd691782e",
+    "page": 7,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Amazon 2023 Beauty and Personal Care",
+      "reported_metric": "Recall@5",
+      "methods": [
+        "MQL4GRec",
+        "MSCGRec"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0148,
+        0.0204
+      ],
+      "direction": "higher"
+    }
+  },
+  "H027": {
+    "blockIndex": 1837,
+    "sha256": "d22431549d715be8ce3e021503a06863b93bcbac0ee3018cc547d5c7a476eba6",
+    "page": 7,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "Alibaba",
+      "reported_metric": "LogLoss",
+      "methods": [
+        "AFN",
+        "DeepFM"
+      ]
+    },
+    "first": {
+      "values": [
+        0.1638,
+        0.1604
+      ],
+      "direction": "lower"
+    }
+  },
+  "H028": {
+    "blockIndex": 2302,
+    "sha256": "05f3c90846e2c22d3215e6ed7a9d37961b37cd71698989e19a70f1b9abf1ae74",
+    "page": 4,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "Amazon-2018 Sports",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "Blair-Base",
+        "EncodeRec-22M"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0149,
+        0.0204
+      ],
+      "direction": "higher"
+    }
+  },
+  "H029": {
+    "blockIndex": 15376,
+    "sha256": "d3979a6086f7e0dd59c7f465f9cf3127aea95ba004f08d71df452c0f8ca08ca7",
+    "page": 4,
+    "prompt": {
+      "table": "Figure 3 / Sec. 3.4 (values quoted from text)",
+      "reported_dataset": "MS300K",
+      "reported_metric": "Recall@100",
+      "methods": [
+        "SA2CRQ (w/o aug)",
+        "TIGER (w/o aug)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.401,
+        0.339
+      ],
+      "direction": "higher"
+    }
+  },
+  "H030": {
+    "blockIndex": 10983,
+    "sha256": "36f85bd3a5b51c67be1e67a75d7d8982d8588ff6c55fbe879b5c51d80f67d769",
+    "page": 6,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "TREC DL 2020",
+      "reported_metric": "mAP@1k",
+      "methods": [
+        "Query2Doc (CoT)",
+        "BM25 + RM3"
+      ]
+    },
+    "first": {
+      "values": [
+        0.372,
+        0.302
+      ],
+      "direction": "higher"
+    }
+  },
+  "H031": {
+    "blockIndex": 3827,
+    "sha256": "135bec8bdec935e1ef772af4d5bd0071e7c2e77ff540feaf3aaa3b771eb5850f",
+    "page": 7,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "Amazon-Instrument",
+      "reported_metric": "LogLoss",
+      "methods": [
+        "DIN",
+        "GenCI"
+      ]
+    },
+    "first": {
+      "values": [
+        0.3894,
+        0.3849
+      ],
+      "direction": "lower"
+    },
+    "followup": {
+      "values": [
+        0.3894,
+        0.3849
+      ],
+      "direction": "lower"
+    },
+    "followupPage": 7
+  },
+  "H032": {
+    "blockIndex": 11008,
+    "sha256": "3d98ec66150de03cb047285ded215afc5ced2531628306a4e840c9cdcc79f2c3",
+    "page": 6,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "MAIR",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "Zero-shot (Qwen3-8B)",
+        "Zero-shot (OpenAI-small)"
+      ]
+    },
+    "first": {
+      "values": [
+        57.91,
+        36.74
+      ],
+      "direction": "higher"
+    }
+  },
+  "H033": {
+    "blockIndex": 11089,
+    "sha256": "3780a9f0a13cef6a002ec70be2c00d2aed6114510106d610a0f6bf16498cb0a6",
+    "page": 4,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "ArxivQA (ViDoRe subset)",
+      "reported_metric": "NDCG@5",
+      "methods": [
+        "Qwen3-4B + GRPO",
+        "Qwen3-8B + GRPO"
+      ]
+    },
+    "first": {
+      "values": [
+        74.8,
+        77.4
+      ],
+      "direction": "higher"
+    }
+  },
+  "H034": {
+    "blockIndex": 10536,
+    "sha256": "8f9cebc0d7593aaa19e67d295aad1856e6df5a0bdbf862775b971a7e99b5a76f",
+    "page": 9,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "DL-Hard",
+      "reported_metric": "AP",
+      "methods": [
+        "ANCE uSWC RDIME",
+        "Contriever uLLM Top-k 0.8"
+      ]
+    },
+    "first": {
+      "values": [
+        0.185,
+        0.261
+      ],
+      "direction": "higher"
+    }
+  },
+  "H035": {
+    "blockIndex": 4710,
+    "sha256": "ffddd723c4de4c4f38a108a0e4990285be60b733969b5367dd1ca74931c00eef",
+    "page": 7,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Criteo",
+      "reported_metric": "LogLoss",
+      "methods": [
+        "DLRM",
+        "EFD"
+      ]
+    },
+    "first": {
+      "unresolved": "CTR backbone unspecified"
+    },
+    "followup": {
+      "values": [
+        0.4674,
+        0.4663
+      ],
+      "direction": "lower"
+    },
+    "followupPage": 7
+  },
+  "H036": {
+    "blockIndex": 5223,
+    "sha256": "d41a7fe62b0ed09818707017b5fcdec7aa0f11b687691b90ffd819d8e057289e",
+    "page": 5,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Beauty",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "ETEGRec",
+        "RPG"
+      ]
+    },
+    "first": {
+      "values": [
+        0.035,
+        0.0436
+      ],
+      "direction": "higher"
+    }
+  },
+  "H037": {
+    "blockIndex": 13181,
+    "sha256": "37ee5b15cc527b58ad9dfb966610877f0eb97e04f84d04fc2eb29888643860c8",
+    "page": 8,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "DBPedia-Entity",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "BM25",
+        "Two-LLM QE (Refine)"
+      ]
+    },
+    "first": {
+      "values": [
+        31.8,
+        39.14
+      ],
+      "direction": "higher"
+    }
+  },
+  "H038": {
+    "blockIndex": 12744,
+    "sha256": "d6f959e87fda58be9e0bf876a80ebeb2d3c05e3b2633e6d62694b1cf78fcb384",
+    "page": 6,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Kwai26",
+      "reported_metric": "WT Recall@512",
+      "methods": [
+        "HSTU",
+        "OneRec"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0506,
+        0.1923
+      ],
+      "direction": "higher"
+    }
+  },
+  "H039": {
+    "blockIndex": 11450,
+    "sha256": "8c772d158a33acf5296b1548ec4fb338be5124f66c12cb69183987cdbacdf459",
+    "page": 18,
+    "prompt": {
+      "table": "Table 6",
+      "reported_dataset": "FRESCO",
+      "reported_metric": "MRR@10",
+      "methods": [
+        "MRAG (Siyue et al., 2024)",
+        "Base Model"
+      ]
+    },
+    "first": {
+      "unresolved": "Evolving versus non-evolving task unspecified"
+    },
+    "followup": {
+      "values": [
+        17.31,
+        13.25
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 18
+  },
+  "H040": {
+    "blockIndex": 3703,
+    "sha256": "f48a5477377637556a533923ca6a7c2c81a822215fed4517e2365526a580437f",
+    "page": 7,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "TG-REDIAL",
+      "reported_metric": "Recall@50",
+      "methods": [
+        "KBRD",
+        "SASRec"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0501,
+        0.0178
+      ],
+      "direction": "higher"
+    }
+  },
+  "H041": {
+    "blockIndex": 11555,
+    "sha256": "809b626efa0f22e318499da81733423d3f9a694ceb2f9cc6046ee6c9a1a75260",
+    "page": 7,
+    "prompt": {
+      "table": "Table II",
+      "reported_dataset": "TREC DL 2019 (DL19)",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "BM25",
+        "ListT5-3B"
+      ]
+    },
+    "first": {
+      "values": [
+        0.5058,
+        0.718
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.5058,
+        0.718
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 7
+  },
+  "H042": {
+    "blockIndex": 14189,
+    "sha256": "ff2a16d4d9b4b80431a4796d0674f36f234a62b0f0dd1b67d1030fef9dc022c7",
+    "page": 7,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "AOL4PS",
+      "reported_metric": "NDCG@5",
+      "methods": [
+        "DGI (Ours)",
+        "UniSearch"
+      ]
+    },
+    "first": {
+      "values": [
+        0.6265,
+        0.418
+      ],
+      "direction": "higher"
+    }
+  },
+  "H043": {
+    "blockIndex": 14751,
+    "sha256": "94a3ab99581e421f19d09032b83e43bbb9427c665db6a1f36672ee4771649b6f",
+    "page": 6,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "TREC DL 2019 & 2020",
+      "reported_metric": "R@1000",
+      "methods": [
+        "BE-Base (R)",
+        "Hypencoder (R)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.796,
+        0.813
+      ],
+      "direction": "higher"
+    }
+  },
+  "H044": {
+    "blockIndex": 14196,
+    "sha256": "139faa5ee33e39979630bd81a7e76fc8fa982a082d6faac49da224aa3f168e0f",
+    "page": 5,
+    "prompt": {
+      "table": "Table 5",
+      "reported_dataset": "SR4CS-25",
+      "reported_metric": "MAP",
+      "methods": [
+        "BM25 (Title+Obj)",
+        "Dense (Title+Obj)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.175,
+        0.281
+      ],
+      "direction": "higher"
+    }
+  },
+  "H045": {
+    "blockIndex": 5123,
+    "sha256": "ffe4f116e681824abb1ce83b825beb1b2f42faa4be27a6b16b1714ed46167ca8",
+    "page": 9,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "IntTravel",
+      "reported_metric": "CIR",
+      "methods": [
+        "APG",
+        "IntTravel"
+      ]
+    },
+    "first": {
+      "unresolved": "CIR appears for Where and Via tasks"
+    },
+    "followup": {
+      "values": [
+        0.2779,
+        0.246
+      ],
+      "direction": "lower"
+    },
+    "followupPage": 9
+  },
+  "H046": {
+    "blockIndex": 12336,
+    "sha256": "629d45391327dd579b25b40ef620cfd42ee3212d7a0a02bb9c3fdff8241670be",
+    "page": 5,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Touche-2020",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "HyDE",
+        "QUESTER"
+      ]
+    },
+    "first": {
+      "unresolved": "Qwen backbone size unspecified"
+    },
+    "followup": {
+      "values": [
+        33.9,
+        47.7
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 5
+  },
+  "H047": {
+    "blockIndex": 12484,
+    "sha256": "47b7ac0f9362c3bd605b3154d7897774de33b9f6702bad03b671328f36125469",
+    "page": 15,
+    "prompt": {
+      "table": "Table 10",
+      "reported_dataset": "FinanceBench",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "E5-base",
+        "E5-small"
+      ]
+    },
+    "first": {
+      "values": [
+        0.6402,
+        0.6407
+      ],
+      "direction": "higher"
+    }
+  },
+  "H048": {
+    "blockIndex": 6041,
+    "sha256": "7d4ac1e3beb15e533de54e33046236e11ca5035c8cc49fcf7f33fb502c32cbbd",
+    "page": 6,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Douban: Movie & Book",
+      "reported_metric": "HR@10",
+      "methods": [
+        "BiTGCF",
+        "S2CDR"
+      ]
+    },
+    "first": {
+      "unresolved": "Transfer direction and HR cutoff unspecified in table"
+    },
+    "followup": {
+      "values": [
+        0.2578,
+        0.3172
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 6
+  },
+  "H049": {
+    "blockIndex": 2782,
+    "sha256": "505733e8338d38d0a44a871ae0aa6fdbcffc065192fc33217fa6c73005e12e3e",
+    "page": 5,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon Fashion",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "LLMEmb +GAA (BERT4Rec)",
+        "RCL +HSU (GRU4Rec)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.4531,
+        0.4296
+      ],
+      "direction": "higher"
+    }
+  },
+  "H050": {
+    "blockIndex": 5097,
+    "sha256": "99f68886aa67746312f7aeb6162eaa3bca7befe6dd6a01be8c8d09d13c5040e5",
+    "page": 6,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon Office",
+      "reported_metric": "NDCG@3",
+      "methods": [
+        "S-DPO",
+        "SASRec"
+      ]
+    },
+    "first": {
+      "values": [
+        0.1033,
+        0.0769
+      ],
+      "direction": "higher"
+    }
+  },
+  "H051": {
+    "blockIndex": 6194,
+    "sha256": "7095fd0bb91a26e1cffb1d2f66d23ba5825e7e92619781c23c6c68954aaa3813",
+    "page": 8,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "ML-10M",
+      "reported_metric": "NDCG@5",
+      "methods": [
+        "Attn. (Base)",
+        "+HyperG (Ours)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.4492,
+        0.4806
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.4492,
+        0.4995
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 8
+  },
+  "H052": {
+    "blockIndex": 12649,
+    "sha256": "acc4b46f4128bf59b070aafb5556ea7bac2bb75bce2d59f8fdc5c3f6cf1167e5",
+    "page": 3,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "TREC DL 2020",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "MH d=128",
+        "MH d=256"
+      ]
+    },
+    "first": {
+      "values": [
+        0.725,
+        0.728
+      ],
+      "direction": "higher"
+    }
+  },
+  "H053": {
+    "blockIndex": 11508,
+    "sha256": "af52482f7fd8ed8cfc10d794deae1150a640403080460dad46ba4c1677660aa2",
+    "page": 20,
+    "prompt": {
+      "table": "Table A7",
+      "reported_dataset": "DUDE, MP-DocVQA, CUAD, MOAMOB (macro-average)",
+      "reported_metric": "nDCG@1-4 (macro avg)",
+      "methods": [
+        "M3DocDep",
+        "Structure-based"
+      ]
+    },
+    "first": {
+      "unresolved": "DP or OCR backbone unspecified"
+    },
+    "followup": {
+      "values": [
+        0.5325,
+        0.4345
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 20
+  },
+  "H054": {
+    "blockIndex": 13480,
+    "sha256": "f657675cc282e160a0159e58c046eb48761d757dec110d3b8d92bd8a359b8e46",
+    "page": 8,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "HotpotQA",
+      "reported_metric": "F-1",
+      "methods": [
+        "Qwen-2.5 3B",
+        "DPR"
+      ]
+    },
+    "first": {
+      "values": [
+        0.7037,
+        0.502
+      ],
+      "direction": "higher"
+    }
+  },
+  "H055": {
+    "blockIndex": 5151,
+    "sha256": "31ed8072250a7ca674b806264fbcab21ff2481455e6b0c428e4c19fa8f3bac06",
+    "page": 8,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "TaobaoAds",
+      "reported_metric": "AUC",
+      "methods": [
+        "MC-MLCC (ours)",
+        "RankMixer"
+      ]
+    },
+    "first": {
+      "values": [
+        0.6596,
+        0.6555
+      ],
+      "direction": "higher"
+    }
+  },
+  "H056": {
+    "blockIndex": 14134,
+    "sha256": "aae22dd851cd011cc3383df80bd5b53d7906d1cf4172ed9ab6728005c7e24fdb",
+    "page": 17,
+    "prompt": {
+      "table": "Table 11",
+      "reported_dataset": "FreshStack (Laravel, Angular, YOLO)",
+      "reported_metric": "Precision@1024t",
+      "methods": [
+        "CR",
+        "P"
+      ]
+    },
+    "first": {
+      "unresolved": "Retriever unspecified"
+    },
+    "followup": {
+      "values": [
+        34.0,
+        36.2
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 17
+  },
+  "H057": {
+    "blockIndex": 1416,
+    "sha256": "eddff966b50c469fb50f5400112e286d73cb2fef460c1b66414db8454ff0c472",
+    "page": 4,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Tmall",
+      "reported_metric": "Recall@10",
+      "methods": [
+        "MBGen",
+        "TIGER"
+      ]
+    },
+    "first": {
+      "values": [
+        47.57,
+        45.92
+      ],
+      "direction": "higher"
+    }
+  },
+  "H058": {
+    "blockIndex": 955,
+    "sha256": "20df8723b44366c918cf00126cc52b975dcde3eef8c5a8a5df6d3de0e68c3a6c",
+    "page": 9,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Yelp",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "FedMF",
+        "MF"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0176,
+        0.0286
+      ],
+      "direction": "higher"
+    }
+  },
+  "H059": {
+    "blockIndex": 837,
+    "sha256": "a004dd51ebb8c3aab3a32818339811263092b5355f4009da638c964e8446f146",
+    "page": 11,
+    "prompt": {
+      "table": "Table 4",
+      "reported_dataset": "Last.FM",
+      "reported_metric": "Recall@10",
+      "methods": [
+        "ChatGPT-4",
+        "Random"
+      ]
+    },
+    "first": {
+      "unresolved": "Recall cutoff not shown"
+    },
+    "followup": {
+      "values": [
+        0.3465,
+        0.0
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 11
+  },
+  "H060": {
+    "blockIndex": 12549,
+    "sha256": "b0d9a74c535d857ade2d708d7595dbae2fe9f57e3a6653be9eaf03c6bd286bba",
+    "page": 5,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "CLEF CheckThat! 2026 Task 1, English (source retrieval for scientific web claims)",
+      "reported_metric": "Hit@1",
+      "methods": [
+        "BM25",
+        "Hybrid + Qwen2.5-14B rerank (submitted)"
+      ]
+    },
+    "first": {
+      "unresolved": "Dev or test split unspecified"
+    },
+    "followup": {
+      "values": [
+        0.4584,
+        0.5836
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 5
+  },
+  "H061": {
+    "blockIndex": 13167,
+    "sha256": "be462e71334bdcb5c551ba18de11980b14cf2b28e8d129243cec4baa3ed23c21",
+    "page": 6,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon CDs and Vinyl",
+      "reported_metric": "NDCG@5",
+      "methods": [
+        "AgentCF",
+        "iAgent"
+      ]
+    },
+    "first": {
+      "values": [
+        0.3318,
+        0.3553
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.3318,
+        0.3553
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 6
+  },
+  "H062": {
+    "blockIndex": 10333,
+    "sha256": "2602011b174a0639291f80408e72ff6fe62170d224b556794337763e9ef4de90",
+    "page": 9,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "BankFAQs",
+      "reported_metric": "Acc@5",
+      "methods": [
+        "CoT (chain-of-thought)",
+        "Reflexion"
+      ]
+    },
+    "first": {
+      "values": [
+        0.92,
+        0.9
+      ],
+      "direction": "higher"
+    }
+  },
+  "H063": {
+    "blockIndex": 3140,
+    "sha256": "72696a0e0048f81e6a8499bafc2172de77868f69ddea44a051de6edefde043d6",
+    "page": 4,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "KuaiRec",
+      "reported_metric": "NDCG@20",
+      "methods": [
+        "DreamRec",
+        "GRU4Rec"
+      ]
+    },
+    "first": {
+      "values": [
+        4.11,
+        1.23
+      ],
+      "direction": "higher"
+    }
+  },
+  "H064": {
+    "blockIndex": 12050,
+    "sha256": "4d35c063dfc210e13fb8af99fc182fe77b51410da416ba307c4783aa7fe457cc",
+    "page": 6,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "MovieLens-1M",
+      "reported_metric": "F1@6",
+      "methods": [
+        "DCDR",
+        "GoalRank"
+      ]
+    },
+    "first": {
+      "values": [
+        79.6,
+        80.15
+      ],
+      "direction": "higher"
+    }
+  },
+  "H065": {
+    "blockIndex": 1359,
+    "sha256": "e8b83d114ced73a68f727ece26565189531f70b9024e4af925253909a94b4a74",
+    "page": 7,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "Taobao",
+      "reported_metric": "LogLoss",
+      "methods": [
+        "Cold Start",
+        "K-Means Clustering"
+      ]
+    },
+    "first": {
+      "unresolved": "target model unspecified"
+    },
+    "followup": {
+      "values": [
+        0.1791,
+        0.1778
+      ],
+      "direction": "lower"
+    },
+    "followupPage": 7
+  },
+  "H066": {
+    "blockIndex": 13327,
+    "sha256": "687ca4cfa3e3fd6c3636f0852d96af7b99a9847e48f08454c50a4017d69dab44",
+    "page": 12,
+    "prompt": {
+      "table": "Table 10 (Group 2)",
+      "reported_dataset": "TREC ToT 2025",
+      "reported_metric": "MAP@10",
+      "methods": [
+        "BM25",
+        "Qwen 2.5 72B Instruct (4-bit)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.1515,
+        0.3438
+      ],
+      "direction": "higher"
+    }
+  },
+  "H067": {
+    "blockIndex": 11545,
+    "sha256": "eac4d8329f83d12d44afd8d689a03794eb38d525bbbfb4bc222c364bf6df6e5a",
+    "page": 20,
+    "prompt": {
+      "table": "Table 10",
+      "reported_dataset": "NFCorpus (BEIR)",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "Hybrid",
+        "Dense"
+      ]
+    },
+    "first": {
+      "unresolved": "cluster unspecified"
+    },
+    "followup": {
+      "values": [
+        0.872,
+        0.795
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 20
+  },
+  "H068": {
+    "blockIndex": 5829,
+    "sha256": "ee94b757d77a941b350d454bc35dcdb0905a1ad102b21406a169b51f06433c7b",
+    "page": 7,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Amazon-Office",
+      "reported_metric": "NDCG@20",
+      "methods": [
+        "SGL+RLMRec-Gen",
+        "SimGCL+KAR"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0578,
+        0.0536
+      ],
+      "direction": "higher"
+    }
+  },
+  "H069": {
+    "blockIndex": 12146,
+    "sha256": "fb59061c85746d9233497f7bf0ed4a54ac1de716f09ef63fbd708047d29aa690",
+    "page": 6,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "SQuAD-PosQ",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "TinyLlama-NoPE (ME)",
+        "TinyLlama-NoPE (MU)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.418,
+        0.462
+      ],
+      "direction": "higher"
+    }
+  },
+  "H070": {
+    "blockIndex": 4891,
+    "sha256": "b6b5a9b02ff7a661cede83bf2eda1a886f168436d1a656c29634a0d56fbce187",
+    "page": 6,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "Amazon Electronics",
+      "reported_metric": "HR@20",
+      "methods": [
+        "MuSTRec-S",
+        "VBPR"
+      ]
+    },
+    "first": {
+      "values": [
+        7.99,
+        3.48
+      ],
+      "direction": "higher"
+    }
+  },
+  "H071": {
+    "blockIndex": 10578,
+    "sha256": "b60e2b5d3457a58456a9c4615dc0de6e25da96acbfe6a95a1ab70ac8ffd07b73",
+    "page": 13,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "HotpotQA",
+      "reported_metric": "Recall@10",
+      "methods": [
+        "GraphRAG (GPT)",
+        "LightRAG (GPT)"
+      ]
+    },
+    "first": {
+      "values": [
+        55.9,
+        71.5
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        55.9,
+        71.5
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 13
+  },
+  "H072": {
+    "blockIndex": 1731,
+    "sha256": "028da916f1a7d990cec1d59566a3f1e36330a54dcdcb4b8589548ef5cdcc7d76",
+    "page": 5,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Office",
+      "reported_metric": "HR@10",
+      "methods": [
+        "D2LR",
+        "Tiger"
+      ]
+    },
+    "first": {
+      "values": [
+        0.153,
+        0.137
+      ],
+      "direction": "higher"
+    }
+  },
+  "H073": {
+    "blockIndex": 12604,
+    "sha256": "75000220ad5b40546e9033be63d57a09b287f1f74b384113e8212bc49b8692f3",
+    "page": 3,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "ACORDAR 2.0 (pilot subset)",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "Profile Gen",
+        "Profile Gen + title"
+      ]
+    },
+    "first": {
+      "unresolved": "retrieval backend unspecified"
+    },
+    "followup": {
+      "values": [
+        0.374,
+        0.4878
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 3
+  },
+  "H074": {
+    "blockIndex": 10940,
+    "sha256": "48dbc7b1ea2428aae7e060ba82e287c2483b5df1baaee31b98b1580417dc821c",
+    "page": 4,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "MS MARCO",
+      "reported_metric": "Recall@50",
+      "methods": [
+        "ColBERT",
+        "FGR-ColBERT"
+      ]
+    },
+    "first": {
+      "values": [
+        98,
+        97.12
+      ],
+      "direction": "higher"
+    }
+  },
+  "H075": {
+    "blockIndex": 13411,
+    "sha256": "38f55b9415bc06d5b727d896c3673c48ad0fa41f09b36a3808c8104d204ecc43",
+    "page": 7,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Istella-S",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "DiffusionRank",
+        "XGBoost"
+      ]
+    },
+    "first": {
+      "unresolved": "training fraction unspecified"
+    },
+    "followup": {
+      "values": [
+        0.7333,
+        0.7273
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 7
+  },
+  "H076": {
+    "blockIndex": 6260,
+    "sha256": "55977b3a2cbf36fa28996f2f9066f99beac637922654ebfb7a4e247aee93dbad",
+    "page": 7,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon Instruments",
+      "reported_metric": "Recall@5",
+      "methods": [
+        "D3",
+        "VRec-1Step"
+      ]
+    },
+    "first": {
+      "unresolved": "table absent from image"
+    },
+    "followup": {
+      "values": [
+        0.0996,
+        0.1067
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 8
+  },
+  "H077": {
+    "blockIndex": 234,
+    "sha256": "f94534ebcccdc6db5f373d82381d95633ce362aeafc046c783b1efc1ad04fdb3",
+    "page": 9,
+    "prompt": {
+      "table": "Table 5",
+      "reported_dataset": "Movies and TV",
+      "reported_metric": "AUC",
+      "methods": [
+        "FM-retriever",
+        "GCN-retriever"
+      ]
+    },
+    "first": {
+      "values": [
+        73.17,
+        90.34
+      ],
+      "direction": "higher"
+    }
+  },
+  "H078": {
+    "blockIndex": 5086,
+    "sha256": "758e5303d0ee62d9c3ad8c02edfa3b4b6c5c67e8e9185ffd407d08680fa38514",
+    "page": 5,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Yelp",
+      "reported_metric": "MRR",
+      "methods": [
+        "KGIN",
+        "MATRAG"
+      ]
+    },
+    "first": {
+      "values": [
+        0.198,
+        0.289
+      ],
+      "direction": "higher"
+    }
+  },
+  "H079": {
+    "blockIndex": 13800,
+    "sha256": "230aea8bd98b180e38e3ffa94507a84d6a34d234728c5cea5895551e4f1ce86f",
+    "page": 4,
+    "prompt": {
+      "table": "Section 3, Complementary TREC-DL evaluation (in-text, no numbered table)",
+      "reported_dataset": "TREC-DL 2021-2023",
+      "reported_metric": "P@3",
+      "methods": [
+        "GPT",
+        "CrossEncoder"
+      ]
+    },
+    "first": {
+      "values": [
+        0.743,
+        0.691
+      ],
+      "direction": "higher"
+    }
+  },
+  "H080": {
+    "blockIndex": 4067,
+    "sha256": "4db43a060c3a362aa46ce0dffd0fa91af5f319c4597ce269d78a2461b392526f",
+    "page": 6,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Instruments (missing 75%, IO)",
+      "reported_metric": "HR@10",
+      "methods": [
+        "MACRec",
+        "UnpairGR"
+      ]
+    },
+    "first": {
+      "values": [
+        0.1137,
+        0.1268
+      ],
+      "direction": "higher"
+    }
+  },
+  "H081": {
+    "blockIndex": 2947,
+    "sha256": "0bbbe3347af1b2abcb3b5ec318c0733bd4f3182a31efe770c23d81611337812c",
+    "page": 9,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Avazu",
+      "reported_metric": "AUC",
+      "methods": [
+        "AutoInt",
+        "DGenCTR"
+      ]
+    },
+    "first": {
+      "values": [
+        0.7748,
+        0.7947
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.7748,
+        0.7947
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 9
+  },
+  "H082": {
+    "blockIndex": 5040,
+    "sha256": "d220c974dca97c88a2480263930388142224da8f796a68509b67e6bbe8ccd400",
+    "page": 8,
+    "prompt": {
+      "table": "Table 4",
+      "reported_dataset": "Music4All",
+      "reported_metric": "MRR@10",
+      "methods": [
+        "FREEDOM",
+        "LGMRec"
+      ]
+    },
+    "first": {
+      "values": [
+        0.2456,
+        0.2311
+      ],
+      "direction": "higher"
+    }
+  },
+  "H083": {
+    "blockIndex": 10719,
+    "sha256": "1e6baa1e05f1c8e14381dd79a3eb1d877e006024dbb98e2a3a5188eccb445440",
+    "page": 7,
+    "prompt": {
+      "table": "Table 6",
+      "reported_dataset": "TRQA-Wiki1",
+      "reported_metric": "Recall (accumulated over all intermediate steps)",
+      "methods": [
+        "Search-R1",
+        "Search-o1"
+      ]
+    },
+    "first": {
+      "values": [
+        3.27,
+        2.49
+      ],
+      "direction": "higher"
+    }
+  },
+  "H084": {
+    "blockIndex": 4938,
+    "sha256": "525469ed6c2e8c4959bb723d8963e95123c41102200f97bd2c964199db2a8b91",
+    "page": 6,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon Book",
+      "reported_metric": "AUC",
+      "methods": [
+        "DIN",
+        "QARM V2"
+      ]
+    },
+    "first": {
+      "values": [
+        67.69,
+        70.33
+      ],
+      "direction": "higher"
+    }
+  },
+  "H085": {
+    "blockIndex": 10547,
+    "sha256": "660eba8630c0456ae1f5e06d1c6b5d45c8188e8457ad7831a904185feaaa95b6",
+    "page": 8,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "FinAgentBench",
+      "reported_metric": "MAP@10",
+      "methods": [
+        "Stage 1+Stage 2+Stage 3",
+        "Stage 1+Stage 2"
+      ]
+    },
+    "first": {
+      "values": [
+        78.69,
+        73.09
+      ],
+      "direction": "higher"
+    }
+  },
+  "H086": {
+    "blockIndex": 2969,
+    "sha256": "742cf07f60b802c27ab5825fa637cf356e3da828a533737d5515fc847a9743c4",
+    "page": 8,
+    "prompt": {
+      "table": "Table 4",
+      "reported_dataset": "Scientific",
+      "reported_metric": "Hit@10",
+      "methods": [
+        "LETTER",
+        "RK-Means"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0804,
+        0.133
+      ],
+      "direction": "higher"
+    }
+  },
+  "H087": {
+    "blockIndex": 3205,
+    "sha256": "25020fe01daed64ee37f3a0079ed8f4981293db1b63f9913d37295066d801766",
+    "page": 6,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Amazon Reviews 2023 - Cell Phones and Accessories",
+      "reported_metric": "Recall@10",
+      "methods": [
+        "Text-Grounded",
+        "SASRec"
+      ]
+    },
+    "first": {
+      "values": [
+        0.66,
+        1.026
+      ],
+      "direction": "higher"
+    }
+  },
+  "H088": {
+    "blockIndex": 13041,
+    "sha256": "d1495674dcd03b603d0fc253100f01f46a3e998b7f64ae3b5c739c2713cd00a3",
+    "page": 22,
+    "prompt": {
+      "table": "Table 14",
+      "reported_dataset": "BEIR + REAL-MM-RAG (9-corpus mean)",
+      "reported_metric": "nDCG@1",
+      "methods": [
+        "Col-Bandit (cov. 40%)",
+        "Full ColBERT (cov. 100%)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.5,
+        0.51
+      ],
+      "direction": "higher"
+    }
+  },
+  "H089": {
+    "blockIndex": 612,
+    "sha256": "b417f3da43bbd07927e2c5fa24702749fb53860b6266c7e1c95dfc8d79e615fc",
+    "page": 7,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "Tmall",
+      "reported_metric": "HR@5",
+      "methods": [
+        "SASRec",
+        "TIGER"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0659,
+        0.5541
+      ],
+      "direction": "higher"
+    }
+  },
+  "H090": {
+    "blockIndex": 6149,
+    "sha256": "f81ed5e03b439b6dce48bc8c642f5b29324a937e714f6fefa0c763ec8bb284e8",
+    "page": 7,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "ToutiaoRec",
+      "reported_metric": "AUC",
+      "methods": [
+        "COLD",
+        "HAP"
+      ]
+    },
+    "first": {
+      "unresolved": "test subset unspecified"
+    },
+    "followup": {
+      "values": [
+        0.9803,
+        0.9878
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 7
+  },
+  "H091": {
+    "blockIndex": 11096,
+    "sha256": "fb1157b383dcaa7121d258241d6f272c3bd8536bc22653341fc2076c3b08c377",
+    "page": 4,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "BRIGHT: Sustainable Living",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "Nomic",
+        "RaDeR"
+      ]
+    },
+    "first": {
+      "values": [
+        15.7,
+        17.0
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        15.7,
+        17.0
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 4
+  },
+  "H092": {
+    "blockIndex": 3778,
+    "sha256": "1f96cd666c8f9d4cbb7dd59b75361cde6bbefc979b4e1834fe441923062b3b7c",
+    "page": 3,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Beauty",
+      "reported_metric": "1st_HR@5",
+      "methods": [
+        "FPMC",
+        "STOSA"
+      ]
+    },
+    "first": {
+      "unresolved": "Sequence length unspecified; three columns report 1st_HR@5"
+    },
+    "followup": {
+      "values": [
+        0.0446,
+        0.0449
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 3
+  },
+  "H093": {
+    "blockIndex": 13472,
+    "sha256": "0044a84e0dd2ff76c819b32f9c0ee75f4dfb78cd2ae1088c04b7ec47cdc82cf2",
+    "page": 19,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "HotpotQA (HtmlRAG evaluation suite)",
+      "reported_metric": "Helpful citation ratio",
+      "methods": [
+        "bge",
+        "embedding_retrieval_noctx"
+      ]
+    },
+    "first": {
+      "values": [
+        0.222,
+        0.138
+      ],
+      "direction": "higher"
+    }
+  },
+  "H094": {
+    "blockIndex": 3178,
+    "sha256": "a02c89931c54d4dae25debe3ed183aaa58564b7971069758d94938f38ec94363",
+    "page": 6,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "ML-20M",
+      "reported_metric": "NDCG@5",
+      "methods": [
+        "FMLP+FACL",
+        "FMLP+RCL"
+      ]
+    },
+    "first": {
+      "values": [
+        0.1582,
+        0.1528
+      ],
+      "direction": "higher"
+    }
+  },
+  "H095": {
+    "blockIndex": 2896,
+    "sha256": "5befd6e820f2e1289be8ae98496babc9c8283c6b4f67e637723759e56bc33686",
+    "page": 6,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon Musical Instruments",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "ReRe",
+        "SASRec"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0162,
+        0.0128
+      ],
+      "direction": "higher"
+    }
+  },
+  "H096": {
+    "blockIndex": 3305,
+    "sha256": "cfbb614a3730532db94defade5605a5a399d825e19f037f97a786b8d4923ecda",
+    "page": 7,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon-Grocery",
+      "reported_metric": "HR@50",
+      "methods": [
+        "ANCE",
+        "CBNS"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0288,
+        0.0271
+      ],
+      "direction": "higher"
+    }
+  },
+  "H097": {
+    "blockIndex": 5731,
+    "sha256": "569f906ada9f43bfef50c9ae0d4ed26360c375d361a40d681104fd4fd168a4d8",
+    "page": 4,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "Amazon Office",
+      "reported_metric": "Recall@10",
+      "methods": [
+        "BM3",
+        "FREEDOM"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0706,
+        0.093
+      ],
+      "direction": "higher"
+    }
+  },
+  "H098": {
+    "blockIndex": 12234,
+    "sha256": "24444f450341f904dcd38010a26b7945f11c10825861cdd82967ba3c60c7e242",
+    "page": 19,
+    "prompt": {
+      "table": "Uncaptioned “embed × vw” table in §A.4.2 (p. 19)",
+      "reported_dataset": "LongMemEval-S",
+      "reported_metric": "Hit@10",
+      "methods": [
+        "hash 0.3 (overall)",
+        "ST 0.5 (overall)"
+      ]
+    },
+    "first": {
+      "values": [
+        0.95,
+        0.95
+      ],
+      "direction": "higher"
+    }
+  },
+  "H099": {
+    "blockIndex": 13867,
+    "sha256": "ff58b9103dca4f51ec357ebf3af4b6eaac3e9ba763dea918d456f76b75c434a9",
+    "page": 7,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "LoCoMo",
+      "reported_metric": "MRR@5",
+      "methods": [
+        "DeepSeek-OCR",
+        "ICAE"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0269,
+        0.0577
+      ],
+      "direction": "higher"
+    }
+  },
+  "H100": {
+    "blockIndex": 3133,
+    "sha256": "c65d2c5402a1b3fe6b3c3aca8de7252d3a8ebe116b6588c35fcea9c8811ed5ff",
+    "page": 11,
+    "prompt": {
+      "table": "Table 5",
+      "reported_dataset": "Epinions",
+      "reported_metric": "Recall@20",
+      "methods": [
+        "DSL",
+        "GBSR"
+      ]
+    },
+    "first": {
+      "values": [
+        0.06,
+        0.0679
+      ],
+      "direction": "higher"
+    }
+  },
+  "H101": {
+    "blockIndex": 375,
+    "sha256": "b4343d15e7f9b6dd86ce71e5cb87e0abf1bb63c7693ef117c5054cf8cd169041",
+    "page": 5,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "RYM",
+      "reported_metric": "HD@20",
+      "methods": [
+        "HHP",
+        "MD"
+      ]
+    },
+    "first": {
+      "values": [
+        0.836,
+        0.753
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.836,
+        0.753
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 5
+  },
+  "H102": {
+    "blockIndex": 10890,
+    "sha256": "00297d531df5917c245117c96cc4944932bb80a4c50580b8e275230178c867d3",
+    "page": 11,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "PosIR",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "KaLM-Embedding-12B",
+        "Qwen3-Embedding-4B"
+      ]
+    },
+    "first": {
+      "unresolved": "Multilingual and cross-lingual retrieval settings both reported"
+    },
+    "followup": {
+      "values": [
+        55.48,
+        60.76
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 11
+  },
+  "H103": {
+    "blockIndex": 899,
+    "sha256": "2b1ef007363d34df3efd318df067e64df02dead678871df91921dc040c30302a",
+    "page": 6,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "MIND (small)",
+      "reported_metric": "MRR",
+      "methods": [
+        "Item-KNN",
+        "User-KNN"
+      ]
+    },
+    "first": {
+      "values": [
+        0.2183,
+        0.2192
+      ],
+      "direction": "higher"
+    }
+  },
+  "H104": {
+    "blockIndex": 3136,
+    "sha256": "f700c45e80e229c0cd281f5e63b5b1a821c74a83c58d5856e1b9648205170ff2",
+    "page": 9,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "MovieLens-1M",
+      "reported_metric": "NDCG@10",
+      "methods": [
+        "Markov",
+        "OneFeed"
+      ]
+    },
+    "first": {
+      "values": [
+        0.1015,
+        0.1024
+      ],
+      "direction": "higher"
+    }
+  },
+  "H105": {
+    "blockIndex": 1362,
+    "sha256": "c2764fa83f781a6bf31e986678a7ba32c71ea3f0bdc00a6e80ee99279ffff1b1",
+    "page": 12,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "Tmall",
+      "reported_metric": "Precision@10",
+      "methods": [
+        "NARM",
+        "SR-GNN"
+      ]
+    },
+    "first": {
+      "values": [
+        26.34,
+        23.71
+      ],
+      "direction": "higher"
+    }
+  },
+  "H106": {
+    "blockIndex": 11520,
+    "sha256": "f0e22763f9d63fe9555728555eb6d2f34ce3eef5a6a2a01ce632866ecf59c223",
+    "page": 12,
+    "prompt": {
+      "table": "Table 4",
+      "reported_dataset": "TREC DL 20",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "Contriever",
+        "DIVER"
+      ]
+    },
+    "first": {
+      "values": [
+        66.7,
+        64.4
+      ],
+      "direction": "higher"
+    }
+  },
+  "H107": {
+    "blockIndex": 11121,
+    "sha256": "1225fdd552ea3353b4a2470f7602b86ad755662e2be6409242739559a55f9337",
+    "page": 15,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "TREC Robust04",
+      "reported_metric": "nDCG@20",
+      "methods": [
+        "EsdRank",
+        "Word-Entity Duet"
+      ]
+    },
+    "first": {
+      "unresolved": "Restricted and full document pool settings both reported"
+    },
+    "followup": {
+      "values": [
+        0.202,
+        0.235
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 15
+  },
+  "H108": {
+    "blockIndex": 8501,
+    "sha256": "ce41aa7d8c6498092c75c9b59a9a4db7c93fc850b5fb58cb9ca847d46a1f2b1d",
+    "page": 7,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Amazon Beauty",
+      "reported_metric": "HR@10",
+      "methods": [
+        "MiaSRec",
+        "ProfileRec"
+      ]
+    },
+    "first": {
+      "unresolved": "SASRec and BERT4Rec backbones both reported"
+    },
+    "followup": {
+      "values": [
+        0.0301,
+        0.0413
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 7
+  },
+  "H109": {
+    "blockIndex": 3769,
+    "sha256": "5d26fb480e069131bbf4c3353e697a3ba8353f5d3a78e9808c59b6ae721f5589",
+    "page": 3,
+    "prompt": {
+      "table": "Table 3",
+      "reported_dataset": "TalkPlayData-Challenge (public test split)",
+      "reported_metric": "R@100",
+      "methods": [
+        "Hybrid lexical–dense",
+        "8B five-fold RRF"
+      ]
+    },
+    "first": {
+      "values": [
+        0.4639,
+        0.6619
+      ],
+      "direction": "higher"
+    }
+  },
+  "H110": {
+    "blockIndex": 3730,
+    "sha256": "64d47a1caee0d37e176274602937b0f93e694130f1d41d6a70526d7ef044843d",
+    "page": 8,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon-VG",
+      "reported_metric": "Recall@10",
+      "methods": [
+        "Think",
+        "Random"
+      ]
+    },
+    "first": {
+      "unresolved": "LLM backbone unspecified"
+    },
+    "followup": {
+      "values": [
+        44.45,
+        30.99
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 8
+  },
+  "H111": {
+    "blockIndex": 6372,
+    "sha256": "b351192b1c5b4b5e941fb01840a2d37c373fdbc703793b38c9dc2143737d6b1a",
+    "page": 11,
+    "prompt": {
+      "table": "Table III",
+      "reported_dataset": "Fashion",
+      "reported_metric": "HR@20",
+      "methods": [
+        "CDCGNNFed",
+        "PDC-FRS"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0588,
+        0.0569
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.0588,
+        0.0569
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 11
+  },
+  "H112": {
+    "blockIndex": 11485,
+    "sha256": "bdcd97ea0666d5f0d239af1eaab292400e76c97904e3b09002b2292cde816ff3",
+    "page": 5,
+    "prompt": {
+      "table": "Table II",
+      "reported_dataset": "Yahoo C14B",
+      "reported_metric": "MAP@1",
+      "methods": [
+        "LambdaMART (Lightgbm)",
+        "LambdaMART (RankLib)"
+      ]
+    },
+    "first": {
+      "unresolved": "Table labels dataset Yahoo C14!, not C14B"
+    },
+    "followup": {
+      "values": [
+        0.9102,
+        0.8783
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 5
+  },
+  "H113": {
+    "blockIndex": 10424,
+    "sha256": "607cf07eb371137ff9e488048d6b17188d82b62cebe20e96eb3b96a1be129ad7",
+    "page": 14,
+    "prompt": {
+      "table": "Table 7",
+      "reported_dataset": "STELLA (cross-lingual: queries in ko/id/th/fr/zh/ja, English passages)",
+      "reported_metric": "nDCG@10",
+      "methods": [
+        "BGE-M3",
+        "Qwen3-Embedding"
+      ]
+    },
+    "first": {
+      "values": [
+        0.485,
+        0.603
+      ],
+      "direction": "higher"
+    },
+    "followup": {
+      "values": [
+        0.332,
+        0.528
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 14
+  },
+  "H114": {
+    "blockIndex": 5961,
+    "sha256": "2bffbcd6550d3995865f633cd10151ce55453c59a7bac5e552f2b433cde572c8",
+    "page": 4,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Amazon Office Products",
+      "reported_metric": "Recall@10",
+      "methods": [
+        "Caser (Adam)",
+        "MiniOneRec (1.5B, Muon)"
+      ]
+    },
+    "first": {
+      "unresolved": "Office dataset not identified as Industrial or Official in table"
+    },
+    "followup": {
+      "values": [
+        0.0997,
+        0.156
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 4
+  },
+  "H115": {
+    "blockIndex": 14059,
+    "sha256": "c2ca72d3fd91306c8272022531889f69a8812458e1dec4c4408e471199e19969",
+    "page": 7,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Legal RAG Bench",
+      "reported_metric": "Retrieval accuracy",
+      "methods": [
+        "Kanon 2 Embedder",
+        "Text Embedding 3 Large"
+      ]
+    },
+    "first": {
+      "unresolved": "Dataset not identified on page"
+    },
+    "followup": {
+      "values": [
+        86.0,
+        52.0
+      ],
+      "direction": "higher"
+    },
+    "followupPage": 7
+  },
+  "H116": {
+    "blockIndex": 9804,
+    "sha256": "eaa2d6ccacd5af9281dff3b2d64887b30cd66f1a7dfba0a96e7c40a0592eb4d2",
+    "page": 4,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Criteo Conversion Logs",
+      "reported_metric": "PR-AUC",
+      "methods": [
+        "FNW",
+        "TRACE"
+      ]
+    },
+    "first": {
+      "values": [
+        0.5697,
+        0.637
+      ],
+      "direction": "higher"
+    }
+  },
+  "H117": {
+    "blockIndex": 9334,
+    "sha256": "7e09d27d31793d6672accd185ddec6b9fde448705bc1e77e4e236d1c83fc0347",
+    "page": 8,
+    "prompt": {
+      "table": "Table 2",
+      "reported_dataset": "Book-Crossing",
+      "reported_metric": "NDCG@50",
+      "methods": [
+        "CIKGRec",
+        "KGAT"
+      ]
+    },
+    "first": {
+      "values": [
+        0.0889,
+        0.0865
+      ],
+      "direction": "higher"
+    }
+  },
+  "H118": {
+    "blockIndex": 5516,
+    "sha256": "eccae7e6005e7e1d678a1809a58a163e0d8050ab9ee4349c3734c425e7cee1ad",
+    "page": 13,
+    "prompt": {
+      "table": "Table 5",
+      "reported_dataset": "Epinions",
+      "reported_metric": "Precision@30",
+      "methods": [
+        "AHNS",
+        "DCF"
+      ]
+    },
+    "first": {
+      "values": [
+        2.43,
+        2.19
+      ],
+      "direction": "higher"
+    }
+  },
+  "H119": {
+    "blockIndex": 5395,
+    "sha256": "c2931aed03cf7432add4c5b488bd1bfd6b19da67fdf452fa9f93fea65e35a8b2",
+    "page": 7,
+    "prompt": {
+      "table": "Table 5",
+      "reported_dataset": "GoodReads-Comics",
+      "reported_metric": "HR@10",
+      "methods": [
+        "FeDecider",
+        "FedGCDR"
+      ]
+    },
+    "first": {
+      "values": [
+        0.1078,
+        0.031
+      ],
+      "direction": "higher"
+    }
+  },
+  "H120": {
+    "blockIndex": 6415,
+    "sha256": "46fe3a2d9cbd7b52b094da359aec5db6e1a2ab5d8bef27c60d77fc01742a0198",
+    "page": 4,
+    "prompt": {
+      "table": "Table 1",
+      "reported_dataset": "Bundle",
+      "reported_metric": "HR@5",
+      "methods": [
+        "GCE-GNN",
+        "R3-REC"
+      ]
+    },
+    "first": {
+      "values": [
+        0.2237,
+        0.548
+      ],
+      "direction": "higher"
+    }
+  }
+}

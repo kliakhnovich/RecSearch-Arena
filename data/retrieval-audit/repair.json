@@ -1,0 +1,305 @@
+{
+  "blocksSha256": "583006a758d689803b7d032ee5f9b723d9ea70c6cfc5436286a26d06cbdbb49d",
+  "priorBlocksSha256": "61258e120bfbb1c9e43e036cc19aaaedba80de56e4b255a5903e9a1326a9863b",
+  "method": "Post-screen PDF text check, nDCG@20 only. Each row gives the printed label, value and Arena method. Fusion is a composite reference without a model ID. NeuCLIRTech Table 1 groups are split by original query language and stage. Appendix A.1 distinguishes BM25 document and query translation.",
+  "sources": [
+    {
+      "source": "arxiv:2601.10644",
+      "version": "2601.10644v1",
+      "pdfSha256": "832cd450dfb2516247f2af8a706372badbabd8ed9f59d935187cca22a63131b0",
+      "table": "Table 2",
+      "page": 11,
+      "panels": [
+        {
+          "task": "Cross-lingual ad-hoc retrieval",
+          "query": "",
+          "rows": [
+            [
+              "Multi-Vector: PLAID-X",
+              0.402,
+              "PLAID-X"
+            ],
+            [
+              "LSR: MILCO",
+              0.413,
+              "MILCO"
+            ],
+            [
+              "Dense: Qwen3 Embedding",
+              0.43,
+              "Qwen3 Embedding"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "source": "arxiv:2602.05334",
+      "version": "2602.05334v1",
+      "pdfSha256": "9cf895eec29ec482807320b195422fca44a19c48b7e8665c84b328b4ef696542",
+      "table": "Table 1",
+      "page": 4,
+      "panels": [
+        {
+          "task": "Ad-hoc retrieval",
+          "query": "Chinese",
+          "rows": [
+            [
+              "BM25 w/ QT",
+              0.29,
+              "BM25"
+            ],
+            [
+              "BGE-M3 Sparse",
+              0.307,
+              "BGE-M3 Sparse"
+            ],
+            [
+              "e5 Large",
+              0.233,
+              "multilingual-e5-large-instruct"
+            ],
+            [
+              "RepLlama",
+              0.269,
+              "RepLLaMA"
+            ],
+            [
+              "Arctic-Embed Large v2",
+              0.359,
+              "snowflake-arctic-embed-l-v2.0"
+            ],
+            [
+              "MILCO",
+              0.253,
+              "MILCO"
+            ],
+            [
+              "JinaV3",
+              0.382,
+              "jina-embeddings-v3"
+            ],
+            [
+              "PLAID-X",
+              0.356,
+              "PLAID-X"
+            ],
+            [
+              "Qwen3 0.6B Embed",
+              0.402,
+              "Qwen3-Embedding-0.6B"
+            ],
+            [
+              "Fusion",
+              0.438,
+              null
+            ],
+            [
+              "Qwen3 4B Embed",
+              0.469,
+              "Qwen3-Embedding-4B"
+            ],
+            [
+              "Qwen3 8B Embed",
+              0.48,
+              "Qwen3-Embedding-8B"
+            ]
+          ]
+        },
+        {
+          "task": "Cross-language ad-hoc retrieval",
+          "query": "English",
+          "rows": [
+            [
+              "BM25 w/ DT",
+              0.237,
+              "BM25-DT"
+            ],
+            [
+              "BM25 w/ QT",
+              0.274,
+              "BM25-QT"
+            ],
+            [
+              "BGE-M3 Sparse",
+              0.044,
+              "BGE-M3 Sparse"
+            ],
+            [
+              "e5 Large",
+              0.151,
+              "multilingual-e5-large-instruct"
+            ],
+            [
+              "RepLlama",
+              0.245,
+              "RepLLaMA"
+            ],
+            [
+              "Arctic-Embed Large v2",
+              0.262,
+              "snowflake-arctic-embed-l-v2.0"
+            ],
+            [
+              "MILCO",
+              0.264,
+              "MILCO"
+            ],
+            [
+              "JinaV3",
+              0.305,
+              "jina-embeddings-v3"
+            ],
+            [
+              "PLAID-X",
+              0.362,
+              "PLAID-X"
+            ],
+            [
+              "Qwen3 0.6B Embed",
+              0.377,
+              "Qwen3-Embedding-0.6B"
+            ],
+            [
+              "Fusion",
+              0.431,
+              null
+            ],
+            [
+              "Qwen3 4B Embed",
+              0.45,
+              "Qwen3-Embedding-4B"
+            ],
+            [
+              "Qwen3 8B Embed",
+              0.472,
+              "Qwen3-Embedding-8B"
+            ]
+          ]
+        },
+        {
+          "task": "Re-ranking",
+          "query": "Chinese",
+          "rows": [
+            [
+              "Mono-mT5XXL",
+              0.456,
+              "mt5-13b-mmarco-100k"
+            ],
+            [
+              "SEARCHER Reranker",
+              0.351,
+              "SEARCHER"
+            ],
+            [
+              "Jina Reranker",
+              0.489,
+              "jina-reranker-v3"
+            ],
+            [
+              "Qwen3 0.6B Rerank",
+              0.494,
+              "Qwen3-Reranker-0.6B"
+            ],
+            [
+              "Qwen3 8B Rerank",
+              0.521,
+              "Qwen3-Reranker-8B"
+            ],
+            [
+              "Rank1",
+              0.531,
+              "Rank1-32B"
+            ],
+            [
+              "Qwen3 4B Rerank",
+              0.522,
+              "Qwen3-Reranker-4B"
+            ],
+            [
+              "RankZephyr 7B",
+              0.434,
+              "RankZephyr-7B"
+            ],
+            [
+              "FIRST Qwen3 8B",
+              0.539,
+              "FIRSTQwen-8B"
+            ],
+            [
+              "RankQwen-32B",
+              0.541,
+              "RankQwen-32B"
+            ],
+            [
+              "Rank-K (QwQ)",
+              0.542,
+              "Rank-K"
+            ]
+          ]
+        },
+        {
+          "task": "Re-ranking",
+          "query": "English",
+          "rows": [
+            [
+              "Mono-mT5XXL",
+              0.407,
+              "mt5-13b-mmarco-100k"
+            ],
+            [
+              "SEARCHER Reranker",
+              0.419,
+              "SEARCHER"
+            ],
+            [
+              "Jina Reranker",
+              0.446,
+              "jina-reranker-v3"
+            ],
+            [
+              "Qwen3 0.6B Rerank",
+              0.485,
+              "Qwen3-Reranker-0.6B"
+            ],
+            [
+              "Qwen3 8B Rerank",
+              0.508,
+              "Qwen3-Reranker-8B"
+            ],
+            [
+              "Rank1",
+              0.512,
+              "Rank1-32B"
+            ],
+            [
+              "Qwen3 4B Rerank",
+              0.526,
+              "Qwen3-Reranker-4B"
+            ],
+            [
+              "RankZephyr 7B",
+              0.432,
+              "RankZephyr-7B"
+            ],
+            [
+              "FIRST Qwen3 8B",
+              0.52,
+              "FIRSTQwen-8B"
+            ],
+            [
+              "RankQwen-32B",
+              0.526,
+              "RankQwen-32B"
+            ],
+            [
+              "Rank-K (QwQ)",
+              0.533,
+              "Rank-K"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4546 @@
+{
+  "adjudicated": 48,
+  "after": {
+    "regression": {
+      "bootstrap": 500,
+      "metrics": {
+        "coverage": {
+          "correct": 1548,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1548,
+          "works": 3
+        },
+        "direction": {
+          "correct": 408,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 408,
+          "works": 3
+        },
+        "model": {
+          "correct": 408,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 408,
+          "works": 3
+        },
+        "modelPrecision": {
+          "correct": 408,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 408,
+          "works": 3
+        },
+        "pairPrecision": {
+          "correct": 1548,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1548,
+          "works": 3
+        },
+        "value": {
+          "correct": 408,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 408,
+          "works": 3
+        },
+        "winner": {
+          "correct": 1548,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1548,
+          "works": 3
+        },
+        "winnerOnShared": {
+          "correct": 1548,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1548,
+          "works": 3
+        }
+      },
+      "works": 3
+    },
+    "table": {
+      "bootstrap": 500,
+      "metrics": {
+        "coverage": {
+          "correct": 8586,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 8586,
+          "works": 17
+        },
+        "direction": {
+          "correct": 1599,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1599,
+          "works": 17
+        },
+        "model": {
+          "correct": 1599,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1599,
+          "works": 17
+        },
+        "modelPrecision": {
+          "correct": 1599,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1599,
+          "works": 17
+        },
+        "pairPrecision": {
+          "correct": 8586,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 8586,
+          "works": 17
+        },
+        "value": {
+          "correct": 1599,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1599,
+          "works": 17
+        },
+        "winner": {
+          "correct": 8586,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 8586,
+          "works": 17
+        },
+        "winnerOnShared": {
+          "correct": 8586,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 8586,
+          "works": 17
+        }
+      },
+      "works": 17
+    }
+  },
+  "attempts": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 1433088,
+    "calls": 144,
+    "input_tokens": 3201770,
+    "output_tokens": 162344,
+    "reasoning_output_tokens": 12666,
+    "tokens": 3364114,
+    "withoutUsage": 0
+  },
+  "before": {
+    "regression": {
+      "bootstrap": 500,
+      "metrics": {
+        "coverage": {
+          "correct": 1116,
+          "macro": 0.8681318681318682,
+          "macro95": [
+            0.6043956043956044,
+            1.0
+          ],
+          "micro": 0.7209302325581395,
+          "micro95": [
+            0.6043956043956044,
+            1.0
+          ],
+          "total": 1548,
+          "works": 3
+        },
+        "direction": {
+          "correct": 372,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 372,
+          "works": 3
+        },
+        "model": {
+          "correct": 372,
+          "macro": 0.9285714285714285,
+          "macro95": [
+            0.7857142857142857,
+            1.0
+          ],
+          "micro": 0.9117647058823529,
+          "micro95": [
+            0.7857142857142857,
+            1.0
+          ],
+          "total": 408,
+          "works": 3
+        },
+        "modelPrecision": {
+          "correct": 372,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 372,
+          "works": 3
+        },
+        "pairPrecision": {
+          "correct": 1116,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1116,
+          "works": 3
+        },
+        "value": {
+          "correct": 372,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 372,
+          "works": 3
+        },
+        "winner": {
+          "correct": 1116,
+          "macro": 0.8681318681318682,
+          "macro95": [
+            0.6043956043956044,
+            1.0
+          ],
+          "micro": 0.7209302325581395,
+          "micro95": [
+            0.6043956043956044,
+            1.0
+          ],
+          "total": 1548,
+          "works": 3
+        },
+        "winnerOnShared": {
+          "correct": 1116,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1116,
+          "works": 3
+        }
+      },
+      "works": 3
+    },
+    "table": {
+      "bootstrap": 500,
+      "metrics": {
+        "coverage": {
+          "correct": 5993,
+          "macro": 0.7897374027216209,
+          "macro95": [
+            0.6178380443086327,
+            0.9495798319327731
+          ],
+          "micro": 0.697996738877242,
+          "micro95": [
+            0.359874213836478,
+            0.9952063914780293
+          ],
+          "total": 8586,
+          "works": 17
+        },
+        "direction": {
+          "correct": 1162,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1162,
+          "works": 17
+        },
+        "model": {
+          "correct": 1162,
+          "macro": 0.8352728047740835,
+          "macro95": [
+            0.6774083546462064,
+            0.9632352941176471
+          ],
+          "micro": 0.7267041901188243,
+          "micro95": [
+            0.44286279161724,
+            0.9912049252418645
+          ],
+          "total": 1599,
+          "works": 17
+        },
+        "modelPrecision": {
+          "correct": 1162,
+          "macro": 0.9831932773109244,
+          "macro95": [
+            0.9495798319327731,
+            1.0
+          ],
+          "micro": 0.9974248927038627,
+          "micro95": [
+            0.9915134370579916,
+            1.0
+          ],
+          "total": 1165,
+          "works": 17
+        },
+        "pairPrecision": {
+          "correct": 5993,
+          "macro": 0.9650388457269701,
+          "macro95": [
+            0.8951165371809101,
+            1.0
+          ],
+          "micro": 0.9978354978354979,
+          "micro95": [
+            0.9906890130353817,
+            1.0
+          ],
+          "total": 6006,
+          "works": 17
+        },
+        "value": {
+          "correct": 1162,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 1162,
+          "works": 17
+        },
+        "winner": {
+          "correct": 5993,
+          "macro": 0.7897374027216209,
+          "macro95": [
+            0.6178380443086327,
+            0.9495798319327731
+          ],
+          "micro": 0.697996738877242,
+          "micro95": [
+            0.359874213836478,
+            0.9952063914780293
+          ],
+          "total": 8586,
+          "works": 17
+        },
+        "winnerOnShared": {
+          "correct": 5993,
+          "macro": 1.0,
+          "macro95": [
+            1.0,
+            1.0
+          ],
+          "micro": 1.0,
+          "micro95": [
+            1.0,
+            1.0
+          ],
+          "total": 5993,
+          "works": 17
+        }
+      },
+      "works": 17
+    }
+  },
+  "checks": {
+    "direction": {
+      "affectedWinners": 27,
+      "detected": true
+    },
+    "mergedMethods": {
+      "affectedWinners": 112,
+      "detected": true
+    },
+    "missingValue": {
+      "affectedWinners": 7,
+      "detected": true
+    },
+    "swappedColumns": {
+      "affectedWinners": 2,
+      "detected": true
+    }
+  },
+  "coverage": {
+    "alternate": 18,
+    "same": 20,
+    "unavailable": 12
+  },
+  "details": {
+    "T01": {
+      "after": {
+        "aligned": 96,
+        "cells": 96,
+        "correct": 96,
+        "directions": 96,
+        "extraCells": [],
+        "found": 96,
+        "missingCells": [],
+        "pairs": 96,
+        "predicted": 96,
+        "shared": 96,
+        "values": 96,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 96,
+        "cells": 96,
+        "correct": 96,
+        "directions": 96,
+        "extraCells": [],
+        "found": 96,
+        "missingCells": [],
+        "pairs": 96,
+        "predicted": 96,
+        "shared": 96,
+        "values": 96,
+        "wrongCells": []
+      },
+      "cohort": "regression",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2601.04768",
+      "status": "same"
+    },
+    "T02": {
+      "after": {
+        "aligned": 144,
+        "cells": 144,
+        "correct": 360,
+        "directions": 144,
+        "extraCells": [],
+        "found": 144,
+        "missingCells": [],
+        "pairs": 360,
+        "predicted": 360,
+        "shared": 360,
+        "values": 144,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 144,
+        "cells": 144,
+        "correct": 360,
+        "directions": 144,
+        "extraCells": [],
+        "found": 144,
+        "missingCells": [],
+        "pairs": 360,
+        "predicted": 360,
+        "shared": 360,
+        "values": 144,
+        "wrongCells": []
+      },
+      "cohort": "regression",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2601.00567",
+      "status": "same"
+    },
+    "T03": {
+      "after": {
+        "aligned": 168,
+        "cells": 168,
+        "correct": 1092,
+        "directions": 168,
+        "extraCells": [],
+        "found": 168,
+        "missingCells": [],
+        "pairs": 1092,
+        "predicted": 1092,
+        "shared": 1092,
+        "values": 168,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 132,
+        "cells": 168,
+        "correct": 660,
+        "directions": 132,
+        "extraCells": [],
+        "found": 132,
+        "missingCells": [
+          [
+            "beauty",
+            "",
+            "ndcg10",
+            "lcrec+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg10",
+            "letter+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg10",
+            "tiger+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "lcrec+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "letter+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "tiger+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "recall10",
+            "lcrec+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "recall10",
+            "letter+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "recall10",
+            "tiger+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "recall5",
+            "lcrec+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "recall5",
+            "letter+grevo"
+          ],
+          [
+            "beauty",
+            "",
+            "recall5",
+            "tiger+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg10",
+            "lcrec+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg10",
+            "letter+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg10",
+            "tiger+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "lcrec+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "letter+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "tiger+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "recall10",
+            "lcrec+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "recall10",
+            "letter+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "recall10",
+            "tiger+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "recall5",
+            "lcrec+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "recall5",
+            "letter+grevo"
+          ],
+          [
+            "sports",
+            "",
+            "recall5",
+            "tiger+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg10",
+            "lcrec+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg10",
+            "letter+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg10",
+            "tiger+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "lcrec+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "letter+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "tiger+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "recall10",
+            "lcrec+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "recall10",
+            "letter+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "recall10",
+            "tiger+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "recall5",
+            "lcrec+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "recall5",
+            "letter+grevo"
+          ],
+          [
+            "toys",
+            "",
+            "recall5",
+            "tiger+grevo"
+          ]
+        ],
+        "pairs": 1092,
+        "predicted": 660,
+        "shared": 660,
+        "values": 132,
+        "wrongCells": []
+      },
+      "cohort": "regression",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2607.25329",
+      "status": "same"
+    },
+    "T04": {
+      "after": {
+        "aligned": 128,
+        "cells": 128,
+        "correct": 448,
+        "directions": 128,
+        "extraCells": [],
+        "found": 128,
+        "missingCells": [],
+        "pairs": 448,
+        "predicted": 448,
+        "shared": 448,
+        "values": 128,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 128,
+        "cells": 128,
+        "correct": 448,
+        "directions": 128,
+        "extraCells": [],
+        "found": 128,
+        "missingCells": [],
+        "pairs": 448,
+        "predicted": 448,
+        "shared": 448,
+        "values": 128,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2601.17787",
+      "status": "same"
+    },
+    "T05": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3805712.3809680",
+      "status": "alternate"
+    },
+    "T06": {
+      "after": {
+        "aligned": 138,
+        "cells": 138,
+        "correct": 738,
+        "directions": 138,
+        "extraCells": [],
+        "found": 138,
+        "missingCells": [],
+        "pairs": 738,
+        "predicted": 738,
+        "shared": 738,
+        "values": 138,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 54,
+        "cells": 138,
+        "correct": 96,
+        "directions": 54,
+        "extraCells": [
+          [
+            "books",
+            "10",
+            "recall20",
+            "vbpr"
+          ],
+          [
+            "games",
+            "10",
+            "recall20",
+            "l3ae"
+          ]
+        ],
+        "found": 56,
+        "missingCells": [
+          [
+            "books",
+            "10",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "books",
+            "10",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "books",
+            "10",
+            "recall20",
+            "l3aebge"
+          ],
+          [
+            "books",
+            "10",
+            "recall20",
+            "l3aeqwen"
+          ],
+          [
+            "books",
+            "10",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "books",
+            "10",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "books",
+            "10",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "books",
+            "10",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "books",
+            "3",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "books",
+            "3",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "books",
+            "3",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "books",
+            "3",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "books",
+            "3",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "books",
+            "3",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "books",
+            "5",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "books",
+            "5",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "books",
+            "5",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "books",
+            "5",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "books",
+            "5",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "books",
+            "5",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "electronics",
+            "10",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "electronics",
+            "10",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "electronics",
+            "10",
+            "recall20",
+            "l3aebge"
+          ],
+          [
+            "electronics",
+            "10",
+            "recall20",
+            "l3aeqwen"
+          ],
+          [
+            "electronics",
+            "10",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "electronics",
+            "10",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "electronics",
+            "10",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "electronics",
+            "10",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "electronics",
+            "3",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "electronics",
+            "3",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "electronics",
+            "3",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "electronics",
+            "3",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "electronics",
+            "3",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "electronics",
+            "3",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "electronics",
+            "5",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "electronics",
+            "5",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "electronics",
+            "5",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "electronics",
+            "5",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "electronics",
+            "5",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "electronics",
+            "5",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "games",
+            "10",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "games",
+            "10",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "games",
+            "10",
+            "recall20",
+            "l3aebge"
+          ],
+          [
+            "games",
+            "10",
+            "recall20",
+            "l3aeqwen"
+          ],
+          [
+            "games",
+            "10",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "games",
+            "10",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "games",
+            "10",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "games",
+            "10",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "games",
+            "3",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "games",
+            "3",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "games",
+            "3",
+            "recall20",
+            "l3aebge"
+          ],
+          [
+            "games",
+            "3",
+            "recall20",
+            "l3aeqwen"
+          ],
+          [
+            "games",
+            "3",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "games",
+            "3",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "games",
+            "3",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "games",
+            "3",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "games",
+            "5",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "games",
+            "5",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "games",
+            "5",
+            "recall20",
+            "l3aebge"
+          ],
+          [
+            "games",
+            "5",
+            "recall20",
+            "l3aeqwen"
+          ],
+          [
+            "games",
+            "5",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "games",
+            "5",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "games",
+            "5",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "games",
+            "5",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "toys",
+            "10",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "toys",
+            "10",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "toys",
+            "10",
+            "recall20",
+            "l3aebge"
+          ],
+          [
+            "toys",
+            "10",
+            "recall20",
+            "l3aeqwen"
+          ],
+          [
+            "toys",
+            "10",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "toys",
+            "10",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "toys",
+            "10",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "toys",
+            "10",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "toys",
+            "3",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "toys",
+            "3",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "toys",
+            "3",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "toys",
+            "3",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "toys",
+            "3",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "toys",
+            "3",
+            "recall20",
+            "vbprqwen"
+          ],
+          [
+            "toys",
+            "5",
+            "recall20",
+            "alpharecbge"
+          ],
+          [
+            "toys",
+            "5",
+            "recall20",
+            "alpharecqwen"
+          ],
+          [
+            "toys",
+            "5",
+            "recall20",
+            "scal3aebge"
+          ],
+          [
+            "toys",
+            "5",
+            "recall20",
+            "scal3aeqwen"
+          ],
+          [
+            "toys",
+            "5",
+            "recall20",
+            "vbprbge"
+          ],
+          [
+            "toys",
+            "5",
+            "recall20",
+            "vbprqwen"
+          ]
+        ],
+        "pairs": 738,
+        "predicted": 106,
+        "shared": 96,
+        "values": 54,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "doi:10.1145/3773078.3831815",
+      "status": "same"
+    },
+    "T07": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3773966.3777926",
+      "status": "alternate"
+    },
+    "T08": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "sda:www2024",
+      "status": "alternate"
+    },
+    "T09": {
+      "after": {
+        "aligned": 360,
+        "cells": 360,
+        "correct": 1980,
+        "directions": 360,
+        "extraCells": [],
+        "found": 360,
+        "missingCells": [],
+        "pairs": 1980,
+        "predicted": 1980,
+        "shared": 1980,
+        "values": 360,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 36,
+        "cells": 360,
+        "correct": 90,
+        "directions": 36,
+        "extraCells": [],
+        "found": 36,
+        "missingCells": [
+          [
+            "beauty",
+            "",
+            "hr1",
+            "autoint"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "bert4rec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "caser"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "fdsa"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "fm"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "gru4rec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "gru4recf"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "hgn"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "poprec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "s3rec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "sasrec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr1",
+            "sasrecf"
+          ],
+          [
+            "beauty",
+            "",
+            "hr10",
+            "autoint"
+          ],
+          [
+            "beauty",
+            "",
+            "hr10",
+            "fdsa"
+          ],
+          [
+            "beauty",
+            "",
+            "hr10",
+            "fm"
+          ],
+          [
+            "beauty",
+            "",
+            "hr10",
+            "gru4recf"
+          ],
+          [
+            "beauty",
+            "",
+            "hr10",
+            "poprec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr10",
+            "sasrecf"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "autoint"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "bert4rec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "caser"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "fdsa"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "fm"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "gru4rec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "gru4recf"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "hgn"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "poprec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "s3rec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "sasrec"
+          ],
+          [
+            "beauty",
+            "",
+            "hr5",
+            "sasrecf"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "autoint"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "bert4rec"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "caser"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "fdsa"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "fm"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "gru4rec"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "gru4recf"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "hgn"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "poprec"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "s3rec"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "sasrec"
+          ],
+          [
+            "beauty",
+            "",
+            "mrr",
+            "sasrecf"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg10",
+            "autoint"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg10",
+            "fdsa"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg10",
+            "fm"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg10",
+            "gru4recf"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg10",
+            "poprec"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg10",
+            "sasrecf"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "autoint"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "bert4rec"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "caser"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "fdsa"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "fm"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "gru4rec"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "gru4recf"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "hgn"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "poprec"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "s3rec"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "sasrec"
+          ],
+          [
+            "beauty",
+            "",
+            "ndcg5",
+            "sasrecf"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "autoint"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "bert4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "caser"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "fdsa"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "fm"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "gru4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "gru4recf"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "hgn"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "poprec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "s3rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "sasrec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr1",
+            "sasrecf"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "autoint"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "bert4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "caser"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "fdsa"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "fm"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "gru4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "gru4recf"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "hgn"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "poprec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "s3rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "sasrec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr10",
+            "sasrecf"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "autoint"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "bert4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "caser"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "fdsa"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "fm"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "gru4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "gru4recf"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "hgn"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "poprec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "s3rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "sasrec"
+          ],
+          [
+            "lastfm",
+            "",
+            "hr5",
+            "sasrecf"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "autoint"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "bert4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "caser"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "fdsa"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "fm"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "gru4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "gru4recf"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "hgn"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "poprec"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "s3rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "sasrec"
+          ],
+          [
+            "lastfm",
+            "",
+            "mrr",
+            "sasrecf"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "autoint"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "bert4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "caser"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "fdsa"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "fm"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "gru4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "gru4recf"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "hgn"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "poprec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "s3rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "sasrec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg10",
+            "sasrecf"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "autoint"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "bert4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "caser"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "fdsa"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "fm"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "gru4rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "gru4recf"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "hgn"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "poprec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "s3rec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "sasrec"
+          ],
+          [
+            "lastfm",
+            "",
+            "ndcg5",
+            "sasrecf"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "autoint"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "bert4rec"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "caser"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "fdsa"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "fm"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "gru4rec"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "gru4recf"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "hgn"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "poprec"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "s3rec"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "sasrec"
+          ],
+          [
+            "sports",
+            "",
+            "hr1",
+            "sasrecf"
+          ],
+          [
+            "sports",
+            "",
+            "hr10",
+            "autoint"
+          ],
+          [
+            "sports",
+            "",
+            "hr10",
+            "fdsa"
+          ],
+          [
+            "sports",
+            "",
+            "hr10",
+            "fm"
+          ],
+          [
+            "sports",
+            "",
+            "hr10",
+            "gru4recf"
+          ],
+          [
+            "sports",
+            "",
+            "hr10",
+            "poprec"
+          ],
+          [
+            "sports",
+            "",
+            "hr10",
+            "sasrecf"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "autoint"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "bert4rec"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "caser"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "fdsa"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "fm"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "gru4rec"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "gru4recf"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "hgn"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "poprec"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "s3rec"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "sasrec"
+          ],
+          [
+            "sports",
+            "",
+            "hr5",
+            "sasrecf"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "autoint"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "bert4rec"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "caser"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "fdsa"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "fm"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "gru4rec"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "gru4recf"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "hgn"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "poprec"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "s3rec"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "sasrec"
+          ],
+          [
+            "sports",
+            "",
+            "mrr",
+            "sasrecf"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg10",
+            "autoint"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg10",
+            "fdsa"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg10",
+            "fm"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg10",
+            "gru4recf"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg10",
+            "poprec"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg10",
+            "sasrecf"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "autoint"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "bert4rec"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "caser"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "fdsa"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "fm"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "gru4rec"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "gru4recf"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "hgn"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "poprec"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "s3rec"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "sasrec"
+          ],
+          [
+            "sports",
+            "",
+            "ndcg5",
+            "sasrecf"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "autoint"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "bert4rec"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "caser"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "fdsa"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "fm"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "gru4rec"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "gru4recf"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "hgn"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "poprec"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "s3rec"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "sasrec"
+          ],
+          [
+            "toys",
+            "",
+            "hr1",
+            "sasrecf"
+          ],
+          [
+            "toys",
+            "",
+            "hr10",
+            "autoint"
+          ],
+          [
+            "toys",
+            "",
+            "hr10",
+            "fdsa"
+          ],
+          [
+            "toys",
+            "",
+            "hr10",
+            "fm"
+          ],
+          [
+            "toys",
+            "",
+            "hr10",
+            "gru4recf"
+          ],
+          [
+            "toys",
+            "",
+            "hr10",
+            "poprec"
+          ],
+          [
+            "toys",
+            "",
+            "hr10",
+            "sasrecf"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "autoint"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "bert4rec"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "caser"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "fdsa"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "fm"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "gru4rec"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "gru4recf"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "hgn"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "poprec"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "s3rec"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "sasrec"
+          ],
+          [
+            "toys",
+            "",
+            "hr5",
+            "sasrecf"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "autoint"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "bert4rec"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "caser"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "fdsa"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "fm"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "gru4rec"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "gru4recf"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "hgn"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "poprec"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "s3rec"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "sasrec"
+          ],
+          [
+            "toys",
+            "",
+            "mrr",
+            "sasrecf"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg10",
+            "autoint"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg10",
+            "fdsa"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg10",
+            "fm"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg10",
+            "gru4recf"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg10",
+            "poprec"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg10",
+            "sasrecf"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "autoint"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "bert4rec"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "caser"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "fdsa"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "fm"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "gru4rec"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "gru4recf"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "hgn"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "poprec"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "s3rec"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "sasrec"
+          ],
+          [
+            "toys",
+            "",
+            "ndcg5",
+            "sasrecf"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "autoint"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "bert4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "caser"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "fdsa"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "fm"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "gru4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "gru4recf"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "hgn"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "poprec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "s3rec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "sasrec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr1",
+            "sasrecf"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "autoint"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "bert4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "caser"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "fdsa"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "fm"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "gru4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "gru4recf"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "hgn"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "poprec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "s3rec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "sasrec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr10",
+            "sasrecf"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "autoint"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "bert4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "caser"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "fdsa"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "fm"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "gru4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "gru4recf"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "hgn"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "poprec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "s3rec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "sasrec"
+          ],
+          [
+            "yelp",
+            "",
+            "hr5",
+            "sasrecf"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "autoint"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "bert4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "caser"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "fdsa"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "fm"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "gru4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "gru4recf"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "hgn"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "poprec"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "s3rec"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "sasrec"
+          ],
+          [
+            "yelp",
+            "",
+            "mrr",
+            "sasrecf"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "autoint"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "bert4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "caser"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "fdsa"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "fm"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "gru4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "gru4recf"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "hgn"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "poprec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "s3rec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "sasrec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg10",
+            "sasrecf"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "autoint"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "bert4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "caser"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "fdsa"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "fm"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "gru4rec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "gru4recf"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "hgn"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "poprec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "s3rec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "sasrec"
+          ],
+          [
+            "yelp",
+            "",
+            "ndcg5",
+            "sasrecf"
+          ]
+        ],
+        "pairs": 1980,
+        "predicted": 90,
+        "shared": 90,
+        "values": 36,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2008.07873",
+      "status": "same"
+    },
+    "T10": {
+      "after": {
+        "aligned": 36,
+        "cells": 36,
+        "correct": 144,
+        "directions": 36,
+        "extraCells": [],
+        "found": 36,
+        "missingCells": [],
+        "pairs": 144,
+        "predicted": 144,
+        "shared": 144,
+        "values": 36,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 36,
+        "cells": 36,
+        "correct": 144,
+        "directions": 36,
+        "extraCells": [],
+        "found": 36,
+        "missingCells": [],
+        "pairs": 144,
+        "predicted": 144,
+        "shared": 144,
+        "values": 36,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2601.19276",
+      "status": "same"
+    },
+    "T11": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3805712.3809874",
+      "status": "unavailable"
+    },
+    "T12": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3773078.3831838",
+      "status": "alternate"
+    },
+    "T13": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3773966.3777925",
+      "status": "alternate"
+    },
+    "T14": {
+      "after": {
+        "aligned": 72,
+        "cells": 72,
+        "correct": 288,
+        "directions": 72,
+        "extraCells": [],
+        "found": 72,
+        "missingCells": [],
+        "pairs": 288,
+        "predicted": 288,
+        "shared": 288,
+        "values": 72,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 72,
+        "cells": 72,
+        "correct": 288,
+        "directions": 72,
+        "extraCells": [],
+        "found": 72,
+        "missingCells": [],
+        "pairs": 288,
+        "predicted": 288,
+        "shared": 288,
+        "values": 72,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2603.22335",
+      "status": "same"
+    },
+    "T15": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3805712.3808658",
+      "status": "alternate"
+    },
+    "T16": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3705328.3748075",
+      "status": "alternate"
+    },
+    "T17": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3773966.3777938",
+      "status": "alternate"
+    },
+    "T18": {
+      "after": {
+        "aligned": 72,
+        "cells": 72,
+        "correct": 180,
+        "directions": 72,
+        "extraCells": [],
+        "found": 72,
+        "missingCells": [],
+        "pairs": 180,
+        "predicted": 180,
+        "shared": 180,
+        "values": 72,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 72,
+        "cells": 72,
+        "correct": 180,
+        "directions": 72,
+        "extraCells": [],
+        "found": 72,
+        "missingCells": [],
+        "pairs": 180,
+        "predicted": 180,
+        "shared": 180,
+        "values": 72,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2606.04603",
+      "status": "same"
+    },
+    "T19": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3805712.3809593",
+      "status": "unavailable"
+    },
+    "T20": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3773078.3831799",
+      "status": "unavailable"
+    },
+    "T21": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3773966.3777974",
+      "status": "unavailable"
+    },
+    "T22": {
+      "after": {
+        "aligned": 36,
+        "cells": 36,
+        "correct": 54,
+        "directions": 36,
+        "extraCells": [],
+        "found": 36,
+        "missingCells": [],
+        "pairs": 54,
+        "predicted": 54,
+        "shared": 54,
+        "values": 36,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 36,
+        "cells": 36,
+        "correct": 54,
+        "directions": 36,
+        "extraCells": [],
+        "found": 36,
+        "missingCells": [],
+        "pairs": 54,
+        "predicted": 54,
+        "shared": 54,
+        "values": 36,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2604.17259",
+      "status": "same"
+    },
+    "T23": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3805712.3809693",
+      "status": "alternate"
+    },
+    "T24": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3773078.3831824",
+      "status": "alternate"
+    },
+    "T25": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3773966.3777970",
+      "status": "alternate"
+    },
+    "T26": {
+      "after": {
+        "aligned": 36,
+        "cells": 36,
+        "correct": 42,
+        "directions": 36,
+        "extraCells": [],
+        "found": 36,
+        "missingCells": [],
+        "pairs": 42,
+        "predicted": 42,
+        "shared": 42,
+        "values": 36,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 12,
+        "cells": 36,
+        "correct": 6,
+        "directions": 12,
+        "extraCells": [],
+        "found": 12,
+        "missingCells": [
+          [
+            "chemteb",
+            "en",
+            "ndcg10",
+            "lionsp8b"
+          ],
+          [
+            "chemteb",
+            "en",
+            "ndcg10",
+            "spladev3"
+          ],
+          [
+            "chemteb",
+            "multi",
+            "ndcg10",
+            "spladellama"
+          ],
+          [
+            "chemteb",
+            "multi",
+            "ndcg10",
+            "splare"
+          ],
+          [
+            "code",
+            "en",
+            "ndcg10",
+            "lionsp8b"
+          ],
+          [
+            "code",
+            "en",
+            "ndcg10",
+            "spladev3"
+          ],
+          [
+            "code",
+            "multi",
+            "ndcg10",
+            "spladellama"
+          ],
+          [
+            "code",
+            "multi",
+            "ndcg10",
+            "splare"
+          ],
+          [
+            "english",
+            "en",
+            "ndcg10",
+            "lionsp8b"
+          ],
+          [
+            "english",
+            "en",
+            "ndcg10",
+            "spladev3"
+          ],
+          [
+            "english",
+            "multi",
+            "ndcg10",
+            "spladellama"
+          ],
+          [
+            "english",
+            "multi",
+            "ndcg10",
+            "splare"
+          ],
+          [
+            "law",
+            "en",
+            "ndcg10",
+            "lionsp8b"
+          ],
+          [
+            "law",
+            "en",
+            "ndcg10",
+            "spladev3"
+          ],
+          [
+            "law",
+            "multi",
+            "ndcg10",
+            "spladellama"
+          ],
+          [
+            "law",
+            "multi",
+            "ndcg10",
+            "splare"
+          ],
+          [
+            "medical",
+            "en",
+            "ndcg10",
+            "lionsp8b"
+          ],
+          [
+            "medical",
+            "en",
+            "ndcg10",
+            "spladev3"
+          ],
+          [
+            "medical",
+            "multi",
+            "ndcg10",
+            "spladellama"
+          ],
+          [
+            "medical",
+            "multi",
+            "ndcg10",
+            "splare"
+          ],
+          [
+            "multilingual",
+            "en",
+            "ndcg10",
+            "lionsp8b"
+          ],
+          [
+            "multilingual",
+            "en",
+            "ndcg10",
+            "spladev3"
+          ],
+          [
+            "multilingual",
+            "multi",
+            "ndcg10",
+            "spladellama"
+          ],
+          [
+            "multilingual",
+            "multi",
+            "ndcg10",
+            "splare"
+          ]
+        ],
+        "pairs": 42,
+        "predicted": 6,
+        "shared": 6,
+        "values": 12,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2603.13277",
+      "status": "same"
+    },
+    "T27": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3805712.3809629",
+      "status": "alternate"
+    },
+    "T28": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3773078.3831795",
+      "status": "unavailable"
+    },
+    "T29": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3773966.3778004",
+      "status": "unavailable"
+    },
+    "T30": {
+      "after": {
+        "aligned": 16,
+        "cells": 16,
+        "correct": 56,
+        "directions": 16,
+        "extraCells": [],
+        "found": 16,
+        "missingCells": [],
+        "pairs": 56,
+        "predicted": 56,
+        "shared": 56,
+        "values": 16,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 16,
+        "cells": 16,
+        "correct": 56,
+        "directions": 16,
+        "extraCells": [],
+        "found": 16,
+        "missingCells": [],
+        "pairs": 56,
+        "predicted": 56,
+        "shared": 56,
+        "values": 16,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2607.24542",
+      "status": "same"
+    },
+    "T31": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3805712.3809607",
+      "status": "alternate"
+    },
+    "T32": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3705328.3748156",
+      "status": "unavailable"
+    },
+    "T33": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3773966.3778012",
+      "status": "alternate"
+    },
+    "T34": {
+      "after": {
+        "aligned": 228,
+        "cells": 228,
+        "correct": 2052,
+        "directions": 228,
+        "extraCells": [],
+        "found": 228,
+        "missingCells": [],
+        "pairs": 2052,
+        "predicted": 2052,
+        "shared": 2052,
+        "values": 228,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 228,
+        "cells": 228,
+        "correct": 2052,
+        "directions": 228,
+        "extraCells": [],
+        "found": 228,
+        "missingCells": [],
+        "pairs": 2052,
+        "predicted": 2052,
+        "shared": 2052,
+        "values": 228,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2603.25126",
+      "status": "same"
+    },
+    "T35": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3805712.3809939",
+      "status": "alternate"
+    },
+    "T36": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3705328.3748159",
+      "status": "alternate"
+    },
+    "T37": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3773966.3777947",
+      "status": "unavailable"
+    },
+    "T38": {
+      "after": {
+        "aligned": 160,
+        "cells": 160,
+        "correct": 988,
+        "directions": 160,
+        "extraCells": [],
+        "found": 160,
+        "missingCells": [],
+        "pairs": 988,
+        "predicted": 988,
+        "shared": 988,
+        "values": 160,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 160,
+        "cells": 160,
+        "correct": 988,
+        "directions": 160,
+        "extraCells": [],
+        "found": 160,
+        "missingCells": [],
+        "pairs": 988,
+        "predicted": 988,
+        "shared": 988,
+        "values": 160,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2608.03647",
+      "status": "same"
+    },
+    "T39": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3805712.3809952",
+      "status": "alternate"
+    },
+    "T40": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3773078.3831797",
+      "status": "unavailable"
+    },
+    "T41": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3773966.3779358",
+      "status": "unavailable"
+    },
+    "T42": {
+      "after": {
+        "aligned": 78,
+        "cells": 78,
+        "correct": 468,
+        "directions": 78,
+        "extraCells": [],
+        "found": 78,
+        "missingCells": [],
+        "pairs": 468,
+        "predicted": 468,
+        "shared": 468,
+        "values": 78,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 78,
+        "cells": 78,
+        "correct": 468,
+        "directions": 78,
+        "extraCells": [],
+        "found": 78,
+        "missingCells": [],
+        "pairs": 468,
+        "predicted": 468,
+        "shared": 468,
+        "values": 78,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2607.24862",
+      "status": "same"
+    },
+    "T43": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3805712.3809734",
+      "status": "unavailable"
+    },
+    "T44": {
+      "after": {
+        "aligned": 12,
+        "cells": 12,
+        "correct": 66,
+        "directions": 12,
+        "extraCells": [],
+        "found": 12,
+        "missingCells": [],
+        "pairs": 66,
+        "predicted": 66,
+        "shared": 66,
+        "values": 12,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 12,
+        "cells": 12,
+        "correct": 66,
+        "directions": 12,
+        "extraCells": [],
+        "found": 12,
+        "missingCells": [],
+        "pairs": 66,
+        "predicted": 66,
+        "shared": 66,
+        "values": 12,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "doi:10.1145/3705328.3759324",
+      "status": "same"
+    },
+    "T45": {
+      "after": {
+        "aligned": 49,
+        "cells": 49,
+        "correct": 218,
+        "directions": 49,
+        "extraCells": [],
+        "found": 49,
+        "missingCells": [],
+        "pairs": 218,
+        "predicted": 218,
+        "shared": 218,
+        "values": 49,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 49,
+        "cells": 49,
+        "correct": 218,
+        "directions": 49,
+        "extraCells": [],
+        "found": 49,
+        "missingCells": [],
+        "pairs": 218,
+        "predicted": 218,
+        "shared": 218,
+        "values": 49,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "doi:10.1145/3773966.3778001",
+      "status": "same"
+    },
+    "T46": {
+      "after": {
+        "aligned": 26,
+        "cells": 26,
+        "correct": 44,
+        "directions": 26,
+        "extraCells": [],
+        "found": 26,
+        "missingCells": [],
+        "pairs": 44,
+        "predicted": 44,
+        "shared": 44,
+        "values": 26,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 26,
+        "cells": 26,
+        "correct": 44,
+        "directions": 26,
+        "extraCells": [],
+        "found": 26,
+        "missingCells": [],
+        "pairs": 44,
+        "predicted": 44,
+        "shared": 44,
+        "values": 26,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2603.12368",
+      "status": "same"
+    },
+    "T47": {
+      "cohort": "table",
+      "decision": "separate edition",
+      "source": "doi:10.1145/3805712.3808561",
+      "status": "alternate"
+    },
+    "T48": {
+      "after": {
+        "aligned": 144,
+        "cells": 144,
+        "correct": 792,
+        "directions": 144,
+        "extraCells": [],
+        "found": 144,
+        "missingCells": [],
+        "pairs": 792,
+        "predicted": 792,
+        "shared": 792,
+        "values": 144,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 144,
+        "cells": 144,
+        "correct": 792,
+        "directions": 144,
+        "extraCells": [],
+        "found": 144,
+        "missingCells": [],
+        "pairs": 792,
+        "predicted": 792,
+        "shared": 792,
+        "values": 144,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "doi:10.1145/3705328.3748039",
+      "status": "same"
+    },
+    "T49": {
+      "cohort": "table",
+      "decision": "unread",
+      "source": "doi:10.1145/3773966.3779400",
+      "status": "unavailable"
+    },
+    "T50": {
+      "after": {
+        "aligned": 8,
+        "cells": 8,
+        "correct": 28,
+        "directions": 8,
+        "extraCells": [],
+        "found": 8,
+        "missingCells": [],
+        "pairs": 28,
+        "predicted": 28,
+        "shared": 28,
+        "values": 8,
+        "wrongCells": []
+      },
+      "before": {
+        "aligned": 3,
+        "cells": 8,
+        "correct": 3,
+        "directions": 3,
+        "extraCells": [
+          [
+            "finder",
+            "",
+            "recall10",
+            "findecrowdrag"
+          ]
+        ],
+        "found": 4,
+        "missingCells": [
+          [
+            "finder",
+            "",
+            "recall10",
+            "bgererankerbase+findecrowdrag"
+          ],
+          [
+            "finder",
+            "",
+            "recall10",
+            "finetunedbge"
+          ],
+          [
+            "finder",
+            "",
+            "recall10",
+            "finetunedbge+findecrowdrag"
+          ],
+          [
+            "finder",
+            "",
+            "recall10",
+            "qwen3reranker4b+findecrowdrag"
+          ],
+          [
+            "finder",
+            "",
+            "recall10",
+            "rearank+findecrowdrag"
+          ]
+        ],
+        "pairs": 28,
+        "predicted": 6,
+        "shared": 3,
+        "values": 3,
+        "wrongCells": []
+      },
+      "cohort": "table",
+      "decision": "assessed",
+      "judgeMatches": [
+        "A",
+        "B"
+      ],
+      "readerAgreement": true,
+      "source": "arxiv:2609.35782",
+      "status": "same"
+    },
+    "W01": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [
+        "table2"
+      ],
+      "extractedTables": [
+        "table2"
+      ],
+      "missingFromExtraction": [],
+      "missingFromRanking": [],
+      "rankingTables": [
+        "table2"
+      ],
+      "recordedExtraction": true,
+      "referenceEligible": true,
+      "sameEligibility": true,
+      "source": "arxiv:2601.08275",
+      "status": "same"
+    },
+    "W02": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [],
+      "extractedTables": [],
+      "missingFromExtraction": [],
+      "missingFromRanking": [],
+      "rankingTables": [],
+      "recordedExtraction": false,
+      "referenceEligible": false,
+      "sameEligibility": true,
+      "source": "arxiv:2601.14123",
+      "status": "same"
+    },
+    "W03": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [
+        "table2"
+      ],
+      "extractedTables": [
+        "table2"
+      ],
+      "missingFromExtraction": [],
+      "missingFromRanking": [],
+      "rankingTables": [
+        "table2"
+      ],
+      "recordedExtraction": true,
+      "referenceEligible": true,
+      "sameEligibility": true,
+      "source": "arxiv:2601.20316",
+      "status": "same"
+    },
+    "W04": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [],
+      "extractedTables": [
+        "table1"
+      ],
+      "missingFromExtraction": [],
+      "missingFromRanking": [],
+      "rankingTables": [],
+      "recordedExtraction": true,
+      "referenceEligible": false,
+      "sameEligibility": true,
+      "source": "arxiv:2601.21912",
+      "status": "same"
+    },
+    "W05": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [],
+      "extractedTables": [
+        "table3"
+      ],
+      "missingFromExtraction": [],
+      "missingFromRanking": [],
+      "rankingTables": [],
+      "recordedExtraction": true,
+      "referenceEligible": false,
+      "sameEligibility": true,
+      "source": "arxiv:2602.08543",
+      "status": "same"
+    },
+    "W06": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [
+        "table11"
+      ],
+      "extractedTables": [
+        "table11"
+      ],
+      "missingFromExtraction": [],
+      "missingFromRanking": [
+        "table11"
+      ],
+      "rankingTables": [],
+      "recordedExtraction": true,
+      "referenceEligible": true,
+      "sameEligibility": true,
+      "source": "arxiv:2602.10024",
+      "status": "same"
+    },
+    "W07": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [],
+      "extractedTables": [],
+      "missingFromExtraction": [],
+      "missingFromRanking": [],
+      "rankingTables": [],
+      "recordedExtraction": false,
+      "referenceEligible": false,
+      "sameEligibility": true,
+      "source": "arxiv:2602.23999",
+      "status": "same"
+    },
+    "W08": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [],
+      "extractedTables": [],
+      "missingFromExtraction": [],
+      "missingFromRanking": [],
+      "rankingTables": [],
+      "recordedExtraction": false,
+      "referenceEligible": false,
+      "sameEligibility": true,
+      "source": "arxiv:2603.18011",
+      "status": "same"
+    },
+    "W09": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [],
+      "extractedTables": [],
+      "missingFromExtraction": [],
+      "missingFromRanking": [],
+      "rankingTables": [],
+      "recordedExtraction": false,
+      "referenceEligible": false,
+      "sameEligibility": true,
+      "source": "arxiv:2606.10120",
+      "status": "same"
+    },
+    "W10": {
+      "cohort": "work",
+      "decision": "assessed",
+      "eligibleTables": [],
+      "extractedTables": [],
+      "missingFromExtraction": [],
+      "missingFromRanking": [],
+      "rankingTables": [],
+      "recordedExtraction": false,
+      "referenceEligible": false,
+      "sameEligibility": true,
+      "source": "arxiv:2607.03421",
+      "status": "same"
+    }
+  },
+  "inventory": {
+    "agree": 8,
+    "eligibleTables": 3,
+    "missedWorks": 0,
+    "missingFromExtraction": 0,
+    "missingFromRanking": 1,
+    "rankedAgree": 9,
+    "resolved": 10
+  },
+  "inventorySize": {
+    "indexed": 10952,
+    "library": 2086
+  },
+  "paired": 48,
+  "sourcePacketSha256": "3470f041d778fd2d7deb98ad5c4bba8eaebd19b489ae500406b84dd5eb0cc640"
+}

@@ -1,0 +1,1080 @@
+[
+  {
+    "work": "arxiv:2602.17036",
+    "url": "https://arxiv.org/pdf/2602.17036v5#page=9",
+    "table": "Table 3",
+    "pdf": "https://arxiv.org/pdf/2602.17036v5#page=9",
+    "pdfTable": "Table 3",
+    "sha256": "b7d5bfd784d336b11003bda8dbbd9a63c7615de04d2d7e46e918b0c54c6cdd73",
+    "headers": [
+      4,
+      5
+    ],
+    "rows": [
+      [
+        "Nips34",
+        null,
+        null,
+        "DKTRec",
+        {
+          "Recall@1": [
+            6,
+            9
+          ],
+          "Recall@3": [
+            6,
+            10
+          ],
+          "Recall@5": [
+            6,
+            11
+          ],
+          "Recall@10": [
+            6,
+            12
+          ]
+        }
+      ],
+      [
+        "Nips34",
+        null,
+        null,
+        "DKVMNRec",
+        {
+          "Recall@1": [
+            7,
+            9
+          ],
+          "Recall@3": [
+            7,
+            10
+          ],
+          "Recall@5": [
+            7,
+            11
+          ],
+          "Recall@10": [
+            7,
+            12
+          ]
+        }
+      ],
+      [
+        "Nips34",
+        null,
+        null,
+        "AKTRec",
+        {
+          "Recall@1": [
+            8,
+            9
+          ],
+          "Recall@3": [
+            8,
+            10
+          ],
+          "Recall@5": [
+            8,
+            11
+          ],
+          "Recall@10": [
+            8,
+            12
+          ]
+        }
+      ],
+      [
+        "Nips34",
+        null,
+        null,
+        "SimpleKTRec",
+        {
+          "Recall@1": [
+            9,
+            9
+          ],
+          "Recall@3": [
+            9,
+            10
+          ],
+          "Recall@5": [
+            9,
+            11
+          ],
+          "Recall@10": [
+            9,
+            12
+          ]
+        }
+      ],
+      [
+        "Nips34",
+        null,
+        null,
+        "MMER",
+        {
+          "Recall@1": [
+            12,
+            9
+          ],
+          "Recall@3": [
+            12,
+            10
+          ],
+          "Recall@5": [
+            12,
+            11
+          ],
+          "Recall@10": [
+            12,
+            12
+          ]
+        }
+      ],
+      [
+        "Nips34",
+        null,
+        null,
+        "NR4DER-p",
+        {
+          "Recall@1": [
+            13,
+            9
+          ],
+          "Recall@3": [
+            13,
+            10
+          ],
+          "Recall@5": [
+            13,
+            11
+          ],
+          "Recall@10": [
+            13,
+            12
+          ]
+        }
+      ],
+      [
+        "Nips34",
+        null,
+        null,
+        "NR4DER-d",
+        {
+          "Recall@1": [
+            14,
+            9
+          ],
+          "Recall@3": [
+            14,
+            10
+          ],
+          "Recall@5": [
+            14,
+            11
+          ],
+          "Recall@10": [
+            14,
+            12
+          ]
+        }
+      ],
+      [
+        "Nips34",
+        null,
+        null,
+        "LiveGraph",
+        {
+          "Recall@1": [
+            15,
+            9
+          ],
+          "Recall@3": [
+            15,
+            10
+          ],
+          "Recall@5": [
+            15,
+            11
+          ],
+          "Recall@10": [
+            15,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2009",
+        null,
+        null,
+        "DKTRec",
+        {
+          "Recall@1": [
+            16,
+            9
+          ],
+          "Recall@3": [
+            16,
+            10
+          ],
+          "Recall@5": [
+            16,
+            11
+          ],
+          "Recall@10": [
+            16,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2009",
+        null,
+        null,
+        "DKVMNRec",
+        {
+          "Recall@1": [
+            17,
+            9
+          ],
+          "Recall@3": [
+            17,
+            10
+          ],
+          "Recall@5": [
+            17,
+            11
+          ],
+          "Recall@10": [
+            17,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2009",
+        null,
+        null,
+        "AKTRec",
+        {
+          "Recall@1": [
+            18,
+            9
+          ],
+          "Recall@3": [
+            18,
+            10
+          ],
+          "Recall@5": [
+            18,
+            11
+          ],
+          "Recall@10": [
+            18,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2009",
+        null,
+        null,
+        "SimpleKTRec",
+        {
+          "Recall@1": [
+            19,
+            9
+          ],
+          "Recall@3": [
+            19,
+            10
+          ],
+          "Recall@5": [
+            19,
+            11
+          ],
+          "Recall@10": [
+            19,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2009",
+        null,
+        null,
+        "KG4Ex",
+        {
+          "Recall@1": [
+            21,
+            9
+          ],
+          "Recall@5": [
+            21,
+            11
+          ]
+        }
+      ],
+      [
+        "Assist2009",
+        null,
+        null,
+        "MMER",
+        {
+          "Recall@3": [
+            22,
+            10
+          ],
+          "Recall@5": [
+            22,
+            11
+          ],
+          "Recall@10": [
+            22,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2009",
+        null,
+        null,
+        "NR4DER-p",
+        {
+          "Recall@1": [
+            23,
+            9
+          ],
+          "Recall@3": [
+            23,
+            10
+          ],
+          "Recall@5": [
+            23,
+            11
+          ],
+          "Recall@10": [
+            23,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2009",
+        null,
+        null,
+        "NR4DER-d",
+        {
+          "Recall@1": [
+            24,
+            9
+          ],
+          "Recall@3": [
+            24,
+            10
+          ],
+          "Recall@5": [
+            24,
+            11
+          ],
+          "Recall@10": [
+            24,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2009",
+        null,
+        null,
+        "LiveGraph",
+        {
+          "Recall@1": [
+            25,
+            9
+          ],
+          "Recall@3": [
+            25,
+            10
+          ],
+          "Recall@5": [
+            25,
+            11
+          ],
+          "Recall@10": [
+            25,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2012",
+        null,
+        null,
+        "DKT",
+        {
+          "Recall@1": [
+            26,
+            9
+          ],
+          "Recall@3": [
+            26,
+            10
+          ],
+          "Recall@5": [
+            26,
+            11
+          ],
+          "Recall@10": [
+            26,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2012",
+        null,
+        null,
+        "DKVMN",
+        {
+          "Recall@1": [
+            27,
+            9
+          ],
+          "Recall@3": [
+            27,
+            10
+          ],
+          "Recall@5": [
+            27,
+            11
+          ],
+          "Recall@10": [
+            27,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2012",
+        null,
+        null,
+        "AKT",
+        {
+          "Recall@1": [
+            28,
+            9
+          ],
+          "Recall@3": [
+            28,
+            10
+          ],
+          "Recall@5": [
+            28,
+            11
+          ],
+          "Recall@10": [
+            28,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2012",
+        null,
+        null,
+        "SimpleKT",
+        {
+          "Recall@1": [
+            29,
+            9
+          ],
+          "Recall@3": [
+            29,
+            10
+          ],
+          "Recall@5": [
+            29,
+            11
+          ],
+          "Recall@10": [
+            29,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2012",
+        null,
+        null,
+        "KG4Ex",
+        {
+          "Recall@1": [
+            31,
+            9
+          ],
+          "Recall@3": [
+            31,
+            10
+          ],
+          "Recall@5": [
+            31,
+            11
+          ],
+          "Recall@10": [
+            31,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2012",
+        null,
+        null,
+        "MMER",
+        {
+          "Recall@1": [
+            32,
+            9
+          ],
+          "Recall@3": [
+            32,
+            10
+          ],
+          "Recall@5": [
+            32,
+            11
+          ],
+          "Recall@10": [
+            32,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2012",
+        null,
+        null,
+        "NR4DER-p",
+        {
+          "Recall@1": [
+            33,
+            9
+          ],
+          "Recall@3": [
+            33,
+            10
+          ],
+          "Recall@5": [
+            33,
+            11
+          ],
+          "Recall@10": [
+            33,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2012",
+        null,
+        null,
+        "NR4DER-d",
+        {
+          "Recall@1": [
+            34,
+            9
+          ],
+          "Recall@3": [
+            34,
+            10
+          ],
+          "Recall@5": [
+            34,
+            11
+          ],
+          "Recall@10": [
+            34,
+            12
+          ]
+        }
+      ],
+      [
+        "Assist2012",
+        null,
+        null,
+        "LiveGraph",
+        {
+          "Recall@1": [
+            35,
+            9
+          ],
+          "Recall@3": [
+            35,
+            10
+          ],
+          "Recall@5": [
+            35,
+            11
+          ],
+          "Recall@10": [
+            35,
+            12
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "work": "arxiv:2607.20938",
+    "url": "https://arxiv.org/pdf/2607.20938v2#page=6",
+    "table": "Table 1",
+    "pdf": "https://arxiv.org/pdf/2607.20938v2#page=6",
+    "pdfTable": "Table 1",
+    "sha256": "18f751cec67ba48747242b344d2fa2d51124b03f419295e6c4625c0897bcee97",
+    "headers": [
+      38,
+      41,
+      42
+    ],
+    "rows": [
+      [
+        "MSD",
+        null,
+        null,
+        "EASE",
+        {
+          "Recall@50": [
+            43,
+            5
+          ],
+          "Recall@20": [
+            43,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "CCBR (EASE)",
+        {
+          "Recall@50": [
+            44,
+            5
+          ],
+          "Recall@20": [
+            44,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "EDLAE (FR)",
+        {
+          "Recall@50": [
+            45,
+            5
+          ],
+          "Recall@20": [
+            45,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "CCBR (EDLAE-FR)",
+        {
+          "Recall@50": [
+            46,
+            5
+          ],
+          "Recall@20": [
+            46,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "EDLAE (LR)",
+        {
+          "Recall@50": [
+            47,
+            5
+          ],
+          "Recall@20": [
+            47,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "CCBR (EDLAE-LR)",
+        {
+          "Recall@50": [
+            48,
+            5
+          ],
+          "Recall@20": [
+            48,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "Linear-DAE",
+        {
+          "Recall@50": [
+            49,
+            5
+          ],
+          "Recall@20": [
+            49,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "CCBR (Linear-DAE)",
+        {
+          "Recall@50": [
+            50,
+            5
+          ],
+          "Recall@20": [
+            50,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "CCBR (Multi-DAE)",
+        {
+          "Recall@50": [
+            52,
+            5
+          ],
+          "Recall@20": [
+            52,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "MultiVAE",
+        {
+          "Recall@50": [
+            53,
+            5
+          ],
+          "Recall@20": [
+            53,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "TEARS (Multi-VAE)",
+        {
+          "Recall@50": [
+            54,
+            5
+          ],
+          "Recall@20": [
+            54,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "CCBR (Multi-VAE)",
+        {
+          "Recall@50": [
+            55,
+            5
+          ],
+          "Recall@20": [
+            55,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "MacridVAE",
+        {
+          "Recall@50": [
+            56,
+            5
+          ],
+          "Recall@20": [
+            56,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "TEARS (MacridVAE)",
+        {
+          "Recall@50": [
+            57,
+            5
+          ],
+          "Recall@20": [
+            57,
+            6
+          ]
+        }
+      ],
+      [
+        "MSD",
+        null,
+        null,
+        "CCBR (MacridVAE)",
+        {
+          "Recall@50": [
+            58,
+            5
+          ],
+          "Recall@20": [
+            58,
+            6
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "work": "arxiv:2601.19276",
+    "url": "https://arxiv.org/pdf/2601.19276v1#page=7",
+    "table": "Table 3.2",
+    "pdf": "https://arxiv.org/pdf/2601.19276v1#page=7",
+    "pdfTable": "Table 3.2",
+    "sha256": "fdd71a7d919e72bc34fe5c3d6ad38f5240906664e2574c9de085c9b1f6814904",
+    "headers": [
+      4,
+      6
+    ],
+    "rows": [
+      [
+        "Gowalla",
+        null,
+        null,
+        "RS@K",
+        {
+          "Recall@20": [
+            8,
+            1
+          ],
+          "Recall@50": [
+            8,
+            2
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "work": "arxiv:2604.04457",
+    "url": "https://arxiv.org/pdf/2604.04457v2#page=7",
+    "table": "Table 1",
+    "pdf": "https://arxiv.org/pdf/2604.04457v2#page=7",
+    "pdfTable": "Table 1",
+    "sha256": "3f38d50b3dfcd5c45125fb186fdc1a1c01f4acb8064a96b4b50d2ba0111b5e72",
+    "headers": [
+      6,
+      8
+    ],
+    "rows": [
+      [
+        "Inspired",
+        null,
+        null,
+        "KBRD",
+        {
+          "Recall@5": [
+            9,
+            2
+          ],
+          "Recall@10": [
+            9,
+            4
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "work": "arxiv:2602.20093",
+    "url": "https://arxiv.org/pdf/2602.20093v1#page=8",
+    "table": "Table 2",
+    "pdf": "https://arxiv.org/pdf/2602.20093v1#page=8",
+    "pdfTable": "Table 2",
+    "sha256": "c3257de0653b4861da643c2ca5e52ccbb1cfa96f114dea0da616cd1a8e4fdbf8",
+    "headers": [
+      5,
+      38
+    ],
+    "rows": [
+      [
+        "Grocery",
+        null,
+        null,
+        "BERT4Rec",
+        {
+          "Recall@5": [
+            39,
+            2
+          ],
+          "Recall@10": [
+            40,
+            2
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "work": "arxiv:2603.22073",
+    "url": "https://arxiv.org/pdf/2603.22073v1#page=7",
+    "table": "Table 2",
+    "pdf": "https://arxiv.org/pdf/2603.22073v1#page=7",
+    "pdfTable": "Table 2",
+    "sha256": "696962b1a1299676a970ddff42cd0a34bd2901e0ac382e582282045f5a842f68",
+    "headers": [
+      4,
+      9
+    ],
+    "rows": [
+      [
+        "Amazon Grocery",
+        "Backbone",
+        "GRU4Rec",
+        "PreferRec",
+        {
+          "HR@5": [
+            35,
+            1
+          ],
+          "HR@10": [
+            35,
+            2
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "work": "arxiv:2603.22073",
+    "url": "https://arxiv.org/pdf/2603.22073v1#page=15",
+    "table": "Table 5",
+    "pdf": "https://arxiv.org/pdf/2603.22073v1#page=15",
+    "pdfTable": "Table 5",
+    "sha256": "696962b1a1299676a970ddff42cd0a34bd2901e0ac382e582282045f5a842f68",
+    "headers": [
+      4,
+      10
+    ],
+    "rows": [
+      [
+        "Amazon Grocery",
+        "Backbone",
+        "ComiRec",
+        "PreferRec (ComiRec)",
+        {
+          "HR@5": [
+            36,
+            1
+          ],
+          "HR@10": [
+            36,
+            2
+          ]
+        }
+      ],
+      [
+        "Amazon Beauty",
+        "Backbone",
+        "ComiRec",
+        "PreferRec (ComiRec)",
+        {
+          "HR@5": [
+            49,
+            1
+          ],
+          "HR@10": [
+            49,
+            2
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "work": "arxiv:2604.20490",
+    "url": "https://arxiv.org/pdf/2604.20490v1#page=7",
+    "table": "Table 1",
+    "pdf": "https://arxiv.org/pdf/2604.20490v1#page=7",
+    "pdfTable": "Table 1",
+    "sha256": "5233050c63bc61d520d4b02a6caf904ed4d8c74c4dc2a9f68f4bab8be324887f",
+    "headers": [
+      3,
+      6,
+      7
+    ],
+    "rows": [
+      [
+        "Amazon Sports",
+        "Backbone",
+        "GRU4Rec",
+        "TF-LLMER",
+        {
+          "HR@5": [
+            15,
+            5
+          ],
+          "HR@10": [
+            15,
+            7
+          ]
+        }
+      ]
+    ]
+  }
+]

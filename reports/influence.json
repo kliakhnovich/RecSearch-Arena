@@ -1,0 +1,318 @@
+{
+  "Recommendation": {
+    "supported": 342,
+    "blocksVsShare": 16,
+    "shareVsMajority": 3,
+    "reversals": [
+      {
+        "left": "AlphaRec",
+        "right": "RLMRec",
+        "works": 5,
+        "blockMargin": -10,
+        "majorityMargin": 1,
+        "leftShare": 0.5333333333333333,
+        "fractionalDirection": 1,
+        "lostAfterDeleting": [
+          "arxiv:2601.18457",
+          "arxiv:2603.02653",
+          "doi:10.1145/3805712.3808539",
+          "doi:10.1145/3805712.3809537",
+          "doi:10.1145/3805712.3809551"
+        ]
+      },
+      {
+        "left": "AlphaRec",
+        "right": "SASRec",
+        "works": 5,
+        "blockMargin": 4,
+        "majorityMargin": -1,
+        "leftShare": 0.49722222222222223,
+        "fractionalDirection": -1,
+        "lostAfterDeleting": [
+          "arxiv:2601.18457",
+          "arxiv:2602.00632",
+          "doi:10.1145/3805712.3809559",
+          "doi:10.1145/3805712.3809732",
+          "doi:10.1145/3805712.3809911"
+        ]
+      },
+      {
+        "left": "DCF",
+        "right": "T-CE",
+        "works": 5,
+        "blockMargin": -6,
+        "majorityMargin": 1,
+        "leftShare": 0.5488768115942029,
+        "fractionalDirection": 1,
+        "lostAfterDeleting": [
+          "arxiv:2602.18206",
+          "arxiv:2602.18288",
+          "arxiv:2602.22521",
+          "doi:10.1145/3773078.3831755",
+          "doi:10.1145/3805712.3809955"
+        ]
+      },
+      {
+        "left": "ETEGRec",
+        "right": "LETTER",
+        "works": 9,
+        "blockMargin": -14,
+        "majorityMargin": 5,
+        "leftShare": 0.6342592592592593,
+        "fractionalDirection": 1,
+        "lostAfterDeleting": [
+          "arxiv:2602.02338",
+          "arxiv:2607.03918"
+        ]
+      },
+      {
+        "left": "FDSA",
+        "right": "S³-Rec",
+        "works": 12,
+        "blockMargin": -4,
+        "majorityMargin": 3,
+        "leftShare": 0.5576388888888889,
+        "fractionalDirection": 1,
+        "lostAfterDeleting": [
+          "arxiv:2008.07873",
+          "arxiv:2604.20861",
+          "doi:10.1145/3773078.3831736",
+          "doi:10.1145/3773966.3778012"
+        ]
+      },
+      {
+        "left": "LATTICE",
+        "right": "SLMRec",
+        "works": 9,
+        "blockMargin": -14,
+        "majorityMargin": 3,
+        "leftShare": 0.5169753086419753,
+        "fractionalDirection": 1,
+        "lostAfterDeleting": [
+          "arxiv:2604.03014"
+        ]
+      },
+      {
+        "left": "LightGCN",
+        "right": "SASRec",
+        "works": 30,
+        "blockMargin": 18,
+        "majorityMargin": -5,
+        "leftShare": 0.4300007014590348,
+        "fractionalDirection": -1,
+        "lostAfterDeleting": [
+          "arxiv:2601.08816",
+          "arxiv:2604.14972",
+          "doi:10.1145/3773966.3778006",
+          "doi:10.1145/3805712.3809942"
+        ]
+      },
+      {
+        "left": "Mamba4Rec",
+        "right": "SASRec",
+        "works": 5,
+        "blockMargin": -5,
+        "majorityMargin": 3,
+        "leftShare": 0.5766666666666667,
+        "fractionalDirection": 1,
+        "lostAfterDeleting": [
+          "arxiv:2607.26429"
+        ]
+      }
+    ],
+    "sameAfterEveryDeletion": 0
+  },
+  "Search": {
+    "supported": 26,
+    "blocksVsShare": 0,
+    "shareVsMajority": 1,
+    "reversals": [
+      {
+        "left": "BM25",
+        "right": "Contriever",
+        "works": 12,
+        "blockMargin": -4,
+        "majorityMargin": 2,
+        "leftShare": 0.4842948717948718,
+        "fractionalDirection": -1,
+        "lostAfterDeleting": [
+          "arxiv:2601.09523",
+          "arxiv:2601.09562",
+          "arxiv:2602.01239",
+          "arxiv:2605.22358"
+        ]
+      }
+    ],
+    "sameAfterEveryDeletion": 0
+  },
+  "example": {
+    "work": "arxiv:2601.08816",
+    "counts": [
+      38,
+      2,
+      0
+    ],
+    "withoutCounts": [
+      203,
+      221,
+      4
+    ],
+    "works": 30,
+    "blockMargin": 18,
+    "majorityMargin": -5,
+    "leftShare": 0.4300007014590348,
+    "fractionalDirection": -1,
+    "without": {
+      "arxiv:2509.01551": {
+        "blockMargin": 34,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "arxiv:2601.08816": {
+        "blockMargin": -18,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      },
+      "arxiv:2601.10944": {
+        "blockMargin": 9,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      },
+      "arxiv:2601.16556": {
+        "blockMargin": 18,
+        "majorityMargin": -5,
+        "fractionalDirection": -1
+      },
+      "arxiv:2601.16815": {
+        "blockMargin": 20,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "arxiv:2601.18096": {
+        "blockMargin": 18,
+        "majorityMargin": -5,
+        "fractionalDirection": -1
+      },
+      "arxiv:2601.18457": {
+        "blockMargin": 30,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "arxiv:2601.22543": {
+        "blockMargin": 26,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "arxiv:2602.07207": {
+        "blockMargin": 2,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      },
+      "arxiv:2602.07208": {
+        "blockMargin": 6,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      },
+      "arxiv:2602.12530": {
+        "blockMargin": 27,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "arxiv:2604.14114": {
+        "blockMargin": 24,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "arxiv:2604.14972": {
+        "blockMargin": -2,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      },
+      "arxiv:2604.16379": {
+        "blockMargin": 32,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "arxiv:2604.20848": {
+        "blockMargin": 24,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "arxiv:2607.10541": {
+        "blockMargin": 8,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      },
+      "arxiv:2607.12946": {
+        "blockMargin": 21,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "arxiv:2607.23762": {
+        "blockMargin": 18,
+        "majorityMargin": -5,
+        "fractionalDirection": -1
+      },
+      "arxiv:2608.03899": {
+        "blockMargin": 18,
+        "majorityMargin": -5,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3705328.3748061": {
+        "blockMargin": 2,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3705328.3748150": {
+        "blockMargin": 27,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3773078.3831740": {
+        "blockMargin": 15,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3773078.3831794": {
+        "blockMargin": 30,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3773078.3831837": {
+        "blockMargin": 36,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3773078.3831928": {
+        "blockMargin": 38,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3773966.3778006": {
+        "blockMargin": -6,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3805712.3808587": {
+        "blockMargin": 18,
+        "majorityMargin": -5,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3805712.3809590": {
+        "blockMargin": 23,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3805712.3809632": {
+        "blockMargin": 24,
+        "majorityMargin": -4,
+        "fractionalDirection": -1
+      },
+      "doi:10.1145/3805712.3809942": {
+        "blockMargin": 0,
+        "majorityMargin": -6,
+        "fractionalDirection": -1
+      }
+    }
+  }
+}

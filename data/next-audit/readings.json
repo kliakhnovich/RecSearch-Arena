@@ -1,0 +1,2476 @@
+{
+  "W001": {
+    "source": {
+      "key": "W001",
+      "url": "https://arxiv.org/pdf/2512.14490v1",
+      "pages": 5,
+      "sha256": "c3a560f0b064c535f90078bfbd4411acd1db25414008951d4e606ddca17bde50",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W001",
+      "eligible": [],
+      "excluded": [
+        "Table 1 reward-model pair classification accuracy",
+        "Table 2 generated push wording style distribution",
+        "Figures 1–2 UI and framework",
+        "Figure 3 train loss",
+        "Figure 4 reward-model selection diagnostic"
+      ],
+      "uncertain": [
+        "Table 3 online experimental vs control CTR uplifts only (+4.026% overall public CTR, +14.080% replaced), no two absolute scores. Intervention changes push wording and uses reward-model filtering, not ranked item retrieval."
+      ]
+    },
+    "B": {
+      "key": "W001",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–3 push examples, architecture and training loss",
+        "Table 1 reward model choice classification accuracy",
+        "Table 2 content style composition",
+        "Figure 4 reward model diagnostics"
+      ],
+      "uncertain": [
+        "Table 3 online user engagement uplift for Exp vs Base copy selection, potentially in scope if counting ranking notification copy variants. Numeric A/B metrics are changes vs Base."
+      ]
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Copy generation and reward-model accuracy. Online CTR alone does not establish a common offline block."
+    }
+  },
+  "W003": {
+    "source": {
+      "key": "W003",
+      "url": "https://arxiv.org/pdf/2609.11943v1",
+      "pages": 9,
+      "sha256": "ad930edcf1fc9adaa7434f255788ba7a132d37716c1d23fff4d50e4a021fc06f",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W003",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 6,
+          "task": "ad creative CTR prediction",
+          "dataset": "Pinterest production logs",
+          "metric": "relative PR-AUC lift (%)",
+          "direction": "higher",
+          "left": "Lightweight-Only",
+          "x": 0.111,
+          "right": "Peri-CR",
+          "y": 0.163,
+          "condition": "relative to No-CR; downsampled negatives"
+        },
+        {
+          "id": "Table 2",
+          "page": 6,
+          "task": "ad creative CTR prediction",
+          "dataset": "Pinterest production logs",
+          "metric": "relative PR-AUC lift (%)",
+          "direction": "higher",
+          "left": "CCFN",
+          "x": 0.171,
+          "right": "w/o Exploration Data",
+          "y": 0.164,
+          "condition": "relative to No-CR"
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "ad creative selection",
+          "dataset": "Pinterest online",
+          "metric": "relative Ad CTR lift (%)",
+          "direction": "higher",
+          "left": "Lightweight-Only",
+          "x": 1.49,
+          "right": "Peri-CR",
+          "y": 1.7,
+          "condition": "relative to No-CR"
+        },
+        {
+          "id": "Table 5",
+          "page": 7,
+          "task": "ad creative selection",
+          "dataset": "Pinterest online DCO ads",
+          "metric": "relative DCO ad CTR lift (%)",
+          "direction": "higher",
+          "left": "PinDCO",
+          "x": 9.5,
+          "right": "w/o PAM",
+          "y": 9.8,
+          "condition": "relative to No-CR, ads with multiple creative variants"
+        }
+      ],
+      "excluded": [
+        "Table 4 latency",
+        "Figures 1–2 layout and architecture",
+        "Figures 3–4 impression distribution",
+        "Figure 5 CTR by number of variants: no common multiple methods"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W003",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 6,
+          "task": "Personalized ad creative ranking",
+          "dataset": "Pinterest production ad logs",
+          "metric": "PR-AUC relative % lift",
+          "direction": "higher",
+          "left": "Lightweight-Only",
+          "x": 0.111,
+          "right": "CCFN",
+          "y": 0.171,
+          "condition": "Relative to No-CR; images and layouts; logged engagement supervision and negative downsampling."
+        },
+        {
+          "id": "Table 2",
+          "page": 6,
+          "task": "Personalized ad creative ranking",
+          "dataset": "Pinterest production ad logs",
+          "metric": "PR-AUC relative % lift",
+          "direction": "higher",
+          "left": "CCFN",
+          "x": 0.171,
+          "right": "w/o Exploration Data",
+          "y": 0.164,
+          "condition": "Relative to No-CR; training volume held constant."
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "Personalized ad creative ranking",
+          "dataset": "Pinterest live traffic",
+          "metric": "Ad CTR relative % lift",
+          "direction": "higher",
+          "left": "Lightweight-Only",
+          "x": 1.49,
+          "right": "PinDCO",
+          "y": 3.09,
+          "condition": "Online A/B relative to No-CR; platform-wide ads."
+        },
+        {
+          "id": "Table 5",
+          "page": 7,
+          "task": "Personalized ad creative ranking",
+          "dataset": "Pinterest live DCO ads",
+          "metric": "DCO Ad CTR relative % lift",
+          "direction": "higher",
+          "left": "PinDCO",
+          "x": 9.5,
+          "right": "w/o PAM",
+          "y": 9.8,
+          "condition": "Relative to No-CR; subset of DCO ads; pixel-aware adjustment ablation."
+        }
+      ],
+      "excluded": [
+        "Figures 1–2 layout and architecture",
+        "Table 4 latency",
+        "Figures 3–4 exposure breakdown",
+        "Figure 5 candidate count sweep"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Private Pinterest production logs, ablations and online uplift. No public ranking panel."
+    }
+  },
+  "W004": {
+    "source": {
+      "key": "W004",
+      "url": "https://arxiv.org/pdf/2502.08557v3",
+      "pages": 6,
+      "sha256": "74e000a9268c673c880ef1247b17499bf4db9ea80a65c6f4482e50b8afde2584",
+      "edition": "linked-preprint",
+      "doiPrinted": false
+    },
+    "A": {
+      "key": "W004",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 4,
+          "task": "ad hoc document retrieval",
+          "dataset": "BEIR Webis",
+          "metric": "nDCG@10",
+          "direction": "higher",
+          "left": "BM25",
+          "x": 0.2719,
+          "right": "AMD* (Sparse, Ours)",
+          "y": 0.3896,
+          "condition": "Sparse retrieval with BM25; AMD expands queries with feedback-selected Socratic questions and pseudo-answers."
+        },
+        {
+          "id": "Table 3",
+          "page": 4,
+          "task": "ad hoc document retrieval",
+          "dataset": "BEIR (mean over six datasets)",
+          "metric": "mean nDCG@10",
+          "direction": "higher",
+          "left": "Sparse Retrieval / (w/o) feedback",
+          "x": 0.4295,
+          "right": "Sparse Retrieval / (w) feedback",
+          "y": 0.4352,
+          "condition": "Same AMD sparse BM25 retrieval with vs without feedback filtering."
+        }
+      ],
+      "excluded": [
+        "Table 1 Socratic query classes and examples",
+        "Figure 1 approach schematic"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W004",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 4,
+          "task": "Ad hoc retrieval",
+          "dataset": "BEIR / Webis",
+          "metric": "nDCG@10",
+          "direction": "higher",
+          "left": "BM25",
+          "x": 0.2719,
+          "right": "Q2C (2023)",
+          "y": 0.3546,
+          "condition": "Sparse BM25-based retrieval with/without query expansion."
+        },
+        {
+          "id": "Table 3",
+          "page": 4,
+          "task": "Ad hoc retrieval",
+          "dataset": "BEIR average (6 datasets)",
+          "metric": "nDCG@10",
+          "direction": "higher",
+          "left": "(w/o) feedback",
+          "x": 0.4147,
+          "right": "(w) feedback",
+          "y": 0.4352,
+          "condition": "AMD Sparse Retrieval feedback-agent ablation; average across six BEIR datasets."
+        }
+      ],
+      "excluded": [
+        "Figure 1 approach illustration",
+        "Table 1 sub-question taxonomy"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [
+        "Table 2",
+        "Table 3"
+      ],
+      "reason": "Separate combined retrieval tables. The second reports means across tasks."
+    }
+  },
+  "W005": {
+    "source": {
+      "key": "W005",
+      "url": "https://arxiv.org/pdf/2603.20034v1",
+      "pages": 8,
+      "sha256": "a546a0eaf9a77304617c97f258f5928e1ec140b7d82d013f7fa276e7d7108b12",
+      "edition": "linked-preprint",
+      "doiPrinted": false
+    },
+    "A": {
+      "key": "W005",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 6,
+          "task": "document retrieval",
+          "dataset": "NeuCLIR",
+          "metric": "nDCG@20",
+          "direction": "higher",
+          "left": "BM25 / –",
+          "x": 0.328,
+          "right": "Qwen3-8B / –",
+          "y": 0.819,
+          "condition": "initial retrieval; no reranking"
+        },
+        {
+          "id": "Table 3",
+          "page": 6,
+          "task": "document retrieval",
+          "dataset": "NeuCLIR",
+          "metric": "α-nDCG@20",
+          "direction": "higher",
+          "left": "BM25 / –",
+          "x": 0.349,
+          "right": "Qwen3-8B / –",
+          "y": 0.627,
+          "condition": "coverage; initial retrieval; no reranking"
+        }
+      ],
+      "excluded": [
+        "Table 1 dataset statistics",
+        "Figure 1 distribution"
+      ],
+      "uncertain": [
+        "Figure 2 method points show nDCG versus subtopic recall; exact paired values not legible from figure"
+      ]
+    },
+    "B": {
+      "key": "W005",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 6,
+          "task": "Ad hoc relevance and coverage retrieval",
+          "dataset": "NeuCLIR",
+          "metric": "nDCG@20",
+          "direction": "higher",
+          "left": "BM25 / –",
+          "x": 0.328,
+          "right": "Qwen3-8B / –",
+          "y": 0.819,
+          "condition": "Initial retrieval only, no reranker; machine-translated documents."
+        },
+        {
+          "id": "Table 3",
+          "page": 6,
+          "task": "Ad hoc relevance and coverage retrieval",
+          "dataset": "NeuCLIR",
+          "metric": "α-nDCG@20",
+          "direction": "higher",
+          "left": "BM25 / –",
+          "x": 0.349,
+          "right": "Qwen3-8B / –",
+          "y": 0.627,
+          "condition": "Initial retrieval only; nugget coverage; machine-translated documents."
+        }
+      ],
+      "excluded": [
+        "Table 1 dataset statistics",
+        "Figure 1 relevance distribution"
+      ],
+      "uncertain": [
+        "Figure 2 method effectiveness scatter, metric coordinates can be corroborated from Tables 2–3 where matched."
+      ]
+    },
+    "decision": {
+      "panels": [
+        "Table 2",
+        "Table 3"
+      ],
+      "reason": "Relevance and coverage metrics compare named retrievers and rerankers."
+    }
+  },
+  "W006": {
+    "source": {
+      "key": "W006",
+      "url": "https://arxiv.org/pdf/2511.19931v2",
+      "pages": 12,
+      "sha256": "bacf6026fc6e8735d02b2ba2ddb19facc7ef5fbdc80b9c4736a5c055930f94c3",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W006",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 7,
+          "task": "cross-domain next-item recommendation",
+          "dataset": "Amazon Cloth (Cloth–Sport)",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "GRU4Rec",
+          "x": 0.5632,
+          "right": "LLM-EDT",
+          "y": 0.8104,
+          "condition": "SASRec base for LLM-EDT; DeepSeek augmentation and embeddings, average of seeds 42/44/46."
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "cross-domain next-item recommendation",
+          "dataset": "Amazon Cloth (Cloth–Sport)",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "LLM-EDT",
+          "x": 0.8078,
+          "right": "w/o Aug.",
+          "y": 0.7919,
+          "condition": "SASRec base for LLM-EDT; DeepSeek augmentation and embeddings, average of seeds 42/44/46. Table-specific full model score differs from Table 2."
+        },
+        {
+          "id": "Table 4",
+          "page": 8,
+          "task": "cross-domain next-item recommendation",
+          "dataset": "Amazon Cloth (Cloth–Sport)",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "τ = 0.85",
+          "x": 0.8078,
+          "right": "τ = 0.90",
+          "y": 0.8104,
+          "condition": "SASRec base for LLM-EDT; DeepSeek augmentation and embeddings, average of seeds 42/44/46. Similarity threshold variants."
+        },
+        {
+          "id": "Table 5",
+          "page": 8,
+          "task": "cross-domain next-item recommendation",
+          "dataset": "Amazon Cloth (Cloth–Sport)",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "k = 5",
+          "x": 0.8099,
+          "right": "k = 10",
+          "y": 0.8104,
+          "condition": "SASRec base for LLM-EDT; DeepSeek augmentation and embeddings, average of seeds 42/44/46. K-Means cluster count variants."
+        },
+        {
+          "id": "Table 8",
+          "page": 9,
+          "task": "cross-domain next-item recommendation",
+          "dataset": "Amazon Cloth (Cloth–Sport)",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "With DeepSeek",
+          "x": 0.8104,
+          "right": "With GPT3.5",
+          "y": 0.8091,
+          "condition": "LLM-EDT, SASRec base, changing LLM."
+        },
+        {
+          "id": "Table 9",
+          "page": 9,
+          "task": "cross-domain next-item recommendation",
+          "dataset": "Amazon Cloth (Cloth–Sport)",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "- (GRU4Rec)",
+          "x": 0.5632,
+          "right": "LLM-EDT (GRU4Rec)",
+          "y": 0.8104,
+          "condition": "GRU4Rec backbone, bare vs augmented."
+        }
+      ],
+      "excluded": [
+        "Table 1 dataset statistics",
+        "Table 6 cosine similarity across injection ratios",
+        "Figures 1–3 domain distribution, framework, t-SNE",
+        "Figure 6 parameters and latency"
+      ],
+      "uncertain": [
+        "Table 7 H@10-style results stratified by domain ratio; repeats LLM-EDT with progressively increased injection and condition changes, no separate method labels.",
+        "Figure 4 valid grouped H@10 comparison (LLM-EDT, LLMCDSR, w/o Aug.), but only graphical estimates; subgroup interaction history lengths.",
+        "Figure 5 valid H@10 alignment ablation (w/o vs. with Align. for each loss weight), unlabelled plot ordinates.",
+        "Tables 4–5 metric inferred from main score correspondence; column headers say only Cloth/Sport."
+      ]
+    },
+    "B": {
+      "key": "W006",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 7,
+          "task": "Cross-domain sequential recommendation",
+          "dataset": "Amazon Cloth",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "GRU4Rec",
+          "x": 0.5632,
+          "right": "BERT4Rec",
+          "y": 0.6239,
+          "condition": "Cross-domain sequential ranking, Cloth–Sport domain pair; H@10 as fraction."
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "Cross-domain sequential recommendation",
+          "dataset": "Amazon Cloth",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "LLM-EDT",
+          "x": 0.8078,
+          "right": "w/o Aug.",
+          "y": 0.7919,
+          "condition": "Cross-domain sequential ranking, Cloth–Sport domain pair; H@10 as fraction."
+        },
+        {
+          "id": "Table 8",
+          "page": 9,
+          "task": "Cross-domain sequential recommendation",
+          "dataset": "Amazon Cloth",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "With DeepSeek",
+          "x": 0.8104,
+          "right": "With GPT3.5",
+          "y": 0.8091,
+          "condition": "Cross-domain sequential ranking, Cloth–Sport domain pair; H@10 as fraction. Generation LLM variant."
+        },
+        {
+          "id": "Table 9",
+          "page": 9,
+          "task": "Cross-domain sequential recommendation",
+          "dataset": "Amazon Cloth",
+          "metric": "H@10",
+          "direction": "higher",
+          "left": "LLMCDSR",
+          "x": 0.7703,
+          "right": "LLM4CDSR",
+          "y": 0.7599,
+          "condition": "Cross-domain sequential ranking, Cloth–Sport domain pair; H@10 as fraction. GRU4Rec backbone."
+        }
+      ],
+      "excluded": [
+        "Table 1 dataset stats",
+        "Tables 4–5 hyperparameter sweeps",
+        "Table 6 similarity diagnostics",
+        "Table 7 cohort scores for one method",
+        "Figures 1–3 illustrations and domain distribution",
+        "Figures 5–6 hyperparameter and efficiency plots"
+      ],
+      "uncertain": [
+        "Figure 4 compares LLM-EDT and LLMCDSR across user buckets, exact plotted values not available in extracted text."
+      ]
+    },
+    "decision": {
+      "panels": [
+        "Table 2",
+        "Table 8",
+        "Table 9"
+      ],
+      "reason": "Retain the main comparison and named backend or backbone comparisons. Exclude ablation, injection ratio, similarity and parameter sweeps."
+    }
+  },
+  "W009": {
+    "source": {
+      "key": "W009",
+      "url": "https://arxiv.org/pdf/2603.01590v2",
+      "pages": 6,
+      "sha256": "a990cadebfe734d853de5d709e37afcb2dda50828032bf782e7d12f070671ea0",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W009",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 5,
+          "task": "CTR prediction",
+          "dataset": "Xiaohongshu production",
+          "metric": "Δ AUC (%)",
+          "direction": "higher",
+          "left": "Base + NoteLLM2-Like Embed",
+          "x": 0.015,
+          "right": "Base + Static Vector (MLP Mapping)",
+          "y": 0.02,
+          "condition": "relative to production baseline"
+        }
+      ],
+      "excluded": [
+        "Table 2 IDProxy online results across days and note groups",
+        "Table 3 A/B lift with only one method",
+        "Figure 1 embedding visualization"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W009",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 5,
+          "task": "Cold-start CTR prediction",
+          "dataset": "Xiaohongshu offline",
+          "metric": "Δ AUC reported %",
+          "direction": "higher",
+          "left": "Base (Production Baseline at Xiaohongshu)",
+          "x": 0,
+          "right": "Base + NoteLLM2-Like Embed",
+          "y": 0.015,
+          "condition": "Offline gain relative to production baseline."
+        },
+        {
+          "id": "Table 2",
+          "page": 5,
+          "task": "Cold-start CTR prediction",
+          "dataset": "Xiaohongshu global notes",
+          "metric": "Online ΔAUC reported %",
+          "direction": "higher",
+          "left": "Production baseline",
+          "x": 0,
+          "right": "IDProxy",
+          "y": 0.13,
+          "condition": "Day 1; method names in surrounding prose; zero implicit from lift definition."
+        }
+      ],
+      "excluded": [
+        "Figure 1 embedding visualization"
+      ],
+      "uncertain": [
+        "Table 3 IDProxy A/B outcomes against incumbent includes display ad CTR; control implicit."
+      ]
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Private platform. Relative deltas and A/B changes do not supply common public offline scores."
+    }
+  },
+  "W013": {
+    "source": {
+      "key": "W013",
+      "url": "https://arxiv.org/pdf/2604.23336v3",
+      "pages": 11,
+      "sha256": "36982107f4ec71a45546a542f50b87fcbda91eb2c54a97b0f9bdc841818054c9",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W013",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 6,
+          "task": "rationale retrieval",
+          "dataset": "ESConv",
+          "metric": "R@1 (%)",
+          "direction": "higher",
+          "left": "TART-Contriever",
+          "x": 1.4,
+          "right": "E5-large-instruct",
+          "y": 19.2,
+          "condition": "rationale-based retrieval; numbers in percent"
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "rationale retrieval",
+          "dataset": "PsyQA",
+          "metric": "R@1 (%)",
+          "direction": "higher",
+          "left": "w/o-mul",
+          "x": 2.0,
+          "right": "w/o-F MSE",
+          "y": 0.0,
+          "condition": "Rabtriever ablations; percent"
+        },
+        {
+          "id": "Table 4",
+          "page": 8,
+          "task": "zero-shot passage retrieval",
+          "dataset": "BEIR DBPedia",
+          "metric": "nDCG@10",
+          "direction": "higher",
+          "left": "BM25",
+          "x": 29.9,
+          "right": "E5-large",
+          "y": 41.3,
+          "condition": "zero-shot BEIR, values on 0–100 scale"
+        },
+        {
+          "id": "Table 6",
+          "page": 11,
+          "task": "rationale retrieval",
+          "dataset": "ESConv",
+          "metric": "R@1 (%)",
+          "direction": "higher",
+          "left": "LlaMA2Vec",
+          "x": 23.9,
+          "right": "LaHoRe (teacher)",
+          "y": 34.4,
+          "condition": "significance comparison; percent"
+        }
+      ],
+      "excluded": [
+        "Table 1 architecture",
+        "Table 5 example",
+        "Figure 1 overview",
+        "Figure 2 architecture",
+        "Figure 3 pipeline",
+        "Figure 4 latency",
+        "Figure 5 scalability"
+      ],
+      "uncertain": [
+        "Figure 6 MS MARCO MRR values in image not reliably legible",
+        "Figure 7 retrieval comparisons without reliable exact values",
+        "Figure 8 recall curves without reliable exact values",
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W013",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 6,
+          "task": "Rationale-based retrieval",
+          "dataset": "ESConv",
+          "metric": "R@1",
+          "direction": "higher",
+          "left": "TART-Contriever",
+          "x": 1.4,
+          "right": "Rabtriever (ours)",
+          "y": 32.8,
+          "condition": "User utterance with historical context if available; ranks all support-strategy candidates; scores in percent. Rabtriever initialized from Qwen2-7B-Instruct."
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "Rationale-based retrieval",
+          "dataset": "PsyQA",
+          "metric": "R@1",
+          "direction": "higher",
+          "left": "w/o-mul",
+          "x": 2.0,
+          "right": "Rabtriever",
+          "y": 32.8,
+          "condition": "Qwen2-7B-Instruct backbone; all counseling strategies are candidates; removal of multiplication vs full model; percent."
+        },
+        {
+          "id": "Figure 6",
+          "page": 8,
+          "task": "Passage retrieval",
+          "dataset": "MS MARCO",
+          "metric": "MRR@10",
+          "direction": "higher",
+          "left": "LaHoRe - 7B",
+          "x": 52.4,
+          "right": "Ours - 7B",
+          "y": 49.3,
+          "condition": "Dev split; 7B teacher reranker vs 7B distilled student; 0–100 scale. Values explicitly confirmed in text."
+        },
+        {
+          "id": "Table 4",
+          "page": 8,
+          "task": "Zero-shot fact-based retrieval",
+          "dataset": "BEIR / DBPedia",
+          "metric": "nDCG@10",
+          "direction": "higher",
+          "left": "BM25",
+          "x": 29.9,
+          "right": "Rabtriever",
+          "y": 62.7,
+          "condition": "Zero-shot transfer of MS MARCO-trained neural models to BEIR; 0–100 scale."
+        },
+        {
+          "id": "Table 6",
+          "page": 11,
+          "task": "Rationale-based retrieval",
+          "dataset": "ESConv",
+          "metric": "R@1",
+          "direction": "higher",
+          "left": "LlaMA2Vec",
+          "x": 23.9,
+          "right": "LaHoRe (teacher)",
+          "y": 34.4,
+          "condition": "User utterance with historical context if available; ranks all support-strategy candidates; scores in percent. Ten response resamples for significance testing; metric repeats Table 2."
+        }
+      ],
+      "excluded": [
+        "Table 1 qualitative architecture comparison",
+        "Table 5 dataset example",
+        "Figure 1 schematic accuracy-versus-speed illustration and teacher distribution",
+        "Figures 2–3 architecture and training pipeline",
+        "Figure 4 latency",
+        "Figure 8 same method hyperparameter sweep"
+      ],
+      "uncertain": [
+        "Figure 5 eligible R@1/MRR plot, Ours 0.5B/1.5B/7B vs LlaMA2Vec 7B. Exact bar heights absent in text.",
+        "Figure 7 eligible R@1 comparison of classifier-based baselines and Rabtriever, plus RT panel. Accuracy bar heights absent in text."
+      ]
+    },
+    "decision": {
+      "panels": [
+        "Table 2",
+        "Table 4",
+        "Figure 6",
+        "Table 6"
+      ],
+      "reason": "Figure 6 has printed bar labels and the text specifies MRR@10. Figures 5 and 7 lack exact labels. Table 3 contains component removals. Table 6 repeats a comparison with additional baselines and significance information, not a new paper vote."
+    }
+  },
+  "W014": {
+    "source": {
+      "key": "W014",
+      "url": "https://arxiv.org/pdf/2604.24564v2",
+      "pages": 6,
+      "sha256": "75d0b6cfea0bcf93bff269b53b923ba00d0a6218a595fb08f11e84ca3b1a6204",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W014",
+      "eligible": [],
+      "excluded": [
+        "Tables 1–2 and Figures 2–3 measure QA generation, captioning or fact verification",
+        "Figure 1 framework"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W014",
+      "eligible": [],
+      "excluded": [
+        "Figure 1 pipeline",
+        "Tables 1–2 and Figures 2–3 downstream multimodal QA, captioning and fact verification scores, including reranker variants; no direct ranking-quality outcome"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "End-task QA, fact verification and caption generation rather than ranking of retrieved items."
+    }
+  },
+  "W015": {
+    "source": {
+      "key": "W015",
+      "url": "https://arxiv.org/pdf/2604.16349v2",
+      "pages": 19,
+      "sha256": "c1f2038cf2034db2e6523da975338c44d7fe98c64bcd799af87fbcf9d7b3a227",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W015",
+      "eligible": [],
+      "excluded": [
+        "Tables 1–3 QA statistics and answer accuracy",
+        "Figures 1–5 QA workflow and diagnostics",
+        "Appendix prompts and examples"
+      ],
+      "uncertain": [
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W015",
+      "eligible": [],
+      "excluded": [
+        "Table 1 benchmark statistics",
+        "Tables 2–3 real-time generated answer accuracy, including time anchor intervention",
+        "Figures 1–3 conceptual/workflow examples",
+        "Figures 4–5 case study and failure distribution"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Both inventories found no eligible offline comparison in the specified tasks."
+    }
+  },
+  "W016": {
+    "source": {
+      "key": "W016",
+      "url": "https://arxiv.org/pdf/2507.21120v1",
+      "pages": 10,
+      "sha256": "adaf916927295e8cc8db1e783746171745a72a65dd20801a346f18398a332ac9",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W016",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–2 architecture and study UI",
+        "Figures 3–6 user-study rating distributions, mood, PANAS, and healing-concept frequencies",
+        "No result tables or in-PDF appendix"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W016",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–2 system and user-study UI",
+        "Figures 3–6 user-study rating, mood outcomes and extracted healing concepts"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "User study of affect and preferences."
+    }
+  },
+  "W022": {
+    "source": {
+      "key": "W022",
+      "url": "https://arxiv.org/pdf/2602.05413v2",
+      "pages": 6,
+      "sha256": "e21112f6e5055f1811581069139a369bcb71354ee9bbd017333f5027901f486c",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W022",
+      "eligible": [],
+      "excluded": [
+        "Tables 1–3 dataset, examples and definition extraction"
+      ],
+      "uncertain": [
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W022",
+      "eligible": [],
+      "excluded": [
+        "Table 1 dataset statistics",
+        "Table 2 labeled examples",
+        "Table 3 definition span extraction performance, not search ranking"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Both inventories found no eligible offline comparison in the specified tasks."
+    }
+  },
+  "W023": {
+    "source": {
+      "key": "W023",
+      "url": "https://arxiv.org/pdf/2508.19399v1",
+      "pages": 3,
+      "sha256": "b25341c0a75c1117d47e5795bd8c26bcbf07c140094a0df2c733636527a94c10",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W023",
+      "eligible": [],
+      "excluded": [
+        "Figure 1 Explorer UI screenshot with PCA plot of dataset coordinates and no identifiable method score pairs",
+        "No result tables or in-PDF appendix"
+      ],
+      "uncertain": [
+        "Underlying benchmarks exist in external interactive demo; unavailable within PDF."
+      ]
+    },
+    "B": {
+      "key": "W023",
+      "eligible": [],
+      "excluded": [
+        "Figure 1 explorer UI; depicts algorithm performance space but no numerical benchmark table or figure comparison"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Interface illustration, no printed score panel."
+    }
+  },
+  "W024": {
+    "source": {
+      "key": "W024",
+      "url": "https://arxiv.org/pdf/2604.22762v2",
+      "pages": 23,
+      "sha256": "9ce69d235a155c1a77f07b56ef276cea6c59677963ded37524ce2175014b3fd6",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W024",
+      "eligible": [],
+      "excluded": [
+        "Table 1 synthetic detector scoring",
+        "Figures 1–4 architecture and synthetic funnel statistics"
+      ],
+      "uncertain": [
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W024",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–2 architecture and illustrative graph",
+        "Figures 3–4 simulated/analytic funnel conversion and removal effects",
+        "Table 1 synthetic detector interestingness scores"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Both inventories found no eligible offline comparison in the specified tasks."
+    }
+  },
+  "W025": {
+    "source": {
+      "key": "W025",
+      "url": "https://arxiv.org/pdf/2603.07287v1",
+      "pages": 6,
+      "sha256": "9411742bed021927a9a3ae090d8b637d9f35f1b64e2c5523ac708d33f99fe063",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W025",
+      "eligible": [],
+      "excluded": [
+        "Tables 1–3 citation verification",
+        "Figures 1–3 citation verification distributions"
+      ],
+      "uncertain": [
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W025",
+      "eligible": [],
+      "excluded": [
+        "Table 1 citation classification audit",
+        "Tables 2–3 citation verification/existence outcomes",
+        "Figures 1–3 citation outcome and verification diagnostics"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Both inventories found no eligible offline comparison in the specified tasks."
+    }
+  },
+  "W026": {
+    "source": {
+      "key": "W026",
+      "url": "https://arxiv.org/pdf/2507.15826v1",
+      "pages": 6,
+      "sha256": "f4f5f177b141cb58aa7671d217f10888b0b02f2d49a4c44a9b05c7a4ae498996",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W026",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 4,
+          "task": "personalized natural-language music retrieval",
+          "dataset": "JAMSessions",
+          "metric": "Recall@10",
+          "direction": "higher",
+          "left": "TalkRec",
+          "x": 0.041,
+          "right": "JAM CrossMixing",
+          "y": 0.086,
+          "condition": "Chronological test set, three-seed mean; TalkRec query-only and JAM user+query; playlist title/description proxy intent."
+        }
+      ],
+      "excluded": [
+        "Table 1 dataset statistics",
+        "Table 3 example track outputs",
+        "Figure 1 framework",
+        "Figure 2 t-SNE case study; example only",
+        "Referenced appendix absent within PDF"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W026",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 4,
+          "task": "Query-conditioned music recommendation",
+          "dataset": "JAMSessions / Deezer",
+          "metric": "Recall@10",
+          "direction": "higher",
+          "left": "Random",
+          "x": 0.0,
+          "right": "Pop",
+          "y": 0.012,
+          "condition": "Test-set mean excluding the printed SD subscript; both baselines use neither query nor user representation."
+        }
+      ],
+      "excluded": [
+        "Table 1 dataset statistics",
+        "Table 3 qualitative item lists",
+        "Figures 1–2 framework and embedding visualization"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [
+        "Table 2"
+      ],
+      "reason": "Recall and NDCG for music recommendation."
+    }
+  },
+  "W027": {
+    "source": {
+      "key": "W027",
+      "url": "https://xingt-tang.github.io/assets/pdf/llmprit_recsys26.pdf",
+      "pages": 10,
+      "sha256": "4e0dc295c285597c9355bffa0acd5dab3838d2a905c713e80db0f9477bea9087",
+      "edition": "repository-copy",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W027",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 7,
+          "task": "cross-domain CTR prediction",
+          "dataset": "XMarket ca-Book",
+          "metric": "AUC",
+          "direction": "higher",
+          "left": "DNN",
+          "x": 0.7798,
+          "right": "DeepFM",
+          "y": 0.7818,
+          "condition": "non-overlapping cross-domain"
+        },
+        {
+          "id": "Table 2",
+          "page": 7,
+          "task": "cross-domain CTR prediction",
+          "dataset": "XMarket ca-Book",
+          "metric": "AUC",
+          "direction": "higher",
+          "left": "LLM-PRIT",
+          "x": 0.7849,
+          "right": "w/o Domain",
+          "y": 0.7821,
+          "condition": "ablation"
+        }
+      ],
+      "excluded": [
+        "Table 3 latency",
+        "Figures 1–4 conceptual and case study",
+        "Figure 5 online gains for one method"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W027",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 7,
+          "task": "Cross-domain CTR prediction",
+          "dataset": "XMarket ca-Book",
+          "metric": "AUC",
+          "direction": "higher",
+          "left": "DNN",
+          "x": 0.7798,
+          "right": "DeepFM",
+          "y": 0.7818,
+          "condition": "Single-domain baselines evaluated on ca-Book under common benchmark."
+        },
+        {
+          "id": "Table 2",
+          "page": 7,
+          "task": "Cross-domain CTR prediction",
+          "dataset": "XMarket ca-Book",
+          "metric": "AUC",
+          "direction": "higher",
+          "left": "LLM-PRIT",
+          "x": 0.7849,
+          "right": "w/o Domain",
+          "y": 0.7821,
+          "condition": "Complete model versus no domain separation; non-overlapping users/items."
+        }
+      ],
+      "excluded": [
+        "Figures 1–4 illustration/architecture/prompt/case study",
+        "Table 3 latency"
+      ],
+      "uncertain": [
+        "Figure 5 online A/B uplift across e-wallet domains vs incumbent; control and values should be verified from figure and prose."
+      ]
+    },
+    "decision": {
+      "panels": [
+        "Table 1"
+      ],
+      "reason": "CTR prediction on XMarket. Keep the main panel, exclude the component-removal and latency tables."
+    }
+  },
+  "W028": {
+    "source": {
+      "key": "W028",
+      "url": "https://arxiv.org/pdf/2608.22022v1",
+      "pages": 7,
+      "sha256": "08e974497fc85b267748f1d7e924948defc5979ee9abf90d50c036b478b3a1e1",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W028",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–3 conceptual and eye-tracking design",
+        "Figures 4–6 examination and click behavior diagnostics"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W028",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–3 UI, study design, thesis structure",
+        "Figures 4–6 examination and click behavior diagnostics by carousel position"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Review and methods discussion without paired numeric evidence."
+    }
+  },
+  "W029": {
+    "source": {
+      "key": "W029",
+      "url": "https://evazangerle.at/publication/zangerle-recsys-2025/zangerle-recsys-2025.pdf",
+      "pages": 2,
+      "sha256": "e5e813d1a338d2e3f6081247220020142bdbce6d1ba9e1cd8bd04a0c2bdf25b4",
+      "edition": "repository-copy",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W029",
+      "eligible": [],
+      "excluded": [
+        "Workshop description, no result tables or numerical figures"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W029",
+      "eligible": [],
+      "excluded": [
+        "Workshop overview without numerical method comparisons"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Workshop description."
+    }
+  },
+  "W031": {
+    "source": {
+      "key": "W031",
+      "url": "https://arxiv.org/pdf/2607.24829v1",
+      "pages": 9,
+      "sha256": "cff4d120713d1e594b403cb3ddfd02337f9922f847a5769e77b0f8d387c1ef94",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W031",
+      "eligible": [],
+      "excluded": [
+        "Tables 1–2 medication set prediction (Jaccard/F1 and prescribing safety, no ranked recommendation metric); main/ablation respectively",
+        "Table 3 generated data plausibility",
+        "Table 4 clinical plausibility case",
+        "Table 5 case-level medication set prediction",
+        "Figure 1 dataset medication distribution",
+        "Figures 2–5 prompts/examples/model schematic",
+        "External online appendix referenced; absent within PDF"
+      ],
+      "uncertain": [
+        "Tables 1–2 domain calls this medication recommendation, but evaluation is unordered multilabel medication set prediction."
+      ]
+    },
+    "B": {
+      "key": "W031",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–5 medication frequency, prompt/summarization examples, and model pipeline",
+        "Tables 1–2 multilabel medication-set prediction and safety metrics without ranked results",
+        "Tables 3–4 counterfactual plausibility",
+        "Table 5 qualitative case"
+      ],
+      "uncertain": [
+        "Tables 1–2 are termed medication recommendation, but task is multilabel prescription-set prediction evaluated without a ranked list; include only if set prediction counts as recommendation."
+      ]
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Unordered medication-set metrics. No ranked recommendation quality scores."
+    }
+  },
+  "W032": {
+    "source": {
+      "key": "W032",
+      "url": "https://arxiv.org/pdf/2602.09764v2",
+      "pages": 20,
+      "sha256": "080c76e8881653450a169ab5f4083e154b72af1c3964c81e56a8bdba57895cd5",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W032",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 6,
+          "task": "image retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "DINO",
+          "x": 35.68,
+          "right": "SimDINO",
+          "y": 38.62,
+          "condition": "frozen representations; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "image retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "BCE",
+          "x": 43.44,
+          "right": "Cosine",
+          "y": 36.34,
+          "condition": "agreement ablation; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 4",
+          "page": 7,
+          "task": "image retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "β=0.05",
+          "x": 0.22,
+          "right": "β=0.1",
+          "y": 10.46,
+          "condition": "10 training epochs, coding rate ablation; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 5",
+          "page": 8,
+          "task": "image retrieval",
+          "dataset": "ImageNetV2",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "DINO",
+          "x": 38.77,
+          "right": "SimDINO",
+          "y": 41.48,
+          "condition": "out-of-domain retrieval; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 9",
+          "page": 13,
+          "task": "image retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "n=1",
+          "x": 45.21,
+          "right": "n=5",
+          "y": 49.68,
+          "condition": "head reset frequency; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 10",
+          "page": 13,
+          "task": "image retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "soft τ=0.2",
+          "x": 43.06,
+          "right": "soft τ=0.1",
+          "y": 43.28,
+          "condition": "target ablation; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 11",
+          "page": 13,
+          "task": "image retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "B=128",
+          "x": 38.46,
+          "right": "B=256",
+          "y": 43.05,
+          "condition": "head dimension ablation; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 12",
+          "page": 14,
+          "task": "image retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "cg=0.3",
+          "x": 42.52,
+          "right": "cg=0.5",
+          "y": 42.69,
+          "condition": "gradient clipping; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 13",
+          "page": 14,
+          "task": "image retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "min lr=10^-6",
+          "x": 43.05,
+          "right": "min lr=5×10^-5",
+          "y": 43.44,
+          "condition": "learning rate ablation; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 14",
+          "page": 15,
+          "task": "image retrieval",
+          "dataset": "Birds525",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "DINO",
+          "x": 38.86,
+          "right": "SimDINO",
+          "y": 57.07,
+          "condition": "frozen ImageNet-1k pretrained weights; mAP reported on 0–100 scale"
+        },
+        {
+          "id": "Table 15",
+          "page": 20,
+          "task": "image retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "DINOv2",
+          "x": 38.33,
+          "right": "BITS-fixed",
+          "y": 43.44,
+          "condition": "retrieval comparison; mAP reported on 0–100 scale"
+        }
+      ],
+      "excluded": [
+        "Table 2 representation dimensionality",
+        "Tables 6–8 detection, segmentation and classification",
+        "Figures 1–4 architecture and representation diagnostics",
+        "Figures 6–7 probing accuracy",
+        "Figures 9–11 qualitative examples"
+      ],
+      "uncertain": [
+        "Figure 5 retrieval mAP training curves; exact values unavailable",
+        "Figure 8 downstream retrieval curves; exact values unavailable",
+        "Tables 4, 9–13 dataset inferred from surrounding ImageNet experiments, verify",
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W032",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 6,
+          "task": "Image similarity retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP@ALL",
+          "direction": "higher",
+          "left": "DINO",
+          "x": 35.68,
+          "right": "SimDINO",
+          "y": 38.62,
+          "condition": "Frozen continuous representations; ImageNet-1K FFPQ retrieval split; mAP on 0–100 scale."
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "Image similarity retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "BCE",
+          "x": 43.44,
+          "right": "Cosine",
+          "y": 36.34,
+          "condition": "Frozen continuous representations; ImageNet-1K FFPQ retrieval split; mAP on 0–100 scale. Fixed binary channel, varying agreement formulation."
+        },
+        {
+          "id": "Table 5",
+          "page": 8,
+          "task": "Image similarity retrieval",
+          "dataset": "ImageNetV2",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "DINO",
+          "x": 38.77,
+          "right": "SimDINO",
+          "y": 41.48,
+          "condition": "Frozen ImageNet-1K-pretrained backbones, light domain shift; 0–100 scale."
+        },
+        {
+          "id": "Table 10",
+          "page": 13,
+          "task": "Image similarity retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "soft τ = 0.2",
+          "x": 43.06,
+          "right": "hard",
+          "y": 43.44,
+          "condition": "Frozen continuous representations; ImageNet-1K FFPQ retrieval split; mAP on 0–100 scale. Binary head targets; τ = 1 collapses, first numeric soft setting τ = 0.2."
+        },
+        {
+          "id": "Table 14",
+          "page": 15,
+          "task": "Image similarity retrieval",
+          "dataset": "Birds525",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "DINO",
+          "x": 38.86,
+          "right": "SimDINO",
+          "y": 57.07,
+          "condition": "Frozen out-of-domain ImageNet-1K-pretrained weights; 0–100 scale."
+        },
+        {
+          "id": "Table 15",
+          "page": 20,
+          "task": "Image similarity retrieval",
+          "dataset": "ImageNet-1k",
+          "metric": "mAP",
+          "direction": "higher",
+          "left": "DINOv2",
+          "x": 38.33,
+          "right": "BITS-fixed",
+          "y": 43.44,
+          "condition": "Frozen continuous representations; ImageNet-1K FFPQ retrieval split; mAP on 0–100 scale."
+        }
+      ],
+      "excluded": [
+        "Table 2 and Figure 2 dimensional collapse diagnostics",
+        "Table 4 same-method coding-rate sweep",
+        "Tables 6–8 detection, segmentation and linear probing",
+        "Tables 9, 11–13 same-method hyperparameter sweeps",
+        "Figures 1, 3–4, 9–11 architecture and visualization",
+        "Figures 6–8 classification probing or no explicit retrieval ranking"
+      ],
+      "uncertain": [
+        "Image similarity retrieval is included as search; if scope is textual/document search only, exclude these comparisons.",
+        "Figure 5 eligible image mAP learning curves, exact plotted values unavailable from its text."
+      ]
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Image hashing and image similarity search. Preserve separately as a boundary task outside the default text retrieval taxonomy. Exclude parameter sweeps and loss ablations."
+    }
+  },
+  "W033": {
+    "source": {
+      "key": "W033",
+      "url": "https://ora.ox.ac.uk/objects/uuid:7c077210-e67c-4395-8fad-1fa045a13352/files/rj098zd703",
+      "pages": 5,
+      "sha256": "487eb04300f860001031e8f5b4962d3824193ed820a5ab7a99e3ddf1ee0e8324",
+      "edition": "repository-copy",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W033",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–5 system demonstration, architecture and case studies"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W033",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–5 interface and qualitative examples of visual/media search; no quantitative comparisons"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Demonstration of a multimedia search interface. No shared quantitative model panel."
+    }
+  },
+  "W034": {
+    "source": {
+      "key": "W034",
+      "url": "https://arxiv.org/pdf/2605.18765v1",
+      "pages": 10,
+      "sha256": "449c43bb4dab58a2f367d3d632bf2c60e00d9abdc315c3ea3e1515347065f0b5",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W034",
+      "eligible": [],
+      "excluded": [
+        "Table 1 dataset statistics",
+        "Tables 3–4 retrieval error diagnostics",
+        "Tables 2, 5–6 end-to-end question answering Hits@1/F1, not retrieval ranking",
+        "Figures 1–5 architecture and path diagnostics"
+      ],
+      "uncertain": [
+        "Table 2 calls results retrieval performance but compares end-to-end KGQA including LLM-only baselines; requires protocol adjudication",
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W034",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 7,
+          "task": "Knowledge-graph path/answer-entity retrieval",
+          "dataset": "WebQSP",
+          "metric": "Hits@1",
+          "direction": "higher",
+          "left": "RoG",
+          "x": 87.1,
+          "right": "STAR (Ours)",
+          "y": 88.7,
+          "condition": "Freebase local candidate paths; top-ranked entity judged against ground truth; beam K=3 in main comparison; percent. Test set, STAR uses SimCSE cross-attention."
+        },
+        {
+          "id": "Table 3",
+          "page": 8,
+          "task": "Knowledge-graph path/answer-entity retrieval",
+          "dataset": "WebQSP",
+          "metric": "Error (1−Hits@1)",
+          "direction": "lower",
+          "left": "Similarity-based",
+          "x": 14.8,
+          "right": "Cross-Attentive",
+          "y": 12.6,
+          "condition": "SimCSE backbone; standard contrastive loss; overall top-1 error in percent. Other columns break down error causes."
+        },
+        {
+          "id": "Table 4",
+          "page": 8,
+          "task": "Knowledge-graph path/answer-entity retrieval",
+          "dataset": "WebQSP",
+          "metric": "Error (1−Hits@1)",
+          "direction": "lower",
+          "left": "Contrastive Loss",
+          "x": 12.6,
+          "right": "w/ Weight",
+          "y": 11.9,
+          "condition": "Compare STAR contrastive objectives; overall top-1 error in percent. Other columns break down error causes."
+        }
+      ],
+      "excluded": [
+        "Table 1 dataset statistics",
+        "Table 5 final answer-generation F1",
+        "Table 6 STAR only beam-width sweep, with surrounding prose discussing answer generation",
+        "Figures 1–4 examples, bias and distribution diagnostics, model diagram",
+        "Figure 5 attention heatmap and case-specific scores"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [
+        "Table 2"
+      ],
+      "reason": "Table 2 distinguishes Hits@1 retrieval from answer F1. Retain the former. Tables 3 and 4 are ablations. Changing the top-K parameter is not a method comparison."
+    }
+  },
+  "W036": {
+    "source": {
+      "key": "W036",
+      "url": "https://arxiv.org/pdf/2605.06403v1",
+      "pages": 6,
+      "sha256": "477f6497425c6ff195127b99fb667282886f77f321b23970fc5a5f22a965d25b",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W036",
+      "eligible": [],
+      "excluded": [
+        "Table 1 knowledge graph statistics",
+        "Tables 2–3 cell type annotation classification",
+        "Figures 1–2 retrieval framework"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W036",
+      "eligible": [],
+      "excluded": [
+        "Figures 1–2 conceptual retrieval and architecture",
+        "Tables 1–3 graph statistics and downstream cell-type classification accuracy including gene-count sweep"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Cell annotation by exact or hierarchical classification rather than search ranking."
+    }
+  },
+  "W037": {
+    "source": {
+      "key": "W037",
+      "url": "https://arxiv.org/pdf/2601.01750v1",
+      "pages": 8,
+      "sha256": "a7f3009a857c25f682741ac67dd06a3cf9ce5e249a5ea119a523dfe68c405e96",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W037",
+      "eligible": [],
+      "excluded": [
+        "Tables 1–2 and Figure 1 citation visibility and association diagnostics"
+      ],
+      "uncertain": [
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W037",
+      "eligible": [],
+      "excluded": [
+        "Table 1 observational citation-panel counts",
+        "Table 2 citation exposure skew and regression across search engines, with no relevance or recommendation-quality outcome"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Both inventories found no eligible offline comparison in the specified tasks."
+    }
+  },
+  "W039": {
+    "source": {
+      "key": "W039",
+      "url": "https://arxiv.org/pdf/2603.09933v3",
+      "pages": 11,
+      "sha256": "c6ef92d68e15e156cbdb8627ad99d315d4dfc2b6b5a2a0885454dfe811e3d87a",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W039",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 7,
+          "task": "passage retrieval",
+          "dataset": "MS MARCO dev",
+          "metric": "MRR@10",
+          "direction": "higher",
+          "left": "BM25",
+          "x": 18.7,
+          "right": "SPLADEv2",
+          "y": 35.8,
+          "condition": "unpruned, scores reported on 0–100 scale"
+        },
+        {
+          "id": "Table 2",
+          "page": 8,
+          "task": "passage retrieval",
+          "dataset": "MS MARCO dev",
+          "metric": "MRR@10",
+          "direction": "higher",
+          "left": "Voronoi Pruning (no ablation)",
+          "x": 38.9,
+          "right": "Beam size = 3",
+          "y": 38.9,
+          "condition": "ColBERT embeddings, 50% pruned, reported on 0–100 scale"
+        },
+        {
+          "id": "Table 3",
+          "page": 9,
+          "task": "zero-shot passage retrieval",
+          "dataset": "BEIR Climate-FEVER",
+          "metric": "nDCG@10",
+          "direction": "higher",
+          "left": "BM25",
+          "x": 21.3,
+          "right": "SPLADEv2",
+          "y": 21.3,
+          "condition": "unpruned, reported on 0–100 scale"
+        }
+      ],
+      "excluded": [
+        "Figures 1–3 embedding and pruning diagnostics",
+        "Figures 5–7 token distributions and mean error diagnostics"
+      ],
+      "uncertain": [
+        "Figure 4 retrieval quality against pruning levels: curves lack exact values"
+      ]
+    },
+    "B": {
+      "key": "W039",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 7,
+          "task": "Passage retrieval",
+          "dataset": "MS MARCO dev",
+          "metric": "MRR@10",
+          "direction": "higher",
+          "left": "BM25",
+          "x": 18.7,
+          "right": "SPLADEv2",
+          "y": 35.8,
+          "condition": "Unpruned; percentage scale."
+        },
+        {
+          "id": "Table 2",
+          "page": 8,
+          "task": "Passage retrieval",
+          "dataset": "MS MARCO dev",
+          "metric": "MRR@10",
+          "direction": "higher",
+          "left": "Voronoi Pruning (no ablation)",
+          "x": 38.9,
+          "right": "Beam size = 3",
+          "y": 38.9,
+          "condition": "ColBERT embeddings with 50% pruned; percentage scale."
+        },
+        {
+          "id": "Table 3",
+          "page": 9,
+          "task": "Passage retrieval",
+          "dataset": "BEIR / CF",
+          "metric": "nDCG@10",
+          "direction": "higher",
+          "left": "BM25",
+          "x": 21.3,
+          "right": "SPLADEv2",
+          "y": 21.3,
+          "condition": "Unpruned; percentage scale."
+        }
+      ],
+      "excluded": [
+        "Figures 1–3 embedding and pruning diagnostics",
+        "Figures 5–7 token/embedding diagnostics"
+      ],
+      "uncertain": [
+        "Figure 4 eligible TREC DL19/20 average nDCG@10 comparison by kept-token budget; text may not show exact values."
+      ]
+    },
+    "decision": {
+      "panels": [
+        "Table 1",
+        "Table 3"
+      ],
+      "reason": "Retain MS MARCO and BEIR retrieval panels, exclude pruning parameter ablations."
+    }
+  },
+  "W041": {
+    "source": {
+      "key": "W041",
+      "url": "https://arxiv.org/pdf/2506.18421v3",
+      "pages": 9,
+      "sha256": "3a3ead53853b3ab2c40f1c63d03e684786f54589c1c98f01ee913c428b522847",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W041",
+      "eligible": [],
+      "excluded": [
+        "Table 1 taxonomy",
+        "Table 2 and Figure 2 table reasoning evaluation",
+        "Figure 1 framework",
+        "Figure 3 example"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W041",
+      "eligible": [],
+      "excluded": [
+        "Table 1 benchmark taxonomy",
+        "Table 2 and Figure 2 table-reasoning answer accuracy",
+        "Figures 1 and 3 evaluation procedure and qualitative case"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Table reasoning and generation quality."
+    }
+  },
+  "W042": {
+    "source": {
+      "key": "W042",
+      "url": "https://arxiv.org/pdf/2510.11402v1",
+      "pages": 6,
+      "sha256": "89bb9b7c0fc22b6bf1b6bc4093df63c7c2e6d5829de6972fa1b811290aa87abf",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W042",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 4,
+          "task": "cold-start top-k item recommendation",
+          "dataset": "Clothing",
+          "metric": "NDCG@20",
+          "direction": "higher",
+          "left": "KNN",
+          "x": 0.0738,
+          "right": "Heater",
+          "y": 0.0549,
+          "condition": "Cold test items held out at item level; cold-only recommendation results; k=20 user accuracy."
+        }
+      ],
+      "excluded": [
+        "Table 1 dataset statistics",
+        "Figures 1–4 recommendation exposure prediction count diagnostics (target user counts, popularity, embedding norm, percentiles)"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W042",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 4,
+          "task": "Cold-start item recommendation",
+          "dataset": "Clothing",
+          "metric": "NDCG@20",
+          "direction": "higher",
+          "left": "KNN",
+          "x": 0.0738,
+          "right": "Heater",
+          "y": 0.0549,
+          "condition": "User accuracy at top 20, common cold-start/item test setup."
+        }
+      ],
+      "excluded": [
+        "Table 1 dataset stats",
+        "Figures 1–4 cold/warm item prediction exposure and magnitude diagnostics; no relevance metric"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [
+        "Table 2"
+      ],
+      "reason": "Retain the user-facing ranking metrics in Table 2."
+    }
+  },
+  "W043": {
+    "source": {
+      "key": "W043",
+      "url": "https://arxiv.org/pdf/2605.28888v2",
+      "pages": 9,
+      "sha256": "db23693fea9b4695295834c70c4e289b072a5914a998deef175fce188814fd6a",
+      "edition": "linked-preprint",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W043",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 6,
+          "task": "ranked spatiotemporal service-intent sequence recommendation",
+          "dataset": "Amap industrial dataset",
+          "metric": "Acc@1 (%)",
+          "direction": "higher",
+          "left": "SASRec",
+          "x": 36.1,
+          "right": "GPlan-4B",
+          "y": 62.7,
+          "condition": "100,000 train / 1,000 test sequences; teacher-generated targets; comparison at tool-ID level. GPlan uses Qwen3-4B, first recommended intent tool ID."
+        },
+        {
+          "id": "Table 2",
+          "page": 8,
+          "task": "ranked spatiotemporal service-intent sequence recommendation",
+          "dataset": "Amap industrial dataset",
+          "metric": "Acc@1 (%)",
+          "direction": "higher",
+          "left": "Direct-SFT",
+          "x": 61.2,
+          "right": "PICD + SC-DPO",
+          "y": 62.7,
+          "condition": "100,000 train / 1,000 test sequences; teacher-generated targets; comparison at tool-ID level. Qwen3-4B, post-training strategies."
+        },
+        {
+          "id": "Table 3",
+          "page": 8,
+          "task": "ranked spatiotemporal service-intent sequence recommendation",
+          "dataset": "Amap industrial dataset",
+          "metric": "Acc@1 (%)",
+          "direction": "higher",
+          "left": "Cosine-LR",
+          "x": 62.4,
+          "right": "CALR",
+          "y": 62.6,
+          "condition": "100,000 train / 1,000 test sequences; teacher-generated targets; comparison at tool-ID level. GPlan-4B PICD learning-rate schedule ablation."
+        },
+        {
+          "id": "Table 4",
+          "page": 8,
+          "task": "ranked spatiotemporal service-intent sequence recommendation",
+          "dataset": "Amap industrial dataset",
+          "metric": "Acc@1 (%)",
+          "direction": "higher",
+          "left": "PICD",
+          "x": 62.6,
+          "right": "+ SC-DPO",
+          "y": 62.7,
+          "condition": "100,000 train / 1,000 test sequences; teacher-generated targets; comparison at tool-ID level. GPlan-4B, alternate post-training losses."
+        }
+      ],
+      "excluded": [
+        "Table 5 inference latency",
+        "Figure 1 pipeline schematic",
+        "Table 2 and 4 LLM judge columns and Table 3 latent-validity are outside ranking evidence"
+      ],
+      "uncertain": [
+        "Boundary task generates executable service-intent plans, but separate first-intent accuracy and tool-ID sequence NDCG@3 directly evaluate ranked intent recommendations.",
+        "Online A/B is prose only and reports lift over incumbent, not two absolute scores."
+      ]
+    },
+    "B": {
+      "key": "W043",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 6,
+          "task": "Spatiotemporal intent sequence recommendation",
+          "dataset": "Amap Industrial Dataset",
+          "metric": "Acc@1",
+          "direction": "higher",
+          "left": "SASRec",
+          "x": 36.1,
+          "right": "BERT4Rec",
+          "y": 37.4,
+          "condition": "Amap industrial benchmark; 100k train and 1k test intent sequences; teacher-derived labels. First intent tool label; percent, tool-level comparison."
+        },
+        {
+          "id": "Table 2",
+          "page": 8,
+          "task": "Spatiotemporal intent sequence recommendation",
+          "dataset": "Amap Industrial Dataset",
+          "metric": "Acc@1",
+          "direction": "higher",
+          "left": "Direct-SFT",
+          "x": 61.2,
+          "right": "CoT-SFT",
+          "y": 62.3,
+          "condition": "Amap industrial benchmark; 100k train and 1k test intent sequences; teacher-derived labels. GPlan-4B backbone; first intent accuracy in percent."
+        },
+        {
+          "id": "Table 3",
+          "page": 8,
+          "task": "Spatiotemporal intent sequence recommendation",
+          "dataset": "Amap Industrial Dataset",
+          "metric": "Acc@1",
+          "direction": "higher",
+          "left": "Cosine-LR",
+          "x": 62.4,
+          "right": "Constant-LR",
+          "y": 62.1,
+          "condition": "Amap industrial benchmark; 100k train and 1k test intent sequences; teacher-derived labels. PICD on GPlan-4B, learning-rate schedules; percent."
+        },
+        {
+          "id": "Table 4",
+          "page": 8,
+          "task": "Spatiotemporal intent sequence recommendation",
+          "dataset": "Amap Industrial Dataset",
+          "metric": "Acc@1",
+          "direction": "higher",
+          "left": "PICD",
+          "x": 62.6,
+          "right": "+ Vanilla DPO",
+          "y": 62.1,
+          "condition": "Amap industrial benchmark; 100k train and 1k test intent sequences; teacher-derived labels. GPlan-4B loss ablation; percent."
+        }
+      ],
+      "excluded": [
+        "Figure 1 training pipeline",
+        "Table 5 latency"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Industrial non-public intent ranking and training ablations. Keep out of the public offline comparison audit."
+    }
+  },
+  "W044": {
+    "source": {
+      "key": "W044",
+      "url": "https://research-repository.griffith.edu.au/bitstreams/625fcc71-7e78-464f-b3f0-11cb6306d51d/download",
+      "pages": 5,
+      "sha256": "6e0e082b84e360b5fcdfb22b7529c30ca7d14c6114b97f50fa7587e469809d6a",
+      "edition": "repository-copy",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W044",
+      "eligible": [],
+      "excluded": [
+        "Workshop description; no result tables or numeric figures"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W044",
+      "eligible": [],
+      "excluded": [
+        "Workshop overview without numerical method comparisons"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Workshop overview."
+    }
+  },
+  "W046": {
+    "source": {
+      "key": "W046",
+      "url": "https://biblio.ugent.be/publication/01M3KRSTNAW62AY64QBTBRCYQ7/file/01M3KRVM9M9EK7T67N7D703PV4.pdf",
+      "pages": 6,
+      "sha256": "9fccc82d42f6a22dc1096ee909d39bd943a26eaf15a1eaf81099eb668b11f886",
+      "edition": "repository-copy",
+      "doiPrinted": true
+    },
+    "A": {
+      "key": "W046",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 4,
+          "task": "occupation-to-skill recommendation",
+          "dataset": "ESCO multilingual (28 datasets)",
+          "metric": "MAP",
+          "direction": "higher",
+          "left": "Random Ranking",
+          "x": 0.4,
+          "right": "BM25",
+          "y": 2.9,
+          "condition": "SRec task group; multilingual datasets; reported on 0–100 scale"
+        }
+      ],
+      "excluded": [
+        "Table 1 task and dataset statistics",
+        "Figure 1 framework"
+      ],
+      "uncertain": []
+    },
+    "B": {
+      "key": "W046",
+      "eligible": [
+        {
+          "id": "Table 2",
+          "page": 4,
+          "task": "Occupation-to-skill recommendation",
+          "dataset": "WorkRB multilingual SRec",
+          "metric": "MAP",
+          "direction": "higher",
+          "left": "Random Ranking",
+          "x": 0.4,
+          "right": "BM25",
+          "y": 2.9,
+          "condition": "SRec task group; 28 multilingual datasets, MAP on 0–100 scale."
+        }
+      ],
+      "excluded": [
+        "Table 1 datasets and task statistics",
+        "Figure 1 evaluation framework"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [
+        "Table 2"
+      ],
+      "reason": "Shared retrieval MAP, disambiguate retrieval tasks by their heading."
+    }
+  },
+  "W047": {
+    "source": {
+      "key": "W047",
+      "url": "https://arxiv.org/pdf/2604.05379v2",
+      "pages": 12,
+      "sha256": "bbd2aee0e37bfbb6760e719dc0662f672fa0cc83164a281b8dd89c1d8b80901b",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W047",
+      "eligible": [
+        {
+          "id": "Table 3",
+          "page": 8,
+          "task": "sequential recommendation",
+          "dataset": "Amazon Office",
+          "metric": "HR@5",
+          "direction": "higher",
+          "left": "GRU4Rec",
+          "x": 0.0277,
+          "right": "SASRec",
+          "y": 0.0544,
+          "condition": "five public datasets"
+        },
+        {
+          "id": "Table 4",
+          "page": 8,
+          "task": "sequential recommendation",
+          "dataset": "Amazon Office",
+          "metric": "HR@5",
+          "direction": "higher",
+          "left": "Orig",
+          "x": 0.0277,
+          "right": "ReAd",
+          "y": 0.032,
+          "condition": "GRU4Rec backbone"
+        },
+        {
+          "id": "Table 5",
+          "page": 9,
+          "task": "sequential recommendation",
+          "dataset": "Amazon Beauty",
+          "metric": "HR@10",
+          "direction": "higher",
+          "left": "w/o Att",
+          "x": 0.0786,
+          "right": "w/o KL",
+          "y": 0.0863,
+          "condition": "DuoRec backbone"
+        },
+        {
+          "id": "Table 6",
+          "page": 9,
+          "task": "sequential recommendation",
+          "dataset": "Amazon Beauty",
+          "metric": "NDCG@10",
+          "direction": "higher",
+          "left": "SASRec",
+          "x": 0.0308,
+          "right": "Random",
+          "y": 0.0212,
+          "condition": "retrieval strategy comparison; SASRec backbone"
+        }
+      ],
+      "excluded": [
+        "Table 1 paradigm comparison",
+        "Table 2 dataset statistics",
+        "Figures 1–2 conceptual architecture",
+        "Figure 6 qualitative case"
+      ],
+      "uncertain": [
+        "Figures 3–4 hyperparameter plots and Figure 5 SASRec vs ReAd popularity quartiles: exact values not legible from thumbnail",
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W047",
+      "eligible": [
+        {
+          "id": "Table 3",
+          "page": 8,
+          "task": "Sequential recommendation",
+          "dataset": "Office",
+          "metric": "HR@5",
+          "direction": "higher",
+          "left": "GRU4Rec",
+          "x": 0.0277,
+          "right": "SASRec",
+          "y": 0.0544,
+          "condition": "Leave-one-out split and full catalog ranking, scores as fractions."
+        },
+        {
+          "id": "Table 4",
+          "page": 8,
+          "task": "Sequential recommendation",
+          "dataset": "Office",
+          "metric": "HR@5",
+          "direction": "higher",
+          "left": "Orig",
+          "x": 0.0277,
+          "right": "ReAd",
+          "y": 0.032,
+          "condition": "Leave-one-out split and full catalog ranking, scores as fractions. GRU4Rec frozen backbone (both columns)."
+        },
+        {
+          "id": "Table 5",
+          "page": 9,
+          "task": "Sequential recommendation",
+          "dataset": "Beauty",
+          "metric": "HR@10",
+          "direction": "higher",
+          "left": "w/o Att",
+          "x": 0.0786,
+          "right": "ReAd",
+          "y": 0.0874,
+          "condition": "Leave-one-out split and full catalog ranking, scores as fractions. DuoRec backbone; averaging instead of cross-attention for ablation."
+        },
+        {
+          "id": "Table 6",
+          "page": 9,
+          "task": "Sequential recommendation",
+          "dataset": "Beauty",
+          "metric": "NDCG@10",
+          "direction": "higher",
+          "left": "SASRec",
+          "x": 0.0308,
+          "right": "ReAd",
+          "y": 0.0367,
+          "condition": "Leave-one-out split and full catalog ranking, scores as fractions. SASRec backbone; compare similarity-based retrieval augmentation against original."
+        }
+      ],
+      "excluded": [
+        "Table 1 qualitative learning paradigms",
+        "Table 2 dataset statistics",
+        "Figures 1–2 intuition and method pipeline",
+        "Figures 3–4 same-method hyperparameter sweeps",
+        "Figure 6 qualitative example and efficiency in accompanying text"
+      ],
+      "uncertain": [
+        "Figure 5 eligible SASRec vs ReAd (+SASRec), NDCG@10 by item-popularity quartile. Exact plotted values absent from text."
+      ]
+    },
+    "decision": {
+      "panels": [
+        "Table 3",
+        "Table 4"
+      ],
+      "reason": "Main models and named backbone comparisons. Exclude component removals, retrieval strategy ablations and charts lacking printed scores."
+    }
+  },
+  "W049": {
+    "source": {
+      "key": "W049",
+      "url": "https://arxiv.org/pdf/2604.16316v1",
+      "pages": 26,
+      "sha256": "57ad759ea1850608e17ab8d1e187b074c5a02da8f2f613afc1ed9c7eb16d0f7d",
+      "edition": "arxiv",
+      "doiPrinted": null
+    },
+    "A": {
+      "key": "W049",
+      "eligible": [],
+      "excluded": [
+        "Tables 1–5 traffic engineering and agent evaluation",
+        "Figures 1–7 system, engineering validation and agent diagnostics"
+      ],
+      "uncertain": [
+        "All page thumbnails inspected; small tables and plots read from extracted text; graphical exact values not independently verified at full resolution."
+      ]
+    },
+    "B": {
+      "key": "W049",
+      "eligible": [],
+      "excluded": [
+        "Tables 1–5 engineering constraints, level-of-service agreement, constraint validation classification, CARLA validation, and response rubric",
+        "Figures 1–5 architecture, interfaces, pipeline, ontology, and road case study",
+        "Figures 6–7 numerical engineering calculation error and qualitative agent scoring"
+      ],
+      "uncertain": []
+    },
+    "decision": {
+      "panels": [],
+      "reason": "Both inventories found no eligible offline comparison in the specified tasks."
+    }
+  },
+  "W050": {
+    "source": {
+      "key": "W050",
+      "url": "https://kar.kent.ac.uk/112606/1/3705328.3759312.pdf",
+      "pages": 8,
+      "sha256": null,
+      "edition": "web-text"
+    },
+    "A": {
+      "key": "W050",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 7,
+          "task": "top-K risk-aware equity recommendation",
+          "dataset": "S&P 500",
+          "metric": "NDCG@10",
+          "direction": "higher",
+          "left": "FinBERT-Ranker",
+          "x": 0.421,
+          "right": "RicciFlowRec (ours)",
+          "y": 0.512,
+          "condition": "Synthetic volatility shocks in 2021–2022, within 2018–2023 market data. Candidates are S&P 500 equities. Graph incorporates market, macroeconomic and FinBERT-derived news data. RicciFlowRec uses a 252-trading-day window and a five-day return forecast."
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "top-K risk-aware equity recommendation",
+          "dataset": "S&P 500",
+          "metric": "NDCG@10",
+          "direction": "higher",
+          "left": "RicciFlowRec (full)",
+          "x": 0.512,
+          "right": "No Flow",
+          "y": 0.489,
+          "condition": "Ablation of Ricci flow within the same risk-aware asset ranking setup."
+        }
+      ],
+      "excluded": [
+        "Tables 1 and 3 volatility and root-cause attribution columns",
+        "Table 2 illustrative root-cause tracing cases",
+        "Figures 1 and 2 graph and system schematics",
+        "No appendix found"
+      ],
+      "uncertain": [
+        "Tables 4 and 5 compare hyperparameter values via AUC and RCA Fidelity. AUC target and its connection to ranking are unspecified, so no comparable recommendation pair extracted.",
+        "Physical PDF page verified through indexed text. Screenshot endpoint could not access the PDF."
+      ]
+    },
+    "B": {
+      "key": "W050",
+      "eligible": [
+        {
+          "id": "Table 1",
+          "page": 7,
+          "task": "Risk-aware financial asset recommendation",
+          "dataset": "S&P 500 daily market, macroeconomic and financial news data (2018–2023)",
+          "metric": "NDCG@10",
+          "direction": "higher",
+          "left": "FinBERT-Ranker",
+          "x": 0.421,
+          "right": "GAT",
+          "y": 0.445,
+          "condition": "Daily dynamic graph; 5-trading-day forecast horizon; random-node synthetic realized-volatility and negative-sentiment shocks. Table 1 specifies 2021–2022, identified as validation in methods."
+        },
+        {
+          "id": "Table 3",
+          "page": 7,
+          "task": "Risk-aware financial asset recommendation",
+          "dataset": "S&P 500 daily market, macroeconomic and financial news data (2018–2023)",
+          "metric": "NDCG@10",
+          "direction": "higher",
+          "left": "RicciFlowRec (full)",
+          "x": 0.512,
+          "right": "No Flow",
+          "y": 0.489,
+          "condition": "Daily dynamic graph; 5-trading-day forecast horizon; random-node synthetic realized-volatility and negative-sentiment shocks. Table 1 specifies 2021–2022, identified as validation in methods. Geometric flow ablation; table does not separately state dates."
+        }
+      ],
+      "excluded": [
+        "Figures 1–2 graph visualization and pipeline",
+        "Table 2 illustrative root-cause attribution",
+        "Tables 4–5 single-method hyperparameter sensitivity, AUC target undefined"
+      ],
+      "uncertain": [
+        "NDCG relevance target not specified in evaluation metric definition."
+      ]
+    },
+    "decision": {
+      "panels": [
+        "Table 1"
+      ],
+      "reason": "Publisher text in web reader. Rank of assets in Table 1, but relevance and evaluation window unclear. Exclude ablations. Keep outside the hashed subset."
+    }
+  }
+}

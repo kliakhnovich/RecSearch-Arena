@@ -1,0 +1,507 @@
+{
+  "W001": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3773966.3779373"
+  },
+  "W003": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3773078.3831871"
+  },
+  "W004": {
+    "anchors": {
+      "Table 2": {
+        "dataset": "Webis",
+        "direction": "higher",
+        "labels": [
+          "BM25",
+          "AMD* (Sparse, Ours)"
+        ],
+        "metric": "nDCG@10",
+        "page": 4,
+        "values": [
+          0.2719,
+          0.3896
+        ]
+      },
+      "Table 3": {
+        "excluded": "Aggregate feedback ablation excluded by the extractor."
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 2"
+    ],
+    "work": "doi:10.1145/3773966.3779360"
+  },
+  "W005": {
+    "anchors": {
+      "Table 2": {
+        "dataset": "NeuCLIR 2024 Pilot",
+        "direction": "higher",
+        "labels": [
+          "BM25",
+          "Qwen3-8B"
+        ],
+        "metric": "nDCG@20",
+        "page": 6,
+        "values": [
+          0.328,
+          0.819
+        ]
+      },
+      "Table 3": {
+        "dataset": "NeuCLIR 2024 Pilot",
+        "direction": "higher",
+        "labels": [
+          "BM25",
+          "Qwen3-8B"
+        ],
+        "metric": "α-nDCG@20",
+        "page": 6,
+        "values": [
+          0.349,
+          0.627
+        ]
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 2",
+      "Table 3"
+    ],
+    "work": "doi:10.1145/3805712.3808625"
+  },
+  "W006": {
+    "anchors": {
+      "Table 2": {
+        "dataset": "Amazon Cloth-Sport (Cloth)",
+        "direction": "higher",
+        "labels": [
+          "GRU4Rec",
+          "LLM-EDT"
+        ],
+        "metric": "HR@10",
+        "page": 7,
+        "values": [
+          0.5632,
+          0.8104
+        ]
+      },
+      "Table 8": {
+        "excluded": "LLM backend comparison excluded as a component experiment."
+      },
+      "Table 9": {
+        "excluded": "Backbone variants and repeated base rows excluded by the extractor."
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 2"
+    ],
+    "work": "doi:10.1145/3805712.3809748"
+  },
+  "W009": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3773078.3831874"
+  },
+  "W013": {
+    "anchors": {
+      "Figure 6": {
+        "dataset": "MS MARCO",
+        "direction": "higher",
+        "labels": [
+          "LaHoRe - 7B",
+          "Ours - 7B"
+        ],
+        "metric": "MRR@10",
+        "page": 8,
+        "values": [
+          52.4,
+          49.3
+        ]
+      },
+      "Table 2": {
+        "dataset": "ESConv",
+        "direction": "higher",
+        "labels": [
+          "TART-Contriever",
+          "E5-large-instruct"
+        ],
+        "metric": "Recall@1",
+        "page": 6,
+        "values": [
+          1.4,
+          19.2
+        ]
+      },
+      "Table 4": {
+        "dataset": "DBPedia",
+        "direction": "higher",
+        "labels": [
+          "BM25",
+          "E5-large"
+        ],
+        "metric": "NDCG@10",
+        "page": 8,
+        "values": [
+          29.9,
+          41.3
+        ]
+      },
+      "Table 6": {
+        "excluded": "ESConv scores repeated from Table 2 with significance statistics."
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Figure 6",
+      "Table 2",
+      "Table 4",
+      "Table 4 (row Average)"
+    ],
+    "work": "arxiv:2604.23336"
+  },
+  "W014": {
+    "anchors": {},
+    "status": "extracted",
+    "tables": [
+      "Table 1"
+    ],
+    "work": "doi:10.1145/3805712.3809947"
+  },
+  "W015": {
+    "anchors": {},
+    "status": "extracted",
+    "tables": [
+      "Table 2"
+    ],
+    "work": "arxiv:2604.16349"
+  },
+  "W016": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3705328.3748084"
+  },
+  "W022": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "arxiv:2602.05413"
+  },
+  "W023": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3705328.3759342"
+  },
+  "W024": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "arxiv:2604.22762"
+  },
+  "W025": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "arxiv:2603.07287"
+  },
+  "W026": {
+    "anchors": {
+      "Table 2": {
+        "dataset": "JAMSessions",
+        "direction": "higher",
+        "labels": [
+          "TalkRec",
+          "CrossMixing"
+        ],
+        "metric": "Recall@10",
+        "page": 4,
+        "values": [
+          0.041,
+          0.086
+        ]
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 2"
+    ],
+    "work": "doi:10.1145/3705328.3748020"
+  },
+  "W027": {
+    "anchors": {
+      "Table 1": {
+        "dataset": "XMarket ca-Book",
+        "direction": "higher",
+        "labels": [
+          "DNN",
+          "DeepFM"
+        ],
+        "metric": "AUC",
+        "page": 7,
+        "values": [
+          0.7798,
+          0.7818
+        ]
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 1"
+    ],
+    "work": "doi:10.1145/3773078.3831834"
+  },
+  "W028": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3773078.3831937"
+  },
+  "W029": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3705328.3747998"
+  },
+  "W031": {
+    "anchors": {},
+    "status": "extracted",
+    "tables": [
+      "Table 1"
+    ],
+    "work": "doi:10.1145/3773078.3831753"
+  },
+  "W032": {
+    "anchors": {},
+    "status": "extracted",
+    "tables": [
+      "Table 1",
+      "Table 14",
+      "Table 15",
+      "Table 5"
+    ],
+    "work": "arxiv:2602.09764"
+  },
+  "W033": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3805712.3808375"
+  },
+  "W034": {
+    "anchors": {
+      "Table 2": {
+        "dataset": "WebQSP",
+        "direction": "higher",
+        "labels": [
+          "RoG",
+          "STAR (Ours)"
+        ],
+        "metric": "Hits@1",
+        "page": 7,
+        "values": [
+          87.1,
+          88.7
+        ]
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 2"
+    ],
+    "work": "arxiv:2605.18765"
+  },
+  "W036": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3805712.3809935"
+  },
+  "W037": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "arxiv:2601.01750"
+  },
+  "W039": {
+    "anchors": {
+      "Table 1": {
+        "dataset": "MS MARCO",
+        "direction": "higher",
+        "labels": [
+          "BM25",
+          "SPLADEv2"
+        ],
+        "metric": "MRR@10",
+        "page": 7,
+        "values": [
+          18.7,
+          35.8
+        ]
+      },
+      "Table 3": {
+        "dataset": "Climate-FEVER",
+        "direction": "higher",
+        "labels": [
+          "BM25",
+          "SPLADEv2"
+        ],
+        "metric": "nDCG@10",
+        "page": 9,
+        "values": [
+          21.3,
+          21.3
+        ]
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 1",
+      "Table 3"
+    ],
+    "work": "doi:10.1145/3805712.3809726"
+  },
+  "W041": {
+    "anchors": {},
+    "status": "extracted",
+    "tables": [
+      "Table 2"
+    ],
+    "work": "doi:10.1145/3805712.3808617"
+  },
+  "W042": {
+    "anchors": {
+      "Table 2": {
+        "dataset": "Clothing",
+        "direction": "higher",
+        "labels": [
+          "KNN",
+          "Heater"
+        ],
+        "metric": "NDCG@20",
+        "page": 4,
+        "values": [
+          0.0738,
+          0.0549
+        ]
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 2"
+    ],
+    "work": "doi:10.1145/3705328.3748035"
+  },
+  "W043": {
+    "anchors": {},
+    "status": "extracted",
+    "tables": [
+      "Table 1"
+    ],
+    "work": "doi:10.1145/3773078.3831861"
+  },
+  "W044": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "doi:10.1145/3805712.3808652"
+  },
+  "W046": {
+    "anchors": {
+      "Table 2": {
+        "dataset": "WorkRB SRec task group (multilingual, 28 dataset instances)",
+        "direction": "higher",
+        "labels": [
+          "Random Ranking",
+          "BM25"
+        ],
+        "metric": "MAP",
+        "page": 4,
+        "values": [
+          0.4,
+          2.9
+        ]
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 2"
+    ],
+    "work": "doi:10.1145/3773078.3831737"
+  },
+  "W047": {
+    "anchors": {
+      "Table 3": {
+        "dataset": "Amazon Office",
+        "direction": "higher",
+        "labels": [
+          "GRU4Rec",
+          "SASRec"
+        ],
+        "metric": "HR@5",
+        "page": 8,
+        "values": [
+          0.0277,
+          0.0544
+        ]
+      },
+      "Table 4": {
+        "dataset": "Amazon Office",
+        "direction": "higher",
+        "labels": [
+          "GRU4Rec Orig",
+          "GRU4Rec ReAd"
+        ],
+        "metric": "HR@5",
+        "page": 8,
+        "values": [
+          0.0277,
+          0.032
+        ]
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 3",
+      "Table 4"
+    ],
+    "work": "arxiv:2604.05379"
+  },
+  "W049": {
+    "anchors": {},
+    "status": "no_eligible_results",
+    "tables": [],
+    "work": "arxiv:2604.16316"
+  },
+  "W050": {
+    "anchors": {
+      "Table 1": {
+        "dataset": "S&P 500",
+        "direction": "higher",
+        "labels": [
+          "FinBERT-Ranker",
+          "RicciFlowRec (ours)"
+        ],
+        "metric": "NDCG@10",
+        "page": 5,
+        "values": [
+          0.421,
+          0.512
+        ]
+      }
+    },
+    "status": "extracted",
+    "tables": [
+      "Table 1"
+    ],
+    "work": "doi:10.1145/3705328.3759312"
+  }
+}

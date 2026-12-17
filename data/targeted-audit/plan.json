@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-15",
+  "query": "(?i)recommen|collaborative filtering|rerank|ranker|document retrieval|passage retrieval|ad hoc retrieval|sparse retrieval|dense retrieval",
+  "orderStage": "direct-negative-v1",
+  "pool": 54,
+  "limit": 20,
+  "scope": "Directed diagnostic of published negative records. Titles and negative status known before review. No original extraction details opened. Inspect offline retrieval or recommendation quality panels with at least two identifiable methods on the same public benchmark, including appendix tables. Exclude ablations, copied-only evidence, latency only, private-only tests, and unlabelled chart heights. Preserve ambiguous cases. Do not substitute inaccessible targets or infer prevalence.",
+  "targets": [
+    {
+      "key": "N01",
+      "work": "arxiv:2606.28340",
+      "url": "https://arxiv.org/pdf/2606.28340v2"
+    },
+    {
+      "key": "N02",
+      "work": "arxiv:2605.12527",
+      "url": "https://arxiv.org/pdf/2605.12527v1"
+    },
+    {
+      "key": "N03",
+      "work": "arxiv:2601.02412",
+      "url": "https://arxiv.org/pdf/2601.02412v1"
+    },
+    {
+      "key": "N04",
+      "work": "arxiv:2605.29755",
+      "url": "https://arxiv.org/pdf/2605.29755v2"
+    },
+    {
+      "key": "N05",
+      "work": "arxiv:2601.02002",
+      "url": "https://arxiv.org/pdf/2601.02002v1"
+    },
+    {
+      "key": "N06",
+      "work": "arxiv:2604.14051",
+      "url": "https://arxiv.org/pdf/2604.14051v1"
+    },
+    {
+      "key": "N07",
+      "work": "arxiv:2601.20848",
+      "url": "https://arxiv.org/pdf/2601.20848v1"
+    },
+    {
+      "key": "N08",
+      "work": "arxiv:2603.16088",
+      "url": "https://arxiv.org/pdf/2603.16088v1"
+    },
+    {
+      "key": "N09",
+      "work": "arxiv:2605.09830",
+      "url": "https://arxiv.org/pdf/2605.09830v1"
+    },
+    {
+      "key": "N10",
+      "work": "arxiv:2608.02004",
+      "url": "https://arxiv.org/pdf/2608.02004v1"
+    },
+    {
+      "key": "N11",
+      "work": "arxiv:2602.10739",
+      "url": "https://arxiv.org/pdf/2602.10739v3"
+    },
+    {
+      "key": "N12",
+      "work": "arxiv:2604.15739",
+      "url": "https://arxiv.org/pdf/2604.15739v1"
+    },
+    {
+      "key": "N13",
+      "work": "arxiv:2607.00010",
+      "url": "https://arxiv.org/pdf/2607.00010v1"
+    },
+    {
+      "key": "N14",
+      "work": "arxiv:2605.01664",
+      "url": "https://arxiv.org/pdf/2605.01664v1"
+    },
+    {
+      "key": "N15",
+      "work": "arxiv:2605.15213",
+      "url": "https://arxiv.org/pdf/2605.15213v1"
+    },
+    {
+      "key": "N16",
+      "work": "arxiv:2601.16882",
+      "url": "https://arxiv.org/pdf/2601.16882v3"
+    },
+    {
+      "key": "N17",
+      "work": "arxiv:2604.16419",
+      "url": "https://arxiv.org/pdf/2604.16419v1"
+    },
+    {
+      "key": "N18",
+      "work": "arxiv:2602.23982",
+      "url": "https://arxiv.org/pdf/2602.23982v1"
+    },
+    {
+      "key": "N19",
+      "work": "arxiv:2602.19698",
+      "url": "https://arxiv.org/pdf/2602.19698v1"
+    },
+    {
+      "key": "N20",
+      "work": "arxiv:2601.20199",
+      "url": "https://arxiv.org/pdf/2601.20199v2"
+    }
+  ]
+}

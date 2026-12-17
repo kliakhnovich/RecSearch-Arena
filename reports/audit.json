@@ -1,0 +1,14 @@
+{
+  "Recommendation": {
+    "blocks": 10355,
+    "blockPairs": 467428,
+    "workPairs": 38065,
+    "differences": 0
+  },
+  "Search": {
+    "blocks": 5227,
+    "blockPairs": 205188,
+    "workPairs": 20773,
+    "differences": 0
+  }
+}

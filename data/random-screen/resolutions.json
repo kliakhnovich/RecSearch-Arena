@@ -1,0 +1,194 @@
+{
+  "X03": {
+    "decision": "excluded",
+    "page": 7,
+    "panel": "Tables II and III",
+    "reason": "The metrics compare generated answers and ontology explanations on GEO questions. They do not measure ranked retrieval of documents or items."
+  },
+  "X06": {
+    "decision": "needs_review",
+    "page": 8,
+    "panel": "Table 4.1",
+    "reason": "Visibility of 112 selected Product Hunt startups measures brand mentions. Query templates appear in Appendix C, but availability of the sampled benchmark and applicability to recommendation quality are unclear."
+  },
+  "X07": {
+    "decision": "needs_review",
+    "page": 10,
+    "panel": "Table 3",
+    "reason": "Three models filter retrieved articles against expert relevance labels. The article describes a public pipeline, but I could not verify access to the four labeled evaluation subsets."
+  },
+  "X13": {
+    "decision": "excluded",
+    "page": 5,
+    "panel": "Figures 5–7",
+    "reason": "Precision, recall and MRR appear as curves on pages 5–6 without printed point values. Reading off heights would introduce estimates."
+  },
+  "X14": {
+    "decision": "excluded",
+    "page": 20,
+    "panel": "Tables 3 and 4",
+    "reason": "The outcome is task accuracy for answering engineering diagram questions across context tools, alongside cost. There is no separate evaluation of retrieved evidence."
+  },
+  "X15": {
+    "decision": "excluded",
+    "page": 10,
+    "panel": "Figure 9",
+    "reason": "The recall versus throughput curves for vector indexes do not print the per-method recall coordinates. The labeled bar charts measure speed and latency."
+  },
+  "X16": {
+    "decision": "excluded",
+    "page": 15,
+    "panel": "Table 16",
+    "reason": "Retrieval evaluation keeps the encoder and scoring function fixed while changing fields of the candidate text. These are input ablations. The remaining comparisons measure generation."
+  },
+  "X20": {
+    "decision": "excluded",
+    "page": 6,
+    "panel": "Figure 1",
+    "reason": "Recall and NDCG for distinct methods appear only as unlabelled points on fairness curves. Table 2 on page 7 compares only component removals within Cofair."
+  },
+  "X23": {
+    "decision": "excluded",
+    "page": 9,
+    "panel": "Figures 2–4",
+    "reason": "Expected coverage is plotted without printed point labels. The numerical Table 2 on this page covers only runtime and memory."
+  },
+  "X25": {
+    "decision": "eligible",
+    "page": 8,
+    "panel": "Table 3",
+    "reason": "The document recall columns compare retrieval by ReAct, PruneRAG and five other methods on public multihop datasets. The table distinguishes recall from retrieval cost and answer accuracy."
+  },
+  "X28": {
+    "decision": "excluded",
+    "page": 5,
+    "panel": "Table 3",
+    "reason": "AUC and micro-F1 measure patient eligibility against trial criteria. Retrieval supplies evidence but has no separately evaluated ranking in this comparison."
+  },
+  "X29": {
+    "decision": "excluded",
+    "page": 17,
+    "panel": "Figure 13",
+    "reason": "KadiAssistant variants have recall and precision bars, including on POLiS, with no printed bar values. Table 3 counts generation and evaluation errors."
+  },
+  "X31": {
+    "decision": "excluded",
+    "page": 16,
+    "panel": "Section 4.3.1",
+    "reason": "The baseline has Recall@5 and the multi-agent method Recall@3. The cutoffs differ even though both systems used the same document collection."
+  },
+  "X32": {
+    "decision": "eligible",
+    "page": 7,
+    "panel": "Table 2",
+    "reason": "The Amazon panel reports AUC, GAUC and log loss for multiple sequential recommendation models including Reformer and Linformer."
+  },
+  "X33": {
+    "decision": "excluded",
+    "page": 6,
+    "panel": "Table 1",
+    "reason": "Scores assess generated text, including answer faithfulness and BERTScore. The table compares retrieval architectures without a separate retrieval outcome."
+  },
+  "X34": {
+    "decision": "eligible",
+    "page": 10,
+    "panel": "Table 1",
+    "reason": "Multiple collaborative filtering models including LightGCN and DPAA are evaluated on Coat, KuaiRec and Yahoo R3 with recall, NDCG and hit rate."
+  },
+  "X36": {
+    "decision": "excluded",
+    "page": 10,
+    "panel": "Limitations",
+    "reason": "The authors explicitly report the absence of a comparison with retrieval-only, reranking-only or non-hybrid systems. The one pipeline is assessed by answer quality."
+  },
+  "X40": {
+    "decision": "eligible",
+    "page": 7,
+    "panel": "Table 3",
+    "reason": "CTR is evaluated by AUC for GenLI and competing models on Amazon Books and Taobao. The separate industry panel is outside scope."
+  },
+  "X41": {
+    "decision": "eligible",
+    "page": 10,
+    "panel": "Table 1",
+    "reason": "The multilingual holdout compares distinct metadata retrieval encoders including e5 and Harrier on the released World Bank indicator benchmark."
+  },
+  "X42": {
+    "decision": "excluded",
+    "page": 5,
+    "panel": "Tables 2 and 3",
+    "reason": "The Baselines paragraph defines all alternatives as removals of coordination, constraints or agent specialization within DualAgent-Rec. Single Population combines its agents. Page 6 repeats the same ablations by category."
+  },
+  "X45": {
+    "decision": "eligible",
+    "page": 6,
+    "panel": "Table 4",
+    "reason": "Different CLIP encoders have separate NDCG, MAP and recall scores on MSCOCO and Flickr30k. Only compare within the same contamination level."
+  },
+  "X47": {
+    "decision": "eligible",
+    "page": 14,
+    "panel": "Table 11",
+    "reason": "MRR@10 and Recall@10 for fixed Top-K, LLM Filter and two threshold variants of ScoreGate on 200 MS MARCO development queries use official relevance labels."
+  },
+  "X48": {
+    "decision": "excluded",
+    "page": 24,
+    "panel": "Table 15",
+    "reason": "The agent applies learned rules in simulated planning domains. Exact-match keys address agent memory. The outcome is compositional task success rather than retrieval against a public search benchmark."
+  },
+  "X49": {
+    "decision": "eligible",
+    "page": 6,
+    "panel": "Table 1",
+    "reason": "The ESCI language panels measure relevance classification for query and product pairs. They report accuracy and F1 for multiple models. The private AliExpress panel is out of scope."
+  },
+  "X52": {
+    "decision": "eligible",
+    "page": 5,
+    "panel": "Table 3",
+    "reason": "The RECOR benchmark reports nDCG@10 for BM25, DIVER and other retrievers under common conversational query conditions."
+  },
+  "X53": {
+    "decision": "excluded",
+    "page": 4,
+    "panel": "Tables 1 and 2",
+    "reason": "The experts and BERTScore assess generated answers to maternal health questions. No ranked search outcome is evaluated."
+  },
+  "X54": {
+    "decision": "excluded",
+    "page": 7,
+    "panel": "Table 2",
+    "reason": "Hits@1 is defined as exact match of the final answer on page 5. The graph traversal supports answering a question and has no separate ranked retrieval evaluation."
+  },
+  "X56": {
+    "decision": "eligible",
+    "page": 5,
+    "panel": "Figure 1",
+    "reason": "The labeled bars report precision at 20 and recall at 1000 against TREC-COVID relevance judgments for distinct document selectors. Table 1 tracks a separate topic modeling outcome."
+  },
+  "X62": {
+    "decision": "eligible",
+    "page": 11,
+    "panel": "Table 2",
+    "reason": "PLAID-X, MILCO and Qwen3-based retrieval have separate nDCG@20 results on the public NeuCLIR 2023 multilingual benchmark."
+  },
+  "X63": {
+    "decision": "needs_review",
+    "page": 6,
+    "panel": "Table 2",
+    "reason": "The supplement DOI 10.5281/zenodo.17688073 describes the public 104-citation evaluation. Perfect match also requires correct metadata. Wrong paper and not found are separate outcomes, with no ranked list measure. Scope for bibliographic lookup remains ambiguous."
+  },
+  "X67": {
+    "decision": "excluded",
+    "page": 5,
+    "panel": "Evaluation metrics",
+    "reason": "Forecast errors on software defect counts over time do not measure recommendations or search results."
+  },
+  "X68": {
+    "decision": "excluded",
+    "page": 5,
+    "panel": "Table 1",
+    "reason": "The RAG systems are scored for generated answer factual correctness. This is a quantitative library table outside the retrieval-quality scope."
+  }
+}

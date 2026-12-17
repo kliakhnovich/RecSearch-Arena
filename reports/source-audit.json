@@ -1,0 +1,39 @@
+{
+  "ranking": {
+    "arXivSources": 499,
+    "arXivSourcesByVersionBasis": {
+      "extraction": 19,
+      "manifest": 479,
+      "pdf": 1
+    },
+    "blocks": 15582,
+    "blocksByHost": {
+      "arxiv.org": 9193,
+      "cdn.amazon.science": 6,
+      "dl.acm.org": 6383
+    },
+    "blocksWithConfirmedOrigin": 0,
+    "blocksWithInference": 1061,
+    "errors": [],
+    "incompleteByField": {
+      "candidates": 5071,
+      "preprocessing": 8964,
+      "split": 4896
+    },
+    "incompleteProtocol": 11694,
+    "mixedDirections": {},
+    "pairsInBothDomains": 564,
+    "repeatedWithinTable": [],
+    "sources": 898,
+    "splitDatasetLabels": [],
+    "tables": 1535,
+    "valid": 15582,
+    "values": 127081,
+    "versionedArXivSources": 499,
+    "works": 898,
+    "worksByDomain": {
+      "Recommendation": 591,
+      "Search": 318
+    }
+  }
+}

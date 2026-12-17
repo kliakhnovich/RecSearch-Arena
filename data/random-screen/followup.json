@@ -1,0 +1,428 @@
+{
+  "protocol": "# Follow-up on the remaining joint exclusions\n\nTake every target of the random screen absent from its original resolution ledger. Verify that both readers excluded each work. Keep the 32 previous resolutions and all original scores unchanged. No substitutions.\n\nOne agent knows the selection and previous aggregate findings. Withhold the first readers’ item rationales and existing extraction files during the review. Read all pages with PDFium, a separate engine from Poppler. Inspect the title, results and methods, scan for task and metric terms and review at least one rendered page per work. Check appendices for alternate eligible evaluations. Record a decisive physical page, locator and a short reason under the original scope. Use needs_review if public access, the task, numeric labels or a comparison are unclear. Log contrary evidence before opening the original decisions.\n\nThis is a targeted, unblinded follow-up. It cannot certify that all tables were found. Recompute the work-level sensitivity bounds separately after including these decisions. Every source must match its original digest.\n",
+  "protocolSha256": "765aaec5b0dda561ccb7996f1e476dc9e5c751c0754cc44a6e9495405436a69a",
+  "reviewer": "One Codex agent. Model version, effort and token count unavailable.",
+  "engine": "pypdfium2 5.13.0 / PDFium 153.0.7999.0",
+  "inputSha256": {
+    "plan.json": "a10f4ced91a96e98ec9f4db4427f9119e3f32c1c105be2022c20d44c9fe9a79b",
+    "access.json": "0273e0bdcbf594aa7b73308eab770b9423cbff3673d98d990fd6fa2dd878272a",
+    "readings.json": "cdb4334e743ef180cb497d5476e78c13d3beb51a47a81c10634e68102a701fa3",
+    "resolutions.json": "f96c4f326453a9603a577f635670a54c3c946bba6557f110249f7b4afe5d825a"
+  },
+  "decisionsSha256": "1883d70e3227cd8ce5980de65ac44687c96d12ac7483295b201bbcabfbdeca67",
+  "physicalPages": {
+    "X01": 15,
+    "X02": 6,
+    "X03": 8,
+    "X04": 6,
+    "X05": 13,
+    "X06": 20,
+    "X07": 14,
+    "X08": 6,
+    "X09": 16,
+    "X10": 9,
+    "X11": 6,
+    "X12": 30,
+    "X13": 6,
+    "X14": 39,
+    "X15": 15,
+    "X16": 18,
+    "X17": 29,
+    "X18": 35,
+    "X19": 5,
+    "X20": 10,
+    "X21": 9,
+    "X22": 25,
+    "X23": 24,
+    "X24": 24,
+    "X25": 13,
+    "X26": 22,
+    "X27": 11,
+    "X28": 7,
+    "X29": 26,
+    "X30": 10,
+    "X31": 22,
+    "X32": 11,
+    "X33": 8,
+    "X34": 28,
+    "X35": 3,
+    "X36": 12,
+    "X37": 14,
+    "X38": 47,
+    "X39": 17,
+    "X40": 10,
+    "X41": 26,
+    "X42": 9,
+    "X43": 9,
+    "X44": 14,
+    "X45": 15,
+    "X46": 15,
+    "X47": 20,
+    "X48": 50,
+    "X49": 12,
+    "X50": 23,
+    "X51": 23,
+    "X52": 36,
+    "X53": 6,
+    "X54": 14,
+    "X55": 9,
+    "X56": 22,
+    "X57": 9,
+    "X58": 48,
+    "X59": 24,
+    "X60": 28,
+    "X61": 6,
+    "X62": 17,
+    "X63": 7,
+    "X64": 53,
+    "X65": 35,
+    "X66": 19,
+    "X67": 8,
+    "X68": 13
+  },
+  "corrections": {
+    "X14": {
+      "extraSeparators": {
+        "15": 2
+      },
+      "anchors": {
+        "Table 3": 19,
+        "Table 4": 20
+      }
+    },
+    "X59": {
+      "extraSeparators": {
+        "1": 1
+      },
+      "anchors": {
+        "Table 1": 7
+      }
+    }
+  },
+  "decisions": {
+    "X01": {
+      "decision": "excluded",
+      "page": 7,
+      "panel": "Tables 1 and 2",
+      "category": "target",
+      "reason": "Hit@2 counts legal labels among the top two class predictions. Page 6 defines a multi-label judgment task covering statutes, charges and penalties.",
+      "anchorSha256": "50ffbace6c9450ca615016681dff5f649f14f712b403ea6de4d74c10fff9c9d2",
+      "textSha256": "3d04843ce17a587970bccf2cb63000caa1c328b0f1c7500c75f3af36d2f91670"
+    },
+    "X02": {
+      "decision": "excluded",
+      "page": 3,
+      "panel": "Figure 1 and Section IV",
+      "category": "access",
+      "reason": "The search pipeline uses internal CESGA support tickets. Page 5 describes deployment and qualitative retrieval examples.",
+      "anchorSha256": "69537267222a5cd8429413a6c84052a56faa4b3fdae145cad52104f95f4a4a20",
+      "textSha256": "788ee2f271b062d9708bee9c61a4cd13ae15d2a16cffc2811262bb6faf2d0995"
+    },
+    "X04": {
+      "decision": "excluded",
+      "page": 1,
+      "panel": "Figure 1",
+      "category": "design",
+      "reason": "The proposed intent layer is a design for personalization. The paper describes challenges and opportunities without comparative ranking scores.",
+      "anchorSha256": "713aa8d2c13717a29eec99d919a030e3286b15a3115bb119def65b13ce57c899",
+      "textSha256": "409501099009aa01b5d0b0ba03046d846a4437f46dcabdaba4d9cccbbbbfd5f8"
+    },
+    "X05": {
+      "decision": "excluded",
+      "page": 12,
+      "panel": "Table 1",
+      "category": "design",
+      "reason": "The matrix relates disclosure goals to privacy guarantees in decentralized keyword search. Its entries are qualitative guarantees.",
+      "anchorSha256": "32959c98100af3e1023e98e55b8d93111b09bf9499fc331adaa30d38e047b20d",
+      "textSha256": "fd39b736238051e3786f0ef5092fb286dd2580cccef5cf87dae3e6c9a0610400"
+    },
+    "X08": {
+      "decision": "excluded",
+      "page": 5,
+      "panel": "Tables 1 and 2",
+      "category": "target",
+      "reason": "The measurements describe the coverage and completeness of sections in processed legal decisions.",
+      "anchorSha256": "98549f6c79ee8b1f251c22f28b15671339ae74fe5b74686eac21b53153cd0a28",
+      "textSha256": "984b75efb965f6593a95f4bd716fcee7117b8dc2cbfdbc85ae22b197d988cb80"
+    },
+    "X09": {
+      "decision": "excluded",
+      "page": 12,
+      "panel": "Table 3",
+      "category": "target",
+      "reason": "The comparison measures task completion and effort by participant cohort. Search traces describe behavior during the task.",
+      "anchorSha256": "6de4a9c0c5d265de821c1cdb0d9568fd0873f6fbdaa7258bebb493339b8a380b",
+      "textSha256": "35129cf3768605965501376abd2e4bd6e5b81b0d9560782bbef83d7a8db152b6"
+    },
+    "X10": {
+      "decision": "excluded",
+      "page": 4,
+      "panel": "Table 1",
+      "category": "design",
+      "reason": "The table classifies hierarchical memory systems by construction and retrieval mechanism. It reports no retrieval benchmark.",
+      "anchorSha256": "8d3b4697b37834e04686d43609de58f3ab402cdfdbdaf27abf2c542e84869e40",
+      "textSha256": "e9a048e912027ebc3395af6e0831b06f2793a0de6c29202c85d772a2e96f8fb3"
+    },
+    "X11": {
+      "decision": "excluded",
+      "page": 4,
+      "panel": "Table 1",
+      "category": "target",
+      "reason": "Cosine similarity scores compare generated captions against the reference captions. Retrieval is an input to generation.",
+      "anchorSha256": "65004af2f08711e76069600089dc7018bba3877dd08511824ae360b42bba88ab",
+      "textSha256": "52ed403f58f19954fec8ba3a38f2c0b60da2cf583f13924e7c851711482fee42"
+    },
+    "X12": {
+      "decision": "excluded",
+      "page": 10,
+      "panel": "Table 1",
+      "category": "target",
+      "reason": "The study measures vessel movement and traffic in Tokyo Bay using AIS records.",
+      "anchorSha256": "485c4dc2f30fe6431a795049302e2eec75c8bd032b6889abfe62ce0652e99fc9",
+      "textSha256": "7c420ed319908922951c4227b93efe7a0dbb0ee9e32f45f27497c59e8449b21b"
+    },
+    "X17": {
+      "decision": "excluded",
+      "page": 8,
+      "panel": "Table 1",
+      "category": "target",
+      "reason": "Precision, recall and F1 evaluate extraction of algorithm mentions from scientific text.",
+      "anchorSha256": "9fa39f884a621be7b784796b2cfa229e92afb55478867362f4ed0222896a039c",
+      "textSha256": "f33b0bcf41b52b2eef3ed225148e9dec28113c6142c5b79a9ae091e5292a9b95"
+    },
+    "X18": {
+      "decision": "excluded",
+      "page": 8,
+      "panel": "Table 1 and Section 6",
+      "category": "target",
+      "reason": "The evaluation measures coverage and prediction set width for temporal intervals within videos.",
+      "anchorSha256": "1fef18bdfad1602938328c57d3a1831889c10748a2f8d9406591332bf78055f9",
+      "textSha256": "79e98f741b2f1ebec13b34c4f624af398baaaaf74b5d775eb6d28ba8d1aa2158"
+    },
+    "X19": {
+      "decision": "excluded",
+      "page": 3,
+      "panel": "Table 2",
+      "category": "design",
+      "reason": "The table inventories dashboard and survey management functions in a chat research platform.",
+      "anchorSha256": "54fcace016a28a5eed8e49097c11ece5773bbfffec774318d651baadc900a297",
+      "textSha256": "2cedff0c101d08257a7ab54196c6afefb4d20f5775a9349f464b7febffd80112"
+    },
+    "X21": {
+      "decision": "excluded",
+      "page": 7,
+      "panel": "Figure 2",
+      "category": "target",
+      "reason": "The plotted means measure the strength of claims made in different sections of articles.",
+      "anchorSha256": "bcca1e27f6ab2413e246edbd40a52bfa4f5cd89032b16c95ba32c9531f4633f3",
+      "textSha256": "897cc758ac1367cfbb5ddb60e9f9bc58ac4ba9f2b0ec9a1e672fb25ab25cbcaa"
+    },
+    "X22": {
+      "decision": "excluded",
+      "page": 19,
+      "panel": "Table 6",
+      "category": "target",
+      "reason": "Prompt comparisons measure accuracy when classifying research texts in a subject taxonomy.",
+      "anchorSha256": "6d7b41e3e83a3d2872aa92bd2f3627d2f527eab341634d1c9360a17a9f6238c3",
+      "textSha256": "e8dd1ba713a20b29810fcc638b2c855a2c7b6905685521a89bda94ef41b196ef"
+    },
+    "X24": {
+      "decision": "excluded",
+      "page": 12,
+      "panel": "Tables 3 and 4",
+      "category": "target",
+      "reason": "The experimental groups rate perceived usefulness, control and user experience in a user study.",
+      "anchorSha256": "cc73cf90dbaf1a7c7a204b979b58b6da30bd434a3a632147c82591f5d887247d",
+      "textSha256": "f806308d502e678e276183b69492d6b5b6756569b22bb8528a0698c1e16a4d5d"
+    },
+    "X26": {
+      "decision": "excluded",
+      "page": 12,
+      "panel": "Section 5.4",
+      "category": "target",
+      "reason": "Precision, recall and F1 evaluate binary and multiclass vulnerability labels.",
+      "anchorSha256": "473c1a64924e9e50cbccd794693f5b1dd684336999a2c6947630540db74aab5c",
+      "textSha256": "5ace3edcda385a4e93b1ffda611e798f9e3c1a39e926403070b10eb2d02f6f20"
+    },
+    "X27": {
+      "decision": "excluded",
+      "page": 7,
+      "panel": "Table VII",
+      "category": "target",
+      "reason": "The sensor evaluation measures activity intensity and signal quality. HR denotes heart rate.",
+      "anchorSha256": "6b85bb7845d53a7ae0a4e1dfae9a82e9ad580d6a5d9d69d1034f8353506d5da9",
+      "textSha256": "952dd85d28ec945a5c7fa64a79e8107ef8d4feadfcf5d1b27f79172aa1d7face"
+    },
+    "X30": {
+      "decision": "excluded",
+      "page": 7,
+      "panel": "Figures 3 and 4",
+      "category": "target",
+      "reason": "The topic assignment methods are compared on mapped coverage and agreement across categories.",
+      "anchorSha256": "a23aff0374a0b5c3c44066cdf14aba1e85b53be98183f7a2ddbfdab896628225",
+      "textSha256": "ade9cf6052099d492d44a712eeffb191f01ce7a04611988db79717e316f67d65"
+    },
+    "X35": {
+      "decision": "excluded",
+      "page": 2,
+      "panel": "Table 1",
+      "category": "design",
+      "reason": "The news recommendation libraries are compared by features, dataset support and interface. Mentioned evaluation metrics have no reported baseline scores.",
+      "anchorSha256": "94ff23f8ea9578d7a329c285df47f35ee60b34fb0fb1c71ac6254e6991b3ef30",
+      "textSha256": "4216ad317030c5889df83d22ede81a89eaf45708c3ebf5dde5207529466d03db"
+    },
+    "X37": {
+      "decision": "needs_review",
+      "page": 14,
+      "panel": "Appendix H.5, Table 12",
+      "category": "unclear",
+      "reason": "The table compares ranked schema rows at five cutoffs. The table and paragraph do not identify the test set. Pages 4 and 7 describe private nursing records and an internally evaluated Amazon subset. Public benchmark eligibility is unresolved.",
+      "anchorSha256": "14d9539b5dfb1645d8c11d9abd3d28eec62b714acfe0df740ebdf1723775e334",
+      "textSha256": "9e5ff5a6163a125769efabbc92a27d27588fc2bba0f075457b02077c02c8de08"
+    },
+    "X38": {
+      "decision": "excluded",
+      "page": 13,
+      "panel": "Table 2",
+      "category": "target",
+      "reason": "The scores assess agreement between a model judge and experts on extracted information.",
+      "anchorSha256": "dde9d03f7d677fcd50150fce8b4d091cc5e4e0eb63a783c1bba4a929bd832d9d",
+      "textSha256": "f37f40c6b97f1b9ec1f7a2efafe0b382febc8f25b96f362001e54b26e7c0fd9b"
+    },
+    "X39": {
+      "decision": "excluded",
+      "page": 6,
+      "panel": "Tables 1 and 2",
+      "category": "target",
+      "reason": "The dataset comparison measures video counts, duration, resolution and per-clip properties.",
+      "anchorSha256": "d047a683ab54789346bd9f26e07f901f1d7674c5d0fdea2161f8c5e0a9b3eeec",
+      "textSha256": "f38f81fee7142fbef03ef19d7e8ca5de35e957e31a1d1d41a4a25896615557a0"
+    },
+    "X43": {
+      "decision": "excluded",
+      "page": 6,
+      "panel": "Section 4.1.1",
+      "category": "access",
+      "reason": "The offline QAUC comparison uses Douyin interaction logs. Page 8 reports an online test on the same platform.",
+      "anchorSha256": "53e8aeed0890146db62b31993e25c96538836a2b575b249ea812ae8bd31743b2",
+      "textSha256": "8c73cf507403e7582499933b66c9171f3b1183e1551ea0bd59387a401ae80663"
+    },
+    "X44": {
+      "decision": "excluded",
+      "page": 9,
+      "panel": "Table 3",
+      "category": "target",
+      "reason": "Stopword removal changes classification of judicial decisions by ideology and type.",
+      "anchorSha256": "073fd18ced3a8d2788fe7d9ba7d93d7176cb118e308fd57e32c562b5d41df648",
+      "textSha256": "ccd6b89437a97d2d726e088015e63789431b0e043d00fb46046ce6118c5ff662"
+    },
+    "X46": {
+      "decision": "excluded",
+      "page": 5,
+      "panel": "Table 2",
+      "category": "target",
+      "reason": "The video statistics describe disclosure clarity and affiliate marketing compliance.",
+      "anchorSha256": "98241f582b3e838f0815335c30efb584dbc6f2ed01edaaf5b66ab353c8d1754a",
+      "textSha256": "5313e39fa783f465bc2f5ff4074e82021a5264edef0391b7804866acd50ef115"
+    },
+    "X50": {
+      "decision": "excluded",
+      "page": 14,
+      "panel": "Section 5",
+      "category": "target",
+      "reason": "Precision, recall and F1 measure named entity recognition under different OCR conditions.",
+      "anchorSha256": "3cc1c8f6d42d20d70be0d1172427b685d17c4feead9ab3b56241ed751f09d2d8",
+      "textSha256": "3d6fa5078844bff56c2173ad811ed36e466a97687f9d1effadfdbd2a65534e5b"
+    },
+    "X51": {
+      "decision": "excluded",
+      "page": 14,
+      "panel": "Table 2",
+      "category": "target",
+      "reason": "The rows describe publication patterns of author groups over time.",
+      "anchorSha256": "bb8888020f09fc8d34ec7569e81f36fa6f38036d24ed04255fedbb866f33be5f",
+      "textSha256": "9c4167c858be9751086acfe812735edc478bb003f8c17cc6b5059453be6d744d"
+    },
+    "X55": {
+      "decision": "excluded",
+      "page": 5,
+      "panel": "Section 4.1, Dataset",
+      "category": "access",
+      "reason": "The offline codebook study uses platform traffic. The relative changes on page 6 come from streaming recommendation experiments on that platform.",
+      "anchorSha256": "2bf45baa3bcfe1692e55f0456fbd73c0076f8b70249e6b45686d89ae1069df50",
+      "textSha256": "9aa2dfdb30b34860acf4cbf7d1aaee31d3c9ba090b8821a5c138b6d2d41d446a"
+    },
+    "X57": {
+      "decision": "excluded",
+      "page": 5,
+      "panel": "Tables 1 and 2",
+      "category": "target",
+      "reason": "The scores describe the stability of generated recommendation explanations under perturbations.",
+      "anchorSha256": "81e27dfd83761a9dcb646164c6887345efa3437c14d5416eac60ea4916ce5366",
+      "textSha256": "1a9c62bccd024ca284e6d3d00e60b7b32e65f29e58a96d4d954f80634831db24"
+    },
+    "X58": {
+      "decision": "excluded",
+      "page": 33,
+      "panel": "Tables 11 and 12",
+      "category": "target",
+      "reason": "The model comparisons report inference time and F1 for scientific named entity recognition.",
+      "anchorSha256": "b7ef434574ff520c6378179a5c6b1a1010d17e616fd1402e0bdd13f90b942a75",
+      "textSha256": "f58a3b63955912235eb479ddacf3357f6a0337a20a390a6a8d71f00c54fd64d5"
+    },
+    "X59": {
+      "decision": "excluded",
+      "page": 7,
+      "panel": "Table 1",
+      "category": "target",
+      "reason": "The oracle versus full corpus comparison measures answer correctness, latency, tool calls and cost. The appendix also reports answer accuracy.",
+      "anchorSha256": "e5a4c733752612d6c6e0d7297e65abd7c997d4b56dcf5ddeac8865c0f4143cf9",
+      "textSha256": "a1f9d42d07baf66f850fd120cabe03f98a9eed89f5b8b3618a3d77a6264e4845"
+    },
+    "X60": {
+      "decision": "excluded",
+      "page": 15,
+      "panel": "Tables 5 and 6",
+      "category": "target",
+      "reason": "Embedding models vary between configurations. The metrics evaluate the generated legal answer and expert judgments.",
+      "anchorSha256": "f04ec37aabb72720abb5a0400c33bca3f46fb007852b6cbee38eead8c8876fba",
+      "textSha256": "4614c6a63de36beeb0bca85649ca3f458f91c06c26478de24461ba411d429eba"
+    },
+    "X61": {
+      "decision": "excluded",
+      "page": 4,
+      "panel": "Table 2",
+      "category": "design",
+      "reason": "The validation checks the operation of an instrumentation extension, including recorded events and snapshots.",
+      "anchorSha256": "b71e2484e175d75c1ef1616a338aeb6d8d2f6973527afbafe8f572bfb4176229",
+      "textSha256": "6b6ffc00f528d7341c87797dc6bdd36bbb071ca0631caa4eefaa3b14f2049ee1"
+    },
+    "X64": {
+      "decision": "excluded",
+      "page": 9,
+      "panel": "Figure 3 and Table 3",
+      "category": "target",
+      "reason": "The rankings describe publication counts of OpenStreetMap researchers.",
+      "anchorSha256": "90a25ef040f22afc5364a963d7e25f953ec59f46c6829ff9caac1f8df8af269a",
+      "textSha256": "d11505f41638f7ab0b1d6a1dab4d71b8982e142d9c34cdce10e44b8b0e401a74"
+    },
+    "X65": {
+      "decision": "excluded",
+      "page": 8,
+      "panel": "Table 3",
+      "category": "target",
+      "reason": "The comparison with and without search evaluates verdicts on multimodal claims.",
+      "anchorSha256": "d24fcbd6ebd073a7e55972e53c23e7289b535125ed5fcfb55fbcadf5e0a0d300",
+      "textSha256": "1fa2f831949545afd3620d71b095c8a74664c11cd76dad30779d30bb7ec384af"
+    },
+    "X66": {
+      "decision": "excluded",
+      "page": 12,
+      "panel": "Table 2",
+      "category": "access",
+      "reason": "The qualification-matching task uses an internal component database. The supplemental material statement on page 16 explicitly withholds the data.",
+      "anchorSha256": "f2f86a127edb98bf29ec79c4ae3cdc9555df3cc0bf6601e12eb05bbee2a4583a",
+      "textSha256": "90c0ea9856286fd328b42539b62c2519dbc566ca8ac0dfe09b4410d5771d3bcf"
+    }
+  }
+}

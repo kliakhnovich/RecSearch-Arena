@@ -1,0 +1,182 @@
+[
+  {
+    "key": "N20",
+    "work": "arxiv:2601.20199",
+    "sha256": "6cddc4409b663631520525238fd3d6b9cff163f3fd7d0da1f66c142fa84fb31c",
+    "code": "R01"
+  },
+  {
+    "key": "N01",
+    "work": "arxiv:2606.28340",
+    "sha256": "cee16975f5e86e20b97def4ae99af2bbd354bf606d887a2f13d00877a1a22374",
+    "code": "R02"
+  },
+  {
+    "key": "N16",
+    "work": "arxiv:2601.16882",
+    "sha256": "e46aa9b7381656f91b8dffc4b4bbca173e358f1d81733818e398bacfada13338",
+    "code": "R03"
+  },
+  {
+    "key": "H081",
+    "work": "arxiv:2605.24986",
+    "sha256": "0bbbe3347af1b2abcb3b5ec318c0733bd4f3182a31efe770c23d81611337812c",
+    "code": "R04"
+  },
+  {
+    "key": "H100",
+    "work": "arxiv:2601.14720",
+    "sha256": "c65d2c5402a1b3fe6b3c3aca8de7252d3a8ebe116b6588c35fcea9c8811ed5ff",
+    "code": "R05"
+  },
+  {
+    "key": "H118",
+    "work": "arxiv:2602.18206",
+    "sha256": "eccae7e6005e7e1d678a1809a58a163e0d8050ab9ee4349c3734c425e7cee1ad",
+    "code": "R06"
+  },
+  {
+    "key": "H097",
+    "work": "arxiv:2602.20877",
+    "sha256": "569f906ada9f43bfef50c9ae0d4ed26360c375d361a40d681104fd4fd168a4d8",
+    "code": "R07"
+  },
+  {
+    "key": "H111",
+    "work": "arxiv:2603.11610",
+    "sha256": "b351192b1c5b4b5e941fb01840a2d37c373fdbc703793b38c9dc2143737d6b1a",
+    "code": "R08"
+  },
+  {
+    "key": "N03",
+    "work": "arxiv:2601.02412",
+    "sha256": "d0e093f0919355248d33a3c41b8a43e563d381830ba2ff96cb1aced2a6e80fc3",
+    "code": "R09"
+  },
+  {
+    "key": "N02",
+    "work": "arxiv:2605.12527",
+    "sha256": "8afd7f869a2ed676ea2966daaf21f8d64cee911ebe97147e0719d1f714b85d9e",
+    "code": "R10"
+  },
+  {
+    "key": "N19",
+    "work": "arxiv:2602.19698",
+    "sha256": "8e4f6c5ce5a2ca8628510ef9b9933b36c2d947ac10cfb0b0c4a1b0da53409ab6",
+    "code": "R11"
+  },
+  {
+    "key": "H084",
+    "work": "arxiv:2602.08559",
+    "sha256": "525469ed6c2e8c4959bb723d8963e95123c41102200f97bd2c964199db2a8b91",
+    "code": "R12"
+  },
+  {
+    "key": "N12",
+    "work": "arxiv:2604.15739",
+    "sha256": "23809626f1b2b2615ef3b8177f5e02c321c093484a1ffd98832337df628696f8",
+    "code": "R13"
+  },
+  {
+    "key": "H096",
+    "work": "arxiv:2607.00448",
+    "sha256": "cfbb614a3730532db94defade5605a5a399d825e19f037f97a786b8d4923ecda",
+    "code": "R14"
+  },
+  {
+    "key": "N05",
+    "work": "arxiv:2601.02002",
+    "sha256": "0dcaf38669bbb14c066a44cd8bbedc2b9d0d79358f425437e3b7ec8248437e4c",
+    "code": "R15"
+  },
+  {
+    "key": "N11",
+    "work": "arxiv:2602.10739",
+    "sha256": "c7d861dbec98c9d4b340a89e4364b27a67ca9a8b820664537a7057892cc3edbe",
+    "code": "R16"
+  },
+  {
+    "key": "H094",
+    "work": "arxiv:2601.17057",
+    "sha256": "a02c89931c54d4dae25debe3ed183aaa58564b7971069758d94938f38ec94363",
+    "code": "R17"
+  },
+  {
+    "key": "H023",
+    "work": "arxiv:2603.02653",
+    "sha256": "4c2e150796355f555a46d8ddb5a57e26f99baef10f256a3f62142af37ec635aa",
+    "code": "R18"
+  },
+  {
+    "key": "N13",
+    "work": "arxiv:2607.00010",
+    "sha256": "87874e9f7c3c325d36999265fb07f5b90eb02d8c58edb9e99ac96257ca9f9608",
+    "code": "R19"
+  },
+  {
+    "key": "N18",
+    "work": "arxiv:2602.23982",
+    "sha256": "bf8b14ea162b94015bbbd942af9fcd27c9324c91c13deaaae2f3638363c5cbf3",
+    "code": "R20"
+  },
+  {
+    "key": "N17",
+    "work": "arxiv:2604.16419",
+    "sha256": "395830341b1ed623144dd29cf02c2d1ce32dabcc63cd031d9ed1f0e448de08f1",
+    "code": "R21"
+  },
+  {
+    "key": "N15",
+    "work": "arxiv:2605.15213",
+    "sha256": "8259fba2dc057158627b22f1c820dee5fd58f9e07aad32bb25326b104744733d",
+    "code": "R22"
+  },
+  {
+    "key": "N06",
+    "work": "arxiv:2604.14051",
+    "sha256": "ec0d2f20a0dc36d3ffd0d6aa0b8a836f4df3f040113b955d014f4db49bf3b8e4",
+    "code": "R23"
+  },
+  {
+    "key": "H020",
+    "work": "arxiv:2602.00730",
+    "sha256": "01b56a8b4cdf2d32501f69aa25799548ea5ca20c14080c841aebab7c7edb9889",
+    "code": "R24"
+  },
+  {
+    "key": "N04",
+    "work": "arxiv:2605.29755",
+    "sha256": "a8ea961cd86297e327cf4e9f84088b2387844b18ecbfc8b7a8aafb41e899156e",
+    "code": "R25"
+  },
+  {
+    "key": "N14",
+    "work": "arxiv:2605.01664",
+    "sha256": "6f7ade4eeaeb4a1221a440adc33417b8f50f990e53c2dde89aea94c4906e5fd1",
+    "code": "R26"
+  },
+  {
+    "key": "N08",
+    "work": "arxiv:2603.16088",
+    "sha256": "673f3f8e8f5758d0948efd6fd016c8e38f1aa2167028b6a6afce98d680f7cad1",
+    "code": "R27"
+  },
+  {
+    "key": "N10",
+    "work": "arxiv:2608.02004",
+    "sha256": "ddfd6de67f22af551e0646702d04536b7b81834276ef0a3a2667bcbdeb1a740d",
+    "code": "R28"
+  },
+  {
+    "key": "N07",
+    "work": "arxiv:2601.20848",
+    "sha256": "2d8683c3f53f50e0d1e47c998d838a1d158347c45a82d76b73e19c73194f7a64",
+    "code": "R29"
+  },
+  {
+    "key": "N09",
+    "work": "arxiv:2605.09830",
+    "sha256": "16bd3892f8268cb842cddd8982561f61f7e49439004ac4b4adb3892ba7d8d981",
+    "code": "R30"
+  }
+]

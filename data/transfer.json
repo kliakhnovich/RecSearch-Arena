@@ -1,0 +1,8113 @@
+{
+  "worksHash": "25746e5570265b792a68233a0eba881f82c18857a9de1dfe7bf565244ac0c12c",
+  "pdf": {
+    "candidates": [
+      "cikm25-039edf8b3cd8ef",
+      "cikm25-0a20177692fe51",
+      "cikm25-15d4c49289952d",
+      "cikm25-4c177e491a41a4",
+      "cikm25-52116e9772c1a9",
+      "cikm25-61442fe923e370",
+      "cikm25-8d00c2f9aa28de",
+      "cikm25-ae2ccebec0b95f",
+      "cikm25-cd245589d33a1f",
+      "cikm25-de0d36af20d5d8",
+      "cikm25-de59591207aaef",
+      "cikm25-e125268507286d",
+      "recsys24-ddc3012da04180",
+      "recsys24-ebab9f86c54b5d",
+      "sigir25-087d1afa088c1c",
+      "sigir25-0a260fb5961d85",
+      "sigir25-1bd254ef72f014",
+      "sigir25-20dc4195eef885",
+      "sigir25-2d95a46873c646",
+      "sigir25-2dd2380bcf1b2d",
+      "sigir25-32c6d321d80baa",
+      "sigir25-3312fdd1510efc",
+      "sigir25-3cc59e7bd3bb9a",
+      "sigir25-3d537be225374f",
+      "sigir25-4251426cde1526",
+      "sigir25-60ce492a7b56c7",
+      "sigir25-8436f68beae73e",
+      "sigir25-9808028717916b",
+      "sigir25-d12556932cfa78",
+      "sigir25-dffc82125ee79c",
+      "sigir25-fc2cf5566a71fd",
+      "wsdm25-2cb4c28e7ae388",
+      "wsdm25-74fd7e7790b0e9",
+      "wsdm25-d39190c4fe6363",
+      "wsdm25-db0c2d727adc92",
+      "wsdm25-efac448dae6c6d",
+      "www26-3b63ef7c18e33c",
+      "www26-73320aa16cbc76"
+    ],
+    "sample": [
+      {
+        "id": "sigir25-1bd254ef72f014",
+        "url": "https://arxiv.org/pdf/2508.05352v1#page=7",
+        "ref": "2508.05352v1",
+        "sha256": "a5931f8adb1a1f99bfb7bec306540f434fa82e87a80670e8b62d42b6a79ad617",
+        "title": "Multi-Modal Multi-Behavior Sequential Recommendation with Conditional Diffusion-Based Feature Denoising",
+        "doi": "10.1145/3726302.3730044",
+        "fragment": 7,
+        "table": 2,
+        "datasets": [
+          "Rec-Tmal",
+          "Kuaishou"
+        ],
+        "setting": "Table 2 main evaluation including both method families",
+        "methods": [
+          "GRU4Rec",
+          "SASRec",
+          "BERT4Rec",
+          "STOSA",
+          "SSDRec",
+          "MISSRec"
+        ],
+        "addresses": [
+          [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              13,
+              7
+            ]
+          ],
+          [
+            [
+              15,
+              1
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              15,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0431",
+            "0.0492",
+            "0.0021",
+            "0.0103"
+          ],
+          [
+            "0.0578",
+            "0.0635",
+            "0.0083",
+            "0.0141"
+          ],
+          [
+            "0.0964",
+            "0.1078",
+            "0.0494",
+            "0.0549"
+          ],
+          [
+            "0.1370",
+            "0.1420",
+            "0.0908",
+            "0.1135"
+          ],
+          [
+            "0.1637",
+            "0.1680",
+            "0.1151",
+            "0.1198"
+          ],
+          [
+            "0.1601",
+            "0.1623",
+            "0.1120",
+            "0.1186"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "ecd8c8fa49aee8bdc06bacd98d8d3ff77f777c950616ba20f1461782094538fb"
+      },
+      {
+        "id": "wsdm25-efac448dae6c6d",
+        "url": "https://arxiv.org/pdf/2408.12153v1#page=9",
+        "ref": "2408.12153v1",
+        "sha256": "d630add9c761aa9e2f3f9bc3a92026a6a7d3f212777fc9dc4bfe63cf7fc62f5e",
+        "title": "DimeRec: A Unified Framework for Enhanced Sequential Recommendation via Generative Diffusion Models",
+        "doi": "10.1145/3701551.3703555",
+        "fragment": 9,
+        "table": 1,
+        "datasets": [
+          "YooChoose",
+          "KuaiRec"
+        ],
+        "setting": "Percent means, excluding deviations",
+        "methods": [
+          "SASRec",
+          "GRU4Rec",
+          "MIND",
+          "ComiRec",
+          "Mult-VAE",
+          "DreamRec"
+        ],
+        "addresses": [
+          [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              16,
+              6
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              17,
+              6
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              18,
+              6
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              20,
+              2
+            ],
+            [
+              20,
+              6
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              21,
+              2
+            ],
+            [
+              21,
+              6
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "1.38",
+            "1.63",
+            "3.13",
+            "3.47"
+          ],
+          [
+            "1.56",
+            "1.86",
+            "1.85",
+            "2.24"
+          ],
+          [
+            "1.98",
+            "2.27",
+            "1.85",
+            "2.31"
+          ],
+          [
+            "1.39",
+            "1.86",
+            "4.61",
+            "4.61"
+          ],
+          [
+            "1.76",
+            "2.16",
+            "1.88",
+            "2.81"
+          ],
+          [
+            "0.83",
+            "1.24",
+            "4.09",
+            "4.22"
+          ]
+        ],
+        "page": 9,
+        "fragmentSha256": "b2d0670b601847c39520a242c1a6091d1278e6e9c7fe84bc645ea4f47628d3ef"
+      },
+      {
+        "id": "sigir25-4251426cde1526",
+        "url": "https://arxiv.org/pdf/2504.04443v1#page=3",
+        "ref": "2504.04443v1",
+        "sha256": "f66604faacffcf0b7da2b06079c271a777cc25b0c825c7efd3e9f074fa99cc91",
+        "title": "Squeeze and Excitation: A Weighted Graph Contrastive Learning for Collaborative Filtering",
+        "doi": "10.1145/3726302.3730251",
+        "fragment": 3,
+        "table": 1,
+        "datasets": [
+          "Amazon",
+          "Pinterest"
+        ],
+        "setting": "Main benchmark",
+        "methods": [
+          "MF-BPR",
+          "NGCF",
+          "LightGCN",
+          "UltraGCN",
+          "LayerGCN",
+          "FKAN-GCF"
+        ],
+        "addresses": [
+          [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0430",
+            "0.0537",
+            "0.0537",
+            "0.0708"
+          ],
+          [
+            "0.0427",
+            "0.0537",
+            "0.0545",
+            "0.0721"
+          ],
+          [
+            "0.0565",
+            "0.0689",
+            "0.0635",
+            "0.0830"
+          ],
+          [
+            "0.0540",
+            "0.0643",
+            "0.0613",
+            "0.0808"
+          ],
+          [
+            "0.0647",
+            "0.0760",
+            "0.0635",
+            "0.0826"
+          ],
+          [
+            "0.0602",
+            "0.0732",
+            "0.0633",
+            "0.0827"
+          ]
+        ],
+        "page": 3,
+        "fragmentSha256": "9fe8feffbe4b414ef042942a8ea5cc3fb6229766c770adc11085f9922610187a"
+      },
+      {
+        "id": "sigir25-8436f68beae73e",
+        "url": "https://arxiv.org/pdf/2501.15087v2#page=5",
+        "ref": "2501.15087v2",
+        "sha256": "b3adead7e408326d9e32672310b83a9b1e73f2768891df13b4a5de73e9185d99",
+        "title": "Multi-Grained Patch Training for Efficient LLM-based Recommendation",
+        "doi": "10.1145/3726302.3730042",
+        "fragment": 5,
+        "table": 2,
+        "datasets": [
+          "MovieLens-1M",
+          "Goodreads"
+        ],
+        "setting": "Truncated sequence length 100, ignore compression ratio",
+        "methods": [
+          "GRU4Rec",
+          "Caser",
+          "SASRec",
+          "LinRec",
+          "Mamba4Rec",
+          "MoRec"
+        ],
+        "addresses": [
+          [
+            [
+              16,
+              1
+            ],
+            [
+              16,
+              3
+            ],
+            [
+              16,
+              5
+            ],
+            [
+              16,
+              7
+            ]
+          ],
+          [
+            [
+              17,
+              1
+            ],
+            [
+              17,
+              3
+            ],
+            [
+              17,
+              5
+            ],
+            [
+              17,
+              7
+            ]
+          ],
+          [
+            [
+              18,
+              1
+            ],
+            [
+              18,
+              3
+            ],
+            [
+              18,
+              5
+            ],
+            [
+              18,
+              7
+            ]
+          ],
+          [
+            [
+              19,
+              1
+            ],
+            [
+              19,
+              3
+            ],
+            [
+              19,
+              5
+            ],
+            [
+              19,
+              7
+            ]
+          ],
+          [
+            [
+              20,
+              1
+            ],
+            [
+              20,
+              3
+            ],
+            [
+              20,
+              5
+            ],
+            [
+              20,
+              7
+            ]
+          ],
+          [
+            [
+              21,
+              1
+            ],
+            [
+              21,
+              3
+            ],
+            [
+              21,
+              5
+            ],
+            [
+              21,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0298",
+            "0.0419",
+            "0.0219",
+            "0.0267"
+          ],
+          [
+            "0.0180",
+            "0.0262",
+            "0.0057",
+            "0.0083"
+          ],
+          [
+            "0.0286",
+            "0.0397",
+            "0.0229",
+            "0.0271"
+          ],
+          [
+            "0.0296",
+            "0.0407",
+            "0.0125",
+            "0.0161"
+          ],
+          [
+            "0.0303",
+            "0.0421",
+            "0.0146",
+            "0.0188"
+          ],
+          [
+            "0.0164",
+            "0.0233",
+            "0.0061",
+            "0.0089"
+          ]
+        ],
+        "page": 5,
+        "fragmentSha256": "8babe67e8f5733dca5ee71641adbb4ad95fc9415e903a7aa743eaab155cfc1c9"
+      },
+      {
+        "id": "cikm25-de59591207aaef",
+        "url": "https://arxiv.org/pdf/2510.04239v1#page=7",
+        "ref": "2510.04239v1",
+        "sha256": "e8702278558d2e3b4d4ac3a189581256e846c7a87d66f4414356d9b40cea6f9f",
+        "title": "Empowering Denoising Sequential Recommendation with Large Language Model Embeddings",
+        "doi": "10.1145/3746252.3761427",
+        "fragment": 10,
+        "table": 2,
+        "datasets": [
+          "Beauty",
+          "Sports"
+        ],
+        "setting": "GRU4Rec backbone",
+        "methods": [
+          "base",
+          "HSD",
+          "SSDRec",
+          "IADSR"
+        ],
+        "addresses": [
+          [
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              28,
+              4
+            ],
+            [
+              28,
+              5
+            ]
+          ],
+          [
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              29,
+              4
+            ],
+            [
+              29,
+              5
+            ]
+          ],
+          [
+            [
+              10,
+              4
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              31,
+              4
+            ],
+            [
+              31,
+              5
+            ]
+          ],
+          [
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              32,
+              4
+            ],
+            [
+              32,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0144",
+            "0.0169",
+            "0.0048",
+            "0.0060"
+          ],
+          [
+            "0.0185",
+            "0.0234",
+            "0.0099",
+            "0.0129"
+          ],
+          [
+            "0.0181",
+            "0.0229",
+            "0.0107",
+            "0.0137"
+          ],
+          [
+            "0.0244",
+            "0.0267",
+            "0.0122",
+            "0.0148"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "1d285e5c8119c37765882c121bc2ed1968295c7d1742720dc0796c105266328f"
+      },
+      {
+        "id": "sigir25-dffc82125ee79c",
+        "url": "https://arxiv.org/pdf/2504.09428v3",
+        "ref": "2504.09428v3",
+        "sha256": "538db94dc7a09c929bd16eba4db1c0cf56c5c919ca257bc74c1ffa0999100263",
+        "title": "FROG: Effective Friend Recommendation in Online Games via Modality-aware User Preferences",
+        "doi": "10.1145/3726302.3730198",
+        "exclude": "Table 3 compares two games at Tencent. Neither dataset is identified as a public benchmark."
+      },
+      {
+        "id": "sigir25-2d95a46873c646",
+        "url": "https://arxiv.org/pdf/2504.05694v2#page=6",
+        "ref": "2504.05694v2",
+        "sha256": "c1bdd7600657da17d1d4254974d85ca62430b95fc695639da7e03ad52994ff85",
+        "title": "Large Language Models Enhanced Hyperbolic Space Recommender Systems",
+        "doi": "10.1145/3726302.3730019",
+        "fragment": 6,
+        "table": 3,
+        "datasets": [
+          "Toys",
+          "Sports"
+        ],
+        "setting": "HGCF backbone, omit structural-only and semantic-only components",
+        "methods": [
+          "Base",
+          "HyperLLM"
+        ],
+        "addresses": [
+          [
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0489",
+            "0.0578",
+            "0.0308",
+            "0.0377"
+          ],
+          [
+            "0.0639",
+            "0.0759",
+            "0.0394",
+            "0.0482"
+          ]
+        ],
+        "page": 6,
+        "fragmentSha256": "8045d27c730dccf6b6c9a253c5803d8f842d2bbd9da72b596918cdcec04ad366"
+      },
+      {
+        "id": "sigir25-3312fdd1510efc",
+        "url": "https://arxiv.org/pdf/2504.04452v2#page=6",
+        "ref": "2504.04452v2",
+        "sha256": "5b96a7e03a909c811d300a8e63a4a0cabe3e9b6720de61a2ea5b83d361bc2fef",
+        "title": "COHESION: Composite Graph Convolutional Network with Dual-Stage Fusion for Multimodal Recommendation",
+        "doi": "10.1145/3726302.3729927",
+        "fragment": 6,
+        "table": 3,
+        "datasets": [
+          "Baby",
+          "Sports"
+        ],
+        "setting": "Table 1 has one dataset. Table 3 compares the same methods on three.",
+        "methods": [
+          "MF-BPR",
+          "LightGCN",
+          "SimGCL",
+          "LayerGCN",
+          "VBPR",
+          "MMGCN"
+        ],
+        "addresses": [
+          [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0192",
+            "0.0249",
+            "0.0241",
+            "0.0298"
+          ],
+          [
+            "0.0257",
+            "0.0328",
+            "0.0311",
+            "0.0387"
+          ],
+          [
+            "0.0273",
+            "0.0350",
+            "0.0327",
+            "0.0414"
+          ],
+          [
+            "0.0281",
+            "0.0355",
+            "0.0323",
+            "0.0406"
+          ],
+          [
+            "0.0223",
+            "0.0284",
+            "0.0307",
+            "0.0384"
+          ],
+          [
+            "0.0200",
+            "0.0261",
+            "0.0193",
+            "0.0254"
+          ]
+        ],
+        "page": 6,
+        "fragmentSha256": "2149293490aaf80c5b9df21845648b2a3a64948deba590fb9cdac49c37df75e2"
+      },
+      {
+        "id": "cikm25-0a20177692fe51",
+        "url": "https://arxiv.org/pdf/2508.13500v2#page=4",
+        "ref": "2508.13500v2",
+        "sha256": "55e0473ddd4c099b43087839bfb2c396c6e06dd7a6a34c8fa45dabe2a3fb271c",
+        "title": "LLM-Enhanced Linear Autoencoders for Recommendation",
+        "doi": "10.1145/3746252.3760952",
+        "fragment": 4,
+        "table": 2,
+        "datasets": [
+          "Games",
+          "Toys"
+        ],
+        "setting": "Interaction features only, both nonlinear and linear families",
+        "methods": [
+          "LightGCN",
+          "SimGCL",
+          "EASE",
+          "GF-CF",
+          "BSPM",
+          "SGFCF"
+        ],
+        "addresses": [
+          [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              7
+            ]
+          ],
+          [
+            [
+              23,
+              2
+            ],
+            [
+              23,
+              3
+            ],
+            [
+              23,
+              6
+            ],
+            [
+              23,
+              7
+            ]
+          ],
+          [
+            [
+              24,
+              2
+            ],
+            [
+              24,
+              3
+            ],
+            [
+              24,
+              6
+            ],
+            [
+              24,
+              7
+            ]
+          ],
+          [
+            [
+              26,
+              2
+            ],
+            [
+              26,
+              3
+            ],
+            [
+              26,
+              6
+            ],
+            [
+              26,
+              7
+            ]
+          ],
+          [
+            [
+              27,
+              2
+            ],
+            [
+              27,
+              3
+            ],
+            [
+              27,
+              6
+            ],
+            [
+              27,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0799",
+            "0.0997",
+            "0.0281",
+            "0.0359"
+          ],
+          [
+            "0.0831",
+            "0.1037",
+            "0.0338",
+            "0.0419"
+          ],
+          [
+            "0.0972",
+            "0.1172",
+            "0.0562",
+            "0.0645"
+          ],
+          [
+            "0.0999",
+            "0.1195",
+            "0.0569",
+            "0.0663"
+          ],
+          [
+            "0.1017",
+            "0.1218",
+            "0.0578",
+            "0.0666"
+          ],
+          [
+            "0.1072",
+            "0.1285",
+            "0.0587",
+            "0.0685"
+          ]
+        ],
+        "page": 4,
+        "fragmentSha256": "2e73585d1b750d5a5b5174acaa7f56e838ef5ee110db52125efbbd51763eca5b"
+      },
+      {
+        "id": "sigir25-3d537be225374f",
+        "url": "https://arxiv.org/pdf/2505.13974v1#page=7",
+        "ref": "2505.13974v1",
+        "sha256": "465ee99d070a0cbc5cbe61616038aa53354e672a9af5f770137303acd3722f8e",
+        "title": "DIFF: Dual Side-Information Filtering and Fusion for Sequential Recommendation",
+        "doi": "10.1145/3726302.3729948",
+        "fragment": 7,
+        "table": 2,
+        "datasets": [
+          "Yelp",
+          "Beauty"
+        ],
+        "setting": "Main table, distinguish side-information variants",
+        "methods": [
+          "SASRec",
+          "DuoRec",
+          "FMLPRec",
+          "BSARec",
+          "GRU4Rec_F",
+          "SASRec_F"
+        ],
+        "addresses": [
+          [
+            [
+              12,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              18,
+              0
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              18,
+              2
+            ]
+          ],
+          [
+            [
+              12,
+              3
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              17,
+              3
+            ],
+            [
+              18,
+              3
+            ]
+          ],
+          [
+            [
+              12,
+              4
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          [
+            [
+              12,
+              5
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              17,
+              5
+            ],
+            [
+              18,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0383",
+            "0.0451",
+            "0.0424",
+            "0.0511"
+          ],
+          [
+            "0.0385",
+            "0.0455",
+            "0.0448",
+            "0.0538"
+          ],
+          [
+            "0.0424",
+            "0.0506",
+            "0.0426",
+            "0.0522"
+          ],
+          [
+            "0.0423",
+            "0.0503",
+            "0.0437",
+            "0.0535"
+          ],
+          [
+            "0.0213",
+            "0.0280",
+            "0.0380",
+            "0.0458"
+          ],
+          [
+            "0.0225",
+            "0.0293",
+            "0.0468",
+            "0.0549"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "d866f9f96d70b641bcd2aa79822eaf6b3ced4c5fd16f680b87b077179e521025"
+      },
+      {
+        "id": "cikm25-4c177e491a41a4",
+        "url": "https://arxiv.org/pdf/2508.13670v1#page=6",
+        "ref": "2508.13670v1",
+        "sha256": "0cee5020bdbb6481adae2158766672b764da18c1b771de395f5ebddd4c8c5849",
+        "title": "MUFFIN: Mixture of User-Adaptive Frequency Filtering for Sequential Recommendation",
+        "doi": "10.1145/3746252.3761190",
+        "fragment": 6,
+        "table": 2,
+        "datasets": [
+          "Beauty",
+          "Toys"
+        ],
+        "setting": "Main sequential evaluation",
+        "methods": [
+          "GRU4Rec",
+          "SASRec",
+          "BERT4Rec",
+          "DuoRec",
+          "FMLPRec",
+          "FEARec"
+        ],
+        "addresses": [
+          [
+            [
+              11,
+              0
+            ],
+            [
+              12,
+              0
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              18,
+              1
+            ],
+            [
+              19,
+              1
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          [
+            [
+              11,
+              3
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              18,
+              3
+            ],
+            [
+              19,
+              3
+            ]
+          ],
+          [
+            [
+              11,
+              4
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              18,
+              4
+            ],
+            [
+              19,
+              4
+            ]
+          ],
+          [
+            [
+              11,
+              5
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              18,
+              5
+            ],
+            [
+              19,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0333",
+            "0.0403",
+            "0.0290",
+            "0.0347"
+          ],
+          [
+            "0.0418",
+            "0.0505",
+            "0.0440",
+            "0.0522"
+          ],
+          [
+            "0.0280",
+            "0.0333",
+            "0.0271",
+            "0.0313"
+          ],
+          [
+            "0.0446",
+            "0.0535",
+            "0.0483",
+            "0.0571"
+          ],
+          [
+            "0.0424",
+            "0.0521",
+            "0.0441",
+            "0.0534"
+          ],
+          [
+            "0.0451",
+            "0.0545",
+            "0.0490",
+            "0.0576"
+          ]
+        ],
+        "page": 6,
+        "fragmentSha256": "753ad396d9de3cd40a4594d7a5f5181338972d68377e9de83f740eec98d0637e"
+      },
+      {
+        "id": "cikm25-61442fe923e370",
+        "url": "https://arxiv.org/pdf/2508.08042v1#page=4",
+        "ref": "2508.08042v1",
+        "sha256": "222e5538d792db3d1b6a442a70197e5879313c330bd248285d7c2f23ccfab36d",
+        "title": "Multi-modal Adaptive Mixture of Experts for Cold-start Recommendation",
+        "doi": "10.1145/3746252.3760837",
+        "fragment": 4,
+        "table": 1,
+        "datasets": [
+          "Amazon Baby",
+          "Amazon Clothing"
+        ],
+        "setting": "Cold-start Amazon benchmarks",
+        "methods": [
+          "MTPR",
+          "AlignRec",
+          "MetaEmbed",
+          "DropoutNet",
+          "CLCRec",
+          "GAR"
+        ],
+        "addresses": [
+          [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0066",
+            "0.0097",
+            "0.0110",
+            "0.0153"
+          ],
+          [
+            "0.0107",
+            "0.0166",
+            "0.0234",
+            "0.0298"
+          ],
+          [
+            "0.0132",
+            "0.0187",
+            "0.0188",
+            "0.0256"
+          ],
+          [
+            "0.0083",
+            "0.0122",
+            "0.0091",
+            "0.0125"
+          ],
+          [
+            "0.0136",
+            "0.0180",
+            "0.0181",
+            "0.0221"
+          ],
+          [
+            "0.0057",
+            "0.0090",
+            "0.0206",
+            "0.0276"
+          ]
+        ],
+        "page": 4,
+        "fragmentSha256": "f7ccb6630d4c0302578b4424c3aee9086a5f40dfd16c362fb14697af41ddd391"
+      },
+      {
+        "id": "cikm25-039edf8b3cd8ef",
+        "url": "https://arxiv.org/pdf/2509.02017v1#page=7",
+        "ref": "2509.02017v1",
+        "sha256": "1f851837ab46c505995953ad30a8d17915fdc8d61c3f7a4b6653a82230ae4328",
+        "title": "Empowering Large Language Model for Sequential Recommendation via Multimodal Embeddings and Semantic IDs",
+        "doi": "10.1145/3746252.3761169",
+        "fragment": 7,
+        "table": 3,
+        "datasets": [
+          "Beauty",
+          "Toys & Games"
+        ],
+        "setting": "Main performance table",
+        "methods": [
+          "SASRec",
+          "E4SRec",
+          "ME",
+          "Concat",
+          "Concat&MLP",
+          "CTRL-MM"
+        ],
+        "addresses": [
+          [
+            [
+              12,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              20,
+              1
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              20,
+              2
+            ]
+          ],
+          [
+            [
+              12,
+              3
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              19,
+              3
+            ],
+            [
+              20,
+              3
+            ]
+          ],
+          [
+            [
+              12,
+              4
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              20,
+              4
+            ]
+          ],
+          [
+            [
+              12,
+              5
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              19,
+              5
+            ],
+            [
+              20,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0310",
+            "0.0392",
+            "0.0422",
+            "0.0500"
+          ],
+          [
+            "0.0456",
+            "0.0527",
+            "0.0501",
+            "0.0566"
+          ],
+          [
+            "0.0473",
+            "0.0538",
+            "0.0509",
+            "0.0582"
+          ],
+          [
+            "0.0440",
+            "0.0519",
+            "0.0525",
+            "0.0592"
+          ],
+          [
+            "0.0484",
+            "0.0571",
+            "0.0524",
+            "0.0602"
+          ],
+          [
+            "0.0515",
+            "0.0602",
+            "0.0503",
+            "0.0586"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "1f0a8415812ccd84f0a35c4bd113a6fa744b4061555be212fc2bc7b18c5e89c2"
+      },
+      {
+        "id": "sigir25-fc2cf5566a71fd",
+        "url": "https://arxiv.org/pdf/2409.05872v1",
+        "ref": "2409.05872v1",
+        "sha256": "050ae9590dd1d6b164b20e25f33321e1c54334d81a7b27742399c28679c77ac7",
+        "title": "CSRec: Rethinking Sequential Recommendation from A Causal Perspective.",
+        "doi": "10.1145/3726302.3729940",
+        "exclude": "Tables 1 and 2 have one dataset each and different method lists. No within-table dataset contrast."
+      },
+      {
+        "id": "wsdm25-db0c2d727adc92",
+        "url": "https://arxiv.org/pdf/2412.14978v1#page=6",
+        "ref": "2412.14978v1",
+        "sha256": "247d69c436ea9b5c12b8fdd7ad6c910ffa58ec9a09087f67b7ce18c97743936e",
+        "title": "Spectrum-based Modality Representation Fusion Graph Convolutional Network for Multi-modal Recommendation",
+        "doi": "10.1145/3701551.3703561",
+        "fragment": 6,
+        "table": 2,
+        "datasets": [
+          "Baby",
+          "Sports"
+        ],
+        "setting": "Main table, general and multimodal baselines",
+        "methods": [
+          "BPR",
+          "LightGCN",
+          "VBPR",
+          "MMGCN",
+          "GRCN",
+          "SLMRec"
+        ],
+        "addresses": [
+          [
+            [
+              12,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              18,
+              0
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              18,
+              2
+            ]
+          ],
+          [
+            [
+              12,
+              3
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              17,
+              3
+            ],
+            [
+              18,
+              3
+            ]
+          ],
+          [
+            [
+              12,
+              4
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          [
+            [
+              12,
+              5
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              17,
+              5
+            ],
+            [
+              18,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0207",
+            "0.0263",
+            "0.0232",
+            "0.0288"
+          ],
+          [
+            "0.0246",
+            "0.0317",
+            "0.0300",
+            "0.0376"
+          ],
+          [
+            "0.0223",
+            "0.0284",
+            "0.0307",
+            "0.0384"
+          ],
+          [
+            "0.0223",
+            "0.0286",
+            "0.0204",
+            "0.0266"
+          ],
+          [
+            "0.0288",
+            "0.0365",
+            "0.0325",
+            "0.0406"
+          ],
+          [
+            "0.0296",
+            "0.0371",
+            "0.0374",
+            "0.0462"
+          ]
+        ],
+        "page": 6,
+        "fragmentSha256": "90f0c12bb06831e31918645464d17ea952581cc6670f0b43bb3971efc5947440"
+      },
+      {
+        "id": "sigir25-9808028717916b",
+        "url": "https://arxiv.org/pdf/2504.10113v1#page=7",
+        "ref": "2504.10113v1",
+        "sha256": "ec15f7b11f7da5dfcf12c5f575c1d676a5359dd1fa100e1d6c944a4294d81c6c",
+        "title": "Unveiling Contrastive Learning's Capability of Neighborhood Aggregation for Collaborative Filtering",
+        "doi": "10.1145/3726302.3730111",
+        "fragment": 7,
+        "table": 5,
+        "datasets": [
+          "Douban-book",
+          "Tmall"
+        ],
+        "setting": "Main table, ignore venue and year",
+        "methods": [
+          "BPR-MF",
+          "Mult-VAE",
+          "NGCF",
+          "LightGCN",
+          "SGL",
+          "NCL"
+        ],
+        "addresses": [
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              13,
+              7
+            ]
+          ],
+          [
+            [
+              14,
+              1
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              14,
+              7
+            ]
+          ],
+          [
+            [
+              15,
+              1
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              15,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.1079",
+            "0.1147",
+            "0.0287",
+            "0.0400"
+          ],
+          [
+            "0.1532",
+            "0.1604",
+            "0.0423",
+            "0.0552"
+          ],
+          [
+            "0.1137",
+            "0.1215",
+            "0.0351",
+            "0.0465"
+          ],
+          [
+            "0.1359",
+            "0.1404",
+            "0.0406",
+            "0.0530"
+          ],
+          [
+            "0.1558",
+            "0.1585",
+            "0.0434",
+            "0.0556"
+          ],
+          [
+            "0.1485",
+            "0.1539",
+            "0.0429",
+            "0.0553"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "80c239772413c2231262ee7cb5ebf7ceb04d3f8bdf01b757d6659682c33d82d9"
+      },
+      {
+        "id": "recsys24-ddc3012da04180",
+        "url": "https://arxiv.org/pdf/2407.19886v1#page=7",
+        "ref": "2407.19886v1",
+        "sha256": "9e4e699513d45d85031162ecfe240e8f5f589e2432d50528fed38ee56aee29df",
+        "title": "A Unified Graph Transformer for Overcoming Isolations in Multi-modal Recommendation",
+        "doi": "10.1145/3640457.3688096",
+        "fragment": 7,
+        "table": 2,
+        "datasets": [
+          "Sports",
+          "Clothing"
+        ],
+        "setting": "Main multimodal evaluation",
+        "methods": [
+          "VBPR",
+          "MMGCN",
+          "MMGCL",
+          "SLMRec",
+          "LATTICE",
+          "BM3"
+        ],
+        "addresses": [
+          [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0280",
+            "0.0349",
+            "0.0226",
+            "0.0277"
+          ],
+          [
+            "0.0154",
+            "0.0201",
+            "0.0077",
+            "0.0100"
+          ],
+          [
+            "0.0351",
+            "0.0428",
+            "0.0227",
+            "0.0277"
+          ],
+          [
+            "0.0341",
+            "0.0417",
+            "0.0238",
+            "0.0287"
+          ],
+          [
+            "0.0334",
+            "0.0424",
+            "0.0280",
+            "0.0336"
+          ],
+          [
+            "0.0350",
+            "0.0438",
+            "0.0305",
+            "0.0358"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "ed3158a1699154ddeeadae22361fa842385d25938e6413b5ff0a55c031a840ba"
+      },
+      {
+        "id": "sigir25-d12556932cfa78",
+        "url": "https://arxiv.org/pdf/2504.19218v2#page=6",
+        "ref": "2504.19218v2",
+        "sha256": "661d320a09790409cdc53ca2b176bf978e350add0375c4ac480b32c901911926",
+        "title": "AlphaFuse: Learn ID Embeddings for Sequential Recommendation in Null Space of Language Embeddings",
+        "doi": "10.1145/3726302.3729894",
+        "fragment": 8,
+        "table": 2,
+        "datasets": [
+          "Movies",
+          "Toys"
+        ],
+        "setting": "Cold-start users, SASRec backbone, exclude MRR",
+        "methods": [
+          "Base",
+          "MoRec",
+          "UniSRec",
+          "WhitenRec",
+          "RLMRec-Con",
+          "RLMRec-Gen"
+        ],
+        "addresses": [
+          [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              10,
+              6
+            ]
+          ],
+          [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              6
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              12,
+              6
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              13,
+              6
+            ]
+          ],
+          [
+            [
+              14,
+              0
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              14,
+              4
+            ],
+            [
+              14,
+              6
+            ]
+          ],
+          [
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              16,
+              6
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0338",
+            "0.0429",
+            "0.0255",
+            "0.0321"
+          ],
+          [
+            "0.0154",
+            "0.0205",
+            "0.0114",
+            "0.0146"
+          ],
+          [
+            "0.0232",
+            "0.0303",
+            "0.0271",
+            "0.0311"
+          ],
+          [
+            "0.0168",
+            "0.0223",
+            "0.0258",
+            "0.0304"
+          ],
+          [
+            "0.0346",
+            "0.0441",
+            "0.0266",
+            "0.0304"
+          ],
+          [
+            "0.0355",
+            "0.0449",
+            "0.0303",
+            "0.0347"
+          ]
+        ],
+        "page": 6,
+        "fragmentSha256": "34bdbad02c5952eb5084a7e903e98922ffb82c0c17dcaa7c4f1b700148939411"
+      },
+      {
+        "id": "sigir25-087d1afa088c1c",
+        "url": "https://arxiv.org/pdf/2504.07363v2#page=7",
+        "ref": "2504.07363v2",
+        "sha256": "06326892684eca78a7f7dfeefde24b7cd97c4a73453e65404225f2294ad155eb",
+        "title": "Towards Distribution Matching between Collaborative and Language Spaces for Generative Recommendation",
+        "doi": "10.1145/3726302.3730098",
+        "fragment": 7,
+        "table": 2,
+        "datasets": [
+          "Amazon-Book",
+          "Yelp"
+        ],
+        "setting": "Mult-VAE backbone with three distribution matching alternatives",
+        "methods": [
+          "Base",
+          "DMRec-G",
+          "DMRec-C",
+          "DMRec-M"
+        ],
+        "addresses": [
+          [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              12,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0771",
+            "0.0936",
+            "0.0593",
+            "0.0751"
+          ],
+          [
+            "0.0795",
+            "0.0960",
+            "0.0612",
+            "0.0775"
+          ],
+          [
+            "0.0802",
+            "0.0971",
+            "0.0625",
+            "0.0792"
+          ],
+          [
+            "0.0812",
+            "0.0979",
+            "0.0618",
+            "0.0785"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "016c2e4975af1acbd96d2ae89be1cebd548de6849f81799c6cde6295f61bcfe8"
+      },
+      {
+        "id": "wsdm25-2cb4c28e7ae388",
+        "url": "https://arxiv.org/pdf/2411.01457v2#page=6",
+        "ref": "2411.01457v2",
+        "sha256": "766e6a31069cc87d662490c6e8571792568d69e6e068e15679c53f77c929ce57",
+        "title": "Facet-Aware Multi-Head Mixture-of-Experts Model for Sequential Recommendation",
+        "doi": "10.1145/3701551.3703552",
+        "fragment": 6,
+        "table": 2,
+        "datasets": [
+          "Beauty",
+          "Sports"
+        ],
+        "setting": "Main top-k recommendation table",
+        "methods": [
+          "GRU4Rec",
+          "SASRec",
+          "BERT4Rec",
+          "CORE",
+          "CL4SRec",
+          "ICLRec"
+        ],
+        "addresses": [
+          [
+            [
+              11,
+              0
+            ],
+            [
+              12,
+              0
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              18,
+              1
+            ],
+            [
+              19,
+              1
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          [
+            [
+              11,
+              3
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              18,
+              3
+            ],
+            [
+              19,
+              3
+            ]
+          ],
+          [
+            [
+              11,
+              4
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              18,
+              4
+            ],
+            [
+              19,
+              4
+            ]
+          ],
+          [
+            [
+              11,
+              5
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              18,
+              5
+            ],
+            [
+              19,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0342",
+            "0.0410",
+            "0.0178",
+            "0.0225"
+          ],
+          [
+            "0.0400",
+            "0.0474",
+            "0.0205",
+            "0.0256"
+          ],
+          [
+            "0.0419",
+            "0.0502",
+            "0.0212",
+            "0.0265"
+          ],
+          [
+            "0.0271",
+            "0.0373",
+            "0.0134",
+            "0.0201"
+          ],
+          [
+            "0.0521",
+            "0.0601",
+            "0.0287",
+            "0.0344"
+          ],
+          [
+            "0.0562",
+            "0.0646",
+            "0.0317",
+            "0.0370"
+          ]
+        ],
+        "page": 6,
+        "fragmentSha256": "60c8e4554f12e7e193ed6ca9e517ecef4befdade28450ae6cadc5860cc327264"
+      },
+      {
+        "id": "cikm25-52116e9772c1a9",
+        "url": "https://arxiv.org/pdf/2509.09114v1#page=7",
+        "ref": "2509.09114v1",
+        "sha256": "d5673f05b2f313ca492726bfa86f52a4c1e35ff79dc337562175a08b14c051f3",
+        "title": "Modality Alignment with Multi-scale Bilateral Attention for Multimodal Recommendation",
+        "doi": "10.1145/3746252.3761222",
+        "fragment": 7,
+        "table": 2,
+        "datasets": [
+          "Baby",
+          "Sports"
+        ],
+        "setting": "Main table, general and multimodal baselines",
+        "methods": [
+          "BPR",
+          "LightGCN",
+          "VBPR",
+          "MMGCN",
+          "GRCN",
+          "SLMRec"
+        ],
+        "addresses": [
+          [
+            [
+              14,
+              0
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          [
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          [
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              20,
+              2
+            ],
+            [
+              21,
+              2
+            ]
+          ],
+          [
+            [
+              14,
+              3
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              20,
+              3
+            ],
+            [
+              21,
+              3
+            ]
+          ],
+          [
+            [
+              14,
+              4
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              20,
+              4
+            ],
+            [
+              21,
+              4
+            ]
+          ],
+          [
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              20,
+              5
+            ],
+            [
+              21,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0214",
+            "0.0263",
+            "0.0232",
+            "0.0288"
+          ],
+          [
+            "0.0246",
+            "0.0317",
+            "0.0300",
+            "0.0376"
+          ],
+          [
+            "0.0223",
+            "0.0284",
+            "0.0307",
+            "0.0384"
+          ],
+          [
+            "0.0223",
+            "0.0286",
+            "0.0204",
+            "0.0266"
+          ],
+          [
+            "0.0288",
+            "0.0365",
+            "0.0325",
+            "0.0406"
+          ],
+          [
+            "0.0296",
+            "0.0371",
+            "0.0374",
+            "0.0462"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "c81ec170b5449b3cc30e482d8258de2823cb7ac6d8a02f42f4a46c17d3ff4a1d"
+      },
+      {
+        "id": "recsys24-ebab9f86c54b5d",
+        "url": "https://arxiv.org/pdf/2412.18170v1#page=6",
+        "ref": "2412.18170v1",
+        "sha256": "ff7eb9b8d255009f703a2b39eaf44318de483c8b61e192934f114b7caea5e792",
+        "title": "Unlocking the Hidden Treasures: Enhancing Recommendations with Unlabeled Data",
+        "doi": "10.1145/3640457.3688149",
+        "fragment": 6,
+        "table": 2,
+        "datasets": [
+          "ML-1M",
+          "Gowalla"
+        ],
+        "setting": "First setting without PNN loss. Compare different methods only.",
+        "methods": [
+          "BPR-MF",
+          "LightGCN",
+          "NGCF",
+          "SGL"
+        ],
+        "addresses": [
+          [
+            [
+              14,
+              0
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              22,
+              0
+            ],
+            [
+              23,
+              0
+            ]
+          ],
+          [
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              22,
+              2
+            ],
+            [
+              23,
+              2
+            ]
+          ],
+          [
+            [
+              14,
+              4
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              22,
+              4
+            ],
+            [
+              23,
+              4
+            ]
+          ],
+          [
+            [
+              14,
+              6
+            ],
+            [
+              15,
+              6
+            ],
+            [
+              22,
+              6
+            ],
+            [
+              23,
+              6
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.2554",
+            "0.2619",
+            "0.0674",
+            "0.0804"
+          ],
+          [
+            "0.2682",
+            "0.2749",
+            "0.0917",
+            "0.1079"
+          ],
+          [
+            "0.2541",
+            "0.2595",
+            "0.0722",
+            "0.0859"
+          ],
+          [
+            "0.2682",
+            "0.2755",
+            "0.0966",
+            "0.1128"
+          ]
+        ],
+        "page": 6,
+        "fragmentSha256": "d18a8bb28f12e19751583d85d286ef63e6a165dbf496a44633cf5efe39765fd7"
+      },
+      {
+        "id": "cikm25-e125268507286d",
+        "url": "https://arxiv.org/pdf/2508.18812v1#page=7",
+        "ref": "2508.18812v1",
+        "sha256": "7f56f2e8b47d876af3313166fa7bb24a6e9f62f2a8b0e0c0b02a10c5810b8050",
+        "title": "STARec: An Efficient Agent Framework for Recommender Systems via Autonomous Deliberate Reasoning",
+        "doi": "10.1145/3746252.3760995",
+        "fragment": 7,
+        "table": 4,
+        "datasets": [
+          "ML-1M",
+          "Amazon CDs"
+        ],
+        "setting": "Only methods explicitly marked as trained on sampled data, printed scale",
+        "methods": [
+          "BPRsample",
+          "GRU4Recsample",
+          "SASRecsample",
+          "STARec-SFTsample",
+          "STARecsample"
+        ],
+        "addresses": [
+          [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              7
+            ]
+          ],
+          [
+            [
+              15,
+              2
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              7
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              20,
+              3
+            ],
+            [
+              20,
+              6
+            ],
+            [
+              20,
+              7
+            ]
+          ],
+          [
+            [
+              21,
+              2
+            ],
+            [
+              21,
+              3
+            ],
+            [
+              21,
+              6
+            ],
+            [
+              21,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "50.74",
+            "54.64",
+            "50.55",
+            "57.76"
+          ],
+          [
+            "64.65",
+            "66.28",
+            "49.82",
+            "57.47"
+          ],
+          [
+            "66.68",
+            "68.53",
+            "49.76",
+            "57.93"
+          ],
+          [
+            "60.87",
+            "63.24",
+            "74.90",
+            "76.58"
+          ],
+          [
+            "77.16",
+            "77.96",
+            "82.63",
+            "84.36"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "7b9b8ce91231e2f1db16bc5e15018caf3a2c539988edfd2d31f3ddfa50d35cda"
+      },
+      {
+        "id": "sigir25-3cc59e7bd3bb9a",
+        "url": "https://arxiv.org/pdf/2504.17304v1#page=8",
+        "ref": "2504.17304v1",
+        "sha256": "f5432eebb3648e03c6adea1672bc21cd3c2cac0c2061042ece2fa3febd85f775",
+        "title": "You Are What You Bought: Generating Customer Personas for E-commerce Applications",
+        "doi": "10.1145/3726302.3730118",
+        "fragment": 8,
+        "table": 3,
+        "datasets": [
+          "OnelineRetail",
+          "Instacart"
+        ],
+        "setting": "First two datasets as printed. Exclude Instacart Full.",
+        "methods": [
+          "MF",
+          "Light",
+          "LGCN",
+          "AFD",
+          "LGCN3",
+          "A-LGCN3"
+        ],
+        "addresses": [
+          [
+            [
+              8,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              9,
+              6
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              8
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          [
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              9,
+              11
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.2104",
+            "0.2221",
+            "0.0916",
+            "0.0934"
+          ],
+          [
+            "0.2443",
+            "0.2575",
+            "0.1180",
+            "0.1198"
+          ],
+          [
+            "0.2274",
+            "0.2383",
+            "0.1106",
+            "0.1117"
+          ],
+          [
+            "0.2489",
+            "0.2595",
+            "0.1205",
+            "0.1222"
+          ],
+          [
+            "0.2503",
+            "0.2577",
+            "0.1197",
+            "0.1206"
+          ],
+          [
+            "0.2497",
+            "0.2617",
+            "0.1230",
+            "0.1242"
+          ]
+        ],
+        "page": 8,
+        "fragmentSha256": "d9db98bd1d86f348d2f2429779c9c090db9a8b843e21e6bcfba134da8f111e4e"
+      }
+    ],
+    "remaining": [
+      {
+        "id": "cikm25-15d4c49289952d",
+        "url": "https://arxiv.org/pdf/2509.11094v1#page=6",
+        "sha256": "5694a00f4d3b8aac49a1c1eb3e9952a384560c2a71130442765e41bbff660613",
+        "title": "SPARK: Adaptive Low-Rank Knowledge Graph Modeling in Hybrid Geometric Spaces for Recommendation",
+        "doi": "10.1145/3746252.3760999",
+        "ref": "2509.11094v1",
+        "fragment": 6,
+        "table": 2,
+        "datasets": [
+          "Amazon-Book",
+          "Alibaba-iFashion"
+        ],
+        "setting": "Overall knowledge graph recommendation",
+        "methods": [
+          "LightGCN",
+          "SGL",
+          "SVD-GCN",
+          "HGCF",
+          "HICF",
+          "KGCN"
+        ],
+        "addresses": [
+          [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              13,
+              7
+            ]
+          ],
+          [
+            [
+              14,
+              1
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              14,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0803",
+            "0.0959",
+            "0.0424",
+            "0.0513"
+          ],
+          [
+            "0.0837",
+            "0.0993",
+            "0.0447",
+            "0.0546"
+          ],
+          [
+            "0.1028",
+            "0.1223",
+            "0.0602",
+            "0.0704"
+          ],
+          [
+            "0.0864",
+            "0.1043",
+            "0.0462",
+            "0.0568"
+          ],
+          [
+            "0.0943",
+            "0.1124",
+            "0.0509",
+            "0.0621"
+          ],
+          [
+            "0.0721",
+            "0.0882",
+            "0.0362",
+            "0.0464"
+          ]
+        ],
+        "page": 6,
+        "fragmentSha256": "59b57d7fdd235e1512faa7b9c2aef61abcd9373fbd00e631e38baaa7fb3109ba"
+      },
+      {
+        "id": "sigir25-32c6d321d80baa",
+        "url": "https://arxiv.org/pdf/2504.10432v2#page=8",
+        "sha256": "e3ee7600a936f40b5ecb9b798bfcdae1257bfb3ffbc49aa95e7b7f92622d4cd7",
+        "title": "Invariance Matters: Empowering Social Recommendation via Graph Invariant Learning",
+        "doi": "10.1145/3726302.3730013",
+        "ref": "2504.10432v2",
+        "fragment": 8,
+        "table": 2,
+        "datasets": [
+          "Douban-Book",
+          "Yelp"
+        ],
+        "setting": "Overall social recommendation",
+        "methods": [
+          "LightGCN",
+          "GraphRec",
+          "DiffNet++",
+          "SocialLGN",
+          "LightGCN-S",
+          "ESRF"
+        ],
+        "addresses": [
+          [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              13,
+              7
+            ]
+          ],
+          [
+            [
+              14,
+              1
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              14,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.1195",
+            "0.1283",
+            "0.0507",
+            "0.0623"
+          ],
+          [
+            "0.1145",
+            "0.1237",
+            "0.0485",
+            "0.0607"
+          ],
+          [
+            "0.1184",
+            "0.1270",
+            "0.0516",
+            "0.0640"
+          ],
+          [
+            "0.1182",
+            "0.1274",
+            "0.0507",
+            "0.0620"
+          ],
+          [
+            "0.1187",
+            "0.1281",
+            "0.0529",
+            "0.0651"
+          ],
+          [
+            "0.1199",
+            "0.1301",
+            "0.0526",
+            "0.0645"
+          ]
+        ],
+        "page": 8,
+        "fragmentSha256": "a3f69b2d1c784103490e2154915b57e319c99ea580d73693a13ad892735f2f9e"
+      },
+      {
+        "id": "cikm25-cd245589d33a1f",
+        "url": "https://arxiv.org/pdf/2508.10753v1#page=7",
+        "sha256": "7edbd8c11e2b652cedfe4ff5a63ec49710254351db8b0a1bd89b783965977cac",
+        "title": "Hypercomplex Prompt-aware Multimodal Recommendation",
+        "doi": "10.1145/3746252.3761174",
+        "ref": "2508.10753v1",
+        "fragment": 7,
+        "table": 2,
+        "datasets": [
+          "Office",
+          "Baby"
+        ],
+        "setting": "Overall multimodal recommendation",
+        "methods": [
+          "MF-BPR",
+          "LightGCN",
+          "SimGCL",
+          "LayerGCN",
+          "VBPR",
+          "MMGCN"
+        ],
+        "addresses": [
+          [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0331",
+            "0.0456",
+            "0.0192",
+            "0.0249"
+          ],
+          [
+            "0.0459",
+            "0.0583",
+            "0.0257",
+            "0.0328"
+          ],
+          [
+            "0.0470",
+            "0.0595",
+            "0.0273",
+            "0.0350"
+          ],
+          [
+            "0.0486",
+            "0.0593",
+            "0.0281",
+            "0.0355"
+          ],
+          [
+            "0.0422",
+            "0.0531",
+            "0.0223",
+            "0.0284"
+          ],
+          [
+            "0.0312",
+            "0.0413",
+            "0.0200",
+            "0.0261"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "9c5e1b4f30b2bb07e4d6ff9ad3cc930c045a34084265d2f24afa91c5eb1d2702"
+      },
+      {
+        "id": "cikm25-de0d36af20d5d8",
+        "url": "https://arxiv.org/pdf/2508.19507v2#page=8",
+        "sha256": "cbd53b136df96c1768aae6d9ae191803d93adcd8d213c551db01df3e21b4a1f1",
+        "title": "A Self-Supervised Mixture-of-Experts Framework for Multi-behavior Recommendation",
+        "doi": "10.1145/3746252.3761286",
+        "ref": "2508.19507v2",
+        "fragment": 8,
+        "table": 3,
+        "datasets": [
+          "Tmall",
+          "Taobao"
+        ],
+        "setting": "Standard evaluation across both method families, reported means",
+        "methods": [
+          "MF-BPR",
+          "LGCN",
+          "LGCN-G",
+          "MB-GMN",
+          "CML",
+          "CIGF"
+        ],
+        "addresses": [
+          [
+            [
+              11,
+              0
+            ],
+            [
+              14,
+              0
+            ],
+            [
+              16,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              19,
+              1
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          [
+            [
+              11,
+              3
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              16,
+              3
+            ],
+            [
+              19,
+              3
+            ]
+          ],
+          [
+            [
+              11,
+              4
+            ],
+            [
+              14,
+              4
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              19,
+              4
+            ]
+          ],
+          [
+            [
+              11,
+              5
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              16,
+              5
+            ],
+            [
+              19,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0181",
+            "0.0216",
+            "0.0126",
+            "0.0152"
+          ],
+          [
+            "0.0102",
+            "0.0126",
+            "0.0071",
+            "0.0087"
+          ],
+          [
+            "0.0734",
+            "0.0867",
+            "0.0825",
+            "0.0932"
+          ],
+          [
+            "0.0246",
+            "0.0282",
+            "0.0373",
+            "0.0210"
+          ],
+          [
+            "0.0181",
+            "0.0212",
+            "0.0149",
+            "0.0205"
+          ],
+          [
+            "0.0226",
+            "0.0294",
+            "0.0353",
+            "0.0558"
+          ]
+        ],
+        "page": 8,
+        "fragmentSha256": "3ce674580856e00c3a2b3608c6ac80eb464093dee72193bc99d2331ec97081b1"
+      },
+      {
+        "id": "sigir25-20dc4195eef885",
+        "url": "https://arxiv.org/pdf/2504.04843v3#page=3",
+        "sha256": "6bfec4f172ecdb95e7d5931cf298962baf75a8a4fb75023dec07d21b6ff3e6d7",
+        "title": "Data Augmentation as Free Lunch: Exploring the Test-Time Augmentation for Sequential Recommendation",
+        "doi": "10.1145/3726302.3729943",
+        "ref": "2504.04843v3",
+        "fragment": 3,
+        "table": 1,
+        "datasets": [
+          "Beauty",
+          "Sports"
+        ],
+        "setting": "GRU4Rec with alternative augmentation operators in the preliminary experiment",
+        "methods": [
+          "Base",
+          "+ Mask",
+          "+ Crop",
+          "+ Reorder",
+          "+ Substitute",
+          "+ Insert"
+        ],
+        "addresses": [
+          [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              13,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0180",
+            "0.0249",
+            "0.0075",
+            "0.0108"
+          ],
+          [
+            "0.0211",
+            "0.0284",
+            "0.0121",
+            "0.0164"
+          ],
+          [
+            "0.0192",
+            "0.0259",
+            "0.0109",
+            "0.0149"
+          ],
+          [
+            "0.0194",
+            "0.0262",
+            "0.0093",
+            "0.0131"
+          ],
+          [
+            "0.0209",
+            "0.0281",
+            "0.0123",
+            "0.0166"
+          ],
+          [
+            "0.0188",
+            "0.0260",
+            "0.0098",
+            "0.0137"
+          ]
+        ],
+        "page": 3,
+        "fragmentSha256": "30f9d4e0cae9c3e39c76fe2e4e736c417547b41882358074f9320a8bb07f0d9a"
+      },
+      {
+        "id": "www26-73320aa16cbc76",
+        "url": "https://arxiv.org/pdf/2510.05598v3#page=7",
+        "sha256": "aef43db1e8e9dd1508390885e94d6f9ca3c02b04fa8b64dd02d8965fd14821f0",
+        "title": "AgentDR: Dynamic Recommendation with Implicit Item-Item Relations via LLM-based Agents",
+        "doi": "10.1145/3774904.3792304",
+        "ref": "2510.05598v3",
+        "fragment": 7,
+        "table": 3,
+        "datasets": [
+          "Instacart",
+          "Electronics"
+        ],
+        "setting": "Overall recommendation",
+        "methods": [
+          "LightGCN",
+          "SASRec",
+          "SimpleX",
+          "ENMF",
+          "DiffRec",
+          "FEARec"
+        ],
+        "addresses": [
+          [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              7
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              7
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0221",
+            "0.0398",
+            "0.0734",
+            "0.0765"
+          ],
+          [
+            "0.0395",
+            "0.0552",
+            "0.0635",
+            "0.0667"
+          ],
+          [
+            "0.0180",
+            "0.0226",
+            "0.0761",
+            "0.0776"
+          ],
+          [
+            "0.0711",
+            "0.0797",
+            "0.0881",
+            "0.0897"
+          ],
+          [
+            "0.0773",
+            "0.0806",
+            "0.0971",
+            "0.0981"
+          ],
+          [
+            "0.0639",
+            "0.0845",
+            "0.0627",
+            "0.0726"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "b42563aa1752bd71dfd7c5d95eecc1a803bd11c68828e67a7155451d68cdf85c"
+      },
+      {
+        "id": "sigir25-2dd2380bcf1b2d",
+        "url": "https://arxiv.org/pdf/2504.06586v1#page=8",
+        "sha256": "0ec0115cc04a505e372507348bd5f7a326703633f24ac7ebf015db449af5cf88",
+        "title": "Diversity-aware Dual-promotion Poisoning Attack on Sequential Recommendation",
+        "doi": "10.1145/3726302.3729955",
+        "ref": "2504.06586v1",
+        "fragment": 8,
+        "table": 2,
+        "datasets": [
+          "Beauty",
+          "Sports"
+        ],
+        "setting": "SASRec recommendation quality under different attacks at 1% budget. Rec columns only. Pure is an unperturbed control.",
+        "methods": [
+          "Random",
+          "Bandwagon",
+          "GTA",
+          "CLeaR",
+          "SSL-attack",
+          "DDSP-G"
+        ],
+        "addresses": [
+          [
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              21,
+              2
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              21,
+              4
+            ]
+          ],
+          [
+            [
+              11,
+              4
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              6
+            ],
+            [
+              21,
+              6
+            ]
+          ],
+          [
+            [
+              11,
+              6
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              19,
+              8
+            ],
+            [
+              21,
+              8
+            ]
+          ],
+          [
+            [
+              11,
+              8
+            ],
+            [
+              13,
+              8
+            ],
+            [
+              19,
+              10
+            ],
+            [
+              21,
+              10
+            ]
+          ],
+          [
+            [
+              11,
+              10
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              19,
+              12
+            ],
+            [
+              21,
+              12
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0389",
+            "0.0473",
+            "0.0178",
+            "0.0228"
+          ],
+          [
+            "0.0395",
+            "0.0478",
+            "0.0189",
+            "0.0238"
+          ],
+          [
+            "0.0385",
+            "0.0465",
+            "0.0178",
+            "0.0225"
+          ],
+          [
+            "0.0388",
+            "0.0469",
+            "0.0181",
+            "0.0231"
+          ],
+          [
+            "0.0382",
+            "0.0466",
+            "0.0189",
+            "0.0238"
+          ],
+          [
+            "0.0396",
+            "0.0478",
+            "0.0191",
+            "0.0240"
+          ]
+        ],
+        "page": 8,
+        "fragmentSha256": "548430e6d0cc5dde05968cd058fb8287625791f49eab00f030c68a5106d1c3cf"
+      },
+      {
+        "id": "wsdm25-d39190c4fe6363",
+        "url": "https://arxiv.org/pdf/2502.11181v1",
+        "sha256": "81d49e64302b1e695550f8db7a29ee9d38c951fa7686ed2a4f01c408f0252a96",
+        "title": "Improving Scientific Document Retrieval with Concept Coverage-based Query Set Generation",
+        "doi": "10.1145/3701551.3703544",
+        "ref": "2502.11181v1",
+        "exclude": "Tables 2, 4 and 5 on pages 7 and 8 concern scientific document retrieval only."
+      },
+      {
+        "id": "www26-3b63ef7c18e33c",
+        "url": "https://www.repository.cam.ac.uk/bitstreams/e66026eb-4568-49f9-8378-99943e004ac1/download",
+        "sha256": "16172ee48eff92df91a4a5ba6f9a80f556bb0dd28a7bbaac8479a01b0987c372",
+        "title": "Not All Information Brings Benefits: Personalization-Driven Agent Debate for Conversational Recommendation",
+        "doi": "10.1145/3774904.3792152",
+        "exclude": "On page 7 Table 2 is a subjective evaluation. Only the ablation in Table 3 gives both cutoffs."
+      },
+      {
+        "id": "sigir25-0a260fb5961d85",
+        "url": "https://arxiv.org/pdf/2410.12229v3#page=7",
+        "sha256": "9432c785661327f631111dd4b6066d60890cfef523f01b34d58d4f646d80363f",
+        "title": "Comprehending Knowledge Graphs with Large Language Models for Recommender Systems",
+        "doi": "10.1145/3726302.3729932",
+        "ref": "2410.12229v3",
+        "fragment": 7,
+        "table": 2,
+        "datasets": [
+          "MovieLens",
+          "Last-FM"
+        ],
+        "setting": "Overall recommendation, first two public datasets",
+        "methods": [
+          "BPR-MF",
+          "NFM",
+          "LightGCN",
+          "CKE",
+          "RippleNet",
+          "KGAT"
+        ],
+        "addresses": [
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              10,
+              7
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          [
+            [
+              12,
+              1
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          [
+            [
+              13,
+              1
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              13,
+              7
+            ]
+          ],
+          [
+            [
+              14,
+              1
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              14,
+              7
+            ]
+          ],
+          [
+            [
+              15,
+              1
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              15,
+              7
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.3100",
+            "0.3062",
+            "0.1352",
+            "0.1685"
+          ],
+          [
+            "0.3558",
+            "0.3379",
+            "0.2327",
+            "0.2830"
+          ],
+          [
+            "0.3901",
+            "0.3769",
+            "0.2799",
+            "0.3321"
+          ],
+          [
+            "0.3783",
+            "0.3609",
+            "0.2545",
+            "0.3001"
+          ],
+          [
+            "0.3669",
+            "0.3423",
+            "0.2341",
+            "0.2861"
+          ],
+          [
+            "0.3782",
+            "0.3661",
+            "0.2595",
+            "0.3075"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "e133d4a0ad8db31ddbbb21665685d6aefbe273919e063f2768966e984a48c910"
+      },
+      {
+        "id": "cikm25-ae2ccebec0b95f",
+        "url": "https://arxiv.org/pdf/2502.15695v3#page=4",
+        "sha256": "a755d937a78365906dc125481a9ac13384896e0ab7334e90aa93fbca302ad09c",
+        "title": "Social Relation Meets Recommendation: Augmentation and Alignment",
+        "doi": "10.1145/3746252.3760873",
+        "ref": "2502.15695v3",
+        "fragment": 4,
+        "table": 1,
+        "datasets": [
+          "LastFM",
+          "Ciao"
+        ],
+        "setting": "Recommendation performance panel, excluding Cold Users and improvement columns",
+        "methods": [
+          "BPR",
+          "DiffNet",
+          "LightGCN",
+          "SocialLGN",
+          "GBSR",
+          "CLSRec"
+        ],
+        "addresses": [
+          [
+            [
+              16,
+              0
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              23,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ],
+          [
+            [
+              16,
+              1
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              24,
+              1
+            ]
+          ],
+          [
+            [
+              16,
+              2
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              23,
+              2
+            ],
+            [
+              24,
+              2
+            ]
+          ],
+          [
+            [
+              16,
+              3
+            ],
+            [
+              17,
+              3
+            ],
+            [
+              23,
+              3
+            ],
+            [
+              24,
+              3
+            ]
+          ],
+          [
+            [
+              16,
+              4
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              23,
+              4
+            ],
+            [
+              24,
+              4
+            ]
+          ],
+          [
+            [
+              16,
+              5
+            ],
+            [
+              17,
+              5
+            ],
+            [
+              23,
+              5
+            ],
+            [
+              24,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.1099",
+            "0.1321",
+            "0.0229",
+            "0.0260"
+          ],
+          [
+            "0.2219",
+            "0.2474",
+            "0.0359",
+            "0.0403"
+          ],
+          [
+            "0.2536",
+            "0.2788",
+            "0.0437",
+            "0.0478"
+          ],
+          [
+            "0.2566",
+            "0.2883",
+            "0.0441",
+            "0.0486"
+          ],
+          [
+            "0.2573",
+            "0.2885",
+            "0.0448",
+            "0.0488"
+          ],
+          [
+            "0.2617",
+            "0.2872",
+            "0.0456",
+            "0.0502"
+          ]
+        ],
+        "page": 4,
+        "fragmentSha256": "ac082f1df2c863c5b2a5a0fabae7c934f2bd12e092af4d6fa447d8cc87420271"
+      },
+      {
+        "id": "cikm25-8d00c2f9aa28de",
+        "url": "https://arxiv.org/pdf/2509.23560v1#page=7",
+        "sha256": "2acae1116b2f2fb4b81ec373e9d531076875f447893322f6c7693fb7447cf37f",
+        "title": "A Hierarchical Structure-Enhanced Personalized Recommendation Model for Traditional Chinese Medicine Formulas Based on KG Diffusion Guidance",
+        "doi": "10.1145/3746252.3761428",
+        "ref": "2509.23560v1",
+        "fragment": 7,
+        "table": 1,
+        "datasets": [
+          "TCM_SMGCN",
+          "TCM_PD_1195"
+        ],
+        "setting": "Herb recommendation. Skip the first dataset TCM_KMGD from a cooperating hospital.",
+        "methods": [
+          "Herb-Know",
+          "SMGCN",
+          "KG-ASMGCN",
+          "KDHR",
+          "SMRGAT",
+          "PresRecST"
+        ],
+        "addresses": [
+          [
+            [
+              19,
+              7
+            ],
+            [
+              19,
+              8
+            ],
+            [
+              31,
+              7
+            ],
+            [
+              31,
+              8
+            ]
+          ],
+          [
+            [
+              20,
+              7
+            ],
+            [
+              20,
+              8
+            ],
+            [
+              32,
+              7
+            ],
+            [
+              32,
+              8
+            ]
+          ],
+          [
+            [
+              25,
+              7
+            ],
+            [
+              25,
+              8
+            ],
+            [
+              37,
+              7
+            ],
+            [
+              37,
+              8
+            ]
+          ],
+          [
+            [
+              26,
+              7
+            ],
+            [
+              26,
+              8
+            ],
+            [
+              38,
+              7
+            ],
+            [
+              38,
+              8
+            ]
+          ],
+          [
+            [
+              27,
+              7
+            ],
+            [
+              27,
+              8
+            ],
+            [
+              39,
+              7
+            ],
+            [
+              39,
+              8
+            ]
+          ],
+          [
+            [
+              28,
+              7
+            ],
+            [
+              28,
+              8
+            ],
+            [
+              40,
+              7
+            ],
+            [
+              40,
+              8
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.437",
+            "0.527",
+            "0.411",
+            "0.505"
+          ],
+          [
+            "0.465",
+            "0.571",
+            "0.452",
+            "0.560"
+          ],
+          [
+            "0.503",
+            "0.589",
+            "0.487",
+            "0.585"
+          ],
+          [
+            "0.532",
+            "0.667",
+            "0.521",
+            "0.654"
+          ],
+          [
+            "0.584",
+            "0.696",
+            "0.570",
+            "0.681"
+          ],
+          [
+            "0.544",
+            "0.642",
+            "0.547",
+            "0.621"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "474e0734b9c1e168a1329c14e966cd9a04c9de36d7825b995dc2fd08d1401dcb"
+      },
+      {
+        "id": "sigir25-60ce492a7b56c7",
+        "url": "https://arxiv.org/pdf/2506.17281v1#page=7",
+        "sha256": "9ef42926e87378ee145ad444815b8ede1f45ceb3f88e9298f4726c2c83e4881d",
+        "title": "CORONA: A Coarse-to-Fine Framework for Graph-based Recommendation with Large Language Models",
+        "doi": "10.1145/3726302.3729937",
+        "ref": "2506.17281v1",
+        "fragment": 7,
+        "table": 1,
+        "datasets": [
+          "Netflix",
+          "MovieLens"
+        ],
+        "setting": "Main recommendation setting before item cold start",
+        "methods": [
+          "NGCF",
+          "LightGCN",
+          "GraphPro",
+          "GRCN",
+          "TALLRec",
+          "BinLLM"
+        ],
+        "addresses": [
+          [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              7
+            ],
+            [
+              10,
+              9
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              9
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0163",
+            "0.0231",
+            "0.1007",
+            "0.1164"
+          ],
+          [
+            "0.0152",
+            "0.0222",
+            "0.1013",
+            "0.1173"
+          ],
+          [
+            "0.0174",
+            "0.0235",
+            "0.1121",
+            "0.1296"
+          ],
+          [
+            "0.0169",
+            "0.0260",
+            "0.1017",
+            "0.1192"
+          ],
+          [
+            "0.0251",
+            "0.0338",
+            "0.1104",
+            "0.1748"
+          ],
+          [
+            "0.0254",
+            "0.0340",
+            "0.1187",
+            "0.1771"
+          ]
+        ],
+        "page": 7,
+        "fragmentSha256": "c3814f61a16c2fb04e26905711a9b1fb0e31ef7332c4dd23fffa420dbcb55507"
+      },
+      {
+        "id": "wsdm25-74fd7e7790b0e9",
+        "url": "https://arxiv.org/pdf/2406.02048v3#page=6",
+        "sha256": "fe887358c79be7afa301b1ffa836928a2d3173d61e7693bd73629a6048a4d185",
+        "title": "Your causal self-attentive recommender hosts a lonely neighborhood",
+        "doi": "10.1145/3701551.3703587",
+        "ref": "2406.02048v3",
+        "fragment": 6,
+        "table": 4,
+        "datasets": [
+          "Beauty",
+          "Sports"
+        ],
+        "setting": "Vanilla attention models as defined in Section 2.2.2",
+        "methods": [
+          "AE",
+          "AR"
+        ],
+        "addresses": [
+          [
+            [
+              18,
+              4
+            ],
+            [
+              18,
+              5
+            ],
+            [
+              23,
+              4
+            ],
+            [
+              23,
+              5
+            ]
+          ],
+          [
+            [
+              20,
+              4
+            ],
+            [
+              20,
+              5
+            ],
+            [
+              25,
+              4
+            ],
+            [
+              25,
+              5
+            ]
+          ]
+        ],
+        "values": [
+          [
+            "0.0158",
+            "0.0193",
+            "0.0087",
+            "0.0113"
+          ],
+          [
+            "0.0251",
+            "0.0284",
+            "0.0148",
+            "0.0172"
+          ]
+        ],
+        "page": 6,
+        "fragmentSha256": "e02a00e18f5b7c744be0082e4acaee37f4ecb2411511add611eef9333c7853e2"
+      }
+    ]
+  },
+  "html": {
+    "candidates": [
+      "2501.01066v1",
+      "2501.11870v2",
+      "2501.15183v3",
+      "2501.15555v1",
+      "2501.17630v2",
+      "2502.07303v2",
+      "2502.08071v2",
+      "2502.09058v1",
+      "2502.13909v4",
+      "2502.14541v3",
+      "2503.04406v3",
+      "2503.12547v2",
+      "2503.23374v1",
+      "2504.04726v2",
+      "2504.10307v2",
+      "2504.16524v1",
+      "2505.00886v1",
+      "2505.08157v1",
+      "2505.12396v4",
+      "2505.14901v1",
+      "2505.18999v1",
+      "2506.11538v3",
+      "2506.21579v1",
+      "2506.21638v3",
+      "2507.18489v1",
+      "2508.05074v1",
+      "2508.05129v2",
+      "2508.05377v1",
+      "2508.07243v1",
+      "2508.13745v1",
+      "2508.15263v2",
+      "2509.05115v1",
+      "2509.20989v2",
+      "2510.12325v1",
+      "2510.22888v2",
+      "2511.00176v1",
+      "2511.00436v2",
+      "2511.02879v1",
+      "2511.05494v1",
+      "2511.06285v3",
+      "2511.06937v1",
+      "2511.07295v2",
+      "2511.20122v1",
+      "2512.01372v3",
+      "2512.13734v1",
+      "2512.14036v1",
+      "2512.16891v1",
+      "2512.17015v3",
+      "2512.24113v1"
+    ],
+    "sample": [
+      {
+        "id": "2504.10307v2",
+        "url": "https://arxiv.org/html/2504.10307v2#S6.T3",
+        "ref": "2504.10307v2",
+        "sha256": "1cd6d4d3dc3418b518404995594dba26ca47e013dc842f4358a6e680cb83dee0",
+        "title": "CROSSAN: Towards Efficient and Effective Adaptation of Multiple Multimodal Foundation Models for Sequential Recommendation",
+        "doi": null,
+        "support": "S6.T3",
+        "exclude": "The selected comparison crosses text and image, added audio and added video inputs. No common input setting."
+      },
+      {
+        "id": "2503.04406v3",
+        "url": "https://arxiv.org/html/2503.04406v3#S5.T3",
+        "ref": "2503.04406v3",
+        "sha256": "05b38c1dddd2a8fa3af5ab022ba9aa0e4dd08e7d065c0c6f1eb5a5eb46afcce4",
+        "title": "Training-free Adjustable Polynomial Graph Filtering for Ultra-fast Multimodal Recommendation",
+        "doi": null,
+        "support": "S5.T3",
+        "grid": "H3.0",
+        "header": 1,
+        "columns": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "Baby",
+          "Sports"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "LightGCN",
+          "VBPR",
+          "GRCN",
+          "LATTICE",
+          "BM3",
+          "FREEDOM"
+        ],
+        "values": [
+          [
+            "0.0257",
+            "0.0328",
+            "0.0311",
+            "0.0387"
+          ],
+          [
+            "0.0223",
+            "0.0284",
+            "0.0307",
+            "0.0384"
+          ],
+          [
+            "0.0288",
+            "0.0363",
+            "0.0332",
+            "0.0414"
+          ],
+          [
+            "0.0292",
+            "0.0370",
+            "0.0335",
+            "0.0421"
+          ],
+          [
+            "0.0301",
+            "0.0383",
+            "0.0355",
+            "0.0438"
+          ],
+          [
+            "0.0330",
+            "0.0424",
+            "0.0385",
+            "0.0481"
+          ]
+        ],
+        "setting": "MM-GF comparison. The caption defines N and R for Baby and Sports."
+      },
+      {
+        "id": "2512.17015v3",
+        "url": "https://arxiv.org/html/2512.17015v3#S4.T3",
+        "ref": "2512.17015v3",
+        "sha256": "0fbade6035e607e05c3267751c52fdfd71fcc46c4a82d8e2199a738928ebd8ce",
+        "title": "A Reproducible and Fair Evaluation of Partition-aware Collaborative Filtering",
+        "doi": null,
+        "support": "S4.T3",
+        "grid": "H3.0",
+        "header": 1,
+        "columns": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "Amazon-CDs",
+          "Douban"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "Random",
+          "MostPop",
+          "Item-kNN",
+          "RP β 3",
+          "EASE R",
+          "GF-CF"
+        ],
+        "values": [
+          [
+            "0.0001",
+            "0.0002",
+            "0.0006",
+            "0.0008"
+          ],
+          [
+            "0.0049",
+            "0.0069",
+            "0.0511",
+            "0.0555"
+          ],
+          [
+            "0.0619",
+            "0.0726",
+            "0.1462",
+            "0.1526"
+          ],
+          [
+            "0.0376",
+            "0.0475",
+            "0.1306",
+            "0.1402"
+          ],
+          [
+            "0.0603",
+            "0.0713",
+            "0.1288",
+            "0.1390"
+          ],
+          [
+            "0.0523",
+            "0.0644",
+            "0.1198",
+            "0.1302"
+          ]
+        ],
+        "setting": "The caption identifies nDCG. Distinct baselines on Amazon-CDs and Douban."
+      },
+      {
+        "id": "2505.18999v1",
+        "url": "https://arxiv.org/html/2505.18999v1#S4.T3",
+        "ref": "2505.18999v1",
+        "sha256": "605dabf735082e8985a664c9104a3c1cfe5f4fefe421f55ac9756a570a8c4105",
+        "title": "Lightweight Embeddings with Graph Rewiring for Collaborative Filtering",
+        "doi": null,
+        "support": "S4.SS1.SSS3.p1.1",
+        "grid": "H3.0",
+        "header": 1,
+        "columns": [
+          3,
+          5,
+          9,
+          11
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "Yelp2020",
+          "Amazon-book"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "UD - dim 128",
+          "UD - dim 64",
+          "ESAPN",
+          "OptEmbed",
+          "PEP",
+          "CERP"
+        ],
+        "values": [
+          [
+            "0.0284",
+            "0.0382",
+            "0.0172",
+            "0.0230"
+          ],
+          [
+            "0.0274",
+            "0.0366",
+            "0.0165",
+            "0.0222"
+          ],
+          [
+            "0.0067",
+            "0.0087",
+            "0.0045",
+            "0.0051"
+          ],
+          [
+            "0.0084",
+            "0.0108",
+            "0.0037",
+            "0.0050"
+          ],
+          [
+            "0.0185",
+            "0.0235",
+            "0.0047",
+            "0.0058"
+          ],
+          [
+            "0.0149",
+            "0.0203",
+            "0.0092",
+            "0.0125"
+          ]
+        ],
+        "setting": "Overall recommendation comparison including two named UD widths. The evaluation lists NDCG and Recall at both cutoffs."
+      },
+      {
+        "id": "2502.13909v4",
+        "url": "https://arxiv.org/html/2502.13909v4#S4.T8",
+        "ref": "2502.13909v4",
+        "sha256": "9c93fab73c7efef9fb02d5460c6017f7717aaa55d4d318af1fcc78aa972fe273",
+        "title": "Lost in Sequence: Do Large Language Models Understand Sequential Recommendation?",
+        "doi": null,
+        "support": "S4.T8",
+        "exclude": "The rows are component ablations and training sets."
+      },
+      {
+        "id": "2511.20122v1",
+        "url": "https://arxiv.org/html/2511.20122v1#S3.T1",
+        "ref": "2511.20122v1",
+        "sha256": "12df6e6dad5cab9e25de42ce1930d6a0407228d321f7bdcd27a0b674c110e64f",
+        "title": "Towards A Tri-View Diffusion Framework for Recommendation",
+        "doi": null,
+        "support": "S3.T1",
+        "exclude": "The leading field encodes method type. The actual method is in the next field."
+      },
+      {
+        "id": "2501.01066v1",
+        "url": "https://arxiv.org/html/2501.01066v1#S5.T2",
+        "ref": "2501.01066v1",
+        "sha256": "9b5c388c6e24e65f36d062686c6df51488587958329b8eada857037607983fe0",
+        "title": "DiffCL: A Diffusion-Based Contrastive Learning Framework with Semantic Alignment for Multimodal Recommendations",
+        "doi": null,
+        "support": "S5.SS1.SSS2.p1.1",
+        "grid": "H2.0",
+        "header": 1,
+        "columns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "datasets": [
+          "Baby",
+          "Video"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "BPR",
+          "LightGCN",
+          "DiffCL",
+          "VBPR",
+          "MMGCN",
+          "DualGNN"
+        ],
+        "values": [
+          [
+            "0.0144",
+            "0.0188",
+            "0.0386",
+            "0.0486"
+          ],
+          [
+            "0.0274",
+            "0.0375",
+            "0.0475",
+            "0.0599"
+          ],
+          [
+            "0.0343",
+            "0.0433",
+            "0.0804",
+            "0.0974"
+          ],
+          [
+            "0.0210",
+            "0.0279",
+            "0.0647",
+            "0.0802"
+          ],
+          [
+            "0.0206",
+            "0.0269",
+            "0.0440",
+            "0.0565"
+          ],
+          [
+            "0.0273",
+            "0.0350",
+            "0.0656",
+            "0.0814"
+          ]
+        ],
+        "setting": "DiffCL comparison on Baby and Video. The evaluation defines N@K."
+      },
+      {
+        "id": "2512.13734v1",
+        "url": "https://arxiv.org/html/2512.13734v1#Sx4.T2",
+        "ref": "2512.13734v1",
+        "sha256": "c437f7357b92ccf12e38572ac47b6844ecb8f698d12626d2a2ddf9953d780e2b",
+        "title": "Plug-and-Play Parameter-Efficient Tuning of Embeddings for Federated Recommendation",
+        "doi": null,
+        "support": "Sx4.SSx1.p3.1",
+        "grid": "H2.0",
+        "header": 1,
+        "columns": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rows": [
+          2,
+          11,
+          20,
+          29
+        ],
+        "datasets": [
+          "ML1M",
+          "Software"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "FedMF",
+          "FedNCF",
+          "FedPerGNN",
+          "PFedRec"
+        ],
+        "values": [
+          [
+            "33.98",
+            "38.27",
+            "21.42",
+            "24.16"
+          ],
+          [
+            "38.80",
+            "43.08",
+            "17.07",
+            "19.38"
+          ],
+          [
+            "27.24",
+            "33.72",
+            "21.89",
+            "24.60"
+          ],
+          [
+            "38.63",
+            "42.93",
+            "17.10",
+            "19.42"
+          ]
+        ],
+        "setting": "All four selected federated baselines use Full embeddings. The setup defines N and the table uses percentage points."
+      },
+      {
+        "id": "2502.09058v1",
+        "url": "https://arxiv.org/html/2502.09058v1#S4.T1",
+        "ref": "2502.09058v1",
+        "sha256": "456cb5b6fd4d8e6697b4a9530ecbba5ac19dd6c2e9d8189298f9706ef043ac8d",
+        "title": "Unleashing the Power of Large Language Model for Denoising Recommendation",
+        "doi": "10.1145/3696410.3714758",
+        "support": "S4.T1",
+        "grid": "H1.0",
+        "header": 1,
+        "columns": [
+          3,
+          5,
+          7,
+          9
+        ],
+        "rows": [
+          2,
+          11
+        ],
+        "datasets": [
+          "Amazon-Book",
+          "Yelp"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "GMF",
+          "LightGCN"
+        ],
+        "values": [
+          [
+            "0.0399",
+            "0.0463",
+            "0.0352",
+            "0.0465"
+          ],
+          [
+            "0.0495",
+            "0.0613",
+            "0.0452",
+            "0.0566"
+          ]
+        ],
+        "setting": "Normal rows only, across GMF and LightGCN backbones on Amazon-Book and Yelp. The caption defines N."
+      },
+      {
+        "id": "2510.22888v2",
+        "url": "https://arxiv.org/html/2510.22888v2#S5.T4",
+        "ref": "2510.22888v2",
+        "sha256": "e508e1c402e5f7b4503518f76305a0dae7c010190d7878ceba3eb7b3a5c80e27",
+        "title": "MGFRec: Towards Reinforced Reasoning Recommendation with Multiple Groundings and Feedback",
+        "doi": null,
+        "support": "S5.SS1.SSS2.p1.1",
+        "grid": "H4.0",
+        "header": 1,
+        "columns": [
+          4,
+          6,
+          10,
+          12
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "Books",
+          "Movies and TV"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "SASRec",
+          "GRU4Rec",
+          "Caser",
+          "BIGRec",
+          "D 3",
+          "LatentR 3"
+        ],
+        "values": [
+          [
+            "0.0080",
+            "0.0099",
+            "0.0055",
+            "0.0060"
+          ],
+          [
+            "0.0017",
+            "0.0022",
+            "0.0017",
+            "0.0022"
+          ],
+          [
+            "0.0018",
+            "0.0023",
+            "0.0036",
+            "0.0042"
+          ],
+          [
+            "0.0172",
+            "0.0187",
+            "0.0176",
+            "0.0194"
+          ],
+          [
+            "0.0195",
+            "0.0214",
+            "0.0183",
+            "0.0201"
+          ],
+          [
+            "0.0221",
+            "0.0254",
+            "0.0189",
+            "0.0213"
+          ]
+        ],
+        "setting": "Recommendation baselines on Books and Movies and TV. The evaluation defines N@K."
+      },
+      {
+        "id": "2504.16524v1",
+        "url": "https://arxiv.org/html/2504.16524v1#S4.T3",
+        "ref": "2504.16524v1",
+        "sha256": "fccd7a6dd4c85790b39fc85cee62467f27813d186b0ed90195a1ef986c8852d0",
+        "title": "Modality Reliability Guided Multimodal Recommendation",
+        "doi": null,
+        "support": "S4.T3",
+        "exclude": "The caption says the baseline results were taken from the respective papers. A common evaluation setting cannot be established."
+      },
+      {
+        "id": "2505.08157v1",
+        "url": "https://arxiv.org/html/2505.08157v1#S4.T2",
+        "ref": "2505.08157v1",
+        "sha256": "09909ad07e59f839bd75ca60de8a8652b15c115353e84b7b5c90f0808b2533a3",
+        "title": "Hyperbolic Contrastive Learning with Model-augmentation for Knowledge-aware Recommendation",
+        "doi": null,
+        "support": "S4.I2.i2.p1.1",
+        "grid": "H2.0",
+        "header": 1,
+        "columns": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "Yelp2018",
+          "Amazon-Book"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "BPR",
+          "NCF",
+          "LightGCN",
+          "SGL",
+          "CKE",
+          "KGCN"
+        ],
+        "values": [
+          [
+            "0.0261",
+            "0.0336",
+            "0.0473",
+            "0.0597"
+          ],
+          [
+            "0.022",
+            "0.0292",
+            "0.0431",
+            "0.0542"
+          ],
+          [
+            "0.033",
+            "0.0443",
+            "0.0573",
+            "0.0736"
+          ],
+          [
+            "0.0386",
+            "0.0475",
+            "0.0652",
+            "0.0766"
+          ],
+          [
+            "0.0342",
+            "0.0428",
+            "0.0548",
+            "0.0676"
+          ],
+          [
+            "0.024",
+            "0.0315",
+            "0.0391",
+            "0.0506"
+          ]
+        ],
+        "setting": "Graph recommendation on Yelp2018 and Amazon-Book. The metrics paragraph defines N at both cutoffs."
+      },
+      {
+        "id": "2508.05129v2",
+        "url": "https://arxiv.org/html/2508.05129v2#Sx5.T1",
+        "ref": "2508.05129v2",
+        "sha256": "6b9180f0418545e7088876d4ac2b119adcc673e794fed3c1ca6b38597d7dfbac",
+        "title": "Navigating Through Paper Flood: Advancing LLM-based Paper Evaluation through Domain-Aware Retrieval and Latent Reasoning",
+        "doi": null,
+        "support": "Sx5.T1",
+        "exclude": "Paper evaluation ranks papers by assessment quality. This is outside the recommendation task."
+      },
+      {
+        "id": "2511.05494v1",
+        "url": "https://arxiv.org/html/2511.05494v1#S5.T2",
+        "ref": "2511.05494v1",
+        "sha256": "c16b320c4c866053d4faf6b8b9cc2c23381e959d9155f8a191a4d4ab31decce0",
+        "title": "Customized Retrieval-Augmented Generation with LLM for Debiasing Recommendation Unlearning",
+        "doi": null,
+        "support": "S5.T2",
+        "exclude": "BPR and LightGCN are two backbones on ML-100K."
+      },
+      {
+        "id": "2511.00436v2",
+        "url": "https://arxiv.org/html/2511.00436v2#S3.T3",
+        "ref": "2511.00436v2",
+        "sha256": "da51391baabbc49544fc7d455bc6cbe2e72d901b239c8354bd6273353110c1e3",
+        "title": "Simple and Behavior-Driven Augmentation for Recommendation with Rich Collaborative Signals",
+        "doi": null,
+        "support": "S3.T3",
+        "grid": "H3.0",
+        "header": 1,
+        "columns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "Gowalla",
+          "Yelp"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "LightGCN",
+          "SGL",
+          "NCL",
+          "HCCF",
+          "LightGCL",
+          "DCCF"
+        ],
+        "values": [
+          [
+            ".0772",
+            ".0902",
+            ".0232",
+            ".0293"
+          ],
+          [
+            ".1335",
+            ".1555",
+            ".0337",
+            ".0426"
+          ],
+          [
+            ".1186",
+            ".1403",
+            ".0328",
+            ".0414"
+          ],
+          [
+            ".1181",
+            ".1412",
+            ".0264",
+            ".0340"
+          ],
+          [
+            ".1257",
+            ".1483",
+            ".0327",
+            ".0414"
+          ],
+          [
+            ".1364",
+            ".1597",
+            ".0347",
+            ".0437"
+          ]
+        ],
+        "setting": "Graph recommendation baselines on Gowalla and Yelp. The caption defines N."
+      },
+      {
+        "id": "2508.07243v1",
+        "url": "https://arxiv.org/html/2508.07243v1#S3.T1",
+        "ref": "2508.07243v1",
+        "sha256": "0c42f4accafde38ca68c99bceac164f7c376dbb5630071a451b6a80f0b52d243",
+        "title": "Causal Negative Sampling via Diffusion Model for Out-of-Distribution Recommendation",
+        "doi": null,
+        "support": "S3.T1",
+        "grid": "H1.0",
+        "header": 1,
+        "columns": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "Yelp2018",
+          "KuaiRec"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "RNS ( SIGIR’20 )",
+          "DNS(M, N) ( WWW’23 )",
+          "MixGCF ( KDD’22 )",
+          "AHNS ( AAAI’24 )",
+          "DMNS ( WWW’24 )",
+          "InvCF ( WWW’23 )"
+        ],
+        "values": [
+          [
+            "0.0020",
+            "0.0036",
+            "0.5096",
+            "0.4268"
+          ],
+          [
+            "0.0006",
+            "0.0036",
+            "0.3111",
+            "0.2658"
+          ],
+          [
+            "0.0016",
+            "0.0034",
+            "0.3341",
+            "0.2856"
+          ],
+          [
+            "0.0005",
+            "0.0013",
+            "0.3097",
+            "0.2651"
+          ],
+          [
+            "0.0003",
+            "0.0005",
+            "0.5078",
+            "0.4300"
+          ],
+          [
+            "0.0008",
+            "0.0008",
+            "0.2021",
+            "0.2083"
+          ]
+        ],
+        "setting": "Recommendation under distribution shift on Yelp2018 and KuaiRec. Caption defines the two metrics."
+      },
+      {
+        "id": "2505.00886v1",
+        "url": "https://arxiv.org/html/2505.00886v1#S4.T3",
+        "ref": "2505.00886v1",
+        "sha256": "07c4ebcafc82a10e987ffc8347f33ba3fe6b1c3fa354189c072637d547f8eca6",
+        "title": "Towards Explainable Temporal User Profiling with LLMs",
+        "doi": null,
+        "support": "S4.T3",
+        "grid": "H3.0",
+        "header": 1,
+        "columns": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "datasets": [
+          "Movies&TV",
+          "Video Games"
+        ],
+        "headings": [
+          "NDCG@10",
+          "NDCG@20",
+          "NDCG@10",
+          "NDCG@20"
+        ],
+        "methods": [
+          "(a) Centric",
+          "(b) Popularity",
+          "(c) MF",
+          "(d) Temp-Fusion",
+          "(e) LLM-Based (Proposed)"
+        ],
+        "values": [
+          [
+            "0.0191",
+            "0.0269",
+            "0.0532",
+            "0.0649"
+          ],
+          [
+            "0.0145",
+            "0.0191",
+            "0.0324",
+            "0.0453"
+          ],
+          [
+            "0.0085",
+            "0.0124",
+            "0.0370",
+            "0.0491"
+          ],
+          [
+            "0.0201",
+            "0.0276",
+            "0.0589",
+            "0.0712"
+          ],
+          [
+            "0.0217",
+            "0.0293",
+            "0.0547",
+            "0.0683"
+          ]
+        ],
+        "setting": "Temporal recommendation baselines on Movies and TV and Video Games. Explicit NDCG headers."
+      },
+      {
+        "id": "2501.17630v2",
+        "url": "https://arxiv.org/html/2501.17630v2#A1.T4",
+        "ref": "2501.17630v2",
+        "sha256": "459aa496559c163af6987a8c9ca49f113529351940cd58e86f1a05598ae0ba39",
+        "title": "Uncertainty Quantification and Decomposition for LLM-based Recommendation",
+        "doi": "10.1145/3696410.3714601",
+        "support": "A1.T4",
+        "exclude": "Two language models as column groups and prompting variations as rows."
+      },
+      {
+        "id": "2503.12547v2",
+        "url": "https://arxiv.org/html/2503.12547v2#S4.T1",
+        "ref": "2503.12547v2",
+        "sha256": "a73587c1ab70baeebe3a5fea62967ccaa9abc12ef40b1864d0ce5412dbf834ae",
+        "title": "LLMSeR: Enhancing Sequential Recommendation via LLM-based Data Augmentation",
+        "doi": null,
+        "support": "S4.SS1.p5.1",
+        "grid": "H1.0",
+        "header": 1,
+        "columns": [
+          3,
+          5,
+          7,
+          9
+        ],
+        "rows": [
+          2,
+          7,
+          12
+        ],
+        "datasets": [
+          "Fashion",
+          "Book"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "GRU4Rec",
+          "Bert4Rec",
+          "SASRec"
+        ],
+        "values": [
+          [
+            "0.3226",
+            "0.3407",
+            "0.1788",
+            "0.2102"
+          ],
+          [
+            "0.3099",
+            "0.3299",
+            "0.2351",
+            "0.2649"
+          ],
+          [
+            "0.3419",
+            "0.3595",
+            "0.2704",
+            "0.2998"
+          ]
+        ],
+        "setting": "All three selected backbone rows have the same None setting. Evaluation defines N@K."
+      },
+      {
+        "id": "2511.06285v3",
+        "url": "https://arxiv.org/html/2511.06285v3#Sx4.T1",
+        "ref": "2511.06285v3",
+        "sha256": "7561c0ca0019b7c44a5398065714275e40516303cf1aa27aca2815522d6c5144",
+        "title": "Exploiting Inter-Session Information with Frequency-enhanced Dual-Path Networks for Sequential Recommendation",
+        "doi": null,
+        "support": "Sx4.T1",
+        "grid": "H1.0",
+        "header": 1,
+        "columns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "Beauty",
+          "Sports & Outdoors"
+        ],
+        "headings": [
+          "NDCG@10",
+          "NDCG@20",
+          "NDCG@10",
+          "NDCG@20"
+        ],
+        "methods": [
+          "GRU4Rec ( 2015 )",
+          "Caser ( 2018 )",
+          "SASRec ( 2018 )",
+          "BERT4Rec ( 2019 )",
+          "DuoRec ( 2022b )",
+          "ICLRec ( 2022 )"
+        ],
+        "values": [
+          [
+            "0.0147",
+            "0.0203",
+            "0.0101",
+            "0.0131"
+          ],
+          [
+            "0.0108",
+            "0.0153",
+            "0.0080",
+            "0.0104"
+          ],
+          [
+            "0.0283",
+            "0.0356",
+            "0.0159",
+            "0.0200"
+          ],
+          [
+            "0.0387",
+            "0.0480",
+            "0.0229",
+            "0.0284"
+          ],
+          [
+            "0.0483",
+            "0.0555",
+            "0.0263",
+            "0.0312"
+          ],
+          [
+            "0.0400",
+            "0.0483",
+            "0.0227",
+            "0.0280"
+          ]
+        ],
+        "setting": "Sequential recommendation baselines on Beauty and Sports and Outdoors. Explicit NDCG headers.",
+        "correction": "Only spade-marked baselines are described as reimplemented. The six selected rows are unmarked and the caption attributes them to BSARec. Exclude these 24 scores from the follow-up."
+      },
+      {
+        "id": "2505.12396v4",
+        "url": "https://arxiv.org/html/2505.12396v4#S3.T1",
+        "ref": "2505.12396v4",
+        "sha256": "3362ddac1fbc9d672ed84a2c753bd3b995066a1f022f2b8ec09741693c4dd40c",
+        "title": "LLM-CoT Enhanced Graph Neural Recommendation with Harmonized Group Policy Optimization",
+        "doi": null,
+        "support": "S3.T1",
+        "grid": "H1.0",
+        "header": 1,
+        "columns": [
+          4,
+          5,
+          8,
+          9
+        ],
+        "rows": [
+          2,
+          5,
+          8,
+          11,
+          14,
+          17
+        ],
+        "datasets": [
+          "Yelp2018",
+          "Amazon-Book"
+        ],
+        "headings": [
+          "NDCG@10",
+          "NDCG@20",
+          "NDCG@10",
+          "NDCG@20"
+        ],
+        "methods": [
+          "SGL",
+          "SimGCL",
+          "LightGCL",
+          "VGCL",
+          "NESCL",
+          "SCCF"
+        ],
+        "values": [
+          [
+            "0.0412",
+            "0.0555",
+            "0.0306",
+            "0.0379"
+          ],
+          [
+            "0.0467",
+            "0.0601",
+            "0.0324",
+            "0.0410"
+          ],
+          [
+            "0.0521",
+            "0.0668",
+            "0.0329",
+            "0.0436"
+          ],
+          [
+            "0.0482",
+            "0.0642",
+            "0.0374",
+            "0.0476"
+          ],
+          [
+            "0.0475",
+            "0.0611",
+            "0.0428",
+            "0.0513"
+          ],
+          [
+            "0.0474",
+            "0.0638",
+            "0.0438",
+            "0.0522"
+          ]
+        ],
+        "setting": "Only Base variants of graph recommendation methods on Yelp2018 and Amazon-Book. Explicit NDCG headers."
+      },
+      {
+        "id": "2511.06937v1",
+        "url": "https://arxiv.org/html/2511.06937v1#S4.T3",
+        "ref": "2511.06937v1",
+        "sha256": "3e465b40116d07b27d7f71beb1aa5ce400fd2d4a89bd9a20f4660651e46d7d79",
+        "title": "Fine-Tuning Diffusion-Based Recommender Systems via Reinforcement Learning with Reward Function Optimization",
+        "doi": null,
+        "support": "S4.SS1.p3.1",
+        "grid": "H3.0",
+        "header": 1,
+        "columns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "ML-1M",
+          "Yelp2018"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "NICF",
+          "FCPO",
+          "NGCF",
+          "LightGCN",
+          "SGL",
+          "CFGAN"
+        ],
+        "values": [
+          [
+            "0.0823",
+            "0.0762",
+            "0.0032",
+            "0.0041"
+          ],
+          [
+            "0.0520",
+            "0.0439",
+            "0.0027",
+            "0.0033"
+          ],
+          [
+            "0.0805",
+            "0.1008",
+            "0.0313",
+            "0.0391"
+          ],
+          [
+            "0.0793",
+            "0.0982",
+            "0.0375",
+            "0.0462"
+          ],
+          [
+            "0.0799",
+            "0.0968",
+            "0.0403",
+            "0.0497"
+          ],
+          [
+            "0.0663",
+            "0.0828",
+            "0.0187",
+            "0.0233"
+          ]
+        ],
+        "setting": "ReFiT competitors on ML-1M and Yelp2018. Evaluation defines N and R."
+      },
+      {
+        "id": "2501.11870v2",
+        "url": "https://arxiv.org/html/2501.11870v2#S4.T3",
+        "ref": "2501.11870v2",
+        "sha256": "c7af24e13a7e8aea0698eec7fe7447b1992c25f54c9eb9cf70d5be3e968b8cb3",
+        "title": "Coarse-to-Fine Lightweight Meta-Embedding for ID-Based Recommendation",
+        "doi": "10.1007/s11432-024-4350-9",
+        "support": "S4.SS2.p1.1",
+        "grid": "H3.0",
+        "header": 1,
+        "columns": [
+          3,
+          5,
+          8,
+          10
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "Gowalla",
+          "Yelp2020"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "UD - dim128",
+          "UD - dim 64",
+          "ESAPN",
+          "AutoEmb",
+          "DHE",
+          "OptEmbed"
+        ],
+        "values": [
+          [
+            "0.0901",
+            "0.1059",
+            "0.0284",
+            "0.0382"
+          ],
+          [
+            "0.0884",
+            "0.1041",
+            "0.0274",
+            "0.0366"
+          ],
+          [
+            "0.0268",
+            "0.0305",
+            "0.0066",
+            "0.0087"
+          ],
+          [
+            "0.0273",
+            "0.0319",
+            "0.0071",
+            "0.0093"
+          ],
+          [
+            "0.0049",
+            "0.0068",
+            "0.0020",
+            "0.0028"
+          ],
+          [
+            "0.0375",
+            "0.0405",
+            "0.0085",
+            "0.0109"
+          ]
+        ],
+        "setting": "Top-level comparison with distinct baselines including two UD widths. The results paragraph identifies the NDCG and Recall columns at both cutoffs."
+      },
+      {
+        "id": "2508.15263v2",
+        "url": "https://arxiv.org/html/2508.15263v2#S5.T1",
+        "ref": "2508.15263v2",
+        "sha256": "44b528b10c3591e8c238437ccc7a6e68c248e01a3306defae679f00764c71f90",
+        "title": "Curriculum Approximate Unlearning for Session-based Recommendation",
+        "doi": null,
+        "support": "S5.T1",
+        "exclude": "GRU4Rec and SASRec are backbones in the Beauty panel."
+      },
+      {
+        "id": "2509.05115v1",
+        "url": "https://arxiv.org/html/2509.05115v1#S5.T1",
+        "ref": "2509.05115v1",
+        "sha256": "6812fcecfd210259bf2ce5dfa1e1c8650bfb5cebfd700642c1ea061bea0154f5",
+        "title": "Hybrid Matrix Factorization Based Graph Contrastive Learning for Recommendation System",
+        "doi": null,
+        "support": "S5.T2",
+        "grid": "H1.0",
+        "header": 1,
+        "columns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "ML-100k",
+          "ModCloth-1000"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "DMF",
+          "GCMC",
+          "NGCF",
+          "EASE",
+          "LightGCN",
+          "ENMF"
+        ],
+        "values": [
+          [
+            "0.3487",
+            "0.3552",
+            "0.0801",
+            "0.1052"
+          ],
+          [
+            "0.3041",
+            "0.2966",
+            "0.0819",
+            "0.1071"
+          ],
+          [
+            "0.1821",
+            "0.3637",
+            "0.0837",
+            "0.1043"
+          ],
+          [
+            "0.2143",
+            "0.2527",
+            "0.1144",
+            "0.1362"
+          ],
+          [
+            "0.3053",
+            "0.3012",
+            "0.0795",
+            "0.0981"
+          ],
+          [
+            "0.2991",
+            "0.2989",
+            "0.1112",
+            "0.1349"
+          ]
+        ],
+        "setting": "Recommendation on ML-100k and ModCloth-1000. Table 2 defines N and R notation for the two cutoffs."
+      },
+      {
+        "id": "2510.12325v1",
+        "url": "https://arxiv.org/html/2510.12325v1#S5.T1",
+        "ref": "2510.12325v1",
+        "sha256": "f982d6f2afaac38615cf9d0481ee165033e878aea022c93e199553959392fef4",
+        "title": "Causal Inspired Multi Modal Recommendation",
+        "doi": null,
+        "support": "S5.T1",
+        "exclude": "The leading labels denote a model family and a period. The method is in the next field."
+      },
+      {
+        "id": "2509.20989v2",
+        "url": "https://arxiv.org/html/2509.20989v2#S5.T1",
+        "ref": "2509.20989v2",
+        "sha256": "a2f3fcfe94b91965b71eea5d28a6772a59c304b93026fbf8508ba618dd51f79d",
+        "title": "Rejuvenating Cross-Entropy Loss in Knowledge Distillation for Recommender Systems",
+        "doi": null,
+        "support": "S5.T1",
+        "exclude": "Teacher and student configurations vary. Teacher rows recur under several student specifications."
+      },
+      {
+        "id": "2512.16891v1",
+        "url": "https://arxiv.org/html/2512.16891v1#S3.T2",
+        "ref": "2512.16891v1",
+        "sha256": "268b12bd2330e2fe08e77e0b20517824b2c639c32ffec78f05acd637d6215c7c",
+        "title": "LinkedOut: Linking World Knowledge Representation Out of Video LLM for Next-Generation Video Recommendation",
+        "doi": null,
+        "support": "S3.T2",
+        "grid": "H2.0",
+        "header": 1,
+        "columns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "MicroLens-50K",
+          "MicroLens-100K"
+        ],
+        "headings": [
+          "NDCG @10",
+          "NDCG @20",
+          "NDCG @10",
+          "NDCG @20"
+        ],
+        "methods": [
+          "YouTube [ 6 ]",
+          "VBPR [ 10 ]",
+          "MMGCN [ 39 ]",
+          "LightGCN [ 12 ]",
+          "GRCN [ 37 ]",
+          "LayerGCN [ 49 ]"
+        ],
+        "values": [
+          [
+            "0.0178",
+            "0.0245",
+            "0.0229",
+            "0.0301"
+          ],
+          [
+            "0.0273",
+            "0.0361",
+            "0.0314",
+            "0.0410"
+          ],
+          [
+            "0.0197",
+            "0.0264",
+            "0.0103",
+            "0.0143"
+          ],
+          [
+            "0.0284",
+            "0.0345",
+            "0.0177",
+            "0.0239"
+          ],
+          [
+            "0.0328",
+            "0.0415",
+            "0.0131",
+            "0.0185"
+          ],
+          [
+            "0.0320",
+            "0.0414",
+            "0.0382",
+            "0.0480"
+          ]
+        ],
+        "setting": "Raw video recommendation methods on MicroLens-50K and MicroLens-100K. Explicit NDCG headings."
+      },
+      {
+        "id": "2512.24113v1",
+        "url": "https://arxiv.org/html/2512.24113v1#Sx5.T2",
+        "ref": "2512.24113v1",
+        "sha256": "8099bd8ec8fb0b3bc6bebc152084df617546cd2dca2dbf0a3181476d3cdd0a82",
+        "title": "CogRec: A Cognitive Recommender Agent Fusing Large Language Models and Soar for Explainable Recommendation",
+        "doi": null,
+        "support": "Sx5.SSx1.SSSx2.p1.1",
+        "grid": "H2.0",
+        "header": 1,
+        "columns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "datasets": [
+          "ML-1M",
+          "Movies"
+        ],
+        "headings": [
+          "N@10",
+          "N@20",
+          "N@10",
+          "N@20"
+        ],
+        "methods": [
+          "BPR-MF",
+          "SASRec",
+          "GPT4Rec",
+          "LLM-Direct",
+          "Soar",
+          "CogRec"
+        ],
+        "values": [
+          [
+            "0.0512",
+            "0.0764",
+            "0.0401",
+            "0.0623"
+          ],
+          [
+            "0.1743",
+            "0.2218",
+            "0.2015",
+            "0.2543"
+          ],
+          [
+            "0.1899",
+            "0.2398",
+            "0.2134",
+            "0.2688"
+          ],
+          [
+            "0.1832",
+            "0.2311",
+            "0.2088",
+            "0.2621"
+          ],
+          [
+            "0.0234",
+            "0.0356",
+            "0.0198",
+            "0.0299"
+          ],
+          [
+            "0.2057",
+            "0.2581",
+            "0.2269",
+            "0.2853"
+          ]
+        ],
+        "setting": "CogRec comparison on ML-1M and Movies. The metric definitions link N to NDCG."
+      },
+      {
+        "id": "2501.15555v1",
+        "url": "https://arxiv.org/html/2501.15555v1#S3.T1",
+        "ref": "2501.15555v1",
+        "sha256": "8f7965ebae4473e0cafc03ab3c44810447d52eba3f50cc0c1c4490f495f6a988",
+        "title": "Distributionally Robust Graph Out-of-Distribution Recommendation via Diffusion Model",
+        "doi": null,
+        "support": "S3.T1",
+        "exclude": "The first table uses N. The pinned HTML did not establish the expansion of the shorthand."
+      }
+    ]
+  },
+  "hitFollowUp": {
+    "2508.05352v1": [
+      [
+        "0.1498",
+        "0.2015",
+        "0.0853",
+        "0.1360"
+      ],
+      [
+        "0.1662",
+        "0.2145",
+        "0.1001",
+        "0.1490"
+      ],
+      [
+        "0.2123",
+        "0.2629",
+        "0.1435",
+        "0.1958"
+      ],
+      [
+        "0.2568",
+        "0.3080",
+        "0.1930",
+        "0.2420"
+      ],
+      [
+        "0.2827",
+        "0.3315",
+        "0.2176",
+        "0.2671"
+      ],
+      [
+        "0.2786",
+        "0.3322",
+        "0.2179",
+        "0.2654"
+      ]
+    ],
+    "2408.12153v1": [
+      [
+        "2.73",
+        "3.70",
+        "4.26",
+        "5.62"
+      ],
+      [
+        "2.97",
+        "4.18",
+        "3.27",
+        "4.79"
+      ],
+      [
+        "3.71",
+        "4.87",
+        "3.42",
+        "5.23"
+      ],
+      [
+        "3.53",
+        "5.40",
+        "6.26",
+        "7.40"
+      ],
+      [
+        "3.58",
+        "4.39",
+        "3.45",
+        "5.67"
+      ],
+      [
+        "1.79",
+        "3.45",
+        "4.72",
+        "5.23"
+      ]
+    ],
+    "2501.15087v2": [
+      [
+        "0.0623",
+        "0.1106",
+        "0.0401",
+        "0.0592"
+      ],
+      [
+        "0.0384",
+        "0.0712",
+        "0.0116",
+        "0.0220"
+      ],
+      [
+        "0.0594",
+        "0.1035",
+        "0.0404",
+        "0.0569"
+      ],
+      [
+        "0.0622",
+        "0.1063",
+        "0.0251",
+        "0.0398"
+      ],
+      [
+        "0.0648",
+        "0.1116",
+        "0.0281",
+        "0.0450"
+      ],
+      [
+        "0.0341",
+        "0.0616",
+        "0.0122",
+        "0.0236"
+      ]
+    ],
+    "2510.04239v1": [
+      [
+        "0.0249",
+        "0.0351",
+        "0.0940",
+        "0.0150"
+      ],
+      [
+        "0.0365",
+        "0.0520",
+        "0.0186",
+        "0.0303"
+      ],
+      [
+        "0.0360",
+        "0.0510",
+        "0.0196",
+        "0.0318"
+      ],
+      [
+        "0.0396",
+        "0.0486",
+        "0.0240",
+        "0.0340"
+      ]
+    ],
+    "2509.02017v1": [
+      [
+        "0.0578",
+        "0.0903",
+        "0.0713",
+        "0.1022"
+      ],
+      [
+        "0.0757",
+        "0.1040",
+        "0.0802",
+        "0.1064"
+      ],
+      [
+        "0.0787",
+        "0.1046",
+        "0.0827",
+        "0.1120"
+      ],
+      [
+        "0.0757",
+        "0.1070",
+        "0.0846",
+        "0.1114"
+      ],
+      [
+        "0.0830",
+        "0.1177",
+        "0.0871",
+        "0.1184"
+      ],
+      [
+        "0.0875",
+        "0.1224",
+        "0.0850",
+        "0.1179"
+      ]
+    ],
+    "2411.01457v2": [
+      [
+        "0.0623",
+        "0.0895",
+        "0.0339",
+        "0.0527"
+      ],
+      [
+        "0.0761",
+        "0.1057",
+        "0.0412",
+        "0.0618"
+      ],
+      [
+        "0.0745",
+        "0.1075",
+        "0.0395",
+        "0.0607"
+      ],
+      [
+        "0.0664",
+        "0.1071",
+        "0.0342",
+        "0.0609"
+      ],
+      [
+        "0.0877",
+        "0.1195",
+        "0.0498",
+        "0.0723"
+      ],
+      [
+        "0.0918",
+        "0.1252",
+        "0.0543",
+        "0.0753"
+      ]
+    ],
+    "2412.18170v1": [
+      [
+        "0.7419",
+        "0.8374",
+        "0.1989",
+        "0.2763"
+      ],
+      [
+        "0.7603",
+        "0.8546",
+        "0.2553",
+        "0.3432"
+      ],
+      [
+        "0.7407",
+        "0.8359",
+        "0.2110",
+        "0.2900"
+      ],
+      [
+        "0.7699",
+        "0.8591",
+        "0.2667",
+        "0.3519"
+      ]
+    ]
+  },
+  "extraRankReadings": {
+    "2505.13974v1": [
+      [
+        "0.0607",
+        "0.0875",
+        "0.0842",
+        "0.1191"
+      ],
+      [
+        "0.0631",
+        "0.0909",
+        "0.0865",
+        "0.1225"
+      ],
+      [
+        "0.0711",
+        "0.1029",
+        "0.0855",
+        "0.1239"
+      ],
+      [
+        "0.0701",
+        "0.1023",
+        "0.0871",
+        "0.1260"
+      ],
+      [
+        "0.0414",
+        "0.0679",
+        "0.0682",
+        "0.0991"
+      ],
+      [
+        "0.0435",
+        "0.0706",
+        "0.0804",
+        "0.1123"
+      ]
+    ],
+    "2508.13670v1": [
+      [
+        "0.0609",
+        "0.0886",
+        "0.0510",
+        "0.0740"
+      ],
+      [
+        "0.0843",
+        "0.1186",
+        "0.0898",
+        "0.1226"
+      ],
+      [
+        "0.0484",
+        "0.0696",
+        "0.0451",
+        "0.0620"
+      ],
+      [
+        "0.0863",
+        "0.1216",
+        "0.0946",
+        "0.1296"
+      ],
+      [
+        "0.0861",
+        "0.1247",
+        "0.0901",
+        "0.1269"
+      ],
+      [
+        "0.0863",
+        "0.1227",
+        "0.0965",
+        "0.1307"
+      ]
+    ],
+    "2508.19507v2": [
+      [
+        "0.0352",
+        "0.0497",
+        "0.0233",
+        "0.0338"
+      ],
+      [
+        "0.0208",
+        "0.0307",
+        "0.0133",
+        "0.0197"
+      ],
+      [
+        "0.1358",
+        "0.1902",
+        "0.1432",
+        "0.1858"
+      ],
+      [
+        "0.0480",
+        "0.0663",
+        "0.0628",
+        "0.0528"
+      ],
+      [
+        "0.0363",
+        "0.0548",
+        "0.0297",
+        "0.0507"
+      ],
+      [
+        "0.0443",
+        "0.0711",
+        "0.0644",
+        "0.0950"
+      ]
+    ],
+    "2504.04843v3": [
+      [
+        "0.0376",
+        "0.0652",
+        "0.0157",
+        "0.0291"
+      ],
+      [
+        "0.0435",
+        "0.0691",
+        "0.0241",
+        "0.0416"
+      ],
+      [
+        "0.0387",
+        "0.0623",
+        "0.0232",
+        "0.0392"
+      ],
+      [
+        "0.0400",
+        "0.0668",
+        "0.0197",
+        "0.0348"
+      ],
+      [
+        "0.0439",
+        "0.0723",
+        "0.0252",
+        "0.0426"
+      ],
+      [
+        "0.0394",
+        "0.0679",
+        "0.0206",
+        "0.0361"
+      ]
+    ],
+    "2504.06586v1": [
+      [
+        "0.0730",
+        "0.1062",
+        "0.0350",
+        "0.0550"
+      ],
+      [
+        "0.0742",
+        "0.1072",
+        "0.0357",
+        "0.0555"
+      ],
+      [
+        "0.0724",
+        "0.1043",
+        "0.0342",
+        "0.0528"
+      ],
+      [
+        "0.0727",
+        "0.1051",
+        "0.0348",
+        "0.0548"
+      ],
+      [
+        "0.0711",
+        "0.1044",
+        "0.0359",
+        "0.0555"
+      ],
+      [
+        "0.0744",
+        "0.1066",
+        "0.0363",
+        "0.0558"
+      ]
+    ],
+    "2406.02048v3": [
+      [
+        "0.0302",
+        "0.0443",
+        "0.0172",
+        "0.0279"
+      ],
+      [
+        "0.0391",
+        "0.0525",
+        "0.0242",
+        "0.0334"
+      ]
+    ]
+  },
+  "extraDatasets": {
+    "2406.02048v3": {
+      "Video": [
+        [
+          "0.0837",
+          "0.1292",
+          "0.0437",
+          "0.0552"
+        ],
+        [
+          "0.0941",
+          "0.1374",
+          "0.0522",
+          "0.0631"
+        ]
+      ],
+      "Yelp": [
+        [
+          "0.0575",
+          "0.0861",
+          "0.0333",
+          "0.0405"
+        ],
+        [
+          "0.0426",
+          "0.0694",
+          "0.0216",
+          "0.0284"
+        ]
+      ],
+      "ML-1M": [
+        [
+          "0.2344",
+          "0.3425",
+          "0.1248",
+          "0.1520"
+        ],
+        [
+          "0.3008",
+          "0.4116",
+          "0.1738",
+          "0.2018"
+        ]
+      ]
+    },
+    "2411.01457v2": {
+      "Toys": [
+        [
+          "0.0524",
+          "0.076",
+          "0.0296",
+          "0.0356"
+        ],
+        [
+          "0.0676",
+          "0.0908",
+          "0.0389",
+          "0.0448"
+        ],
+        [
+          "0.0677",
+          "0.0968",
+          "0.0391",
+          "0.0464"
+        ],
+        [
+          "0.0699",
+          "0.1114",
+          "0.0274",
+          "0.0378"
+        ],
+        [
+          "0.0912",
+          "0.1209",
+          "0.0552",
+          "0.0627"
+        ],
+        [
+          "0.1043",
+          "0.1382",
+          "0.0660",
+          "0.0745"
+        ]
+      ],
+      "ML-20m": [
+        [
+          "0.2052",
+          "0.2981",
+          "0.1148",
+          "0.1382"
+        ],
+        [
+          "0.2016",
+          "0.2996",
+          "0.1086",
+          "0.1333"
+        ],
+        [
+          "0.2172",
+          "0.3132",
+          "0.1197",
+          "0.1438"
+        ],
+        [
+          "0.1312",
+          "0.2251",
+          "0.0558",
+          "0.0794"
+        ],
+        [
+          "0.1853",
+          "0.2760",
+          "0.1012",
+          "0.1240"
+        ],
+        [
+          "0.2070",
+          "0.2997",
+          "0.1149",
+          "0.1382"
+        ]
+      ]
+    },
+    "2504.04843v3": {},
+    "2504.06586v1": {
+      "Toys": [
+        [
+          "0.0801",
+          "0.1128",
+          "0.0442",
+          "0.0524"
+        ],
+        [
+          "0.0815",
+          "0.1133",
+          "0.0459",
+          "0.0538"
+        ],
+        [
+          "0.0817",
+          "0.1126",
+          "0.0463",
+          "0.0541"
+        ],
+        [
+          "0.0813",
+          "0.1125",
+          "0.0458",
+          "0.0540"
+        ],
+        [
+          "0.0825",
+          "0.1144",
+          "0.0461",
+          "0.0541"
+        ],
+        [
+          "0.0825",
+          "0.1140",
+          "0.0461",
+          "0.0541"
+        ]
+      ]
+    },
+    "2505.13974v1": {
+      "Sports": [
+        [
+          "0.0487",
+          "0.0709",
+          "0.0231",
+          "0.0287"
+        ],
+        [
+          "0.0489",
+          "0.0723",
+          "0.0246",
+          "0.0305"
+        ],
+        [
+          "0.0495",
+          "0.0743",
+          "0.0232",
+          "0.0295"
+        ],
+        [
+          "0.0506",
+          "0.0741",
+          "0.0239",
+          "0.0298"
+        ],
+        [
+          "0.0410",
+          "0.0625",
+          "0.0218",
+          "0.0272"
+        ],
+        [
+          "0.0443",
+          "0.0648",
+          "0.0251",
+          "0.0302"
+        ]
+      ],
+      "Toys": [
+        [
+          "0.0889",
+          "0.1225",
+          "0.0436",
+          "0.0521"
+        ],
+        [
+          "0.0939",
+          "0.1287",
+          "0.0481",
+          "0.0569"
+        ],
+        [
+          "0.0923",
+          "0.1302",
+          "0.0446",
+          "0.0541"
+        ],
+        [
+          "0.0928",
+          "0.1293",
+          "0.0460",
+          "0.0552"
+        ],
+        [
+          "0.0643",
+          "0.0950",
+          "0.0350",
+          "0.0427"
+        ],
+        [
+          "0.0789",
+          "0.1112",
+          "0.0456",
+          "0.0537"
+        ]
+      ]
+    },
+    "2508.05352v1": {},
+    "2508.13670v1": {
+      "Sports": [
+        [
+          "0.0362",
+          "0.0566",
+          "0.0193",
+          "0.0244"
+        ],
+        [
+          "0.0476",
+          "0.0690",
+          "0.0223",
+          "0.0276"
+        ],
+        [
+          "0.0206",
+          "0.0345",
+          "0.0101",
+          "0.0136"
+        ],
+        [
+          "0.0498",
+          "0.0734",
+          "0.0254",
+          "0.0313"
+        ],
+        [
+          "0.0511",
+          "0.0759",
+          "0.0239",
+          "0.0301"
+        ],
+        [
+          "0.0434",
+          "0.0635",
+          "0.0223",
+          "0.0274"
+        ]
+      ],
+      "Yelp": [
+        [
+          "0.0415",
+          "0.0671",
+          "0.0217",
+          "0.0282"
+        ],
+        [
+          "0.0597",
+          "0.0862",
+          "0.0377",
+          "0.0444"
+        ],
+        [
+          "0.0341",
+          "0.0570",
+          "0.0167",
+          "0.0225"
+        ],
+        [
+          "0.0634",
+          "0.0929",
+          "0.0381",
+          "0.0455"
+        ],
+        [
+          "0.0681",
+          "0.0998",
+          "0.0412",
+          "0.0491"
+        ],
+        [
+          "0.0567",
+          "0.0817",
+          "0.0341",
+          "0.0404"
+        ]
+      ],
+      "ML-1M": [
+        [
+          "0.2925",
+          "0.3924",
+          "0.1707",
+          "0.1959"
+        ],
+        [
+          "0.3103",
+          "0.4121",
+          "0.1791",
+          "0.2049"
+        ],
+        [
+          "0.2722",
+          "0.3823",
+          "0.1505",
+          "0.1783"
+        ],
+        [
+          "0.3098",
+          "0.4099",
+          "0.1798",
+          "0.2050"
+        ],
+        [
+          "0.3049",
+          "0.4078",
+          "0.1774",
+          "0.2034"
+        ],
+        [
+          "0.2709",
+          "0.3829",
+          "0.1517",
+          "0.1799"
+        ]
+      ]
+    },
+    "2509.02017v1": {
+      "Sports & Outdoors": [
+        [
+          "0.0327",
+          "0.0522",
+          "0.0171",
+          "0.0220"
+        ],
+        [
+          "0.0456",
+          "0.0650",
+          "0.0263",
+          "0.0312"
+        ],
+        [
+          "0.0494",
+          "0.0718",
+          "0.0285",
+          "0.0341"
+        ],
+        [
+          "0.0431",
+          "0.0658",
+          "0.0237",
+          "0.0294"
+        ],
+        [
+          "0.0445",
+          "0.0667",
+          "0.0243",
+          "0.0299"
+        ],
+        [
+          "0.0424",
+          "0.0652",
+          "0.0230",
+          "0.0287"
+        ]
+      ]
+    },
+    "2510.04239v1": {
+      "Toys": [
+        [
+          "0.0125",
+          "0.0133",
+          "0.0085",
+          "0.0091"
+        ],
+        [
+          "0.0266",
+          "0.0413",
+          "0.0142",
+          "0.0179"
+        ],
+        [
+          "0.0227",
+          "0.0354",
+          "0.0118",
+          "0.0149"
+        ],
+        [
+          "0.0281",
+          "0.0389",
+          "0.0160",
+          "0.0186"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "work": "doi:10.1145/3773966.3779396",
+  "url": "https://drive.google.com/file/d/1w_3K_XB5Mp21gHbz7cys-RciBIzRzI5j/view?usp=drive_link",
+  "locator": "https://yunwooseong.github.io/",
+  "edition": "repository-copy",
+  "sha256": "fadd0f11c5118d8e417bfdafd50f97c9acb0fbee3d2ca94d54a5ea3879ee5a78",
+  "pages": 5,
+  "pdfPage": 4,
+  "table": "Table 2",
+  "request": "gpt-6.1-terra, low effort. Separate contexts with all five pages as either plain text or rendered images. Backend IDs and token counts unavailable.",
+  "readings": {
+    "text": "99f427d108d45c734e93583a3a7093214510f7a1d6eea342562879ee85901df9",
+    "visual": "1f345c1f1f06779c65670b774e78cdc2aa9474cf6fee7dce510be8ea1aa5bf44"
+  },
+  "methodMap": {"CoLLM (MF)": "CoLLM", "Arrow": "ARROW"},
+  "scope": "Table 1 describes the data. The two readers agree on Table 2. Figure 3 shows a parameter sweep with only a reference value labelled for each dataset. Figure 4 compares variants without exact bar labels. The coordinator inspected the page and excluded both figures from exact comparisons. The MF encoder is recorded for the study's CoLLM configuration. This mapping applies only to this table."
+}

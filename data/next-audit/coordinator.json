@@ -1,0 +1,368 @@
+{
+  "seed": "www27-whole-work-20261215-a",
+  "worksSha256": "6b29ff7184474e22067b2be51a4899f5c98cf4542f89898ea5b18c02485127a8",
+  "population": {
+    "RecSys 2025 extracted": 82,
+    "RecSys 2025 no_eligible_results": 99,
+    "RecSys 2026 extracted": 85,
+    "RecSys 2026 no_eligible_results": 109,
+    "SIGIR 2026 extracted": 282,
+    "SIGIR 2026 no_eligible_results": 237,
+    "WSDM 2026 extracted": 35,
+    "WSDM 2026 no_eligible_results": 121,
+    "arXiv 2026 extracted": 672,
+    "arXiv 2026 no_eligible_results": 557
+  },
+  "targets": [
+    {
+      "work": "doi:10.1145/3773966.3779373",
+      "title": "PushGen: Push Notifications Generation with LLM",
+      "url": "https://doi.org/10.1145/3773966.3779373",
+      "stratum": "WSDM 2026 no_eligible_results",
+      "key": "W001"
+    },
+    {
+      "work": "doi:10.1145/3773966.3778006",
+      "title": "RPE4Rec: Enhancing Dynamic Node Retrieval with Efficient Relative Position Encoding for Recommendation Systems",
+      "url": "https://doi.org/10.1145/3773966.3778006",
+      "stratum": "WSDM 2026 extracted",
+      "key": "W002"
+    },
+    {
+      "work": "doi:10.1145/3773078.3831871",
+      "title": "PinDCO: Whole-Page Aware Dynamic Creative Optimization at Scale",
+      "url": "https://doi.org/10.1145/3773078.3831871",
+      "stratum": "RecSys 2026 no_eligible_results",
+      "key": "W003"
+    },
+    {
+      "work": "doi:10.1145/3773966.3779360",
+      "title": "A New Query Expansion Approach for Enhancing Information Retrieval via Agent-Mediated Dialogic Inquiry",
+      "url": "https://doi.org/10.1145/3773966.3779360",
+      "stratum": "WSDM 2026 extracted",
+      "key": "W004"
+    },
+    {
+      "work": "doi:10.1145/3805712.3808625",
+      "title": "CoverageBench: Evaluating Information Coverage across Tasks and Domains",
+      "url": "https://doi.org/10.1145/3805712.3808625",
+      "stratum": "SIGIR 2026 extracted",
+      "key": "W005"
+    },
+    {
+      "work": "doi:10.1145/3805712.3809748",
+      "title": "LLM-EDT: Large Language Models Enhanced Cross-domain Sequential Recommendation with Dual-phase Training",
+      "url": "https://doi.org/10.1145/3805712.3809748",
+      "stratum": "SIGIR 2026 extracted",
+      "key": "W006"
+    },
+    {
+      "work": "doi:10.1145/3705328.3759316",
+      "title": "Rethinking Subjective Features in Recommender Systems: Personal Views Over Aggregated Values",
+      "url": "https://doi.org/10.1145/3705328.3759316",
+      "stratum": "RecSys 2025 extracted",
+      "key": "W007"
+    },
+    {
+      "work": "doi:10.1145/3705328.3748060",
+      "title": "Test-Time Alignment with State Space Model for Tracking User Interest Shifts in Sequential Recommendation",
+      "url": "https://doi.org/10.1145/3705328.3748060",
+      "stratum": "RecSys 2025 extracted",
+      "key": "W008"
+    },
+    {
+      "work": "doi:10.1145/3773078.3831874",
+      "title": "IDProxy: CTR Prediction with Multimodal LLMs for Cold-Start Recommendation at Xiaohongshu",
+      "url": "https://doi.org/10.1145/3773078.3831874",
+      "stratum": "RecSys 2026 no_eligible_results",
+      "key": "W009"
+    },
+    {
+      "work": "doi:10.1145/3773078.3841255",
+      "title": "In-Batch Negatives Can Silently Cripple LLM-Encoded Sequential Recommenders",
+      "url": "https://doi.org/10.1145/3773078.3841255",
+      "stratum": "RecSys 2026 extracted",
+      "key": "W010"
+    },
+    {
+      "work": "doi:10.1145/3805712.3808582",
+      "title": "F2-Gen: An Open-Source Web Platform for Scenario-Driven Financial Fraud Data Simulation",
+      "url": "https://doi.org/10.1145/3805712.3808582",
+      "stratum": "SIGIR 2026 no_eligible_results",
+      "key": "W011"
+    },
+    {
+      "work": "doi:10.1145/3705328.3748112",
+      "title": "Cold Starting a New Content Type: A Case Study with Netflix Live",
+      "url": "https://doi.org/10.1145/3705328.3748112",
+      "stratum": "RecSys 2025 no_eligible_results",
+      "key": "W012"
+    },
+    {
+      "work": "arxiv:2604.23336",
+      "title": "Efficient Rationale-based Retrieval: On-policy Distillation from Generative Rerankers based on JEPA",
+      "url": "https://arxiv.org/pdf/2604.23336v3",
+      "stratum": "arXiv 2026 extracted",
+      "key": "W013"
+    },
+    {
+      "work": "doi:10.1145/3805712.3809947",
+      "title": "MEG-RAG: Quantifying Multi-modal Evidence Grounding for Evidence Selection in RAG",
+      "url": "https://doi.org/10.1145/3805712.3809947",
+      "stratum": "SIGIR 2026 extracted",
+      "key": "W014"
+    },
+    {
+      "work": "arxiv:2604.16349",
+      "title": "Benchmarking Real-Time Question Answering via Executable Code Workflows",
+      "url": "https://arxiv.org/pdf/2604.16349v2",
+      "stratum": "arXiv 2026 extracted",
+      "key": "W015"
+    },
+    {
+      "work": "doi:10.1145/3705328.3748084",
+      "title": "Affect-aware Cross-Domain Recommendation for Art Therapy via Music Preference Elicitation",
+      "url": "https://doi.org/10.1145/3705328.3748084",
+      "stratum": "RecSys 2025 no_eligible_results",
+      "key": "W016"
+    },
+    {
+      "work": "doi:10.1145/3773966.3779396",
+      "title": "ARROW: Adaptive Reasoning for LLM-based Recommendation with Explainability",
+      "url": "https://doi.org/10.1145/3773966.3779396",
+      "stratum": "WSDM 2026 extracted",
+      "key": "W017"
+    },
+    {
+      "work": "doi:10.1145/3705328.3748499",
+      "title": "Fifth Workshop on Recommender Systems for Human Resources",
+      "url": "https://doi.org/10.1145/3705328.3748499",
+      "stratum": "RecSys 2025 no_eligible_results",
+      "key": "W018"
+    },
+    {
+      "work": "doi:10.1145/3773966.3778009",
+      "title": "Large Language Model Judged Self-Training for Named Entity Recognition",
+      "url": "https://doi.org/10.1145/3773966.3778009",
+      "stratum": "WSDM 2026 no_eligible_results",
+      "key": "W019"
+    },
+    {
+      "work": "doi:10.1145/3773078.3831943",
+      "title": "Aligning Algorithms with Axiology: Operationalizing Journalistic Values in News Recommender Systems",
+      "url": "https://doi.org/10.1145/3773078.3831943",
+      "stratum": "RecSys 2026 no_eligible_results",
+      "key": "W020"
+    },
+    {
+      "work": "doi:10.1145/3773078.3841292",
+      "title": "Personalized Fashion Discovery via Session Trajectories and Soft Negatives",
+      "url": "https://doi.org/10.1145/3773078.3841292",
+      "stratum": "RecSys 2026 no_eligible_results",
+      "key": "W021"
+    },
+    {
+      "work": "arxiv:2602.05413",
+      "title": "SciDef: Datasets and Tools for Automated Definition Extraction from Scientific Literature with LLMs",
+      "url": "https://arxiv.org/pdf/2602.05413v2",
+      "stratum": "arXiv 2026 no_eligible_results",
+      "key": "W022"
+    },
+    {
+      "work": "doi:10.1145/3705328.3759342",
+      "title": "APS Explorer: Navigating Algorithm Performance Spaces for Informed Dataset Selection",
+      "url": "https://doi.org/10.1145/3705328.3759342",
+      "stratum": "RecSys 2025 no_eligible_results",
+      "key": "W023"
+    },
+    {
+      "work": "arxiv:2604.22762",
+      "title": "Behavioral Intelligence Platforms: From Event Streams to Autonomous Insight via Probabilistic Journey Graphs, Behavioral Knowledge Extraction, and Grounded Language Generation",
+      "url": "https://arxiv.org/pdf/2604.22762v2",
+      "stratum": "arXiv 2026 no_eligible_results",
+      "key": "W024"
+    },
+    {
+      "work": "arxiv:2603.07287",
+      "title": "Do Deployment Constraints Make LLMs Hallucinate Citations? An Empirical Study across Four Models and Five Prompting Regimes",
+      "url": "https://arxiv.org/pdf/2603.07287v1",
+      "stratum": "arXiv 2026 no_eligible_results",
+      "key": "W025"
+    },
+    {
+      "work": "doi:10.1145/3705328.3748020",
+      "title": "Just Ask for Music (JAM): Multimodal and Personalized Natural Language Music Recommendation",
+      "url": "https://doi.org/10.1145/3705328.3748020",
+      "stratum": "RecSys 2025 extracted",
+      "key": "W026"
+    },
+    {
+      "work": "doi:10.1145/3773078.3831834",
+      "title": "Bridge the Unseen Gap: Enhancing Non-overlapping Cross-domain CTR Prediction via Profile Retrieval",
+      "url": "https://doi.org/10.1145/3773078.3831834",
+      "stratum": "RecSys 2026 extracted",
+      "key": "W027"
+    },
+    {
+      "work": "doi:10.1145/3773078.3831937",
+      "title": "From Click Modeling to Offline and Off-Policy Evaluation in Carousel Recommendation",
+      "url": "https://doi.org/10.1145/3773078.3831937",
+      "stratum": "RecSys 2026 no_eligible_results",
+      "key": "W028"
+    },
+    {
+      "work": "doi:10.1145/3705328.3747998",
+      "title": "Beyond Algorithms: Reclaiming the Interdisciplinary Roots of Recommender Systems (BEYOND 2025)",
+      "url": "https://doi.org/10.1145/3705328.3747998",
+      "stratum": "RecSys 2025 no_eligible_results",
+      "key": "W029"
+    },
+    {
+      "work": "doi:10.1145/3773966.3777934",
+      "title": "Combining Structural and Textual Knowledge for Knowledge Graph Link Prediction via Large Language Models",
+      "url": "https://doi.org/10.1145/3773966.3777934",
+      "stratum": "WSDM 2026 extracted",
+      "key": "W030"
+    },
+    {
+      "work": "doi:10.1145/3773078.3831753",
+      "title": "Improving Rare Medication Recommendation with Counterfactual Data Augmentation and Large Language Models",
+      "url": "https://doi.org/10.1145/3773078.3831753",
+      "stratum": "RecSys 2026 extracted",
+      "key": "W031"
+    },
+    {
+      "work": "arxiv:2602.09764",
+      "title": "Self-Supervised Learning as Discrete Communication",
+      "url": "https://arxiv.org/pdf/2602.09764v2",
+      "stratum": "arXiv 2026 extracted",
+      "key": "W032"
+    },
+    {
+      "work": "doi:10.1145/3805712.3808375",
+      "title": "WISE: A Multimodal Search Engine for Visual Scenes, Audio, Objects, Faces, Speech, and Metadata",
+      "url": "https://doi.org/10.1145/3805712.3808375",
+      "stratum": "SIGIR 2026 no_eligible_results",
+      "key": "W033"
+    },
+    {
+      "work": "arxiv:2605.18765",
+      "title": "STAR: Semantic-Tuned and Tail-Adaptive Retriever for Graph-Augmented Generation",
+      "url": "https://arxiv.org/pdf/2605.18765v1",
+      "stratum": "arXiv 2026 extracted",
+      "key": "W034"
+    },
+    {
+      "work": "doi:10.1145/3773966.3779411",
+      "title": "SHIELD: A Framework for Online Conversational AI System for Self-Regulated Learning at Emergency Communications Centers",
+      "url": "https://doi.org/10.1145/3773966.3779411",
+      "stratum": "WSDM 2026 no_eligible_results",
+      "key": "W035"
+    },
+    {
+      "work": "doi:10.1145/3805712.3809935",
+      "title": "GATHER: Convergence-Centric Hyper-Entity Retrieval for Zero-Shot Cell-Type Annotation",
+      "url": "https://doi.org/10.1145/3805712.3809935",
+      "stratum": "SIGIR 2026 no_eligible_results",
+      "key": "W036"
+    },
+    {
+      "work": "arxiv:2601.01750",
+      "title": "When Attention Becomes Exposure in Generative Search",
+      "url": "https://arxiv.org/pdf/2601.01750v1",
+      "stratum": "arXiv 2026 no_eligible_results",
+      "key": "W037"
+    },
+    {
+      "work": "doi:10.1145/3773966.3779385",
+      "title": "When Modalities Go Missing: Early Fusion for Multimodal Recommendation",
+      "url": "https://doi.org/10.1145/3773966.3779385",
+      "stratum": "WSDM 2026 extracted",
+      "key": "W038"
+    },
+    {
+      "work": "doi:10.1145/3805712.3809726",
+      "title": "A Voronoi Cell Formulation for Principled Token Pruning in Late-Interaction Retrieval Models",
+      "url": "https://doi.org/10.1145/3805712.3809726",
+      "stratum": "SIGIR 2026 extracted",
+      "key": "W039"
+    },
+    {
+      "work": "doi:10.1145/3773966.3777930",
+      "title": "Federated Watermarking of Deep Neural Networks with Distributed Verification",
+      "url": "https://doi.org/10.1145/3773966.3777930",
+      "stratum": "WSDM 2026 no_eligible_results",
+      "key": "W040"
+    },
+    {
+      "work": "doi:10.1145/3805712.3808617",
+      "title": "TReB: A Comprehensive Benchmark for Evaluating Table Reasoning Capabilities of Large Language Models",
+      "url": "https://doi.org/10.1145/3805712.3808617",
+      "stratum": "SIGIR 2026 extracted",
+      "key": "W041"
+    },
+    {
+      "work": "doi:10.1145/3705328.3748035",
+      "title": "On Inherited Popularity Bias in Cold-Start Item Recommendation",
+      "url": "https://doi.org/10.1145/3705328.3748035",
+      "stratum": "RecSys 2025 extracted",
+      "key": "W042"
+    },
+    {
+      "work": "doi:10.1145/3773078.3831861",
+      "title": "Generative Spatiotemporal Intent Sequence Recommendation via Implicit Reasoning in Amap",
+      "url": "https://doi.org/10.1145/3773078.3831861",
+      "stratum": "RecSys 2026 extracted",
+      "key": "W043"
+    },
+    {
+      "work": "doi:10.1145/3805712.3808652",
+      "title": "LLM-UP: SIGIR 2026 Workshop on LLM-powered User Profiling for Search and Recommendation",
+      "url": "https://doi.org/10.1145/3805712.3808652",
+      "stratum": "SIGIR 2026 no_eligible_results",
+      "key": "W044"
+    },
+    {
+      "work": "doi:10.1145/3805712.3808632",
+      "title": "TM-Bench: Benchmarking Large Language Models on Low-Resource Traditional Mongolian",
+      "url": "https://doi.org/10.1145/3805712.3808632",
+      "stratum": "SIGIR 2026 no_eligible_results",
+      "key": "W045"
+    },
+    {
+      "work": "doi:10.1145/3773078.3831737",
+      "title": "WorkRB: A Community-Driven Evaluation Framework for AI in the Work Domain",
+      "url": "https://doi.org/10.1145/3773078.3831737",
+      "stratum": "RecSys 2026 extracted",
+      "key": "W046"
+    },
+    {
+      "work": "arxiv:2604.05379",
+      "title": "Retrieve-then-Adapt: Test-Time Retrieval-Augmentation for Sequential Recommendation",
+      "url": "https://arxiv.org/pdf/2604.05379v2",
+      "stratum": "arXiv 2026 extracted",
+      "key": "W047"
+    },
+    {
+      "work": "doi:10.1145/3773966.3778008",
+      "title": "Code LLMs Still Fall Short of Top Programmers: Evaluating Algorithmic Code Generation Through Computational Thinking",
+      "url": "https://doi.org/10.1145/3773966.3778008",
+      "stratum": "WSDM 2026 no_eligible_results",
+      "key": "W048"
+    },
+    {
+      "work": "arxiv:2604.16316",
+      "title": "CrossTraffic: An Open-Source Framework for Reproducible and Executable Transportation Analysis and Knowledge Management",
+      "url": "https://arxiv.org/pdf/2604.16316v1",
+      "stratum": "arXiv 2026 no_eligible_results",
+      "key": "W049"
+    },
+    {
+      "work": "doi:10.1145/3705328.3759312",
+      "title": "RicciFlowRec: A Geometric Root Cause Recommender Using Ricci Curvature on Financial Graphs",
+      "url": "https://doi.org/10.1145/3705328.3759312",
+      "stratum": "RecSys 2025 extracted",
+      "key": "W050"
+    }
+  ]
+}

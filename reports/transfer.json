@@ -1,0 +1,7788 @@
+{
+  "pdf": {
+    "candidates": 38,
+    "drawn": 24,
+    "initiallyIncluded": 22,
+    "primary": {
+      "works": 22,
+      "strict": 275,
+      "ties": 9,
+      "datasetPct": 20.1357,
+      "cutoffPct": 2.3501,
+      "gapPoints": 17.7855,
+      "interval": [
+        10.4362,
+        26.5185
+      ],
+      "leaveOneOut": [
+        14.9695,
+        18.6325
+      ],
+      "positive": 16,
+      "negative": 0
+    },
+    "counts": [
+      {
+        "ref": "2508.05352v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2408.12153v1",
+        "strict": 13,
+        "ties": 2,
+        "dataset": 20,
+        "cutoff": 0
+      },
+      {
+        "ref": "2504.04443v1",
+        "strict": 13,
+        "ties": 2,
+        "dataset": 3,
+        "cutoff": 1
+      },
+      {
+        "ref": "2501.15087v2",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 10,
+        "cutoff": 0
+      },
+      {
+        "ref": "2510.04239v1",
+        "strict": 6,
+        "ties": 0,
+        "dataset": 2,
+        "cutoff": 0
+      },
+      {
+        "ref": "2504.05694v2",
+        "strict": 1,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2504.04452v2",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 4,
+        "cutoff": 0
+      },
+      {
+        "ref": "2508.13500v2",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2505.13974v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 14,
+        "cutoff": 0
+      },
+      {
+        "ref": "2508.13670v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2508.08042v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 15,
+        "cutoff": 1
+      },
+      {
+        "ref": "2509.02017v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 10,
+        "cutoff": 2
+      },
+      {
+        "ref": "2412.14978v1",
+        "strict": 14,
+        "ties": 1,
+        "dataset": 4,
+        "cutoff": 0
+      },
+      {
+        "ref": "2504.10113v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 3,
+        "cutoff": 1
+      },
+      {
+        "ref": "2407.19886v1",
+        "strict": 14,
+        "ties": 1,
+        "dataset": 6,
+        "cutoff": 2
+      },
+      {
+        "ref": "2504.19218v2",
+        "strict": 14,
+        "ties": 1,
+        "dataset": 5,
+        "cutoff": 3
+      },
+      {
+        "ref": "2504.07363v2",
+        "strict": 6,
+        "ties": 0,
+        "dataset": 2,
+        "cutoff": 0
+      },
+      {
+        "ref": "2411.01457v2",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2509.09114v1",
+        "strict": 14,
+        "ties": 1,
+        "dataset": 4,
+        "cutoff": 0
+      },
+      {
+        "ref": "2412.18170v1",
+        "strict": 5,
+        "ties": 1,
+        "dataset": 2,
+        "cutoff": 0
+      },
+      {
+        "ref": "2508.18812v1",
+        "strict": 10,
+        "ties": 0,
+        "dataset": 8,
+        "cutoff": 2
+      },
+      {
+        "ref": "2504.17304v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 2,
+        "cutoff": 2
+      }
+    ],
+    "withoutMatches": {
+      "works": 19,
+      "strict": 232,
+      "ties": 7,
+      "datasetPct": 21.1095,
+      "cutoffPct": 2.7212,
+      "gapPoints": 18.3883,
+      "interval": [
+        9.8246,
+        28.0432
+      ],
+      "leaveOneOut": [
+        15.1363,
+        19.4098
+      ],
+      "positive": 13,
+      "negative": 0
+    }
+  },
+  "html": {
+    "candidates": 49,
+    "drawn": 30,
+    "initiallyIncluded": 19,
+    "primary": {
+      "works": 18,
+      "strict": 228,
+      "ties": 2,
+      "datasetPct": 24.4312,
+      "cutoffPct": 3.955,
+      "gapPoints": 20.4762,
+      "interval": [
+        10.3704,
+        33.3333
+      ],
+      "leaveOneOut": [
+        15.7983,
+        21.6807
+      ],
+      "positive": 12,
+      "negative": 0
+    },
+    "counts": [
+      {
+        "ref": "2503.04406v3",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2512.17015v3",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 4,
+        "cutoff": 0
+      },
+      {
+        "ref": "2505.18999v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 4,
+        "cutoff": 0
+      },
+      {
+        "ref": "2501.01066v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 4,
+        "cutoff": 0
+      },
+      {
+        "ref": "2512.13734v1",
+        "strict": 6,
+        "ties": 0,
+        "dataset": 12,
+        "cutoff": 0
+      },
+      {
+        "ref": "2502.09058v1",
+        "strict": 1,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2510.22888v2",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2505.08157v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 3,
+        "cutoff": 1
+      },
+      {
+        "ref": "2511.00436v2",
+        "strict": 14,
+        "ties": 1,
+        "dataset": 1,
+        "cutoff": 1
+      },
+      {
+        "ref": "2508.07243v1",
+        "strict": 14,
+        "ties": 1,
+        "dataset": 12,
+        "cutoff": 4
+      },
+      {
+        "ref": "2505.00886v1",
+        "strict": 10,
+        "ties": 0,
+        "dataset": 4,
+        "cutoff": 0
+      },
+      {
+        "ref": "2503.12547v2",
+        "strict": 3,
+        "ties": 0,
+        "dataset": 2,
+        "cutoff": 0
+      },
+      {
+        "ref": "2505.12396v4",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 11,
+        "cutoff": 1
+      },
+      {
+        "ref": "2511.06937v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 9,
+        "cutoff": 5
+      },
+      {
+        "ref": "2501.11870v2",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2509.05115v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 24,
+        "cutoff": 8
+      },
+      {
+        "ref": "2512.16891v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 13,
+        "cutoff": 1
+      },
+      {
+        "ref": "2512.24113v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      }
+    ],
+    "beforeCorrection": {
+      "works": 19,
+      "strict": 243,
+      "ties": 2,
+      "datasetPct": 23.4962,
+      "cutoffPct": 3.7469,
+      "gapPoints": 19.7494,
+      "interval": [
+        10.1754,
+        31.6792
+      ],
+      "leaveOneOut": [
+        15.291,
+        20.8466
+      ],
+      "positive": 13,
+      "negative": 0
+    },
+    "withoutMatches": {
+      "works": 17,
+      "strict": 213,
+      "ties": 2,
+      "datasetPct": 25.8683,
+      "cutoffPct": 4.1877,
+      "gapPoints": 21.6807,
+      "interval": [
+        10.9804,
+        34.1176
+      ],
+      "leaveOneOut": [
+        16.7857,
+        23.0357
+      ],
+      "positive": 12,
+      "negative": 0
+    }
+  },
+  "hitFollowUp": {
+    "pages": 22,
+    "mapped": {
+      "2508.05352v1": {
+        "basis": "single",
+        "setupPage": 7,
+        "setupLine": 49,
+        "addresses": [
+          [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              6
+            ]
+          ],
+          [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              10,
+              6
+            ]
+          ],
+          [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              6
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              12,
+              6
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              13,
+              6
+            ]
+          ],
+          [
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              6
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "GRU4Rec",
+            "dataset": "Rec-Tmal",
+            "flags": [
+              "level",
+              "gain"
+            ]
+          },
+          {
+            "method": "GRU4Rec",
+            "dataset": "Kuaishou",
+            "flags": [
+              "level",
+              "gain"
+            ]
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Rec-Tmal",
+            "flags": [
+              "gain"
+            ]
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Kuaishou",
+            "flags": [
+              "level",
+              "gain"
+            ]
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Rec-Tmal",
+            "flags": []
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Kuaishou",
+            "flags": [
+              "gain"
+            ]
+          },
+          {
+            "method": "STOSA",
+            "dataset": "Rec-Tmal",
+            "flags": [
+              "gain"
+            ]
+          },
+          {
+            "method": "STOSA",
+            "dataset": "Kuaishou",
+            "flags": [
+              "gain"
+            ]
+          },
+          {
+            "method": "SSDRec",
+            "dataset": "Rec-Tmal",
+            "flags": [
+              "gain"
+            ]
+          },
+          {
+            "method": "SSDRec",
+            "dataset": "Kuaishou",
+            "flags": [
+              "gain"
+            ]
+          },
+          {
+            "method": "MISSRec",
+            "dataset": "Rec-Tmal",
+            "flags": [
+              "gain"
+            ]
+          },
+          {
+            "method": "MISSRec",
+            "dataset": "Kuaishou",
+            "flags": [
+              "gain"
+            ]
+          }
+        ],
+        "flagged": 11
+      },
+      "2408.12153v1": {
+        "basis": "next item",
+        "setupPage": 8,
+        "setupLine": 20,
+        "addresses": [
+          [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          [
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              4
+            ]
+          ],
+          [
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              20,
+              4
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              21,
+              0
+            ],
+            [
+              21,
+              4
+            ]
+          ]
+        ],
+        "profiles": [],
+        "flagged": 0
+      },
+      "2501.15087v2": {
+        "basis": "temporal split",
+        "setupPage": 5,
+        "setupLine": 56,
+        "addresses": [
+          [
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              16,
+              6
+            ]
+          ],
+          [
+            [
+              17,
+              0
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              17,
+              6
+            ]
+          ],
+          [
+            [
+              18,
+              0
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              18,
+              4
+            ],
+            [
+              18,
+              6
+            ]
+          ],
+          [
+            [
+              19,
+              0
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              19,
+              6
+            ]
+          ],
+          [
+            [
+              20,
+              0
+            ],
+            [
+              20,
+              2
+            ],
+            [
+              20,
+              4
+            ],
+            [
+              20,
+              6
+            ]
+          ],
+          [
+            [
+              21,
+              0
+            ],
+            [
+              21,
+              2
+            ],
+            [
+              21,
+              4
+            ],
+            [
+              21,
+              6
+            ]
+          ]
+        ],
+        "profiles": [],
+        "flagged": 0
+      },
+      "2510.04239v1": {
+        "basis": "single",
+        "setupPage": 6,
+        "setupLine": 39,
+        "addresses": [
+          [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              28,
+              1
+            ],
+            [
+              28,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              29,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              31,
+              1
+            ],
+            [
+              31,
+              2
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              32,
+              1
+            ],
+            [
+              32,
+              2
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "base",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "base",
+            "dataset": "Sports",
+            "flags": [
+              "level",
+              "decrease",
+              "gain"
+            ]
+          },
+          {
+            "method": "HSD",
+            "dataset": "Beauty",
+            "flags": [
+              "gain"
+            ]
+          },
+          {
+            "method": "HSD",
+            "dataset": "Sports",
+            "flags": []
+          },
+          {
+            "method": "SSDRec",
+            "dataset": "Beauty",
+            "flags": [
+              "gain"
+            ]
+          },
+          {
+            "method": "SSDRec",
+            "dataset": "Sports",
+            "flags": []
+          },
+          {
+            "method": "IADSR",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "IADSR",
+            "dataset": "Sports",
+            "flags": []
+          }
+        ],
+        "flagged": 3
+      },
+      "2509.02017v1": {
+        "basis": "single",
+        "setupPage": 6,
+        "setupLine": 55,
+        "addresses": [
+          [
+            [
+              8,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              16,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              16,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              16,
+              4
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              16,
+              5
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "SASRec",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Toys & Games",
+            "flags": []
+          },
+          {
+            "method": "E4SRec",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "E4SRec",
+            "dataset": "Toys & Games",
+            "flags": []
+          },
+          {
+            "method": "ME",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "ME",
+            "dataset": "Toys & Games",
+            "flags": []
+          },
+          {
+            "method": "Concat",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "Concat",
+            "dataset": "Toys & Games",
+            "flags": []
+          },
+          {
+            "method": "Concat&MLP",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "Concat&MLP",
+            "dataset": "Toys & Games",
+            "flags": []
+          },
+          {
+            "method": "CTRL-MM",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "CTRL-MM",
+            "dataset": "Toys & Games",
+            "flags": []
+          }
+        ],
+        "flagged": 0
+      },
+      "2411.01457v2": {
+        "basis": "single",
+        "setupPage": 5,
+        "setupLine": 82,
+        "addresses": [
+          [
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              14,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              2
+            ]
+          ],
+          [
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              15,
+              3
+            ]
+          ],
+          [
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              14,
+              4
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          [
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              5
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "GRU4Rec",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "GRU4Rec",
+            "dataset": "Sports",
+            "flags": []
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Sports",
+            "flags": []
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Sports",
+            "flags": []
+          },
+          {
+            "method": "CORE",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "CORE",
+            "dataset": "Sports",
+            "flags": []
+          },
+          {
+            "method": "CL4SRec",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "CL4SRec",
+            "dataset": "Sports",
+            "flags": []
+          },
+          {
+            "method": "ICLRec",
+            "dataset": "Beauty",
+            "flags": []
+          },
+          {
+            "method": "ICLRec",
+            "dataset": "Sports",
+            "flags": []
+          }
+        ],
+        "flagged": 0
+      },
+      "2412.18170v1": {
+        "basis": "split",
+        "setupPage": 6,
+        "setupLine": 49,
+        "addresses": [
+          [
+            [
+              11,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              21,
+              2
+            ]
+          ],
+          [
+            [
+              11,
+              4
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              21,
+              4
+            ]
+          ],
+          [
+            [
+              11,
+              6
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              19,
+              6
+            ],
+            [
+              21,
+              6
+            ]
+          ]
+        ],
+        "profiles": [],
+        "flagged": 0
+      }
+    },
+    "worksTested": 4,
+    "tested": 44,
+    "flagged": 14,
+    "warnings": [
+      "2508.05352v1",
+      "2510.04239v1"
+    ],
+    "withoutWarnings": {
+      "works": 20,
+      "strict": 254,
+      "ties": 9,
+      "datasetPct": 21.3159,
+      "cutoffPct": 2.5852,
+      "gapPoints": 18.7308,
+      "interval": [
+        10.5989,
+        28.0824
+      ],
+      "leaveOneOut": [
+        15.668,
+        19.7166
+      ],
+      "positive": 15,
+      "negative": 0
+    },
+    "withoutWarningsOrMatches": {
+      "works": 17,
+      "strict": 211,
+      "ties": 7,
+      "datasetPct": 22.6126,
+      "cutoffPct": 3.0414,
+      "gapPoints": 19.5712,
+      "interval": [
+        10.2844,
+        30.6615
+      ],
+      "leaveOneOut": [
+        15.9867,
+        20.7944
+      ],
+      "positive": 12,
+      "negative": 0
+    },
+    "withoutHitPages": {
+      "works": 15,
+      "strict": 191,
+      "ties": 6,
+      "datasetPct": 17.5153,
+      "cutoffPct": 3.0024,
+      "gapPoints": 14.5128,
+      "interval": [
+        7.5922,
+        22.6032
+      ],
+      "leaveOneOut": [
+        12.2161,
+        15.5495
+      ],
+      "positive": 11,
+      "negative": 0
+    }
+  },
+  "possibleRepeats": [
+    {
+      "refs": [
+        "2504.04452v2",
+        "2503.04406v3"
+      ],
+      "shared": 8,
+      "equal": 8
+    },
+    {
+      "refs": [
+        "2412.14978v1",
+        "2509.09114v1"
+      ],
+      "shared": 24,
+      "equal": 23
+    }
+  ],
+  "pdfCompletion": {
+    "screen": 38,
+    "drawn": 14,
+    "counts": [
+      {
+        "ref": "2509.11094v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      },
+      {
+        "ref": "2504.10432v2",
+        "strict": 14,
+        "ties": 1,
+        "dataset": 7,
+        "cutoff": 1
+      },
+      {
+        "ref": "2508.10753v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 3,
+        "cutoff": 1
+      },
+      {
+        "ref": "2508.19507v2",
+        "strict": 14,
+        "ties": 1,
+        "dataset": 0,
+        "cutoff": 2
+      },
+      {
+        "ref": "2504.04843v3",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 7,
+        "cutoff": 1
+      },
+      {
+        "ref": "2510.05598v3",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 13,
+        "cutoff": 3
+      },
+      {
+        "ref": "2504.06586v1",
+        "strict": 12,
+        "ties": 3,
+        "dataset": 7,
+        "cutoff": 1
+      },
+      {
+        "ref": "2410.12229v3",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 1,
+        "cutoff": 1
+      },
+      {
+        "ref": "2502.15695v3",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 2,
+        "cutoff": 2
+      },
+      {
+        "ref": "2509.23560v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 2
+      },
+      {
+        "ref": "2506.17281v1",
+        "strict": 15,
+        "ties": 0,
+        "dataset": 4,
+        "cutoff": 2
+      },
+      {
+        "ref": "2406.02048v3",
+        "strict": 1,
+        "ties": 0,
+        "dataset": 0,
+        "cutoff": 0
+      }
+    ],
+    "additional": {
+      "works": 12,
+      "strict": 161,
+      "ties": 5,
+      "datasetPct": 12.8472,
+      "cutoffPct": 4.5734,
+      "gapPoints": 8.2738,
+      "interval": [
+        1.5873,
+        15.7937
+      ],
+      "leaveOneOut": [
+        5.9957,
+        9.6753
+      ],
+      "positive": 6,
+      "negative": 2
+    },
+    "combined": {
+      "works": 34,
+      "strict": 436,
+      "ties": 14,
+      "datasetPct": 17.5633,
+      "cutoffPct": 3.1348,
+      "gapPoints": 14.4285,
+      "interval": [
+        8.8095,
+        20.8156
+      ],
+      "leaveOneOut": [
+        12.5347,
+        15.0821
+      ],
+      "positive": 22,
+      "negative": 2
+    },
+    "pdfMatches": [
+      {
+        "refs": [
+          "2412.14978v1",
+          "2509.09114v1"
+        ],
+        "shared": 24,
+        "equal": 23
+      }
+    ],
+    "withoutPdfMatches": {
+      "works": 32,
+      "strict": 408,
+      "ties": 12,
+      "datasetPct": 17.7681,
+      "cutoffPct": 3.3308,
+      "gapPoints": 14.4374,
+      "interval": [
+        8.4249,
+        21.2437
+      ],
+      "leaveOneOut": [
+        12.4217,
+        15.1335
+      ],
+      "positive": 20,
+      "negative": 2
+    },
+    "withoutAttackStudy": {
+      "works": 33,
+      "strict": 424,
+      "ties": 11,
+      "datasetPct": 17.2117,
+      "cutoffPct": 3.1036,
+      "gapPoints": 14.1081,
+      "interval": [
+        8.3161,
+        20.6105
+      ],
+      "leaveOneOut": [
+        12.1451,
+        14.7722
+      ],
+      "positive": 21,
+      "negative": 2
+    }
+  },
+  "rankFollowUp": {
+    "pages": 34,
+    "mapped": {
+      "2508.05352v1": {
+        "metric": "HR",
+        "basis": "single",
+        "setupPage": 7,
+        "setupLine": 49,
+        "addresses": [
+          [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              6
+            ]
+          ],
+          [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              10,
+              6
+            ]
+          ],
+          [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              6
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              12,
+              6
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              13,
+              6
+            ]
+          ],
+          [
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              6
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "GRU4Rec",
+            "dataset": "Rec-Tmal",
+            "compatible": false
+          },
+          {
+            "method": "GRU4Rec",
+            "dataset": "Kuaishou",
+            "compatible": false
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Rec-Tmal",
+            "compatible": false
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Kuaishou",
+            "compatible": false
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Rec-Tmal",
+            "compatible": true
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Kuaishou",
+            "compatible": false
+          },
+          {
+            "method": "STOSA",
+            "dataset": "Rec-Tmal",
+            "compatible": false
+          },
+          {
+            "method": "STOSA",
+            "dataset": "Kuaishou",
+            "compatible": false
+          },
+          {
+            "method": "SSDRec",
+            "dataset": "Rec-Tmal",
+            "compatible": false
+          },
+          {
+            "method": "SSDRec",
+            "dataset": "Kuaishou",
+            "compatible": false
+          },
+          {
+            "method": "MISSRec",
+            "dataset": "Rec-Tmal",
+            "compatible": false
+          },
+          {
+            "method": "MISSRec",
+            "dataset": "Kuaishou",
+            "compatible": false
+          }
+        ]
+      },
+      "2408.12153v1": {
+        "metric": "HR",
+        "basis": "next item",
+        "setupPage": 8,
+        "setupLine": 20,
+        "addresses": [
+          [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          [
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              4
+            ]
+          ],
+          [
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              20,
+              4
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              21,
+              0
+            ],
+            [
+              21,
+              4
+            ]
+          ]
+        ],
+        "profiles": []
+      },
+      "2501.15087v2": {
+        "metric": "HR",
+        "basis": "temporal split",
+        "setupPage": 5,
+        "setupLine": 56,
+        "addresses": [
+          [
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              16,
+              6
+            ]
+          ],
+          [
+            [
+              17,
+              0
+            ],
+            [
+              17,
+              2
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              17,
+              6
+            ]
+          ],
+          [
+            [
+              18,
+              0
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              18,
+              4
+            ],
+            [
+              18,
+              6
+            ]
+          ],
+          [
+            [
+              19,
+              0
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              19,
+              6
+            ]
+          ],
+          [
+            [
+              20,
+              0
+            ],
+            [
+              20,
+              2
+            ],
+            [
+              20,
+              4
+            ],
+            [
+              20,
+              6
+            ]
+          ],
+          [
+            [
+              21,
+              0
+            ],
+            [
+              21,
+              2
+            ],
+            [
+              21,
+              4
+            ],
+            [
+              21,
+              6
+            ]
+          ]
+        ],
+        "profiles": []
+      },
+      "2510.04239v1": {
+        "metric": "HR",
+        "basis": "single",
+        "setupPage": 6,
+        "setupLine": 39,
+        "addresses": [
+          [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              28,
+              1
+            ],
+            [
+              28,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              29,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              31,
+              1
+            ],
+            [
+              31,
+              2
+            ]
+          ],
+          [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              32,
+              1
+            ],
+            [
+              32,
+              2
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "base",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "base",
+            "dataset": "Sports",
+            "compatible": false
+          },
+          {
+            "method": "HSD",
+            "dataset": "Beauty",
+            "compatible": false
+          },
+          {
+            "method": "HSD",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "SSDRec",
+            "dataset": "Beauty",
+            "compatible": false
+          },
+          {
+            "method": "SSDRec",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "IADSR",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "IADSR",
+            "dataset": "Sports",
+            "compatible": true
+          }
+        ]
+      },
+      "2505.13974v1": {
+        "metric": "Recall",
+        "basis": "single",
+        "setupPage": 6,
+        "setupLine": 32,
+        "addresses": [
+          [
+            [
+              9,
+              0
+            ],
+            [
+              10,
+              0
+            ],
+            [
+              14,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          [
+            [
+              9,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              2
+            ]
+          ],
+          [
+            [
+              9,
+              3
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              15,
+              3
+            ]
+          ],
+          [
+            [
+              9,
+              4
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              14,
+              4
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          [
+            [
+              9,
+              5
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              5
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "SASRec",
+            "dataset": "Yelp",
+            "compatible": true
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "DuoRec",
+            "dataset": "Yelp",
+            "compatible": true
+          },
+          {
+            "method": "DuoRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "FMLPRec",
+            "dataset": "Yelp",
+            "compatible": true
+          },
+          {
+            "method": "FMLPRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "BSARec",
+            "dataset": "Yelp",
+            "compatible": true
+          },
+          {
+            "method": "BSARec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "GRU4Rec_F",
+            "dataset": "Yelp",
+            "compatible": true
+          },
+          {
+            "method": "GRU4Rec_F",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "SASRec_F",
+            "dataset": "Yelp",
+            "compatible": true
+          },
+          {
+            "method": "SASRec_F",
+            "dataset": "Beauty",
+            "compatible": true
+          }
+        ]
+      },
+      "2508.13670v1": {
+        "metric": "Recall",
+        "basis": "single",
+        "setupPage": 6,
+        "setupLine": 40,
+        "addresses": [
+          [
+            [
+              8,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              14,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              15,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              14,
+              4
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              5
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "GRU4Rec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "GRU4Rec",
+            "dataset": "Toys",
+            "compatible": true
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Toys",
+            "compatible": true
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Toys",
+            "compatible": true
+          },
+          {
+            "method": "DuoRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "DuoRec",
+            "dataset": "Toys",
+            "compatible": true
+          },
+          {
+            "method": "FMLPRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "FMLPRec",
+            "dataset": "Toys",
+            "compatible": true
+          },
+          {
+            "method": "FEARec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "FEARec",
+            "dataset": "Toys",
+            "compatible": true
+          }
+        ]
+      },
+      "2509.02017v1": {
+        "metric": "HR",
+        "basis": "single",
+        "setupPage": 6,
+        "setupLine": 55,
+        "addresses": [
+          [
+            [
+              8,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              16,
+              0
+            ]
+          ],
+          [
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              16,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              16,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              3
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              16,
+              4
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              16,
+              5
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "SASRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Toys & Games",
+            "compatible": true
+          },
+          {
+            "method": "E4SRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "E4SRec",
+            "dataset": "Toys & Games",
+            "compatible": true
+          },
+          {
+            "method": "ME",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "ME",
+            "dataset": "Toys & Games",
+            "compatible": true
+          },
+          {
+            "method": "Concat",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "Concat",
+            "dataset": "Toys & Games",
+            "compatible": true
+          },
+          {
+            "method": "Concat&MLP",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "Concat&MLP",
+            "dataset": "Toys & Games",
+            "compatible": true
+          },
+          {
+            "method": "CTRL-MM",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "CTRL-MM",
+            "dataset": "Toys & Games",
+            "compatible": true
+          }
+        ]
+      },
+      "2411.01457v2": {
+        "metric": "HR",
+        "basis": "single",
+        "setupPage": 5,
+        "setupLine": 82,
+        "addresses": [
+          [
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              14,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          [
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              15,
+              2
+            ]
+          ],
+          [
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              15,
+              3
+            ]
+          ],
+          [
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              14,
+              4
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          [
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              5
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "GRU4Rec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "GRU4Rec",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "SASRec",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "BERT4Rec",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "CORE",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "CORE",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "CL4SRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "CL4SRec",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "ICLRec",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "ICLRec",
+            "dataset": "Sports",
+            "compatible": true
+          }
+        ]
+      },
+      "2412.18170v1": {
+        "metric": "HR",
+        "basis": "split",
+        "setupPage": 6,
+        "setupLine": 49,
+        "addresses": [
+          [
+            [
+              11,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          [
+            [
+              11,
+              2
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              21,
+              2
+            ]
+          ],
+          [
+            [
+              11,
+              4
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              21,
+              4
+            ]
+          ],
+          [
+            [
+              11,
+              6
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              19,
+              6
+            ],
+            [
+              21,
+              6
+            ]
+          ]
+        ],
+        "profiles": []
+      },
+      "2508.19507v2": {
+        "metric": "HR",
+        "basis": "unknown",
+        "setupPage": 7,
+        "setupLine": 15,
+        "addresses": [
+          [
+            [
+              10,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              18,
+              0
+            ]
+          ],
+          [
+            [
+              10,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            [
+              10,
+              2
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              18,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              3
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              18,
+              3
+            ]
+          ],
+          [
+            [
+              10,
+              4
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          [
+            [
+              10,
+              5
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              18,
+              5
+            ]
+          ]
+        ],
+        "profiles": []
+      },
+      "2504.04843v3": {
+        "metric": "HR",
+        "basis": "single",
+        "setupPage": 6,
+        "setupLine": 24,
+        "addresses": [
+          [
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              6
+            ]
+          ],
+          [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              6
+            ]
+          ],
+          [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              10,
+              6
+            ]
+          ],
+          [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              6
+            ]
+          ],
+          [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              12,
+              6
+            ]
+          ],
+          [
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              13,
+              6
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "Base",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "Base",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "+ Mask",
+            "dataset": "Beauty",
+            "compatible": false
+          },
+          {
+            "method": "+ Mask",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "+ Crop",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "+ Crop",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "+ Reorder",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "+ Reorder",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "+ Substitute",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "+ Substitute",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "+ Insert",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "+ Insert",
+            "dataset": "Sports",
+            "compatible": true
+          }
+        ]
+      },
+      "2504.06586v1": {
+        "metric": "HR",
+        "basis": "single",
+        "setupPage": 7,
+        "setupLine": 4,
+        "addresses": [
+          [
+            [
+              10,
+              2
+            ],
+            [
+              12,
+              2
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              20,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              4
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              18,
+              4
+            ],
+            [
+              20,
+              4
+            ]
+          ],
+          [
+            [
+              10,
+              6
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              18,
+              6
+            ],
+            [
+              20,
+              6
+            ]
+          ],
+          [
+            [
+              10,
+              8
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              18,
+              8
+            ],
+            [
+              20,
+              8
+            ]
+          ],
+          [
+            [
+              10,
+              10
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              18,
+              10
+            ],
+            [
+              20,
+              10
+            ]
+          ],
+          [
+            [
+              10,
+              12
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              18,
+              12
+            ],
+            [
+              20,
+              12
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "Random",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "Random",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "Bandwagon",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "Bandwagon",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "GTA",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "GTA",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "CLeaR",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "CLeaR",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "SSL-attack",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "SSL-attack",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "DDSP-G",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "DDSP-G",
+            "dataset": "Sports",
+            "compatible": true
+          }
+        ]
+      },
+      "2406.02048v3": {
+        "metric": "Recall",
+        "basis": "single",
+        "setupPage": 2,
+        "setupLine": 51,
+        "addresses": [
+          [
+            [
+              18,
+              1
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              23,
+              2
+            ]
+          ],
+          [
+            [
+              20,
+              1
+            ],
+            [
+              20,
+              2
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              25,
+              2
+            ]
+          ]
+        ],
+        "profiles": [
+          {
+            "method": "AE",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "AE",
+            "dataset": "Sports",
+            "compatible": true
+          },
+          {
+            "method": "AR",
+            "dataset": "Beauty",
+            "compatible": true
+          },
+          {
+            "method": "AR",
+            "dataset": "Sports",
+            "compatible": true
+          }
+        ]
+      }
+    },
+    "worksTested": 9,
+    "tested": 96,
+    "flagged": 15,
+    "warnings": [
+      "2504.04843v3",
+      "2508.05352v1",
+      "2510.04239v1"
+    ],
+    "eligibility": {
+      "incompatible": 26,
+      "sensitive": 27,
+      "stable": 48,
+      "tiedIncrement": 8,
+      "tiedPrefix": 3
+    },
+    "withoutWarnings": {
+      "works": 31,
+      "strict": 400,
+      "ties": 14,
+      "datasetPct": 17.9726,
+      "cutoffPct": 3.3307,
+      "gapPoints": 14.642,
+      "interval": [
+        8.6943,
+        21.7346
+      ],
+      "leaveOneOut": [
+        12.5659,
+        15.3681
+      ],
+      "positive": 20,
+      "negative": 2
+    },
+    "matched": {
+      "works": 7,
+      "groups": 75,
+      "transitions": {
+        "order": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "byWork": {
+          "2406.02048v3": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "2411.01457v2": [
+            0,
+            0,
+            9,
+            5,
+            0
+          ],
+          "2504.04843v3": [
+            1,
+            1,
+            7,
+            0,
+            0
+          ],
+          "2504.06586v1": [
+            0,
+            1,
+            6,
+            2,
+            0
+          ],
+          "2505.13974v1": [
+            1,
+            5,
+            8,
+            0,
+            0
+          ],
+          "2508.13670v1": [
+            0,
+            0,
+            13,
+            2,
+            0
+          ],
+          "2509.02017v1": [
+            0,
+            3,
+            7,
+            3,
+            0
+          ]
+        },
+        "totals": [
+          2,
+          10,
+          50,
+          13,
+          0
+        ],
+        "workShares": [
+          0.026077097505668934,
+          0.11573347287633003,
+          0.5805511948369091,
+          0.2776382347810919,
+          0.0
+        ],
+        "positiveToNegative": [
+          "2504.06586v1",
+          "2509.02017v1"
+        ],
+        "bandGapWithout": {
+          "2406.02048v3": -0.12682132682132682,
+          "2411.01457v2": -0.23396418396418395,
+          "2504.04843v3": -0.312006512006512,
+          "2504.06586v1": -0.25645095645095645,
+          "2505.13974v1": -0.3053927553927554,
+          "2508.13670v1": -0.2712657712657713,
+          "2509.02017v1": -0.255026455026455
+        }
+      },
+      "rates": {
+        "prefixDataset": 0.1686725972440258,
+        "prefixCutoff": 0.02686202686202686,
+        "bandDataset": 0.1764433978719693,
+        "bandRank": 0.42800453514739223
+      },
+      "contrasts": {
+        "prefixGap": {
+          "mean": 0.14181057038199896,
+          "work95": [
+            0.03296703296703297,
+            0.2630385487528345
+          ]
+        },
+        "bandGap": {
+          "mean": -0.251561137275423,
+          "work95": [
+            -0.5329103436246293,
+            -0.031269841269841586
+          ]
+        },
+        "gapChange": {
+          "mean": -0.39337170765742197,
+          "work95": [
+            -0.6273329844758416,
+            -0.21949546485260776
+          ]
+        },
+        "rankChange": {
+          "mean": 0.40114250828536535,
+          "work95": [
+            0.23992673992673996,
+            0.6361852433281003
+          ]
+        }
+      },
+      "workCounts": {
+        "2406.02048v3": [
+          1,
+          0,
+          0,
+          0,
+          2
+        ],
+        "2411.01457v2": [
+          14,
+          0,
+          0,
+          2,
+          12
+        ],
+        "2504.04843v3": [
+          9,
+          5,
+          1,
+          6,
+          4
+        ],
+        "2504.06586v1": [
+          9,
+          3,
+          1,
+          5,
+          9
+        ],
+        "2505.13974v1": [
+          14,
+          12,
+          0,
+          7,
+          5
+        ],
+        "2508.13670v1": [
+          15,
+          0,
+          0,
+          1,
+          5
+        ],
+        "2509.02017v1": [
+          13,
+          8,
+          2,
+          7,
+          13
+        ]
+      }
+    },
+    "stable": {
+      "works": 5,
+      "groups": 48,
+      "transitions": {
+        "order": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "byWork": {
+          "2411.01457v2": [
+            0,
+            0,
+            7,
+            5,
+            0
+          ],
+          "2504.04843v3": [
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          "2505.13974v1": [
+            0,
+            4,
+            5,
+            0,
+            0
+          ],
+          "2508.13670v1": [
+            0,
+            0,
+            10,
+            2,
+            0
+          ],
+          "2509.02017v1": [
+            0,
+            2,
+            6,
+            3,
+            0
+          ]
+        },
+        "totals": [
+          0,
+          6,
+          32,
+          10,
+          0
+        ],
+        "workShares": [
+          0.0,
+          0.12525252525252525,
+          0.7035353535353536,
+          0.1712121212121212,
+          0.0
+        ],
+        "positiveToNegative": [
+          "2509.02017v1"
+        ],
+        "bandGapWithout": {
+          "2411.01457v2": -0.10984848484848483,
+          "2504.04843v3": -0.21401515151515152,
+          "2505.13974v1": -0.21401515151515152,
+          "2508.13670v1": -0.17234848484848486,
+          "2509.02017v1": -0.14583333333333334
+        }
+      },
+      "rates": {
+        "prefixDataset": 0.13434343434343435,
+        "prefixCutoff": 0.00909090909090909,
+        "bandDataset": 0.10656565656565656,
+        "bandRank": 0.2777777777777778
+      },
+      "contrasts": {
+        "prefixGap": {
+          "mean": 0.12525252525252525,
+          "work95": [
+            0.0,
+            0.30303030303030304
+          ]
+        },
+        "bandGap": {
+          "mean": -0.1712121212121212,
+          "work95": [
+            -0.30909090909090914,
+            -0.03333333333333333
+          ]
+        },
+        "gapChange": {
+          "mean": -0.2964646464646465,
+          "work95": [
+            -0.4409090909090909,
+            -0.1222222222222222
+          ]
+        },
+        "rankChange": {
+          "mean": 0.2686868686868687,
+          "work95": [
+            0.1,
+            0.4262626262626263
+          ]
+        }
+      },
+      "workCounts": {
+        "2411.01457v2": [
+          12,
+          0,
+          0,
+          2,
+          12
+        ],
+        "2504.04843v3": [
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        "2505.13974v1": [
+          9,
+          8,
+          0,
+          4,
+          4
+        ],
+        "2508.13670v1": [
+          12,
+          0,
+          0,
+          0,
+          4
+        ],
+        "2509.02017v1": [
+          11,
+          5,
+          1,
+          5,
+          11
+        ]
+      }
+    },
+    "withoutWarningsOrMatches": {
+      "works": 6,
+      "groups": 66,
+      "transitions": {
+        "order": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "byWork": {
+          "2406.02048v3": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "2411.01457v2": [
+            0,
+            0,
+            9,
+            5,
+            0
+          ],
+          "2504.06586v1": [
+            0,
+            1,
+            6,
+            2,
+            0
+          ],
+          "2505.13974v1": [
+            1,
+            5,
+            8,
+            0,
+            0
+          ],
+          "2508.13670v1": [
+            0,
+            0,
+            13,
+            2,
+            0
+          ],
+          "2509.02017v1": [
+            0,
+            3,
+            7,
+            3,
+            0
+          ]
+        },
+        "totals": [
+          1,
+          9,
+          43,
+          13,
+          0
+        ],
+        "workShares": [
+          0.011904761904761904,
+          0.1165038665038665,
+          0.5476800976800976,
+          0.3239112739112739,
+          0.0
+        ],
+        "positiveToNegative": [
+          "2504.06586v1",
+          "2509.02017v1"
+        ],
+        "bandGapWithout": {
+          "2406.02048v3": -0.17440781440781442,
+          "2411.01457v2": -0.30297924297924295,
+          "2504.06586v1": -0.32996336996336995,
+          "2505.13974v1": -0.3886935286935287,
+          "2508.13670v1": -0.3477411477411477,
+          "2509.02017v1": -0.32825396825396824
+        }
+      },
+      "rates": {
+        "prefixDataset": 0.15048840048840048,
+        "prefixCutoff": 0.02207977207977208,
+        "bandDataset": 0.15029507529507527,
+        "bandRank": 0.46230158730158727
+      },
+      "contrasts": {
+        "prefixGap": {
+          "mean": 0.1284086284086284,
+          "work95": [
+            0.018518518518518517,
+            0.2712657712657713
+          ]
+        },
+        "bandGap": {
+          "mean": -0.312006512006512,
+          "work95": [
+            -0.6111111111111112,
+            -0.08306878306878307
+          ]
+        },
+        "gapChange": {
+          "mean": -0.4404151404151404,
+          "work95": [
+            -0.6785714285714285,
+            -0.2626373626373626
+          ]
+        },
+        "rankChange": {
+          "mean": 0.44022181522181514,
+          "work95": [
+            0.2566137566137566,
+            0.6732804232804233
+          ]
+        }
+      },
+      "workCounts": {
+        "2406.02048v3": [
+          1,
+          0,
+          0,
+          0,
+          2
+        ],
+        "2411.01457v2": [
+          14,
+          0,
+          0,
+          2,
+          12
+        ],
+        "2504.06586v1": [
+          9,
+          3,
+          1,
+          5,
+          9
+        ],
+        "2505.13974v1": [
+          14,
+          12,
+          0,
+          7,
+          5
+        ],
+        "2508.13670v1": [
+          15,
+          0,
+          0,
+          1,
+          5
+        ],
+        "2509.02017v1": [
+          13,
+          8,
+          2,
+          7,
+          13
+        ]
+      }
+    },
+    "multipleRectangles": {
+      "works": 6,
+      "groups": 74,
+      "transitions": {
+        "order": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "byWork": {
+          "2411.01457v2": [
+            0,
+            0,
+            9,
+            5,
+            0
+          ],
+          "2504.04843v3": [
+            1,
+            1,
+            7,
+            0,
+            0
+          ],
+          "2504.06586v1": [
+            0,
+            1,
+            6,
+            2,
+            0
+          ],
+          "2505.13974v1": [
+            1,
+            5,
+            8,
+            0,
+            0
+          ],
+          "2508.13670v1": [
+            0,
+            0,
+            13,
+            2,
+            0
+          ],
+          "2509.02017v1": [
+            0,
+            3,
+            7,
+            3,
+            0
+          ]
+        },
+        "totals": [
+          2,
+          10,
+          50,
+          12,
+          0
+        ],
+        "workShares": [
+          0.03042328042328042,
+          0.13502238502238503,
+          0.6773097273097273,
+          0.15724460724460723,
+          0.0
+        ],
+        "positiveToNegative": [
+          "2504.06586v1",
+          "2509.02017v1"
+        ],
+        "bandGapWithout": {
+          "2411.01457v2": -0.08075702075702076,
+          "2504.04843v3": -0.17440781440781442,
+          "2504.06586v1": -0.10774114774114776,
+          "2505.13974v1": -0.16647130647130648,
+          "2508.13670v1": -0.12551892551892552,
+          "2509.02017v1": -0.10603174603174603
+        }
+      },
+      "rates": {
+        "prefixDataset": 0.1967846967846968,
+        "prefixCutoff": 0.03133903133903134,
+        "bandDataset": 0.20585063085063085,
+        "bandRank": 0.3326719576719577
+      },
+      "contrasts": {
+        "prefixGap": {
+          "mean": 0.16544566544566544,
+          "work95": [
+            0.05555555555555556,
+            0.29120879120879123
+          ]
+        },
+        "bandGap": {
+          "mean": -0.12682132682132682,
+          "work95": [
+            -0.25522995522995523,
+            0.009788359788359785
+          ]
+        },
+        "gapChange": {
+          "mean": -0.29226699226699226,
+          "work95": [
+            -0.387973137973138,
+            -0.19285714285714284
+          ]
+        },
+        "rankChange": {
+          "mean": 0.30133292633292635,
+          "work95": [
+            0.21138583638583638,
+            0.39285714285714285
+          ]
+        }
+      },
+      "workCounts": {
+        "2411.01457v2": [
+          14,
+          0,
+          0,
+          2,
+          12
+        ],
+        "2504.04843v3": [
+          9,
+          5,
+          1,
+          6,
+          4
+        ],
+        "2504.06586v1": [
+          9,
+          3,
+          1,
+          5,
+          9
+        ],
+        "2505.13974v1": [
+          14,
+          12,
+          0,
+          7,
+          5
+        ],
+        "2508.13670v1": [
+          15,
+          0,
+          0,
+          1,
+          5
+        ],
+        "2509.02017v1": [
+          13,
+          8,
+          2,
+          7,
+          13
+        ]
+      }
+    }
+  },
+  "datasetChoice": {
+    "profiles": [
+      {
+        "ref": "2508.05352v1",
+        "method": "GRU4Rec",
+        "dataset": "Rec-Tmal",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "SASRec",
+        "dataset": "Rec-Tmal",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "BERT4Rec",
+        "dataset": "Rec-Tmal",
+        "compatible": true
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "STOSA",
+        "dataset": "Rec-Tmal",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "SSDRec",
+        "dataset": "Rec-Tmal",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "MISSRec",
+        "dataset": "Rec-Tmal",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "GRU4Rec",
+        "dataset": "Kuaishou",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "SASRec",
+        "dataset": "Kuaishou",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "BERT4Rec",
+        "dataset": "Kuaishou",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "STOSA",
+        "dataset": "Kuaishou",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "SSDRec",
+        "dataset": "Kuaishou",
+        "compatible": false
+      },
+      {
+        "ref": "2508.05352v1",
+        "method": "MISSRec",
+        "dataset": "Kuaishou",
+        "compatible": false
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "base",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "HSD",
+        "dataset": "Beauty",
+        "compatible": false
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "SSDRec",
+        "dataset": "Beauty",
+        "compatible": false
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "IADSR",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "base",
+        "dataset": "Sports",
+        "compatible": false
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "HSD",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "SSDRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "IADSR",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "base",
+        "dataset": "Toys",
+        "compatible": false
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "HSD",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "SSDRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2510.04239v1",
+        "method": "IADSR",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "SASRec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "DuoRec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "FMLPRec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "BSARec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "GRU4Rec_F",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "SASRec_F",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "SASRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "DuoRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "FMLPRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "BSARec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "GRU4Rec_F",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "SASRec_F",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "SASRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "DuoRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "FMLPRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "BSARec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "GRU4Rec_F",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "SASRec_F",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "SASRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "DuoRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "FMLPRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "BSARec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "GRU4Rec_F",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2505.13974v1",
+        "method": "SASRec_F",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "GRU4Rec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "SASRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "BERT4Rec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "DuoRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FMLPRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FEARec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "GRU4Rec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "SASRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "BERT4Rec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "DuoRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FMLPRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FEARec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "GRU4Rec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "SASRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "BERT4Rec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "DuoRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FMLPRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FEARec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "GRU4Rec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "SASRec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "BERT4Rec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "DuoRec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FMLPRec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FEARec",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "GRU4Rec",
+        "dataset": "ML-1M",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "SASRec",
+        "dataset": "ML-1M",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "BERT4Rec",
+        "dataset": "ML-1M",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "DuoRec",
+        "dataset": "ML-1M",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FMLPRec",
+        "dataset": "ML-1M",
+        "compatible": true
+      },
+      {
+        "ref": "2508.13670v1",
+        "method": "FEARec",
+        "dataset": "ML-1M",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "SASRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "E4SRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "ME",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "Concat",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "Concat&MLP",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "CTRL-MM",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "SASRec",
+        "dataset": "Toys & Games",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "E4SRec",
+        "dataset": "Toys & Games",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "ME",
+        "dataset": "Toys & Games",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "Concat",
+        "dataset": "Toys & Games",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "Concat&MLP",
+        "dataset": "Toys & Games",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "CTRL-MM",
+        "dataset": "Toys & Games",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "SASRec",
+        "dataset": "Sports & Outdoors",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "E4SRec",
+        "dataset": "Sports & Outdoors",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "ME",
+        "dataset": "Sports & Outdoors",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "Concat",
+        "dataset": "Sports & Outdoors",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "Concat&MLP",
+        "dataset": "Sports & Outdoors",
+        "compatible": true
+      },
+      {
+        "ref": "2509.02017v1",
+        "method": "CTRL-MM",
+        "dataset": "Sports & Outdoors",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "GRU4Rec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "SASRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "BERT4Rec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "CORE",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "CL4SRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "ICLRec",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "GRU4Rec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "SASRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "BERT4Rec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "CORE",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "CL4SRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "ICLRec",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "GRU4Rec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "SASRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "BERT4Rec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "CORE",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "CL4SRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "ICLRec",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "GRU4Rec",
+        "dataset": "ML-20m",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "SASRec",
+        "dataset": "ML-20m",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "BERT4Rec",
+        "dataset": "ML-20m",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "CORE",
+        "dataset": "ML-20m",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "CL4SRec",
+        "dataset": "ML-20m",
+        "compatible": true
+      },
+      {
+        "ref": "2411.01457v2",
+        "method": "ICLRec",
+        "dataset": "ML-20m",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "Base",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Mask",
+        "dataset": "Beauty",
+        "compatible": false
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Crop",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Reorder",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Substitute",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Insert",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "Base",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Mask",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Crop",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Reorder",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Substitute",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.04843v3",
+        "method": "+ Insert",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "Random",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "Bandwagon",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "GTA",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "CLeaR",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "SSL-attack",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "DDSP-G",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "Random",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "Bandwagon",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "GTA",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "CLeaR",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "SSL-attack",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "DDSP-G",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "Random",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "Bandwagon",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "GTA",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "CLeaR",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "SSL-attack",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2504.06586v1",
+        "method": "DDSP-G",
+        "dataset": "Toys",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AE",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AR",
+        "dataset": "Beauty",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AE",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AR",
+        "dataset": "Sports",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AE",
+        "dataset": "Video",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AR",
+        "dataset": "Video",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AE",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AR",
+        "dataset": "Yelp",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AE",
+        "dataset": "ML-1M",
+        "compatible": true
+      },
+      {
+        "ref": "2406.02048v3",
+        "method": "AR",
+        "dataset": "ML-1M",
+        "compatible": true
+      }
+    ],
+    "results": {
+      "matched": {
+        "original": {
+          "works": 7,
+          "pairs": 7,
+          "rectangles": 75,
+          "detail": [
+            {
+              "pooled": [
+                0.42857142857142855,
+                0.07142857142857142
+              ],
+              "equal": [
+                0.42857142857142855,
+                0.07142857142857142
+              ],
+              "lower": [
+                0.42857142857142855,
+                0.07142857142857142
+              ],
+              "upper": [
+                0.42857142857142855,
+                0.07142857142857142
+              ],
+              "ref": "2505.13974v1",
+              "pairs": 1,
+              "rectangles": 14
+            },
+            {
+              "pooled": [
+                0.0,
+                -0.13333333333333333
+              ],
+              "equal": [
+                0.0,
+                -0.13333333333333333
+              ],
+              "lower": [
+                0.0,
+                -0.13333333333333333
+              ],
+              "upper": [
+                0.0,
+                -0.13333333333333333
+              ],
+              "ref": "2508.13670v1",
+              "pairs": 1,
+              "rectangles": 15
+            },
+            {
+              "pooled": [
+                0.23076923076923078,
+                -0.23076923076923078
+              ],
+              "equal": [
+                0.23076923076923078,
+                -0.23076923076923078
+              ],
+              "lower": [
+                0.23076923076923078,
+                -0.23076923076923078
+              ],
+              "upper": [
+                0.23076923076923078,
+                -0.23076923076923078
+              ],
+              "ref": "2509.02017v1",
+              "pairs": 1,
+              "rectangles": 13
+            },
+            {
+              "pooled": [
+                0.0,
+                -0.35714285714285715
+              ],
+              "equal": [
+                0.0,
+                -0.35714285714285715
+              ],
+              "lower": [
+                0.0,
+                -0.35714285714285715
+              ],
+              "upper": [
+                0.0,
+                -0.35714285714285715
+              ],
+              "ref": "2411.01457v2",
+              "pairs": 1,
+              "rectangles": 14
+            },
+            {
+              "pooled": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "equal": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "lower": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "upper": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "ref": "2504.04843v3",
+              "pairs": 1,
+              "rectangles": 9
+            },
+            {
+              "pooled": [
+                0.1111111111111111,
+                -0.2222222222222222
+              ],
+              "equal": [
+                0.1111111111111111,
+                -0.2222222222222222
+              ],
+              "lower": [
+                0.1111111111111111,
+                -0.2222222222222222
+              ],
+              "upper": [
+                0.1111111111111111,
+                -0.2222222222222222
+              ],
+              "ref": "2504.06586v1",
+              "pairs": 1,
+              "rectangles": 9
+            },
+            {
+              "pooled": [
+                0.0,
+                -1.0
+              ],
+              "equal": [
+                0.0,
+                -1.0
+              ],
+              "lower": [
+                0.0,
+                -1.0
+              ],
+              "upper": [
+                0.0,
+                -1.0
+              ],
+              "ref": "2406.02048v3",
+              "pairs": 1,
+              "rectangles": 1
+            }
+          ],
+          "disjointSelections": {
+            "total": 1,
+            "zero": 0,
+            "positive": 0,
+            "negative": 1
+          },
+          "pooled": [
+            0.14181057038199896,
+            -0.251561137275423
+          ],
+          "equal": [
+            0.14181057038199896,
+            -0.251561137275423
+          ],
+          "lower": [
+            0.14181057038199896,
+            -0.251561137275423
+          ],
+          "upper": [
+            0.14181057038199896,
+            -0.251561137275423
+          ]
+        },
+        "sameWorks": {
+          "works": 7,
+          "pairs": 39,
+          "rectangles": 386,
+          "detail": [
+            {
+              "pooled": [
+                0.19047619047619047,
+                -0.14285714285714285
+              ],
+              "equal": [
+                0.19255189255189253,
+                -0.13968253968253969
+              ],
+              "lower": [
+                0.0,
+                -0.35714285714285715
+              ],
+              "upper": [
+                0.42857142857142855,
+                0.07142857142857142
+              ],
+              "ref": "2505.13974v1",
+              "pairs": 6,
+              "rectangles": 84
+            },
+            {
+              "pooled": [
+                0.1956521739130435,
+                -0.021739130434782608
+              ],
+              "equal": [
+                0.192985347985348,
+                -0.023644688644688643
+              ],
+              "lower": [
+                0.0,
+                -0.13333333333333333
+              ],
+              "upper": [
+                0.35714285714285715,
+                0.13333333333333333
+              ],
+              "ref": "2508.13670v1",
+              "pairs": 10,
+              "rectangles": 138
+            },
+            {
+              "pooled": [
+                0.2857142857142857,
+                -0.2
+              ],
+              "equal": [
+                0.289044289044289,
+                -0.19813519813519814
+              ],
+              "lower": [
+                0.23076923076923078,
+                -0.23076923076923078
+              ],
+              "upper": [
+                0.36363636363636365,
+                -0.18181818181818182
+              ],
+              "ref": "2509.02017v1",
+              "pairs": 3,
+              "rectangles": 35
+            },
+            {
+              "pooled": [
+                0.16666666666666666,
+                -0.16666666666666666
+              ],
+              "equal": [
+                0.17032967032967034,
+                -0.1626984126984127
+              ],
+              "lower": [
+                0.0,
+                -0.35714285714285715
+              ],
+              "upper": [
+                0.35714285714285715,
+                0.07142857142857142
+              ],
+              "ref": "2411.01457v2",
+              "pairs": 6,
+              "rectangles": 84
+            },
+            {
+              "pooled": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "equal": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "lower": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "upper": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "ref": "2504.04843v3",
+              "pairs": 1,
+              "rectangles": 9
+            },
+            {
+              "pooled": [
+                0.3076923076923077,
+                -0.38461538461538464
+              ],
+              "equal": [
+                0.3055555555555556,
+                -0.39814814814814814
+              ],
+              "lower": [
+                0.1111111111111111,
+                -0.75
+              ],
+              "upper": [
+                0.5555555555555556,
+                -0.2222222222222222
+              ],
+              "ref": "2504.06586v1",
+              "pairs": 3,
+              "rectangles": 26
+            },
+            {
+              "pooled": [
+                0.4,
+                -0.2
+              ],
+              "equal": [
+                0.4,
+                -0.2
+              ],
+              "lower": [
+                0.0,
+                -1.0
+              ],
+              "upper": [
+                1.0,
+                1.0
+              ],
+              "ref": "2406.02048v3",
+              "pairs": 10,
+              "rectangles": 10
+            }
+          ],
+          "disjointSelections": {
+            "total": 32400,
+            "zero": 0,
+            "positive": 2198,
+            "negative": 30202
+          },
+          "pooled": [
+            0.2526319780978166,
+            -0.14353817335183794
+          ],
+          "equal": [
+            0.2532412825269968,
+            -0.14445683945683946
+          ],
+          "lower": [
+            0.08058608058608059,
+            -0.38818245246816674
+          ],
+          "upper": [
+            0.4691816120387549,
+            0.14046588332302617
+          ]
+        },
+        "allWorks": {
+          "works": 8,
+          "pairs": 40,
+          "rectangles": 388,
+          "detail": [
+            {
+              "pooled": [
+                0.0,
+                -1.0
+              ],
+              "equal": [
+                0.0,
+                -1.0
+              ],
+              "lower": [
+                0.0,
+                -1.0
+              ],
+              "upper": [
+                0.0,
+                -1.0
+              ],
+              "ref": "2510.04239v1",
+              "pairs": 1,
+              "rectangles": 2
+            },
+            {
+              "pooled": [
+                0.19047619047619047,
+                -0.14285714285714285
+              ],
+              "equal": [
+                0.19255189255189253,
+                -0.13968253968253969
+              ],
+              "lower": [
+                0.0,
+                -0.35714285714285715
+              ],
+              "upper": [
+                0.42857142857142855,
+                0.07142857142857142
+              ],
+              "ref": "2505.13974v1",
+              "pairs": 6,
+              "rectangles": 84
+            },
+            {
+              "pooled": [
+                0.1956521739130435,
+                -0.021739130434782608
+              ],
+              "equal": [
+                0.192985347985348,
+                -0.023644688644688643
+              ],
+              "lower": [
+                0.0,
+                -0.13333333333333333
+              ],
+              "upper": [
+                0.35714285714285715,
+                0.13333333333333333
+              ],
+              "ref": "2508.13670v1",
+              "pairs": 10,
+              "rectangles": 138
+            },
+            {
+              "pooled": [
+                0.2857142857142857,
+                -0.2
+              ],
+              "equal": [
+                0.289044289044289,
+                -0.19813519813519814
+              ],
+              "lower": [
+                0.23076923076923078,
+                -0.23076923076923078
+              ],
+              "upper": [
+                0.36363636363636365,
+                -0.18181818181818182
+              ],
+              "ref": "2509.02017v1",
+              "pairs": 3,
+              "rectangles": 35
+            },
+            {
+              "pooled": [
+                0.16666666666666666,
+                -0.16666666666666666
+              ],
+              "equal": [
+                0.17032967032967034,
+                -0.1626984126984127
+              ],
+              "lower": [
+                0.0,
+                -0.35714285714285715
+              ],
+              "upper": [
+                0.35714285714285715,
+                0.07142857142857142
+              ],
+              "ref": "2411.01457v2",
+              "pairs": 6,
+              "rectangles": 84
+            },
+            {
+              "pooled": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "equal": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "lower": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "upper": [
+                0.2222222222222222,
+                0.1111111111111111
+              ],
+              "ref": "2504.04843v3",
+              "pairs": 1,
+              "rectangles": 9
+            },
+            {
+              "pooled": [
+                0.3076923076923077,
+                -0.38461538461538464
+              ],
+              "equal": [
+                0.3055555555555556,
+                -0.39814814814814814
+              ],
+              "lower": [
+                0.1111111111111111,
+                -0.75
+              ],
+              "upper": [
+                0.5555555555555556,
+                -0.2222222222222222
+              ],
+              "ref": "2504.06586v1",
+              "pairs": 3,
+              "rectangles": 26
+            },
+            {
+              "pooled": [
+                0.4,
+                -0.2
+              ],
+              "equal": [
+                0.4,
+                -0.2
+              ],
+              "lower": [
+                0.0,
+                -1.0
+              ],
+              "upper": [
+                1.0,
+                1.0
+              ],
+              "ref": "2406.02048v3",
+              "pairs": 10,
+              "rectangles": 10
+            }
+          ],
+          "disjointSelections": {
+            "total": 32400,
+            "zero": 0,
+            "positive": 0,
+            "negative": 32400
+          },
+          "pooled": [
+            0.22105298083558952,
+            -0.2505959016828582
+          ],
+          "equal": [
+            0.22158612221112223,
+            -0.2513997345247345
+          ],
+          "lower": [
+            0.07051282051282051,
+            -0.4646596459096459
+          ],
+          "upper": [
+            0.41053391053391053,
+            -0.0020923520923520934
+          ]
+        }
+      },
+      "stable": {
+        "original": {
+          "works": 5,
+          "pairs": 5,
+          "rectangles": 48,
+          "detail": [
+            {
+              "pooled": [
+                0.4444444444444444,
+                0.0
+              ],
+              "equal": [
+                0.4444444444444444,
+                0.0
+              ],
+              "lower": [
+                0.4444444444444444,
+                0.0
+              ],
+              "upper": [
+                0.4444444444444444,
+                0.0
+              ],
+              "ref": "2505.13974v1",
+              "pairs": 1,
+              "rectangles": 9
+            },
+            {
+              "pooled": [
+                0.0,
+                -0.16666666666666666
+              ],
+              "equal": [
+                0.0,
+                -0.16666666666666666
+              ],
+              "lower": [
+                0.0,
+                -0.16666666666666666
+              ],
+              "upper": [
+                0.0,
+                -0.16666666666666666
+              ],
+              "ref": "2508.13670v1",
+              "pairs": 1,
+              "rectangles": 12
+            },
+            {
+              "pooled": [
+                0.18181818181818182,
+                -0.2727272727272727
+              ],
+              "equal": [
+                0.18181818181818182,
+                -0.2727272727272727
+              ],
+              "lower": [
+                0.18181818181818182,
+                -0.2727272727272727
+              ],
+              "upper": [
+                0.18181818181818182,
+                -0.2727272727272727
+              ],
+              "ref": "2509.02017v1",
+              "pairs": 1,
+              "rectangles": 11
+            },
+            {
+              "pooled": [
+                0.0,
+                -0.4166666666666667
+              ],
+              "equal": [
+                0.0,
+                -0.4166666666666667
+              ],
+              "lower": [
+                0.0,
+                -0.4166666666666667
+              ],
+              "upper": [
+                0.0,
+                -0.4166666666666667
+              ],
+              "ref": "2411.01457v2",
+              "pairs": 1,
+              "rectangles": 12
+            },
+            {
+              "pooled": [
+                0.0,
+                0.0
+              ],
+              "equal": [
+                0.0,
+                0.0
+              ],
+              "lower": [
+                0.0,
+                0.0
+              ],
+              "upper": [
+                0.0,
+                0.0
+              ],
+              "ref": "2504.04843v3",
+              "pairs": 1,
+              "rectangles": 4
+            }
+          ],
+          "disjointSelections": {
+            "total": 1,
+            "zero": 0,
+            "positive": 0,
+            "negative": 1
+          },
+          "pooled": [
+            0.12525252525252525,
+            -0.1712121212121212
+          ],
+          "equal": [
+            0.12525252525252525,
+            -0.1712121212121212
+          ],
+          "lower": [
+            0.12525252525252525,
+            -0.1712121212121212
+          ],
+          "upper": [
+            0.12525252525252525,
+            -0.1712121212121212
+          ]
+        },
+        "sameWorks": {
+          "works": 5,
+          "pairs": 26,
+          "rectangles": 268,
+          "detail": [
+            {
+              "pooled": [
+                0.1935483870967742,
+                -0.20967741935483872
+              ],
+              "equal": [
+                0.22023809523809523,
+                -0.17893217893217891
+              ],
+              "lower": [
+                0.0,
+                -0.45454545454545453
+              ],
+              "upper": [
+                0.4444444444444444,
+                0.0
+              ],
+              "ref": "2505.13974v1",
+              "pairs": 6,
+              "rectangles": 62
+            },
+            {
+              "pooled": [
+                0.17272727272727273,
+                -0.02727272727272727
+              ],
+              "equal": [
+                0.16772727272727272,
+                -0.029444444444444443
+              ],
+              "lower": [
+                0.0,
+                -0.16666666666666666
+              ],
+              "upper": [
+                0.3333333333333333,
+                0.16666666666666666
+              ],
+              "ref": "2508.13670v1",
+              "pairs": 10,
+              "rectangles": 110
+            },
+            {
+              "pooled": [
+                0.24,
+                -0.16
+              ],
+              "equal": [
+                0.255050505050505,
+                -0.13257575757575757
+              ],
+              "lower": [
+                0.18181818181818182,
+                -0.2727272727272727
+              ],
+              "upper": [
+                0.3333333333333333,
+                0.0
+              ],
+              "ref": "2509.02017v1",
+              "pairs": 3,
+              "rectangles": 25
+            },
+            {
+              "pooled": [
+                0.16417910447761194,
+                -0.19402985074626866
+              ],
+              "equal": [
+                0.16767676767676767,
+                -0.1904040404040404
+              ],
+              "lower": [
+                0.0,
+                -0.5
+              ],
+              "upper": [
+                0.4,
+                0.1
+              ],
+              "ref": "2411.01457v2",
+              "pairs": 6,
+              "rectangles": 67
+            },
+            {
+              "pooled": [
+                0.0,
+                0.0
+              ],
+              "equal": [
+                0.0,
+                0.0
+              ],
+              "lower": [
+                0.0,
+                0.0
+              ],
+              "upper": [
+                0.0,
+                0.0
+              ],
+              "ref": "2504.04843v3",
+              "pairs": 1,
+              "rectangles": 4
+            }
+          ],
+          "disjointSelections": {
+            "total": 1080,
+            "zero": 15,
+            "positive": 60,
+            "negative": 1005
+          },
+          "pooled": [
+            0.15409095286033178,
+            -0.11819599947476693
+          ],
+          "equal": [
+            0.16213852813852814,
+            -0.10627128427128427
+          ],
+          "lower": [
+            0.03636363636363636,
+            -0.2787878787878788
+          ],
+          "upper": [
+            0.3022222222222222,
+            0.05333333333333333
+          ]
+        },
+        "allWorks": {
+          "works": 8,
+          "pairs": 31,
+          "rectangles": 274,
+          "detail": [
+            {
+              "pooled": [
+                0.0,
+                -1.0
+              ],
+              "equal": [
+                0.0,
+                -1.0
+              ],
+              "lower": [
+                0.0,
+                -1.0
+              ],
+              "upper": [
+                0.0,
+                -1.0
+              ],
+              "ref": "2510.04239v1",
+              "pairs": 1,
+              "rectangles": 2
+            },
+            {
+              "pooled": [
+                0.1935483870967742,
+                -0.20967741935483872
+              ],
+              "equal": [
+                0.22023809523809523,
+                -0.17893217893217891
+              ],
+              "lower": [
+                0.0,
+                -0.45454545454545453
+              ],
+              "upper": [
+                0.4444444444444444,
+                0.0
+              ],
+              "ref": "2505.13974v1",
+              "pairs": 6,
+              "rectangles": 62
+            },
+            {
+              "pooled": [
+                0.17272727272727273,
+                -0.02727272727272727
+              ],
+              "equal": [
+                0.16772727272727272,
+                -0.029444444444444443
+              ],
+              "lower": [
+                0.0,
+                -0.16666666666666666
+              ],
+              "upper": [
+                0.3333333333333333,
+                0.16666666666666666
+              ],
+              "ref": "2508.13670v1",
+              "pairs": 10,
+              "rectangles": 110
+            },
+            {
+              "pooled": [
+                0.24,
+                -0.16
+              ],
+              "equal": [
+                0.255050505050505,
+                -0.13257575757575757
+              ],
+              "lower": [
+                0.18181818181818182,
+                -0.2727272727272727
+              ],
+              "upper": [
+                0.3333333333333333,
+                0.0
+              ],
+              "ref": "2509.02017v1",
+              "pairs": 3,
+              "rectangles": 25
+            },
+            {
+              "pooled": [
+                0.16417910447761194,
+                -0.19402985074626866
+              ],
+              "equal": [
+                0.16767676767676767,
+                -0.1904040404040404
+              ],
+              "lower": [
+                0.0,
+                -0.5
+              ],
+              "upper": [
+                0.4,
+                0.1
+              ],
+              "ref": "2411.01457v2",
+              "pairs": 6,
+              "rectangles": 67
+            },
+            {
+              "pooled": [
+                0.0,
+                0.0
+              ],
+              "equal": [
+                0.0,
+                0.0
+              ],
+              "lower": [
+                0.0,
+                0.0
+              ],
+              "upper": [
+                0.0,
+                0.0
+              ],
+              "ref": "2504.04843v3",
+              "pairs": 1,
+              "rectangles": 4
+            },
+            {
+              "pooled": [
+                1.0,
+                0.0
+              ],
+              "equal": [
+                1.0,
+                0.0
+              ],
+              "lower": [
+                1.0,
+                0.0
+              ],
+              "upper": [
+                1.0,
+                0.0
+              ],
+              "ref": "2504.06586v1",
+              "pairs": 1,
+              "rectangles": 1
+            },
+            {
+              "pooled": [
+                0.6666666666666666,
+                0.3333333333333333
+              ],
+              "equal": [
+                0.6666666666666666,
+                0.3333333333333333
+              ],
+              "lower": [
+                0.0,
+                0.0
+              ],
+              "upper": [
+                1.0,
+                1.0
+              ],
+              "ref": "2406.02048v3",
+              "pairs": 3,
+              "rectangles": 3
+            }
+          ],
+          "disjointSelections": {
+            "total": 3240,
+            "zero": 15,
+            "positive": 60,
+            "negative": 3165
+          },
+          "pooled": [
+            0.30464017887104067,
+            -0.15720583300506266
+          ],
+          "equal": [
+            0.3096699134199134,
+            -0.149752886002886
+          ],
+          "lower": [
+            0.14772727272727273,
+            -0.29924242424242425
+          ],
+          "upper": [
+            0.4388888888888889,
+            0.03333333333333333
+          ]
+        }
+      }
+    },
+    "choices": {
+      "matched": {
+        "2508.05352v1": [
+          {
+            "datasets": [
+              "Rec-Tmal",
+              "Kuaishou"
+            ],
+            "flow": {
+              "incompatible": 15
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "2510.04239v1": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "incompatible": 6
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "incompatible": 6
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Toys"
+            ],
+            "flow": {
+              "incompatible": 3,
+              "tiedIncrement": 1,
+              "stable": 2
+            },
+            "counts": [
+              2,
+              0,
+              0,
+              0,
+              4
+            ]
+          }
+        ],
+        "2505.13974v1": [
+          {
+            "datasets": [
+              "Yelp",
+              "Beauty"
+            ],
+            "flow": {
+              "sensitive": 5,
+              "stable": 9,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              14,
+              12,
+              0,
+              7,
+              5
+            ]
+          },
+          {
+            "datasets": [
+              "Yelp",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 6,
+              "stable": 7,
+              "tiedIncrement": 2
+            },
+            "counts": [
+              13,
+              9,
+              1,
+              6,
+              6
+            ]
+          },
+          {
+            "datasets": [
+              "Yelp",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 5,
+              "stable": 9,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              14,
+              7,
+              1,
+              4,
+              4
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "stable": 11,
+              "sensitive": 3,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              14,
+              1,
+              1,
+              2,
+              12
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "stable": 14,
+              "sensitive": 1
+            },
+            "counts": [
+              15,
+              5,
+              1,
+              3,
+              11
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Toys"
+            ],
+            "flow": {
+              "stable": 12,
+              "sensitive": 2,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              14,
+              4,
+              2,
+              3,
+              11
+            ]
+          }
+        ],
+        "2508.13670v1": [
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "stable": 12,
+              "sensitive": 3
+            },
+            "counts": [
+              15,
+              0,
+              0,
+              1,
+              5
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 2,
+              "stable": 11,
+              "tiedIncrement": 1,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              13,
+              4,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 12
+            },
+            "counts": [
+              15,
+              8,
+              0,
+              7,
+              3
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "ML-1M"
+            ],
+            "flow": {
+              "stable": 12,
+              "tiedIncrement": 1,
+              "sensitive": 2
+            },
+            "counts": [
+              14,
+              10,
+              0,
+              11,
+              13
+            ]
+          },
+          {
+            "datasets": [
+              "Toys",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 10,
+              "tiedIncrement": 1,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              13,
+              4,
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "datasets": [
+              "Toys",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 4,
+              "stable": 11
+            },
+            "counts": [
+              15,
+              8,
+              0,
+              6,
+              4
+            ]
+          },
+          {
+            "datasets": [
+              "Toys",
+              "ML-1M"
+            ],
+            "flow": {
+              "stable": 11,
+              "tiedIncrement": 1,
+              "sensitive": 3
+            },
+            "counts": [
+              14,
+              10,
+              0,
+              12,
+              14
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 1,
+              "stable": 12,
+              "tiedIncrement": 1,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              13,
+              2,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "ML-1M"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 9,
+              "tiedIncrement": 2,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              12,
+              2,
+              0,
+              8,
+              10
+            ]
+          },
+          {
+            "datasets": [
+              "Yelp",
+              "ML-1M"
+            ],
+            "flow": {
+              "sensitive": 4,
+              "stable": 10,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              14,
+              6,
+              0,
+              12,
+              12
+            ]
+          }
+        ],
+        "2509.02017v1": [
+          {
+            "datasets": [
+              "Beauty",
+              "Toys & Games"
+            ],
+            "flow": {
+              "stable": 11,
+              "tiedIncrement": 2,
+              "sensitive": 2
+            },
+            "counts": [
+              13,
+              8,
+              2,
+              7,
+              13
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Sports & Outdoors"
+            ],
+            "flow": {
+              "tiedIncrement": 4,
+              "stable": 8,
+              "sensitive": 3
+            },
+            "counts": [
+              11,
+              6,
+              0,
+              7,
+              11
+            ]
+          },
+          {
+            "datasets": [
+              "Toys & Games",
+              "Sports & Outdoors"
+            ],
+            "flow": {
+              "tiedIncrement": 4,
+              "stable": 6,
+              "sensitive": 5
+            },
+            "counts": [
+              11,
+              10,
+              2,
+              9,
+              13
+            ]
+          }
+        ],
+        "2411.01457v2": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "stable": 12,
+              "sensitive": 2,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              14,
+              0,
+              0,
+              2,
+              12
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 12
+            },
+            "counts": [
+              15,
+              1,
+              1,
+              2,
+              12
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "ML-20m"
+            ],
+            "flow": {
+              "stable": 12,
+              "sensitive": 2,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              14,
+              10,
+              0,
+              12,
+              12
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 4,
+              "stable": 10,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              14,
+              1,
+              1,
+              2,
+              12
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "ML-20m"
+            ],
+            "flow": {
+              "stable": 10,
+              "sensitive": 3,
+              "tiedPrefix": 1,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              13,
+              8,
+              0,
+              12,
+              12
+            ]
+          },
+          {
+            "datasets": [
+              "Toys",
+              "ML-20m"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 11,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              14,
+              11,
+              1,
+              14,
+              12
+            ]
+          }
+        ],
+        "2504.04843v3": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "incompatible": 5,
+              "sensitive": 5,
+              "stable": 4,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              9,
+              5,
+              1,
+              6,
+              4
+            ]
+          }
+        ],
+        "2504.06586v1": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 9,
+              "tiedPrefix": 3,
+              "tiedIncrement": 3
+            },
+            "counts": [
+              9,
+              3,
+              1,
+              5,
+              9
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 8,
+              "stable": 1,
+              "tiedIncrement": 2,
+              "tiedPrefix": 4
+            },
+            "counts": [
+              9,
+              11,
+              1,
+              8,
+              12
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 8,
+              "tiedPrefix": 5,
+              "tiedIncrement": 2
+            },
+            "counts": [
+              8,
+              5,
+              1,
+              2,
+              14
+            ]
+          }
+        ],
+        "2406.02048v3": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Video"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              1,
+              2,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "ML-1M"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Video"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              1,
+              2,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "ML-1M"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Video",
+              "Yelp"
+            ],
+            "flow": {
+              "stable": 1
+            },
+            "counts": [
+              1,
+              2,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Video",
+              "ML-1M"
+            ],
+            "flow": {
+              "stable": 1
+            },
+            "counts": [
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Yelp",
+              "ML-1M"
+            ],
+            "flow": {
+              "stable": 1
+            },
+            "counts": [
+              1,
+              2,
+              0,
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "stable": {
+        "2508.05352v1": [
+          {
+            "datasets": [
+              "Rec-Tmal",
+              "Kuaishou"
+            ],
+            "flow": {
+              "incompatible": 15
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "2510.04239v1": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "incompatible": 6
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "incompatible": 6
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Toys"
+            ],
+            "flow": {
+              "incompatible": 3,
+              "tiedIncrement": 1,
+              "stable": 2
+            },
+            "counts": [
+              2,
+              0,
+              0,
+              0,
+              4
+            ]
+          }
+        ],
+        "2505.13974v1": [
+          {
+            "datasets": [
+              "Yelp",
+              "Beauty"
+            ],
+            "flow": {
+              "sensitive": 5,
+              "stable": 9,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              9,
+              8,
+              0,
+              4,
+              4
+            ]
+          },
+          {
+            "datasets": [
+              "Yelp",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 6,
+              "stable": 7,
+              "tiedIncrement": 2
+            },
+            "counts": [
+              7,
+              6,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "datasets": [
+              "Yelp",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 5,
+              "stable": 9,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              9,
+              5,
+              1,
+              3,
+              3
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "stable": 11,
+              "sensitive": 3,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              11,
+              1,
+              1,
+              1,
+              11
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "stable": 14,
+              "sensitive": 1
+            },
+            "counts": [
+              14,
+              5,
+              1,
+              2,
+              10
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Toys"
+            ],
+            "flow": {
+              "stable": 12,
+              "sensitive": 2,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              12,
+              4,
+              2,
+              3,
+              11
+            ]
+          }
+        ],
+        "2508.13670v1": [
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "stable": 12,
+              "sensitive": 3
+            },
+            "counts": [
+              12,
+              0,
+              0,
+              0,
+              4
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 2,
+              "stable": 11,
+              "tiedIncrement": 1,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              11,
+              4,
+              0,
+              3,
+              3
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 12
+            },
+            "counts": [
+              12,
+              8,
+              0,
+              6,
+              2
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "ML-1M"
+            ],
+            "flow": {
+              "stable": 12,
+              "tiedIncrement": 1,
+              "sensitive": 2
+            },
+            "counts": [
+              12,
+              8,
+              0,
+              9,
+              11
+            ]
+          },
+          {
+            "datasets": [
+              "Toys",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 10,
+              "tiedIncrement": 1,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              10,
+              2,
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "datasets": [
+              "Toys",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 4,
+              "stable": 11
+            },
+            "counts": [
+              11,
+              6,
+              0,
+              4,
+              2
+            ]
+          },
+          {
+            "datasets": [
+              "Toys",
+              "ML-1M"
+            ],
+            "flow": {
+              "stable": 11,
+              "tiedIncrement": 1,
+              "sensitive": 3
+            },
+            "counts": [
+              11,
+              6,
+              0,
+              8,
+              10
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 1,
+              "stable": 12,
+              "tiedIncrement": 1,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              12,
+              2,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "ML-1M"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 9,
+              "tiedIncrement": 2,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              9,
+              0,
+              0,
+              6,
+              8
+            ]
+          },
+          {
+            "datasets": [
+              "Yelp",
+              "ML-1M"
+            ],
+            "flow": {
+              "sensitive": 4,
+              "stable": 10,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              10,
+              2,
+              0,
+              8,
+              8
+            ]
+          }
+        ],
+        "2509.02017v1": [
+          {
+            "datasets": [
+              "Beauty",
+              "Toys & Games"
+            ],
+            "flow": {
+              "stable": 11,
+              "tiedIncrement": 2,
+              "sensitive": 2
+            },
+            "counts": [
+              11,
+              5,
+              1,
+              5,
+              11
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Sports & Outdoors"
+            ],
+            "flow": {
+              "tiedIncrement": 4,
+              "stable": 8,
+              "sensitive": 3
+            },
+            "counts": [
+              8,
+              4,
+              0,
+              5,
+              7
+            ]
+          },
+          {
+            "datasets": [
+              "Toys & Games",
+              "Sports & Outdoors"
+            ],
+            "flow": {
+              "tiedIncrement": 4,
+              "stable": 6,
+              "sensitive": 5
+            },
+            "counts": [
+              6,
+              4,
+              0,
+              4,
+              4
+            ]
+          }
+        ],
+        "2411.01457v2": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "stable": 12,
+              "sensitive": 2,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              12,
+              0,
+              0,
+              2,
+              12
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 12
+            },
+            "counts": [
+              12,
+              1,
+              1,
+              0,
+              10
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "ML-20m"
+            ],
+            "flow": {
+              "stable": 12,
+              "sensitive": 2,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              12,
+              8,
+              0,
+              10,
+              10
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 4,
+              "stable": 10,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              10,
+              1,
+              1,
+              1,
+              11
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "ML-20m"
+            ],
+            "flow": {
+              "stable": 10,
+              "sensitive": 3,
+              "tiedPrefix": 1,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              10,
+              8,
+              0,
+              10,
+              8
+            ]
+          },
+          {
+            "datasets": [
+              "Toys",
+              "ML-20m"
+            ],
+            "flow": {
+              "sensitive": 3,
+              "stable": 11,
+              "tiedPrefix": 1
+            },
+            "counts": [
+              11,
+              6,
+              0,
+              10,
+              8
+            ]
+          }
+        ],
+        "2504.04843v3": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "incompatible": 5,
+              "sensitive": 5,
+              "stable": 4,
+              "tiedIncrement": 1
+            },
+            "counts": [
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "2504.06586v1": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 9,
+              "tiedPrefix": 3,
+              "tiedIncrement": 3
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 8,
+              "stable": 1,
+              "tiedIncrement": 2,
+              "tiedPrefix": 4
+            },
+            "counts": [
+              1,
+              2,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Toys"
+            ],
+            "flow": {
+              "sensitive": 8,
+              "tiedPrefix": 5,
+              "tiedIncrement": 2
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "2406.02048v3": [
+          {
+            "datasets": [
+              "Beauty",
+              "Sports"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Video"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Beauty",
+              "ML-1M"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Video"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "Yelp"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Sports",
+              "ML-1M"
+            ],
+            "flow": {
+              "sensitive": 1
+            },
+            "counts": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "datasets": [
+              "Video",
+              "Yelp"
+            ],
+            "flow": {
+              "stable": 1
+            },
+            "counts": [
+              1,
+              2,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Video",
+              "ML-1M"
+            ],
+            "flow": {
+              "stable": 1
+            },
+            "counts": [
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "datasets": [
+              "Yelp",
+              "ML-1M"
+            ],
+            "flow": {
+              "stable": 1
+            },
+            "counts": [
+              1,
+              2,
+              0,
+              2,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "extraCells": 256
+  }
+}

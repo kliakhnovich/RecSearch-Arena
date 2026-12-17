@@ -1,0 +1,1227 @@
+{
+  "G01": {
+    "sha256": "680e7a1f2c12fc291bb02035d3b54efda7e3d058b5c579594cc77db6468595ce",
+    "page": 35,
+    "table": 16,
+    "note": "KuaiLive CTR, class-balanced 80/20 (p.34). Earlier tables concern explanations and tabular prediction outside RecSys/IR. Ignore significance stars.",
+    "direction": "higher",
+    "columns": [
+      [
+        "KuaiLive",
+        "Accuracy"
+      ],
+      [
+        "KuaiLive",
+        "F1"
+      ],
+      [
+        "KuaiLive",
+        "AUC"
+      ]
+    ],
+    "rows": [
+      {
+        "label": "RashomonLLM",
+        "line": 3,
+        "printed": [
+          "0.771",
+          "0.772",
+          "0.842"
+        ]
+      },
+      {
+        "label": "Logistic Regression",
+        "line": 4,
+        "printed": [
+          "0.748",
+          "0.747",
+          "0.798"
+        ]
+      },
+      {
+        "label": "Factorization Machine",
+        "line": 5,
+        "printed": [
+          "0.749",
+          "0.748",
+          "0.811"
+        ]
+      },
+      {
+        "label": "Gradient-Boosted Trees",
+        "line": 6,
+        "printed": [
+          "0.752",
+          "0.752",
+          "0.821"
+        ]
+      },
+      {
+        "label": "LightGBM (tuned)",
+        "line": 7,
+        "printed": [
+          "0.756",
+          "0.755",
+          "0.824"
+        ]
+      },
+      {
+        "label": "Wide & Deep",
+        "line": 8,
+        "printed": [
+          "0.758",
+          "0.757",
+          "0.826"
+        ]
+      },
+      {
+        "label": "FT-Transformer",
+        "line": 9,
+        "printed": [
+          "0.760",
+          "0.759",
+          "0.828"
+        ]
+      },
+      {
+        "label": "DeepFM",
+        "line": 10,
+        "printed": [
+          "0.761",
+          "0.760",
+          "0.831"
+        ]
+      },
+      {
+        "label": "DCNv2",
+        "line": 11,
+        "printed": [
+          "0.761",
+          "0.759",
+          "0.833"
+        ]
+      }
+    ]
+  },
+  "G02": {
+    "sha256": "cdc88dc223e0e1f662781fbb88e698d6fbc3c5b9f2b9aa20dcbf25bc5c5f078e",
+    "note": "Tables 1–3 evaluate chord recognition, without a retrieval or recommendation task."
+  },
+  "G03": {
+    "sha256": "e869fc8f20a061c17504eec555f7ca9d14465f53c5d72f879f91f540e864cb7f",
+    "note": "Table 1 describes the manipulated properties in a human trust study. No system scores."
+  },
+  "G04": {
+    "sha256": "377d47aad2a4c1d7ccee4c53b830d683c35497133f2d2612d9b0c6fc6c0b2e88",
+    "page": 9,
+    "table": 1,
+    "note": "One header. Preserve backbone, case, pre- and post-processing. Omit FLOPS. Retain the two printed 67.98 values in the final row.",
+    "direction": "higher",
+    "columns": [
+      [
+        "MSMarco Dev",
+        "MRR@10"
+      ],
+      [
+        "MSMarco Dev",
+        "R@1000"
+      ],
+      [
+        "DL-2019",
+        "nDCG@10"
+      ],
+      [
+        "DL-2019",
+        "R@1000"
+      ],
+      [
+        "DL-2020",
+        "nDCG@10"
+      ],
+      [
+        "DL-2020",
+        "R@1000"
+      ]
+    ],
+    "rows": [
+      {
+        "label": "BM25-RM3 / Lowering / Uncased Voc. only",
+        "line": 7,
+        "printed": [
+          "18.67",
+          "87.81",
+          "47.95",
+          "73.62",
+          "49.36",
+          "75.12"
+        ]
+      },
+      {
+        "label": "SPLADE BERT uncased / Lowering / Uncased Voc. only",
+        "line": 11,
+        "printed": [
+          "35.77",
+          "97.83",
+          "74.32",
+          "86.73",
+          "69.75",
+          "82.08"
+        ]
+      },
+      {
+        "label": "SPLADE BERT cased / None / None",
+        "line": 14,
+        "printed": [
+          "31.71",
+          "96.84",
+          "68.09",
+          "80.67",
+          "62.39",
+          "73.35"
+        ]
+      },
+      {
+        "label": "SPLADE BERT cased / None / Uncased Voc. only",
+        "line": 16,
+        "printed": [
+          "30.89",
+          "96.73",
+          "66.44",
+          "80.72",
+          "61.00",
+          "73.17"
+        ]
+      },
+      {
+        "label": "SPLADE BERT cased / None / Cased Reg.",
+        "line": 19,
+        "printed": [
+          "30.00",
+          "96.35",
+          "69.32",
+          "79.88",
+          "60.35",
+          "71.66"
+        ]
+      },
+      {
+        "label": "SPLADE BERT cased / Lowering / None",
+        "line": 22,
+        "printed": [
+          "35.45",
+          "97.60",
+          "72.86",
+          "85.19",
+          "69.13",
+          "80.51"
+        ]
+      },
+      {
+        "label": "SPLADE BERT cased / Lowering / Uncased Voc. only",
+        "line": 24,
+        "printed": [
+          "35.42",
+          "97.58",
+          "71.80",
+          "84.90",
+          "69.35",
+          "80.40"
+        ]
+      },
+      {
+        "label": "SPLADE BERT cased / Lowering / Cased Reg.",
+        "line": 27,
+        "printed": [
+          "35.27",
+          "97.49",
+          "71.82",
+          "84.74",
+          "67.19",
+          "80.78"
+        ]
+      },
+      {
+        "label": "SPLADE DistilBERT uncased / Lowering / Uncased Voc. only",
+        "line": 31,
+        "printed": [
+          "35.91",
+          "97.82",
+          "73.29",
+          "86.04",
+          "69.58",
+          "82.78"
+        ]
+      },
+      {
+        "label": "SPLADE DistilBERT cased / None / None",
+        "line": 34,
+        "printed": [
+          "31.32",
+          "96.75",
+          "66.67",
+          "68.60",
+          "62.29",
+          "64.31"
+        ]
+      },
+      {
+        "label": "SPLADE DistilBERT cased / None / Uncased Voc. only",
+        "line": 36,
+        "printed": [
+          "31.06",
+          "96.78",
+          "65.42",
+          "81.09",
+          "62.78",
+          "73.68"
+        ]
+      },
+      {
+        "label": "SPLADE DistilBERT cased / None / Cased Reg.",
+        "line": 39,
+        "printed": [
+          "29.87",
+          "84.46",
+          "66.95",
+          "79.32",
+          "62.40",
+          "72.80"
+        ]
+      },
+      {
+        "label": "SPLADE DistilBERT cased / Lowering / None",
+        "line": 42,
+        "printed": [
+          "35.69",
+          "97.56",
+          "69.95",
+          "85.50",
+          "68.56",
+          "81.10"
+        ]
+      },
+      {
+        "label": "SPLADE DistilBERT cased / Lowering / Uncased Voc. only",
+        "line": 44,
+        "printed": [
+          "35.46",
+          "97.45",
+          "70.04",
+          "84.74",
+          "68.58",
+          "81.25"
+        ]
+      },
+      {
+        "label": "SPLADE DistilBERT cased / Lowering / Cased Reg.",
+        "line": 47,
+        "printed": [
+          "35.49",
+          "97.35",
+          "70.50",
+          "84.34",
+          "67.98",
+          "67.98"
+        ]
+      }
+    ]
+  },
+  "G05": {
+    "sha256": "2b26a0121c7bf92688839b7ba14a909df7294cff1a053935f2ec545ebfeb0107",
+    "page": 3,
+    "table": 2,
+    "note": "Right column. Random 70/10/20 split (p.3). Table 1 is descriptive.",
+    "direction": "higher",
+    "columns": [
+      [
+        "ML100k",
+        "NDCG@20"
+      ],
+      [
+        "ML1M",
+        "NDCG@20"
+      ],
+      [
+        "Yelp",
+        "NDCG@20"
+      ]
+    ],
+    "rows": [
+      {
+        "label": "MF",
+        "line": 6,
+        "printed": [
+          ".3484",
+          ".3058",
+          ".0747"
+        ]
+      },
+      {
+        "label": "Autoencoder",
+        "line": 7,
+        "printed": [
+          ".3394",
+          ".3102",
+          ".0951"
+        ]
+      },
+      {
+        "label": "MultVAE",
+        "line": 8,
+        "printed": [
+          ".3532",
+          ".3227",
+          ".0953"
+        ]
+      },
+      {
+        "label": "LIA",
+        "line": 9,
+        "printed": [
+          ".3578",
+          ".3263",
+          ".0982"
+        ]
+      }
+    ]
+  },
+  "G06": {
+    "sha256": "ff8e988734f508a2d47a06ff8b78ffbbd5fb19beda358bf9d7faea2a7a8304b0",
+    "page": 9,
+    "table": 6,
+    "note": "ShareGPT subset, 46 conversations, 1,718 retrieval probes (pp.5,9). T1 describes data. T2–5 concern restored context, QA or judged fact recovery. T6 first directly evaluates ranked retrieval against the correct entry.",
+    "direction": "higher",
+    "columns": [
+      [
+        "ShareGPT",
+        "Recall@5"
+      ],
+      [
+        "ShareGPT",
+        "Recall@10"
+      ]
+    ],
+    "rows": [
+      {
+        "label": "Hash (non-neural)",
+        "line": 15,
+        "printed": [
+          "0.438",
+          "0.720"
+        ]
+      },
+      {
+        "label": "TF-IDF",
+        "line": 16,
+        "printed": [
+          "0.688",
+          "0.797"
+        ]
+      },
+      {
+        "label": "MiniLM-L6-v2 (default)",
+        "line": 17,
+        "printed": [
+          "0.779",
+          "0.807"
+        ]
+      },
+      {
+        "label": "MPNet-base-v2",
+        "line": 18,
+        "printed": [
+          "0.776",
+          "0.804"
+        ]
+      }
+    ]
+  },
+  "G07": {
+    "sha256": "00e132c664144aa510fe2825d907a3f26b208d05df7d4bbb01a5c20b55e2ab46",
+    "page": 6,
+    "table": 2,
+    "note": "First results after dataset statistics. One common header. Five-seed means, ignore deviations and improvements. User split on KuaiRec, other two temporal (p.5).",
+    "direction": "higher",
+    "columns": [
+      [
+        "KuaiRec",
+        "AUC"
+      ],
+      [
+        "KuaiRand",
+        "AUC"
+      ],
+      [
+        "TAAC-2025",
+        "AUC"
+      ]
+    ],
+    "rows": [
+      {
+        "label": "DIN / Pos Seq",
+        "line": 9,
+        "printed": [
+          ".8362",
+          ".6094",
+          ".7437"
+        ]
+      },
+      {
+        "label": "DIN / Pos Seq + TAPF",
+        "line": 10,
+        "printed": [
+          ".8387",
+          ".6098",
+          ".7432"
+        ]
+      },
+      {
+        "label": "DIN / Mix Seq + PB",
+        "line": 12,
+        "printed": [
+          ".8650",
+          ".6624",
+          ".7557"
+        ]
+      },
+      {
+        "label": "DIN / Mix Seq + TAPF",
+        "line": 13,
+        "printed": [
+          ".8711",
+          ".6655",
+          ".7607"
+        ]
+      },
+      {
+        "label": "Transformer / Pos Seq",
+        "line": 15,
+        "printed": [
+          ".8454",
+          ".6113",
+          ".7390"
+        ]
+      },
+      {
+        "label": "Transformer / Pos Seq + TAPF",
+        "line": 16,
+        "printed": [
+          ".8488",
+          ".6126",
+          ".7422"
+        ]
+      },
+      {
+        "label": "Transformer / Mix Seq + PB",
+        "line": 18,
+        "printed": [
+          ".8719",
+          ".6654",
+          ".7514"
+        ]
+      },
+      {
+        "label": "Transformer / Mix Seq + TAPF",
+        "line": 19,
+        "printed": [
+          ".8808",
+          ".6698",
+          ".7570"
+        ]
+      },
+      {
+        "label": "OneTrans / Pos Seq",
+        "line": 20,
+        "printed": [
+          ".8462",
+          ".6209",
+          ".7349"
+        ]
+      },
+      {
+        "label": "OneTrans / Pos Seq + TAPF",
+        "line": 21,
+        "printed": [
+          ".8497",
+          ".6228",
+          ".7358"
+        ]
+      },
+      {
+        "label": "OneTrans / Mix Seq + PB",
+        "line": 23,
+        "printed": [
+          ".8777",
+          ".6602",
+          ".7428"
+        ]
+      },
+      {
+        "label": "OneTrans / Mix Seq + TAPF",
+        "line": 24,
+        "printed": [
+          ".8845",
+          ".6623",
+          ".7488"
+        ]
+      },
+      {
+        "label": "HyFormer / Pos Seq",
+        "line": 25,
+        "printed": [
+          ".8329",
+          ".6201",
+          ".7397"
+        ]
+      },
+      {
+        "label": "HyFormer / Pos Seq + TAPF",
+        "line": 26,
+        "printed": [
+          ".8384",
+          ".6208",
+          ".7413"
+        ]
+      },
+      {
+        "label": "HyFormer / Mix Seq + PB",
+        "line": 28,
+        "printed": [
+          ".8745",
+          ".6720",
+          ".7532"
+        ]
+      },
+      {
+        "label": "HyFormer / Mix Seq + TAPF",
+        "line": 29,
+        "printed": [
+          ".8774",
+          ".6762",
+          ".7573"
+        ]
+      },
+      {
+        "label": "MixFormer / Pos Seq",
+        "line": 30,
+        "printed": [
+          ".8349",
+          ".6162",
+          ".7364"
+        ]
+      },
+      {
+        "label": "MixFormer / Pos Seq + TAPF",
+        "line": 31,
+        "printed": [
+          ".8377",
+          ".6197",
+          ".7401"
+        ]
+      },
+      {
+        "label": "MixFormer / Mix Seq + PB",
+        "line": 33,
+        "printed": [
+          ".8724",
+          ".6609",
+          ".7514"
+        ]
+      },
+      {
+        "label": "MixFormer / Mix Seq + TAPF",
+        "line": 34,
+        "printed": [
+          ".8809",
+          ".6667",
+          ".7545"
+        ]
+      }
+    ]
+  },
+  "G08": {
+    "sha256": "9b4e68bd5ddb3784848599ff632f04867c9a2176617d32ea65015d31c5e4dc25",
+    "page": 6,
+    "table": 1,
+    "note": "Common pipeline rows. Distinguish nugget qrels from relevance qrels (R). All cutoffs 20 per caption. Dash means first stage only.",
+    "direction": "higher",
+    "columns": [
+      [
+        "NeuCLIR24 Report Generation Pilot Nuggets",
+        "α-nDCG@20"
+      ],
+      [
+        "NeuCLIR24 Report Generation Pilot Nuggets",
+        "nDCG@20"
+      ],
+      [
+        "NeuCLIR24 Report Generation Pilot Nuggets",
+        "StRecall@20"
+      ],
+      [
+        "NeuCLIR24 Report Generation Pilot Nuggets",
+        "(R) nDCG@20"
+      ],
+      [
+        "RAG24 Nuggets",
+        "α-nDCG@20"
+      ],
+      [
+        "RAG24 Nuggets",
+        "nDCG@20"
+      ],
+      [
+        "RAG24 Nuggets",
+        "StRecall@20"
+      ],
+      [
+        "RAG24 Nuggets",
+        "(R) nDCG@20"
+      ]
+    ],
+    "rows": [
+      {
+        "label": "BM25 / –",
+        "line": 9,
+        "printed": [
+          "0.349",
+          "0.328",
+          "0.545",
+          "0.170",
+          "0.450",
+          "0.207",
+          "0.708",
+          "0.263"
+        ]
+      },
+      {
+        "label": "BM25 / Qwen3-8B",
+        "line": 10,
+        "printed": [
+          "0.583",
+          "0.581",
+          "0.684",
+          "0.346",
+          "0.633",
+          "0.318",
+          "0.819",
+          "0.410"
+        ]
+      },
+      {
+        "label": "BM25 / Rank1-7B",
+        "line": 11,
+        "printed": [
+          "0.510",
+          "0.520",
+          "0.629",
+          "0.293",
+          "0.646",
+          "0.343",
+          "0.804",
+          "0.369"
+        ]
+      },
+      {
+        "label": "PLAID-X / –",
+        "line": 12,
+        "printed": [
+          "0.446",
+          "0.612",
+          "0.637",
+          "0.295",
+          "0.709",
+          "0.364",
+          "0.919",
+          "0.493"
+        ]
+      },
+      {
+        "label": "PLAID-X / Qwen3-8B",
+        "line": 13,
+        "printed": [
+          "0.634",
+          "0.788",
+          "0.784",
+          "0.416",
+          "0.718",
+          "0.385",
+          "0.903",
+          "0.606"
+        ]
+      },
+      {
+        "label": "PLAID-X / Rank1-7B",
+        "line": 14,
+        "printed": [
+          "0.586",
+          "0.762",
+          "0.763",
+          "0.411",
+          "0.730",
+          "0.413",
+          "0.904",
+          "0.542"
+        ]
+      },
+      {
+        "label": "LSR / –",
+        "line": 15,
+        "printed": [
+          "0.658",
+          "0.766",
+          "0.853",
+          "0.351",
+          "0.667",
+          "0.317",
+          "0.874",
+          "0.473"
+        ]
+      },
+      {
+        "label": "LSR / Qwen3-8B",
+        "line": 16,
+        "printed": [
+          "0.720",
+          "0.892",
+          "0.874",
+          "0.496",
+          "0.697",
+          "0.365",
+          "0.883",
+          "0.578"
+        ]
+      },
+      {
+        "label": "LSR / Rank1-7B",
+        "line": 17,
+        "printed": [
+          "0.651",
+          "0.877",
+          "0.848",
+          "0.458",
+          "0.733",
+          "0.412",
+          "0.908",
+          "0.537"
+        ]
+      },
+      {
+        "label": "Qwen-8B Embed / –",
+        "line": 18,
+        "printed": [
+          "0.627",
+          "0.819",
+          "0.836",
+          "0.390",
+          "0.683",
+          "0.401",
+          "0.899",
+          "0.547"
+        ]
+      },
+      {
+        "label": "Qwen-8B Embed / Qwen3-8B",
+        "line": 20,
+        "printed": [
+          "0.691",
+          "0.860",
+          "0.839",
+          "0.468",
+          "0.705",
+          "0.394",
+          "0.903",
+          "0.605"
+        ]
+      },
+      {
+        "label": "Qwen-8B Embed / Rank1-7B",
+        "line": 22,
+        "printed": [
+          "0.613",
+          "0.820",
+          "0.786",
+          "0.387",
+          "0.742",
+          "0.454",
+          "0.935",
+          "0.548"
+        ]
+      },
+      {
+        "label": "3 Way RRF / –",
+        "line": 23,
+        "printed": [
+          "0.637",
+          "0.796",
+          "0.851",
+          "0.374",
+          "0.705",
+          "0.366",
+          "0.899",
+          "0.587"
+        ]
+      },
+      {
+        "label": "3 Way RRF / Qwen3-8B",
+        "line": 24,
+        "printed": [
+          "0.702",
+          "0.870",
+          "0.852",
+          "0.482",
+          "0.709",
+          "0.382",
+          "0.906",
+          "0.623"
+        ]
+      },
+      {
+        "label": "3 Way RRF / Rank1-7B",
+        "line": 25,
+        "printed": [
+          "0.653",
+          "0.870",
+          "0.840",
+          "0.430",
+          "0.739",
+          "0.432",
+          "0.896",
+          "0.609"
+        ]
+      }
+    ]
+  },
+  "G09": {
+    "sha256": "08674ba6ee6bd4db2181ea49d6c0d53b9b4526d5449215b1a3835792bd1807ff",
+    "page": 9,
+    "table": 2,
+    "note": "After dataset statistics. Shared BM25 baseline and first headed panel BM25»MT5 on top 100, through Gen-PART. Exclude EGR and separately headed two-stage panel. DL-19 marked train, kept as printed, not a held-out test.",
+    "direction": "higher",
+    "columns": [
+      [
+        "DL-19 (train)",
+        "MAP@100"
+      ],
+      [
+        "DL-19 (train)",
+        "nDCG@10"
+      ],
+      [
+        "DL-20",
+        "MAP@100"
+      ],
+      [
+        "DL-20",
+        "nDCG@10"
+      ],
+      [
+        "COVID",
+        "nDCG@10"
+      ],
+      [
+        "SciFact",
+        "nDCG@10"
+      ],
+      [
+        "Touché",
+        "nDCG@10"
+      ],
+      [
+        "DBPedia",
+        "nDCG@10"
+      ]
+    ],
+    "rows": [
+      {
+        "label": "1st-stage (BM25)",
+        "line": 11,
+        "printed": [
+          ".232",
+          ".479",
+          ".275",
+          ".494",
+          ".576",
+          ".672",
+          ".252",
+          ".275"
+        ]
+      },
+      {
+        "label": "No-RLT MT5",
+        "line": 13,
+        "printed": [
+          ".358",
+          ".701",
+          ".374",
+          ".660",
+          ".631",
+          ".720",
+          ".319",
+          ".407"
+        ]
+      },
+      {
+        "label": "Fixed",
+        "line": 14,
+        "printed": [
+          ".300",
+          ".605",
+          ".325",
+          ".600",
+          ".620",
+          ".710",
+          ".295",
+          ".355"
+        ]
+      },
+      {
+        "label": "Greedy",
+        "line": 15,
+        "printed": [
+          ".323",
+          ".655",
+          ".371",
+          ".652",
+          ".623",
+          ".711",
+          ".315",
+          ".402"
+        ]
+      },
+      {
+        "label": "BiCut",
+        "line": 16,
+        "printed": [
+          ".311",
+          ".642",
+          ".354",
+          ".640",
+          ".612",
+          ".698",
+          ".309",
+          ".395"
+        ]
+      },
+      {
+        "label": "Choppy",
+        "line": 17,
+        "printed": [
+          ".321",
+          ".665",
+          ".368",
+          ".656",
+          ".627",
+          ".715",
+          ".317",
+          ".404"
+        ]
+      },
+      {
+        "label": "AttnCut",
+        "line": 18,
+        "printed": [
+          ".318",
+          ".660",
+          ".364",
+          ".650",
+          ".621",
+          ".709",
+          ".314",
+          ".401"
+        ]
+      },
+      {
+        "label": "MtCut",
+        "line": 19,
+        "printed": [
+          ".308",
+          ".655",
+          ".358",
+          ".645",
+          ".617",
+          ".704",
+          ".312",
+          ".398"
+        ]
+      },
+      {
+        "label": "Gen-PART",
+        "line": 20,
+        "printed": [
+          ".315",
+          ".634",
+          ".327",
+          ".630",
+          ".635",
+          ".716",
+          ".295",
+          ".358"
+        ]
+      }
+    ]
+  },
+  "G10": {
+    "sha256": "10247069c0ea4aac2faf10ecf25619148375a5d1a6f07fdce4c0794331affc3d",
+    "page": 5,
+    "table": 2,
+    "note": "Table 1 compares paradigms. In-domain Amazon Reviews 2023 (p.14), full-ranking leave-last-out, both cutoffs 10 per p.6.",
+    "direction": "higher",
+    "columns": [
+      [
+        "Beauty",
+        "HR@10"
+      ],
+      [
+        "Beauty",
+        "NDCG@10"
+      ],
+      [
+        "Automotive",
+        "HR@10"
+      ],
+      [
+        "Automotive",
+        "NDCG@10"
+      ],
+      [
+        "Movies & TV",
+        "HR@10"
+      ],
+      [
+        "Movies & TV",
+        "NDCG@10"
+      ],
+      [
+        "Video Games",
+        "HR@10"
+      ],
+      [
+        "Video Games",
+        "NDCG@10"
+      ],
+      [
+        "Electronics",
+        "HR@10"
+      ],
+      [
+        "Electronics",
+        "NDCG@10"
+      ]
+    ],
+    "rows": [
+      {
+        "label": "BERT4Rec",
+        "line": 6,
+        "printed": [
+          ".0021",
+          ".0012",
+          ".0013",
+          ".0009",
+          ".0073",
+          ".0042",
+          ".0068",
+          ".0033",
+          ".0024",
+          ".0011"
+        ]
+      },
+      {
+        "label": "SASRec",
+        "line": 8,
+        "printed": [
+          ".0044",
+          ".0019",
+          ".0014",
+          ".0006",
+          ".0029",
+          ".0013",
+          ".0098",
+          ".0054",
+          ".0022",
+          ".0008"
+        ]
+      },
+      {
+        "label": "LightGCN",
+        "line": 10,
+        "printed": [
+          ".0008",
+          ".0005",
+          ".0006",
+          ".0004",
+          ".0131",
+          ".0072",
+          ".0182",
+          ".0091",
+          ".0017",
+          ".0009"
+        ]
+      },
+      {
+        "label": "PrepRec",
+        "line": 11,
+        "printed": [
+          ".0140",
+          ".0071",
+          ".0233",
+          ".0138",
+          ".0221",
+          ".0116",
+          ".0342",
+          ".0201",
+          ".0221",
+          ".0128"
+        ]
+      },
+      {
+        "label": "LLM-RecG",
+        "line": 12,
+        "printed": [
+          ".0257",
+          ".0150",
+          ".0222",
+          ".0113",
+          ".0357",
+          ".0240",
+          ".0620",
+          ".0412",
+          ".0199",
+          ".0102"
+        ]
+      },
+      {
+        "label": "UniSRec",
+        "line": 13,
+        "printed": [
+          ".0141",
+          ".0073",
+          ".0127",
+          ".0068",
+          ".0770",
+          ".0041",
+          ".1439",
+          ".1035",
+          ".0213",
+          ".0112"
+        ]
+      },
+      {
+        "label": "ATLAS",
+        "line": 14,
+        "printed": [
+          ".0870",
+          ".0490",
+          ".0532",
+          ".0332",
+          ".1388",
+          ".0774",
+          ".2116",
+          ".1561",
+          ".0687",
+          ".0443"
+        ]
+      }
+    ]
+  }
+}

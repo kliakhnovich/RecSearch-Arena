@@ -1,0 +1,847 @@
+{
+  "layout": {
+    "session": "layout-20261216",
+    "requested": "gpt-6.1-terra",
+    "resolved": null,
+    "effort": "medium",
+    "tokens": null,
+    "decisions": {
+      "X01": {
+        "decision": "excluded",
+        "page": 7,
+        "panel": "Table 1",
+        "reason": "Legal judgment prediction on CAIL2018 is classification of charges and penalties, not recommendation or search."
+      },
+      "X02": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Search over CESGA support ticket history; private operational corpus."
+      },
+      "X03": {
+        "decision": "needs_review",
+        "page": 1,
+        "panel": "",
+        "reason": "Clinical GraphRAG information retrieval; public benchmark and comparative results require verification."
+      },
+      "X04": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Perspective on personalization governance; no original offline method comparison."
+      },
+      "X05": {
+        "decision": "excluded",
+        "page": 12,
+        "panel": "Table 1",
+        "reason": "Search privacy guarantees and scalability; no retrieval quality comparison."
+      },
+      "X06": {
+        "decision": "needs_review",
+        "page": 8,
+        "panel": "Table 4.1",
+        "reason": "ChatGPT versus Perplexity discovery of Product Hunt startups; whether query set is public and evaluation is offline needs confirmation."
+      },
+      "X07": {
+        "decision": "needs_review",
+        "page": 10,
+        "panel": "Table 3",
+        "reason": "Llama2, Gemma and Phi filtering retrieved scientific articles against human relevance labels; public evaluation data unclear."
+      },
+      "X08": {
+        "decision": "excluded",
+        "page": 5,
+        "panel": "Table 1",
+        "reason": "Legal document section extraction and corpus statistics, not search or recommendation comparison."
+      },
+      "X09": {
+        "decision": "excluded",
+        "page": 12,
+        "panel": "Table 3",
+        "reason": "Production Spotify search task study comparing human and agent interaction; no public offline dataset."
+      },
+      "X10": {
+        "decision": "excluded",
+        "page": 4,
+        "panel": "Table 1",
+        "reason": "Theoretical taxonomy of hierarchical agent memory; existing systems mapped conceptually without original quantitative retrieval comparisons."
+      },
+      "X11": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "Table 1",
+        "reason": "ARCH histopathology comparison evaluates image caption quality, not search or recommendation."
+      },
+      "X12": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "AIS vessel activity mapping; no search or recommendation."
+      },
+      "X13": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "Figures 5–7",
+        "reason": "ETSI standards retrieval comparison is presented as plots without numerical panel values; custom generated Q&A public availability unclear."
+      },
+      "X14": {
+        "decision": "needs_review",
+        "page": 20,
+        "panel": "Table 3",
+        "reason": "ChatP&ID compared with baselines on engineering diagram question answering; public dataset status and retrieval metric unclear."
+      },
+      "X15": {
+        "decision": "excluded",
+        "page": 5,
+        "panel": "Table 4",
+        "reason": "SIFT and GIST vector-index study reports latency, throughput and memory, not recommendation or search quality comparisons."
+      },
+      "X16": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "Table 5",
+        "reason": "DiagramBank exact-target retrieval varies candidate fields within one fixed model, a component ablation; generation comparisons measure image quality."
+      },
+      "X17": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Classification of motivations for algorithm mentions, unrelated to search and recommendation."
+      },
+      "X18": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Conformal temporal grounding coverage and region lengths; no search/recommendation method comparison."
+      },
+      "X19": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Research platform description without offline search method comparison."
+      },
+      "X20": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "Figure 1",
+        "reason": "Cofair and fairness baselines compared on MovieLens-1M and Lastfm-360K using plotted curves only; tables cover ablations and training time."
+      },
+      "X21": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "LLM assessment of claim strength in abstracts versus full texts, not search evaluation."
+      },
+      "X22": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Scientific text research-area categorization, not search or recommendation."
+      },
+      "X23": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "Table 2",
+        "reason": "Streaming stochastic recommendation-inspired expected coverage results are graphs; Table 2 contains runtime and memory only."
+      },
+      "X24": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "User study of social cues in search, not offline public dataset method comparison."
+      },
+      "X25": {
+        "decision": "eligible",
+        "page": 8,
+        "panel": "Table 3",
+        "reason": "Document retrieval recall on public HotpotQA, 2Wiki and MuSiQue compares PruneRAG with ReAct, Search-o1 and other methods."
+      },
+      "X26": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Software vulnerability classification and reasoning, not recommendation or search."
+      },
+      "X27": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Wearable ECG autonomic responses in cancer survivors, unrelated to search."
+      },
+      "X28": {
+        "decision": "needs_review",
+        "page": 1,
+        "panel": "Table 3",
+        "reason": "Clinical trial evidence localization from EHR; determine whether public benchmark and retrieval-specific method comparison are present."
+      },
+      "X29": {
+        "decision": "needs_review",
+        "page": 1,
+        "panel": "",
+        "reason": "Kadi research data search compares assistant variants on generated queries; check whether comparison is component ablation or distinct methods."
+      },
+      "X30": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Topic modelling of social and mainstream media, not search or recommendation."
+      },
+      "X31": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Transport agency RAG case study evaluates a single system on domain questions."
+      },
+      "X32": {
+        "decision": "eligible",
+        "page": 7,
+        "panel": "Table 2",
+        "reason": "Sequential recommendation compares memory-aware methods on Amazon Electronics with AUC, GAUC and log loss."
+      },
+      "X33": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "Table 1",
+        "reason": "HotpotQA RAG comparisons measure generated answer faithfulness, relevance and BERTScore, not retrieved-document search quality."
+      },
+      "X34": {
+        "decision": "eligible",
+        "page": 10,
+        "panel": "Table 1",
+        "reason": "Collaborative filtering compares DPAA with LightGCN and debiasing methods on public Coat, KuaiRec and Yahoo R3 via Recall, NDCG and HR."
+      },
+      "X35": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "News recommendation toolkit description without original comparative quality panel."
+      },
+      "X36": {
+        "decision": "needs_review",
+        "page": 5,
+        "panel": "",
+        "reason": "Biomedical RAG pilot retrieval study; public dataset and comparative quantitative results require verification."
+      },
+      "X37": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Schema selection for structured data extraction; evaluation is extraction F1, not search or recommendation."
+      },
+      "X38": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Clinical trial protocol information extraction versus human experts; not retrieval evaluation."
+      },
+      "X39": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Video data construction platform with corpus statistics and no retrieval method comparison."
+      },
+      "X40": {
+        "decision": "eligible",
+        "page": 7,
+        "panel": "Table 3",
+        "reason": "CTR prediction compares GenLI and baselines on public Amazon Book and Taobao datasets using AUC."
+      },
+      "X41": {
+        "decision": "eligible",
+        "page": 10,
+        "panel": "Table 1",
+        "reason": "Multilingual metadata retrieval compares fine-tuned e5 and other embeddings on World Bank indicator catalog queries with R@10."
+      },
+      "X42": {
+        "decision": "eligible",
+        "page": 5,
+        "panel": "Table 2",
+        "reason": "Constrained recommendation compares DualAgent against baselines on public Amazon Reviews 2023."
+      },
+      "X43": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "Table 1",
+        "reason": "Industrial Douyin search click and completion comparisons use private data; online A/B test also outside scope."
+      },
+      "X44": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Legal opinion ideological classification and preprocessing ablation, not search or recommendation."
+      },
+      "X45": {
+        "decision": "eligible",
+        "page": 6,
+        "panel": "Table 4",
+        "reason": "Image-to-text retrieval compares CLIP variants on MSCOCO and Flickr30k, including uncontaminated and hub-text conditions."
+      },
+      "X46": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "YouTube affiliate disclosure and regulatory compliance observational study."
+      },
+      "X47": {
+        "decision": "eligible",
+        "page": 12,
+        "panel": "Table 11",
+        "reason": "ScoreGate and baseline chunk selection compared using relevance measures on public MS MARCO passage ranking."
+      },
+      "X48": {
+        "decision": "needs_review",
+        "page": 1,
+        "panel": "",
+        "reason": "Agent memory exact-match retrieval comparisons; public benchmark and independent method results unclear."
+      },
+      "X49": {
+        "decision": "eligible",
+        "page": 6,
+        "panel": "Table 1",
+        "reason": "E-commerce search relevance compares distillation methods on public ESCI and private AliExpress; ESCI panel eligible."
+      },
+      "X50": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Named entity recognition for OCR historical vocational education documents."
+      },
+      "X51": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Forensic scientometrics case study, not search or recommendation."
+      },
+      "X52": {
+        "decision": "eligible",
+        "page": 5,
+        "panel": "Table 3",
+        "reason": "Conversational retrieval benchmark RECOR compares retrieval methods and query strategies by nDCG@10 across public forum domains."
+      },
+      "X53": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Maternal health LLM answer quality assessed by experts and BERTScore, not search quality."
+      },
+      "X54": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "Table 2",
+        "reason": "Knowledge graph question answering compares final answer exact-match accuracy, not search or retrieval quality."
+      },
+      "X55": {
+        "decision": "excluded",
+        "page": 5,
+        "panel": "Table 1",
+        "reason": "Streaming recommendation results are online industrial comparisons, with no public offline dataset."
+      },
+      "X56": {
+        "decision": "needs_review",
+        "page": 1,
+        "panel": "Table 1",
+        "reason": "Document-selection methods compare downstream topic-query relevance across datasets; inspect whether scores measure search quality and public availability."
+      },
+      "X57": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "Table 1",
+        "reason": "Recommendation explanation robustness rather than recommendation ranking or prediction."
+      },
+      "X58": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Scientific named entity recognition and classification, not search or recommendation."
+      },
+      "X59": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "Table 1",
+        "reason": "OfficeQA Pro compares agent answer correctness on Treasury documents, not retrieval quality."
+      },
+      "X60": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Indian legal question answering evaluates generated answers rather than search quality."
+      },
+      "X61": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Browser search interaction logging tool technical validation, not retrieval comparisons."
+      },
+      "X62": {
+        "decision": "eligible",
+        "page": 11,
+        "panel": "Table 2",
+        "reason": "NeuCLIR 2023 multilingual search compares PLAID-X, MILCO and Qwen3 embedding by nDCG@20."
+      },
+      "X63": {
+        "decision": "needs_review",
+        "page": 6,
+        "panel": "Table 2",
+        "reason": "Citation lookup via MCP-DBLP and web search compared on 104 citations; public evaluation set availability unclear."
+      },
+      "X64": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Bibliometric review of OpenStreetMap research without search method evaluation."
+      },
+      "X65": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Multimodal fact-checking classification benchmark; optional web search supports verdict rather than evaluated search ranking."
+      },
+      "X66": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Aerospace electronic qualification data integration and information extraction on private records."
+      },
+      "X67": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Software defect forecasting, unrelated to recommendation or search."
+      },
+      "X68": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "Table 1",
+        "reason": "RAGBench comparison evaluates answer faithfulness and factual completeness, not retrieval quality."
+      }
+    },
+    "visualPages": {
+      "X13": [
+        6
+      ],
+      "X20": [
+        6
+      ],
+      "X56": [
+        5
+      ]
+    }
+  },
+  "text": {
+    "session": "text-20261216",
+    "requested": "gpt-6.2-sol",
+    "resolved": null,
+    "effort": "low",
+    "tokens": null,
+    "decisions": {
+      "X01": {
+        "decision": "excluded",
+        "page": 7,
+        "panel": "Table 1",
+        "reason": "Predicts law articles, charges, and prison terms on CAIL2018, not search or recommendation."
+      },
+      "X02": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "",
+        "reason": "FRAGATA retrieves internal HPC support tickets, with curated quantitative benchmark left as future work."
+      },
+      "X03": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "Tables II–III",
+        "reason": "Measures accuracy and coverage of generated answers to gene, metadata, and ontology questions on GEO RNA sequencing data, without retrieval-quality evaluation."
+      },
+      "X04": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Position article proposes governable personalization through user profiles and agents without offline comparative experiments."
+      },
+      "X05": {
+        "decision": "excluded",
+        "page": 12,
+        "panel": "Table 1",
+        "reason": "SOLID keyword search paper compares privacy guarantees and index designs without a public quantitative search-quality benchmark."
+      },
+      "X06": {
+        "decision": "needs_review",
+        "page": 8,
+        "panel": "Table 4.1",
+        "reason": "ChatGPT gpt-4o-mini versus web-enabled Perplexity on recommending 112 sampled Product Hunt products. Fixed prompts and exact mentions are graded, but experiment uses live web and benchmark release is unclear."
+      },
+      "X07": {
+        "decision": "needs_review",
+        "page": 10,
+        "panel": "Table 3",
+        "reason": "Compares LLM filters on relevance to four agriculture literature queries; expert-labeled retrieved subset is the denominator, and public availability of exact evaluated labels is unclear."
+      },
+      "X08": {
+        "decision": "excluded",
+        "page": 5,
+        "panel": "Table 1",
+        "reason": "Reports section coverage and segmentation structure in Open Legal Data court decisions, not retrieval performance."
+      },
+      "X09": {
+        "decision": "excluded",
+        "page": 12,
+        "panel": "Table 3",
+        "reason": "Reports task success for people and GUI agents on production search, not offline comparison of retrieval methods on public data."
+      },
+      "X10": {
+        "decision": "excluded",
+        "page": 4,
+        "panel": "Table 1",
+        "reason": "Theoretical agent memory model tabulates data and trace system abstractions without a quantitative benchmark comparison."
+      },
+      "X11": {
+        "decision": "excluded",
+        "page": 4,
+        "panel": "Table 1",
+        "reason": "ARCH evaluation compares generated histopathology captions to reference captions using BioBERT similarity, not retrieval quality."
+      },
+      "X12": {
+        "decision": "excluded",
+        "page": 24,
+        "panel": "Table A1",
+        "reason": "Estimates vessel counts, port traffic and uncertainty from public AIS data, not search or recommendation."
+      },
+      "X13": {
+        "decision": "needs_review",
+        "page": 6,
+        "panel": "Figures 5–7",
+        "reason": "Recall, precision and MRR compare chunked dense and sparse/hybrid retriever configurations for passage search on public ETSI EN 301 489 standards, but custom Q&A benchmark release and distinct-method versus component-only status are unclear."
+      },
+      "X14": {
+        "decision": "excluded",
+        "page": 20,
+        "panel": "Tables 2–4",
+        "reason": "Compares generated answers and token cost for engineering diagram QA across graph, image and file context tools without retrieval-quality outcomes."
+      },
+      "X15": {
+        "decision": "needs_review",
+        "page": 10,
+        "panel": "Figure 9",
+        "reason": "SIVF and other ANN indexes compared on retrieval Recall@10 versus query throughput, including public SIFT1M and GIST1M. Joint quality-efficiency plot has no confirmed standalone comparable numeric recall panel."
+      },
+      "X16": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "Table 5",
+        "reason": "DiagramBank exact diagram lookup reports ranking metrics, but candidate metadata fields change with the same embedding model; other experiments score generated figures."
+      },
+      "X17": {
+        "decision": "excluded",
+        "page": 14,
+        "panel": "Table 6",
+        "reason": "Models classify authors’ motivations for mentioning NLP algorithms; extraction and classification metrics do not measure search."
+      },
+      "X18": {
+        "decision": "excluded",
+        "page": 9,
+        "panel": "Table 2",
+        "reason": "Charades-STA, ActivityNet-Captions and QVHighlights tests focus on calibrated temporal interval coverage and length given a preselected video, rather than ranked retrieval."
+      },
+      "X19": {
+        "decision": "excluded",
+        "page": 3,
+        "panel": "Table 2",
+        "reason": "Demonstrates a conversational research data collection platform and dashboard, with no public offline search quality comparison."
+      },
+      "X20": {
+        "decision": "eligible",
+        "page": 6,
+        "panel": "Figure 1",
+        "reason": "Cofair versus ComFair, FairRec and FairGo on public MovieLens-1M and Lastfm-360K. Accuracy-fairness curves include held-out Recall@10 and NDCG@10."
+      },
+      "X21": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "Table 1",
+        "reason": "Compares LLM evidence-strength ratings from study abstracts and full paper sections; does not score retrieval."
+      },
+      "X22": {
+        "decision": "excluded",
+        "page": 19,
+        "panel": "Table 6",
+        "reason": "Models assign ORKG research area labels to FORC scientific texts, a taxonomy classification task instead of retrieval."
+      },
+      "X23": {
+        "decision": "needs_review",
+        "page": 9,
+        "panel": "Figure 2",
+        "reason": "STORM versus SIEVE++, PREEMPTION and LMGREEDY on public rating and multilabel data, including Yahoo; user-specific streaming recommendations are scored on expected topic coverage under synthetic click probabilities rather than observed relevance."
+      },
+      "X24": {
+        "decision": "excluded",
+        "page": 12,
+        "panel": "Table 4",
+        "reason": "Controlled user study compares experiences of information seeking with and without social cues; no offline public search benchmark."
+      },
+      "X25": {
+        "decision": "eligible",
+        "page": 8,
+        "panel": "Table 3",
+        "reason": "Document recall for PruneRAG versus ReAct, Search-o1, Self-RAG, ConTReGen, RAG-Star and ProbTree on public multi-hop QA retrieval benchmarks including 2Wiki and MuSiQue. Table also includes retrieval cost."
+      },
+      "X26": {
+        "decision": "excluded",
+        "page": 13,
+        "panel": "Table 2",
+        "reason": "DiverseVul, PrimeVul and R2Vul benchmark vulnerability detection and CWE classification, not search or recommendation."
+      },
+      "X27": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Wearable ECG study analyzes autonomic regulation in breast cancer survivors during physical activity, without a search or recommendation task."
+      },
+      "X28": {
+        "decision": "excluded",
+        "page": 5,
+        "panel": "Table 3",
+        "reason": "BAAI-based RAG supports chemical/clinical eligibility screening on n2c2 2018; reported F1 and AUC measure criterion classification, not evidence retrieval."
+      },
+      "X29": {
+        "decision": "eligible",
+        "page": 17,
+        "panel": "Figure 13",
+        "reason": "Recall, fuzzy precision and strict precision of source retrieval compare KadiAssistant against Agent-3TC-AT, Agent-1TC-AT and Agent-1TC-OSS on the publicly released POLiS Ontology benchmark. LISA-Replica and ML-Breathing-Detection were not released."
+      },
+      "X30": {
+        "decision": "excluded",
+        "page": 1,
+        "panel": "",
+        "reason": "Topic modeling of social and mainstream media uses a shared IPTC taxonomy; evaluates representation and topic comparability rather than retrieval or recommendation."
+      },
+      "X31": {
+        "decision": "needs_review",
+        "page": 16,
+        "panel": "",
+        "reason": "Single-pass RAG versus multi-agent RAG for pavement document search reports Recall@5 versus Recall@3 on the same 100 bespoke queries. Exact benchmark release unclear and cutoffs differ."
+      },
+      "X32": {
+        "decision": "eligible",
+        "page": 7,
+        "panel": "Table 2",
+        "reason": "Tests sequential recommendation click/interaction prediction with Reformer, Linformer, Longformer and other compression methods on Amazon-Electronics, MicroVideo and KuaiVideo, with AUC, GAUC and log loss."
+      },
+      "X33": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "Table 1",
+        "reason": "Uses HotpotQA queries to compare generated sensemaking answers using faithfulness, completeness and semantic similarity, without a direct passage or document retrieval outcome."
+      },
+      "X34": {
+        "decision": "eligible",
+        "page": 10,
+        "panel": "Table 1",
+        "reason": "DPAA versus LightGCN, APDA, IPS and other debiasing methods for top-20 collaborative recommendation on public Coat, KuaiRec and Yahoo! R3, with Recall, NDCG and Hit Ratio."
+      },
+      "X35": {
+        "decision": "excluded",
+        "page": 2,
+        "panel": "Table 1",
+        "reason": "NewsTorch compares toolkit features and lists metrics supported in the GUI without comparative news recommendation scores."
+      },
+      "X36": {
+        "decision": "excluded",
+        "page": 7,
+        "panel": "Table I",
+        "reason": "Feasibility study evaluates evidence-grounded answers from one hybrid system and explicitly lacks comparative retrieval-only, reranking-only or non-hybrid baselines."
+      },
+      "X37": {
+        "decision": "excluded",
+        "page": 14,
+        "panel": "Table 12",
+        "reason": "Precision and recall here measure selection of output schema fields for extraction on nursing transcripts, not document search or recommendation; Amazon panel likewise measures structured extraction."
+      },
+      "X38": {
+        "decision": "excluded",
+        "page": 16,
+        "panel": "Table 3",
+        "reason": "Compares standalone LLM and RAG for clinical trial protocol field extraction accuracy, with later abstraction-time and workflow experiments rather than search scoring."
+      },
+      "X39": {
+        "decision": "excluded",
+        "page": 6,
+        "panel": "Tables 1–2",
+        "reason": "Describes a video corpus and demonstrates resulting model updates; summary dataset counts and generated image examples are not retrieval comparisons."
+      },
+      "X40": {
+        "decision": "eligible",
+        "page": 7,
+        "panel": "Table 3",
+        "reason": "GenLI versus DIN, DIEN, SIM, ETA, SDIM and TWIN for offline CTR prediction on public Amazon Books and TaoBao, scored by AUC."
+      },
+      "X41": {
+        "decision": "eligible",
+        "page": 10,
+        "panel": "Table 1",
+        "reason": "Multilingual discovery of World Bank development indicator metadata, with a released labeled holdout benchmark comparing fine-tuned encoders, zero-shot embeddings and BM25 via R@k, MRR and nDCG@10."
+      },
+      "X42": {
+        "decision": "eligible",
+        "page": 6,
+        "panel": "Table 3",
+        "reason": "DualAgent-Rec versus the single-population optimization baseline for ranking held-out interactions on Amazon Reviews 2023 All_Beauty, Electronics and Clothing, reporting NDCG and diversity."
+      },
+      "X43": {
+        "decision": "excluded",
+        "page": 7,
+        "panel": "Table 1",
+        "reason": "Offline recommendation ranking QAUC compares architectures on proprietary Douyin search interactions; remaining experiments are components and online deployment."
+      },
+      "X44": {
+        "decision": "excluded",
+        "page": 7,
+        "panel": "Table 2",
+        "reason": "Tests legal stopword preprocessing for ideology and law-type classification of court opinions, without document or citation retrieval evaluation."
+      },
+      "X45": {
+        "decision": "eligible",
+        "page": 6,
+        "panel": "Table 4",
+        "reason": "Public MSCOCO and Flickr30k image-to-text retrieval compares base and large CLIP encoder models on NDCG, MAP, recall, precision and MRR, including comparable clean-index rows with zero contamination."
+      },
+      "X46": {
+        "decision": "excluded",
+        "page": 8,
+        "panel": "Table 6",
+        "reason": "Measures YouTube affiliate link prevalence and whether disclosure text complies with FTC guidance, not user click or conversion prediction or recommendation."
+      },
+      "X47": {
+        "decision": "eligible",
+        "page": 14,
+        "panel": "Table 11",
+        "reason": "ScoreGate versus fixed Top-K and LLM Filter for public MS MARCO Passage Ranking on 200 dev queries with official qrels, scoring MRR@10 and precision."
+      },
+      "X48": {
+        "decision": "excluded",
+        "page": 22,
+        "panel": "Table 13",
+        "reason": "Benchmarks agent rule acquisition and planning success in simulated Logistics, Integration and Booking domains, not search or recommendation."
+      },
+      "X49": {
+        "decision": "eligible",
+        "page": 6,
+        "panel": "Table 1",
+        "reason": "MPCoT and LRKD versus BERT and other query-item relevance models on public Amazon Shopping Queries ESCI (US, JP, ES), reporting relevance-label F1 and accuracy. AliExpress cells form a separate industrial evaluation."
+      },
+      "X50": {
+        "decision": "excluded",
+        "page": 16,
+        "panel": "Tables 4–5",
+        "reason": "Noise-aware recognition assigns entity spans in historical vocational education and training documents; metrics concern extraction, not ranked search."
+      },
+      "X51": {
+        "decision": "excluded",
+        "page": 10,
+        "panel": "Table 1",
+        "reason": "Forensic scientometrics case study summarizes citations, grants and author activity of a suspected misconduct network without a retrieval benchmark."
+      },
+      "X52": {
+        "decision": "eligible",
+        "page": 5,
+        "panel": "Table 3",
+        "reason": "Conversational passage retrieval on RECOR compares BM25, DIVER and other dense methods over 11 domains and 2,971 turns using macro nDCG@10 across query formulations."
+      },
+      "X53": {
+        "decision": "excluded",
+        "page": 4,
+        "panel": "Tables 1–2",
+        "reason": "BERTScore and gynecologist ratings assess the text of generated Telugu maternal-health answers, not retrieval effectiveness."
+      },
+      "X54": {
+        "decision": "needs_review",
+        "page": 7,
+        "panel": "Table 2",
+        "reason": "SOG-R1 traverses Freebase to return entity answers for WebQSP, CWQ and GrailQA, with Hits@1 defined as exact answer match. Scope is ambiguous for entity lookup evaluated as KGQA; comparison baseline values are imported from earlier papers."
+      },
+      "X55": {
+        "decision": "excluded",
+        "page": 5,
+        "panel": "",
+        "reason": "Streaming recommendation evaluation explicitly uses platform-specific industrial interaction data. Later A/B tests are online."
+      },
+      "X56": {
+        "decision": "eligible",
+        "page": 5,
+        "panel": "Figure 1",
+        "reason": "TREC-COVID qrels over all 50 queries measure Precision@20 and Recall@1000 for distinct document selectors including keyword, SBERT, direct semantic retrieval and hybrid fusion."
+      },
+      "X57": {
+        "decision": "excluded",
+        "page": 5,
+        "panel": "Table 1",
+        "reason": "Measures stability of explanations for fixed recommendations under synthetic profile perturbations; does not score recommended item selection."
+      },
+      "X58": {
+        "decision": "excluded",
+        "page": 25,
+        "panel": "Table 6",
+        "reason": "SciERC, JNLPBA and BC5CDR results assess scientific named entity tagging. Finding in-context examples is a component, without comparative retrieval scores."
+      },
+      "X59": {
+        "decision": "excluded",
+        "page": 8,
+        "panel": "Table 1",
+        "reason": "OfficeQA Pro scores final answers to grounded financial reasoning questions. Full corpus versus oracle pages compares outcome accuracy under different context access without a direct search effectiveness metric."
+      },
+      "X60": {
+        "decision": "excluded",
+        "page": 15,
+        "panel": "Table 5",
+        "reason": "Compares final legal answers from embedding/LLM pipelines and scores legal bar exam answers, without measuring retrieved result accuracy."
+      },
+      "X61": {
+        "decision": "excluded",
+        "page": 4,
+        "panel": "Table 2",
+        "reason": "SearchLog validates browser event logging and compares tool features, without an offline search-quality comparison."
+      },
+      "X62": {
+        "decision": "eligible",
+        "page": 11,
+        "panel": "Table 2",
+        "reason": "PLAID-X multi-vector, MILCO sparse and Qwen3 dense systems compared by nDCG@20 on public TREC NeuCLIR 2023 MLIR, alongside latency and throughput."
+      },
+      "X63": {
+        "decision": "eligible",
+        "page": 6,
+        "panel": "Table 2",
+        "reason": "Claude with generic web search versus MCP-DBLP for finding 104 obfuscated citations sampled from public DBLP, with Zenodo supplement and fixed ground truth. Wrong-paper and not-found outcomes report retrieval failures separately from BibTeX metadata completeness."
+      },
+      "X64": {
+        "decision": "excluded",
+        "page": 7,
+        "panel": "Table 1",
+        "reason": "Bibliometric analysis of OpenStreetMap research tracks publishers, author networks and topics across years; no quantitative search-method benchmark."
+      },
+      "X65": {
+        "decision": "excluded",
+        "page": 8,
+        "panel": "Table 3",
+        "reason": "VERITAS compares multimodal claim integrity predictions with and without a search tool; MSE, MAE and discretized accuracy concern fact-checking labels, not retrieval."
+      },
+      "X66": {
+        "decision": "excluded",
+        "page": 12,
+        "panel": "Table 2",
+        "reason": "Compares methods for locating aerospace component qualifications, using internal qualification and product lifecycle databases from Thales Alenia Space."
+      },
+      "X67": {
+        "decision": "excluded",
+        "page": 5,
+        "panel": "",
+        "reason": "Compares software defect-proneness forecasting over time; MAPE, MAE and RMSE quantify forecasting rather than search."
+      },
+      "X68": {
+        "decision": "excluded",
+        "page": 5,
+        "panel": "Table 1",
+        "reason": "UnWeaver, GraphRAG, HippoRAG2, RAPTOR and VectorRAG compare factual correctness of generated answers on RAGBench subsets and MuSiQue. F1 uses answer claims rather than passage qrels."
+      }
+    }
+  }
+}
