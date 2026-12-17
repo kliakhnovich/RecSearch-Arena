@@ -1,16 +1,28 @@
 # RecSearch-Arena
 
-**WWW 2027 resource · v1.0.1-www2027**
+**WWW 2027 resource · v1.0.2-www2027**
 
 Explore head-to-head comparisons from published recommendation and search experiments. Select a task and protocol, trace unexpected results back to their tables, and download the comparisons used for a baseline shortlist.
 
-[Resource](<https://recsearch-arena.com/>) · [Live demo](<https://recsearch-arena.com/v1.0.1-www2027/prototype/dist/explore.html>) · [Rights and attribution](RIGHTS.md). [Release metadata](release.json) lists table sizes and any missing inputs.
+[Resource](<https://recsearch-arena.com/>) · [Live demo](<https://recsearch-arena.com/v1.0.2-www2027/prototype/dist/explore.html>) · [Rights and attribution](RIGHTS.md). [Release metadata](release.json) lists table sizes and any missing inputs.
 
-[Source on GitHub](https://github.com/kliakhnovich/RecSearch-Arena) · [English dataset](https://github.com/kliakhnovich/RecSearch-Arena/releases/download/v1.0.1-www2027/RecSearch-Arena-v1.0.1-www2027.zip) · [Original dataset on Hugging Face](https://huggingface.co/datasets/fotol1304/recsearch-arena) · [Original dataset DOI](https://doi.org/10.57967/hf/12534)
+[Source on GitHub](https://github.com/kliakhnovich/RecSearch-Arena) · [English dataset](https://github.com/kliakhnovich/RecSearch-Arena/releases/download/v1.0.2-www2027/RecSearch-Arena-v1.0.2-www2027.zip) · [Original dataset on Hugging Face](https://huggingface.co/datasets/fotol1304/recsearch-arena) · [Original dataset DOI](https://doi.org/10.57967/hf/12534)
+
+## Comparing two methods
+
+In **Rankings**, choose a task and metric, then check a model. The second model
+picker lists methods tested alongside it, ordered by the number of shared papers.
+Choose **Compare models** to see how individual results and paper votes differ.
+Use **See source rows** to inspect the scores behind the counts.
+
+This edition updates the interface. All research inputs, analysis scripts and
+reports are unchanged from v1.0.1. The public main branch can receive newer
+interface updates. For the exact version used here, use the
+[versioned release](https://github.com/kliakhnovich/RecSearch-Arena/releases/tag/v1.0.2-www2027).
 
 ## English edition
 
-This patch translates protocol labels and model descriptions. It preserves all experiment IDs,
+Version 1.0.1 translated protocol labels and model descriptions. It preserves all experiment IDs,
 scores, work-level comparisons and numerical results in the paper. The five tables in `data/`
 are sufficient for the graph. The browser loads additional library rows separately for inspection
 and for audits of coverage. These rows receive no votes in the study.

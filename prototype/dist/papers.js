@@ -28,6 +28,20 @@ function coverageLink(path) {
     ? "../../" + path : "./" + path;
 }
 
+function paperSearchText(value) {
+  return String(value ?? "").normalize("NFKD").toLowerCase()
+    .replace(/\p{M}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+function paperIdentifier(value) {
+  let text = String(value ?? "").trim().normalize("NFKC").toLowerCase();
+  try { text = decodeURIComponent(text).toLowerCase(); } catch { /* Leave malformed escapes as typed. */ }
+  const arxiv = text.match(/^(?:arxiv:\s*|(?:https?:\/\/)?(?:(?:www|export)\.)?arxiv\.org\/(?:abs|pdf|html)\/)?(\d{4}\.\d{4,5}|[a-z][a-z.-]*\/\d{7})(?:v\d+)?(?:\.pdf)?\/?(?:[?#].*)?$/);
+  if (arxiv) return "arxiv:" + arxiv[1];
+  const doi = text.match(/^(?:doi:\s*|(?:https?:\/\/)?(?:dx\.)?doi\.org\/|https?:\/\/[^/\s]+\/doi\/(?:abs\/|full\/|pdf\/|epdf\/)?)?(10\.\d{4,9}\/[^?#\s]+)(?:[?#].*)?$/);
+  return doi ? "doi:" + doi[1] : "";
+}
+
 function prepareCoverage() {
   const library = new Set(published.map(p => p.id));
   const ranked = new Set(entries().filter(({source, experiment}) =>
@@ -42,13 +56,37 @@ function prepareCoverage() {
     return {...work, versions, title: versions[0].title, status: workStatus({...work, versions}),
       ranked: versions.some(v => ranked.has(v.libraryId || v.id)),
       terraRanked: versions.some(v => v.terraDraft && ranked.has(v.libraryId || v.id)),
-      search: versions.map(v => [v.id, v.title, v.url].join(" ")).join(" ").normalize("NFKC").toLowerCase()};
+      identifiers: new Set([work.id, ...versions.flatMap(v => [v.id, v.url])].map(paperIdentifier).filter(Boolean)),
+      searchTitle: paperSearchText(versions[0].title),
+      search: paperSearchText([work.id, ...versions.flatMap(v => [v.id, v.title, v.url])].join(" "))};
   }).sort((a, b) => a.title.localeCompare(b.title) || a.id.localeCompare(b.id));
 }
 
 function coverageSelect(key, label, options) {
   return `<label class="filter">${label}<arena-picker><select aria-label="${esc(label)}" data-coverage="${key}"><option value="">All</option>${options.map(([id, name]) =>
     `<option value="${esc(id)}" ${coverageFilters[key] === id ? "selected" : ""}>${esc(name)}</option>`).join("")}</select></arena-picker></label>`;
+}
+
+function readCoverageLink() {
+  const search = location.hash.split("?")[1];
+  if (search === undefined) return;
+  const params = new URLSearchParams(search);
+  for (const key of Object.keys(coverageFilters)) {
+    coverageFilters[key] = params.get(key === "query" ? "q" : key) || "";
+  }
+  const page = Number(params.get("page"));
+  coveragePage = Number.isSafeInteger(page) && page > 1 ? page - 1 : 0;
+}
+
+function writeCoverageLink() {
+  if (!window.history?.replaceState || location.hash.split("?")[0] !== "#papers") return;
+  const params = new URLSearchParams();
+  for (const [key, value] of Object.entries(coverageFilters)) {
+    if (value) params.set(key === "query" ? "q" : key, value);
+  }
+  if (coveragePage > 0) params.set("page", String(coveragePage + 1));
+  const hash = params.size ? "#papers?" + params : "#papers";
+  if (location.hash !== hash) window.history.replaceState(null, "", hash);
 }
 
 async function renderPapers() {
@@ -76,12 +114,18 @@ async function renderPapers() {
   const venues = unique(versions.map(v => v.venue));
   const years = unique(versions.map(v => String(v.year))).reverse();
   const statuses = Object.entries(coverageLabels);
+  readCoverageLink();
+  if (!venues.includes(coverageFilters.venue)) coverageFilters.venue = "";
+  if (!years.includes(coverageFilters.year)) coverageFilters.year = "";
+  if (!Object.hasOwn(coverageLabels, coverageFilters.status)) coverageFilters.status = "";
+  if (coverageFilters.collection !== "screened") coverageFilters.collection = "";
   const venueStats = conferenceStats().map(row => `<tr><th>${esc(row.label)}</th><td>${row.total}</td><td>${row.ranking}</td><td>${row.evidenceOnly}</td></tr>`).join("");
   content.innerHTML = `<section class="panel library"><div class="panel-heading"><div><h2>Paper index</h2><p>${coverageRows.length.toLocaleString()} works · ${versions.length.toLocaleString()} source records</p></div>
     <div class="library-actions"><button class="secondary" data-coverage-csv>Export filtered CSV</button><button class="secondary" data-action="export">Export corpus JSON</button><a class="secondary" href="recsys-2026-index.json" download>RecSys 2026 index</a></div></div>
     <div class="coverage-filters"><label class="filter">Search<input type="search" id="coverage-search" placeholder="Title, DOI or arXiv ID" value="${esc(coverageFilters.query)}"></label>
     ${coverageSelect("venue", "Source", venues.map(x => [x, x]))}${coverageSelect("year", "Year", years.map(x => [x, x]))}${coverageSelect("status", "Status", statuses)}
-    ${coverageSelect("collection", "Collection", [["screened", "arXiv recommendation candidates"]])}</div>
+    ${coverageSelect("collection", "Collection", [["screened", "arXiv recommendation candidates"]])}
+    <button class="secondary" type="button" data-coverage-clear>Clear filters</button></div>
     <div id="coverage-results"></div></section>
     <details class="panel coverage-summary"><summary>Coverage of the published corpus</summary><div class="scroll"><table>
     <thead><tr><th>Source</th><th>Library records</th><th>In ranking</th><th>Evidence only</th></tr></thead>
@@ -124,14 +168,23 @@ function versionRow(v) {
 }
 
 function renderCoverageResults() {
-  const query = coverageFilters.query.trim().normalize("NFKC").toLowerCase();
-  filteredWorks = coverageRows.filter(w => (!query || w.search.includes(query)) &&
+  const identifier = paperIdentifier(coverageFilters.query);
+  const words = paperSearchText(coverageFilters.query).split(" ").filter(Boolean);
+  filteredWorks = coverageRows.filter(w => (identifier ? w.identifiers.has(identifier) :
+    words.every(word => w.search.includes(word))) &&
     (!coverageFilters.status || w.status === coverageFilters.status) &&
     w.versions.some(v => (!coverageFilters.venue || v.venue === coverageFilters.venue) &&
       (!coverageFilters.year || String(v.year) === coverageFilters.year) &&
       (!coverageFilters.collection || v.matchedBy?.length)));
+  if (!identifier && words.length > 1) {
+    const phrase = words.join(" ");
+    const matchesTitle = work => Number(work.searchTitle.includes(phrase));
+    filteredWorks.sort((a, b) => matchesTitle(b) - matchesTitle(a));
+  }
   const pages = Math.max(1, Math.ceil(filteredWorks.length / workPageSize));
   coveragePage = Math.max(0, Math.min(coveragePage, pages - 1));
+  writeCoverageLink();
+  document.querySelector("[data-coverage-clear]").disabled = !Object.values(coverageFilters).some(Boolean);
   const page = filteredWorks.slice(coveragePage * workPageSize, (coveragePage + 1) * workPageSize);
   const rows = page.map(w => `<tr><td><strong>${esc(w.title)}</strong>${w.versions.map(versionRow).join("")}</td>
     <td>${esc(coverageLabels[w.status])}</td><td>${w.issue ? sourceLink(w.issue, w.owner) : "—"}</td><td>${w.terraRanked ? "Yes · Terra" : w.ranked ? "Yes" : "No"}</td></tr>`).join("");
@@ -169,9 +222,18 @@ document.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button) return;
   if (button.hasAttribute("data-coverage-retry")) renderPapers();
+  if (button.hasAttribute("data-coverage-clear")) {
+    for (const key of Object.keys(coverageFilters)) coverageFilters[key] = "";
+    coveragePage = 0;
+    writeCoverageLink();
+    renderPapers().then(() => document.querySelector("#coverage-search")?.focus({preventScroll: true}));
+  }
   if (button.dataset.coveragePage) {
     coveragePage += Number(button.dataset.coveragePage);
     renderCoverageResults();
+    const next = document.querySelector(`[data-coverage-page="${button.dataset.coveragePage}"]:not(:disabled)`)
+      || document.querySelector("[data-coverage-page]:not(:disabled)");
+    next?.focus({preventScroll: true});
   }
   if (button.hasAttribute("data-coverage-csv")) {
     const link = document.createElement("a");

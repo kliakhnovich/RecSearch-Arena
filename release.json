@@ -1,5 +1,5 @@
 {
-  "version": "v1.0.1-www2027",
+  "version": "v1.0.2-www2027",
   "state": "staged",
   "license": {
     "code": "Apache License 2.0",
@@ -16,8 +16,8 @@
   "blocksSha256": "942888c392e32a8bb70cca9434713c4145239cb8ed77209d7d5bef37639aee13",
   "missingInputs": [],
   "resource": "https://recsearch-arena.com/",
-  "demo": "https://recsearch-arena.com/v1.0.1-www2027/prototype/dist/explore.html",
+  "demo": "https://recsearch-arena.com/v1.0.2-www2027/prototype/dist/explore.html",
   "corrections": "https://github.com/kliakhnovich/RecSearch-Arena/issues",
   "maintainers": "Kiryl Liakhnovich and Oleg Lashinin",
-  "releaseDate": "2026-12-17"
+  "releaseDate": "2026-12-18"
 }
