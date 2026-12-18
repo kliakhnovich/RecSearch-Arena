@@ -5,7 +5,11 @@ const filters = {benchmarkDomain: "Recommendation", task: "", dataset: "", prepr
 let rankingSort = "conservative";
 let minimumPapers = 1;
 let rankingGroups = [], rankingQuery = "", rankingPage = 0;
+let rankingSourceRows = [], rankingSourceQuery = "", rankingSourcePage = 0;
 const comparisonSelection = new Set();
+const lastViewLinks = new Map();
+let viewStorageKey = "";
+const domainViews = new Set(["rankings", "graph", "analysis", "pairs"]);
 const graphModes = {contradictions: "Contradictions", consensus: "Strong consensus", all: "All evidence"};
 const graphLimits = [20, 30, 50];
 const maxSharedPapers = 20;
@@ -15,27 +19,32 @@ let graphNodeLimit = defaultGraph.limit;
 let graphMinimumPapers = defaultGraph.minPapers;
 let graphMode = defaultGraph.mode;
 let graphFocus = "";
+let graphOpponentQuery = "";
 let analysisDomain = "Recommendation";
-let analysisModelName = "SASRec";
+let analysisModelName = "";
 let analysisPaperId = "";
 let analysisSection = "";
-const auditTable = {query: "", assessment: "", page: 0};
+const modelReportTable = {query: "", mode: "", page: 0};
+const modelReportPageSize = 20;
+const auditTable = {query: "", assessment: "", sameAssessment: "", page: 0};
 const auditAssessments = {agrees: "Agrees", contradicts: "Contradicts", insufficient: "Inconclusive"};
+const sameAuditAssessments = {...auditAssessments, changed:"Changed assessment", no_match:"No shared datasets"};
 const auditPageSize = 40;
 const modelAnalysisMemo = new Map();
 const paperAuditMemo = new Map();
 const rankingMemo = new Map();
 let normalizedEntryCache = null;
 let appearanceIndex = null;
-let dialogRequest = 0, modelCard = null, returnToModel = null;
+let dialogRequest = 0, modelCard = null, returnToModel = null, paperSelection = null;
 let graphCachePromise = null;
+let graphCacheAttempt = 0;
 const catalogByName = new Map(catalog.map(item => [item.name, item]));
 for (const item of catalog) {
   const name = canonicalModel(item.name);
   if (!catalogByName.has(name)) catalogByName.set(name, item);
 }
 const rankingPageSize = 100;
-const INITIAL_EVIDENCE_ROWS = 80;
+const rankingSourcePageSize = 12;
 const labels = {
   rankings: ["Model rankings", "Choose a task, dataset or metric. Select two models to see where they were tested together."],
   graph: ["Comparison graph", "Explore which models beat each other in direct published comparisons."],
@@ -71,20 +80,25 @@ function paperSources(paper) {
   return {landingUrl, pdfUrl};
 }
 function loadPaperDetails() { return Promise.resolve(); }
-function loadGraphCache() {
-  if (window.precomputedGraphCache) return Promise.resolve(window.precomputedGraphCache);
+function loadGraphCache(signature) {
+  if (window.precomputedGraphCache?.signature === signature) return Promise.resolve(window.precomputedGraphCache);
   if (!graphCachePromise) graphCachePromise = new Promise((resolve, reject) => {
     const script = document.createElement("script");
-    script.src = terraEvidenceDigest ? "terra-graph-cache.js?v=20261215a" : "graph-cache.js?v=20261215a";
+    const file = terraEvidenceDigest ? "terra-graph-cache.js" : "graph-cache.js";
+    const version = encodeURIComponent(signature);
+    const retry = graphCacheAttempt ? `&retry=${graphCacheAttempt}` : "";
+    script.src = `${file}?v=${version}${retry}`;
     const unavailable = () => {
       script.remove();
       reject(new Error("Could not load graph cache"));
     };
-    script.onload = () => window.precomputedGraphCache ? resolve(window.precomputedGraphCache) : unavailable();
+    script.onload = () => window.precomputedGraphCache?.signature === signature
+      ? resolve(window.precomputedGraphCache) : unavailable();
     script.onerror = unavailable;
     document.head.append(script);
   }).catch(error => {
     graphCachePromise = null;
+    graphCacheAttempt++;
     throw error;
   });
   return graphCachePromise;
@@ -141,14 +155,29 @@ function sourceTableUrl(paper, experiment) {
   const base = pdfUrl.replace(/#.*$/, "");
   return experiment.page ? `${base}#page=${experiment.page}` : base;
 }
+function sourceExperimentIndex(source, experiment) {
+  return source.experiments.findIndex(raw => raw.results === experiment.results);
+}
 function entries() {
-  if (!normalizedEntryCache) normalizedEntryCache = scopedRankingEntries();
+  if (!normalizedEntryCache) normalizedEntryCache = scopedRankingEntries().map(entry =>
+    ({...entry, index: sourceExperimentIndex(entry.source, entry.experiment)}));
   return normalizedEntryCache;
 }
 function unique(values) {
   return [...new Set(values)].sort();
 }
 const aliasIndex = new Map();
+// Tolerate separators in search without normalizing away meaningful model suffixes.
+function normalizeSearchText(value) {
+  return String(value ?? "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().trim();
+}
+function separatedSearchText(value) {
+  return normalizeSearchText(value).replace(/[\s_\p{Pd}.\/@():,]+/gu, " ").trim();
+}
+function compactSearchText(value) {
+  return separatedSearchText(value).replace(/\s+/g, "");
+}
+
 function filterAliases(key, value) {
   const reported = {dataset: "reportedDataset", metric: "reportedMetric", protocol: "reportedProtocol",
     preprocessing: "reportedPreprocessing", evalProtocol: "reportedEvalProtocol", task: "reportedTask"};
@@ -172,7 +201,7 @@ function filterAliases(key, value) {
 }
 function filterOptions(key, values, selected) {
   const options = values.map(option => typeof option === "string" ? {value: option} : option);
-  const render = ({value, count}) => `<option value="${esc(value)}" ${value === selected ? "selected" : ""}>${esc(value)}${count === undefined ? "" : ` (${count})`}</option>`;
+  const render = ({value, count}) => `<option value="${esc(value)}" ${value === selected ? "selected" : ""}${count === undefined ? "" : ` data-display="${esc(value)}"`}>${esc(value)}${count === undefined ? "" : ` (${count})`}</option>`;
   if (key !== "dataset") return options.map(render).join("");
   const editions = new Map(), other = [];
   for (const option of options) {
@@ -203,17 +232,22 @@ function selectDomain(domain) {
     for (const key of Object.keys(filters)) filters[key] = key === "benchmarkDomain" ? domain : "";
     minimumPapers = 1;
     rankingSort = "conservative";
+    rankingQuery = "";
     rankingPage = 0;
+    rankingSourceQuery = "";
+    rankingSourcePage = 0;
+    comparisonSelection.clear();
   }
   if (graphDomain !== domain) {
     graphDomain = domain;
-    graphFocus = "";
+    setGraphFocus("");
   }
   if (analysisDomain !== domain) {
     analysisDomain = domain;
-    analysisModelName = domain === "Search" ? "BM25" : "SASRec";
+    analysisModelName = "";
     analysisPaperId = "";
     analysisSection = "";
+    resetModelReportTable();
     resetAuditTable();
     modelAnalysisMemo.clear();
     paperAuditMemo.clear();
@@ -297,8 +331,9 @@ function cachedRankings(matches, cache) {
   rankingMemo.set(key, components);
   return components;
 }
-function populationFilter(mode, pair = false) {
-  return `<label class="filter">Evaluation population<arena-picker><select ${pair ? "data-pair-filter" : "data-filter"}="population">
+function populationFilter(mode, pair = false, visible = true) {
+  const optional = pair ? ` data-pair-optional="population"${visible ? "" : " hidden"}` : "";
+  return `<label class="filter"${optional}>Evaluation population<arena-picker><select ${pair ? "data-pair-filter" : "data-filter"}="population">
     <option value="">All blocks</option>
     <option value="unflagged" ${mode === "unflagged" ? "selected" : ""}>Omit flagged blocks</option>
     <option value="flagged" ${mode === "flagged" ? "selected" : ""}>Flagged blocks only</option>
@@ -339,9 +374,24 @@ function comparisonTray() {
     `<button type="button" class="selected-model" data-remove-model="${esc(model)}" aria-label="Remove ${esc(model)}">${esc(model)} <span aria-hidden="true">×</span></button>`).join("");
   if (right) {
     const n = counts.get(right)?.size || 0;
-    return `<div class="compare-tray">${choices}
-      <span>${n ? `${n} shared paper${n === 1 ? "" : "s"}` : "No shared papers with these filters"}</span>
+    if (n) return `<div class="compare-tray">${choices}
+      <span>${n} shared paper${n === 1 ? "" : "s"}</span>
       <a class="secondary confirm" href="${esc(pairUrl(left, right, filters))}">Compare models →</a></div>`;
+
+    const worksByDomain = new Map();
+    for (const {paper, experiment} of pairEvidence(left, right)) {
+      const domain = experiment.benchmarkDomain;
+      if (!worksByDomain.has(domain)) worksByDomain.set(domain, new Set());
+      worksByDomain.get(domain).add(paper.id);
+    }
+    const domains = [filters.benchmarkDomain, ...Object.keys(domainExamples).filter(domain => domain !== filters.benchmarkDomain)];
+    const alternatives = domains.flatMap(benchmarkDomain => {
+      const works = worksByDomain.get(benchmarkDomain)?.size;
+      return works ? [`<a class="secondary" href="${esc(pairUrl(left, right, {benchmarkDomain}))}">See ${works} shared paper${works === 1 ? "" : "s"} in ${esc(benchmarkDomain)} · all conditions</a>`] : [];
+    }).join("");
+    return `<div class="compare-tray">${choices}
+      <span>No shared papers with these filters.</span>
+      ${alternatives || "<span>Choose a different opponent.</span>"}</div>`;
   }
   const options = rankingGroups.flat().filter(row => counts.has(row.name))
     .map(row => ({value: row.name, count: counts.get(row.name).size}))
@@ -360,6 +410,7 @@ function updateComparisonSelection() {
     box.disabled = comparisonSelection.size === 2 && !box.checked;
   }
   content.querySelector("#ranking-comparison").innerHTML = comparisonTray();
+  writeRankingLink();
 }
 
 function rankingRows() {
@@ -401,6 +452,40 @@ function updateRankingRows() {
   writeRankingLink();
 }
 
+function buildRankingSources(selected) {
+  const sources = new Map();
+  for (const {paper, source, index} of selected) {
+    if (!sources.has(source.id)) sources.set(source.id, {paper, source, blocks: 0, indices: new Set()});
+    const record = sources.get(source.id);
+    record.blocks++;
+    if (Number.isInteger(index) && index >= 0) record.indices.add(index);
+  }
+  return [...sources.values()];
+}
+
+function rankingSourcesHtml() {
+  const matching = findPaperEvidence(rankingSourceRows, rankingSourceQuery);
+  if (!matching.length) {
+    rankingSourcePage = 0;
+    return rankingSourceRows.length ? '<p class="empty" role="status">No source records match this search.</p>' : '<p class="empty" role="status">No source papers in this slice.</p>';
+  }
+  const pages = Math.ceil(matching.length / rankingSourcePageSize);
+  rankingSourcePage = Math.max(0, Math.min(rankingSourcePage, pages - 1));
+  const start = rankingSourcePage * rankingSourcePageSize;
+  const shown = matching.slice(start, start + rankingSourcePageSize);
+  const range = shown.length === 1 ? start + 1 : `${start + 1}–${start + shown.length}`;
+  return `<div class="coverage-pages"><span role="status">${range} of ${matching.length.toLocaleString("en")} source ${matching.length === 1 ? "record" : "records"}</span>
+    ${pages > 1 ? `<button type="button" class="secondary" data-ranking-source-page="-1" ${start === 0 ? "disabled" : ""}>Previous sources</button>
+    <button type="button" class="secondary" data-ranking-source-page="1" ${rankingSourcePage + 1 === pages ? "disabled" : ""}>Next sources</button>` : ""}</div>
+    ${shown.map(({paper, source, blocks}) => `<button class="source-row" data-paper="${esc(source.id)}">
+      <span class="paper-icon" aria-hidden="true">▤</span><span><strong>${esc(source.short || source.title || source.id)}</strong><small>${esc(source.venue || "")} ${esc(source.year ?? "")} · ${blocks} experiment ${blocks === 1 ? "block" : "blocks"}</small>${source.id !== paper.id ? `<small>Additional version of ${esc(paper.short || paper.id)}</small>` : ""}</span><span class="source-chevron" aria-hidden="true">›</span></button>`).join("")}`;
+}
+
+function updateRankingSources() {
+  content.querySelector("#ranking-source-results").innerHTML = rankingSourcesHtml();
+  writeRankingLink();
+}
+
 function matchesRankingScope(experiment, scope) {
   return Object.entries(scope).every(([key, value]) => !value || experiment[key] === value);
 }
@@ -423,6 +508,7 @@ function renderRankings() {
   const extraFilters = ["preprocessing", "evalProtocol", "protocol", "population"].filter(key => filters[key]).length;
   const expanded = extraFilters || minimumPapers > 1 || content.querySelector?.(".rank-advanced[open]");
   const papers = [...new Set(selected.map(entry => entry.paper))];
+  rankingSourceRows = buildRankingSources(selected);
   const datasets = unique(selected.map(entry => entry.experiment.dataset));
   const totalModels = rankingGroups.reduce((count, group) => count + group.length, 0);
   const matchCount = cache ? cache.matchCounts[filters.benchmarkDomain] : matches.length;
@@ -462,9 +548,9 @@ function renderRankings() {
       </section>
       <aside class="right">
         <section class="panel source-panel"><div class="panel-heading"><div><h2>Evidence in this view</h2><p>Open a paper to inspect its tables.</p></div></div>
-        ${papers.length ? papers.slice(0, INITIAL_EVIDENCE_ROWS).map(paper => `<button class="source-row" data-paper="${esc(paper.id)}">
-          <span class="paper-icon" aria-hidden="true">▤</span><span><strong>${esc(paper.short)}</strong><small>${esc(paper.venue)} ${paper.year} · ${selected.filter(entry => entry.paper === paper).length} experiment blocks</small></span><span class="source-chevron" aria-hidden="true">›</span></button>`).join("") : '<p class="empty">No source papers in this slice.</p>'}
-          ${papers.length > INITIAL_EVIDENCE_ROWS ? `<p class="empty">Showing ${INITIAL_EVIDENCE_ROWS} of ${papers.length} papers.</p>` : ""}<a class="browse" href="#papers">Browse paper library</a>
+        <label class="filter ranking-source-search">Find a source paper
+          <input id="ranking-source-search" type="search" placeholder="Title, DOI or arXiv ID" value="${esc(rankingSourceQuery)}" aria-controls="ranking-source-results">
+        </label><div id="ranking-source-results">${rankingSourcesHtml()}</div><a class="browse" href="#papers">Browse paper library</a>
         </section>
         <section class="context"><h3>Reading the ranking</h3><p>A method can rank highly through shared opponents. Select two models to see whether they have ever been tested together. By default, we sort by a conservative score that discounts uncertain ratings.</p><a href="#methodology">How scores are computed</a></section>
       </aside>
@@ -481,26 +567,29 @@ function searchableModels() {
       for (const name of comparisonRows(source, experiment).keys()) names.add(name);
     }
     modelSearchIndex = [...names].sort().map(name => {
-      const labels = [name, ...filterAliases("model", name)].map(label => label.normalize("NFKC").toLowerCase());
-      return {name, labels, normalized: labels.map(normalizeLabel)};
+      const labels = [name, ...filterAliases("model", name)].map(normalizeSearchText);
+      return {name, labels, separated: labels.map(separatedSearchText), compact: labels.map(compactSearchText)};
     });
   }
   return modelSearchIndex;
 }
 
 function findModels(query) {
-  const text = query.normalize("NFKC").trim().toLowerCase();
-  const normalized = normalizeLabel(text);
+  const text = normalizeSearchText(query);
+  const compact = compactSearchText(text);
+  const words = separatedSearchText(text).split(" ").filter(Boolean);
   const items = searchableModels();
   if (!text) return items.map(item => item.name);
-  const exact = [], aliases = [], related = [];
+  const exact = [], aliases = [], spellings = [], related = [];
   for (const item of items) {
     if (item.labels[0] === text) exact.push(item.name);
     else if (item.labels.includes(text)) aliases.push(item.name);
-    else if (normalized ? item.normalized.some(label => label.includes(normalized)) :
-      item.labels.some(label => label.includes(text))) related.push(item.name);
+    else if (compact && item.compact.includes(compact)) spellings.push(item.name);
+    else if (item.labels.some(label => label.includes(text)) ||
+      (compact && item.compact.some(label => label.includes(compact))) ||
+      (words.length && item.separated.some(label => words.every(word => label.includes(word))))) related.push(item.name);
   }
-  return [...exact, ...aliases, ...related];
+  return [...exact, ...aliases, ...spellings, ...related];
 }
 
 function readModelsLink() {
@@ -548,22 +637,22 @@ function pairUrl(left, right, scope = {}) {
   for (const [key, value] of Object.entries(scope)) if (value) query.set(key, value);
   return `#pairs?${query}`;
 }
-function applyPairLink(hash) {
+function applyPairLink(hash, focusSelector = '[data-action="open-pair"]') {
   if (hash === location.hash) return;
   window.addEventListener("hashchange", () => {
-    content.querySelector('[data-action="open-pair"]')?.focus({preventScroll:true});
+    content.querySelector(focusSelector)?.focus({preventScroll:true});
   }, {once:true});
   location.hash = hash;
 }
 
 function pairEvidence(left, right, evidence = entries()) {
   const rows = [];
-  for (const {paper, source, experiment} of evidence) {
+  for (const {paper, source, experiment, index} of evidence) {
     const eligible = comparisonRows(source, experiment);
     const leftResult = eligible.get(left), rightResult = eligible.get(right);
     if (!leftResult || !rightResult || left === right) continue;
     const point = comparisonPoint(experiment, leftResult, rightResult);
-    rows.push({paper, source, experiment, leftResult, rightResult, outcome: point === 0.5 ? "Tie" : point ? left : right});
+    rows.push({paper, source, experiment, index, leftResult, rightResult, outcome: point === 0.5 ? "Tie" : point ? left : right});
   }
   return rows;
 }
@@ -637,6 +726,8 @@ function pairSelect(name, value) {
 function supplyPickerChoices(selector, choices) {
   for (const select of content.querySelectorAll(selector)) select.parentElement.setChoices(choices);
 }
+const pairFacetKeys = ["task", "dataset", "preprocessing", "evalProtocol", "protocol", "metric", "setting"];
+const pairAdvancedKeys = ["preprocessing", "evalProtocol", "protocol", "setting", "names", "retention", "reuse", "prefix", "population"];
 const candidateGroups = new Map([
   ["Full catalog (all variants)", "full catalog"],
   ["Sampled candidates (all variants)", "sampled candidates"],
@@ -671,9 +762,13 @@ function pairFacetOptions(rows, scope, key) {
   return [...papersByValue].map(([value, papers]) => ({value, count: papers.size}))
     .sort((a, b) => b.count - a.count || a.value.localeCompare(b.value));
 }
-function pairFilterSelect(key, title, value, options, placeholder) {
+function pairFilterOptions(key, value, options, placeholder) {
   if (value && !options.some(option => option.value === value)) options = [{value, count: 0}, ...options];
-  return `<label class="filter">${title}<arena-picker><select data-pair-filter="${key}"><option value="">${placeholder}</option>${filterOptions(key, options, value)}</select></arena-picker></label>`;
+  return `<option value="">${esc(placeholder)}</option>${filterOptions(key, options, value)}`;
+}
+function pairFilterSelect(key, title, value, options, placeholder, visible = true) {
+  const optional = key === "setting" ? ` data-pair-optional="setting"${visible ? "" : " hidden"}` : "";
+  return `<label class="filter"${optional}>${title}<arena-picker><select data-pair-filter="${key}">${pairFilterOptions(key, value, options, placeholder)}</select></arena-picker></label>`;
 }
 function pairDomain(domains, requested) {
   if (domains.includes(requested)) return requested;
@@ -893,9 +988,25 @@ function pairShareUrl() {
   const url = new URL(location.href);
   const scope = {...activePair.scope, evidence: activePair.evidenceQuery};
   if (activePair.evidencePage > 0) scope.evidencePage = activePair.evidencePage + 1;
+  if (activePair.paperQuery) scope.paperQuery = activePair.paperQuery;
+  if (activePair.paperOutcome) scope.paperOutcome = activePair.paperOutcome;
+  if (activePair.paperPage > 0) scope.paperPage = activePair.paperPage + 1;
   if (content.querySelector(".recall-ranges[open]")) scope.ranges = "1";
   url.hash = pairUrl(activePair.left, activePair.right, scope);
   return url.href;
+}
+
+function reversePaperOutcome(outcome) {
+  return outcome === "left" ? "right" : outcome === "right" ? "left" : outcome;
+}
+
+function swappedPairLink() {
+  const params = new URLSearchParams(new URL(pairShareUrl()).hash.split("?")[1]);
+  params.set("left", activePair.right);
+  params.set("right", activePair.left);
+  const outcome = params.get("paperOutcome");
+  if (outcome) params.set("paperOutcome", reversePaperOutcome(outcome));
+  return "#pairs?" + params;
 }
 
 // These are conditional checks, not edits to published values. Match against the
@@ -949,31 +1060,155 @@ function pairWarnings(rows, left, right, evidence = entries()) {
   return flagged;
 }
 
+function preparePairData(left, right, scope, allRows) {
+  const {excludeWork, sharedDatasets, reuse, retention, names: namesMode, prefix, population} = scope;
+  const facetScope = Object.fromEntries(["benchmarkDomain", ...pairFacetKeys].map(key => [key, scope[key] || ""]));
+  const matchingDatasetLabels = sharedDatasets ? new Set(allRows.filter(row =>
+    paperWorkId(row.paper.id) === excludeWork && row.experiment.benchmarkDomain === scope.benchmarkDomain
+  ).map(row => row.experiment.dataset)) : null;
+  const sources = excludeWork ? allRows.filter(row => paperWorkId(row.paper.id) !== excludeWork &&
+    (!matchingDatasetLabels || row.experiment.benchmarkDomain === scope.benchmarkDomain &&
+      matchingDatasetLabels.has(row.experiment.dataset))) : allRows;
+  const repeated = repeatedPanels(sources);
+  const beforeRetention = reuse === "unique" ? sources.filter(row => !repeated.has(row)) : sources;
+  const retained = filterRetention(beforeRetention, retention);
+  const named = filterNames(retained, left, right, namesMode);
+  const warnings = named.length ? pairWarnings(named, left, right) : new Map();
+  const screened = prefix ? named.filter(row => warnings.has(row) === (prefix === "only")) : named;
+  const available = population ? screened.filter(row => row.experiment.population === population) : screened;
+  const scopedRows = sources.filter(({experiment}) => matchesPairScope(experiment, facetScope));
+  const inScope = new Set(scopedRows);
+  const rows = available.filter(row => inScope.has(row));
+  const alerts = new Map([...warnings].filter(([row]) => inScope.has(row)));
+  const populationCount = screened.filter(row => inScope.has(row) && row.experiment.populationFlag).length;
+  const facets = Object.fromEntries(pairFacetKeys.map(key => [key, pairFacetOptions(available, facetScope, key)]));
+  return {matchingDatasetLabels, sources, repeated, beforeRetention, retained, named, screened, scopedRows,
+    inScope, rows, alerts, populationCount, facets};
+}
+
+function pairHasFilters(scope) {
+  return Object.entries(scope).some(([key, value]) => !["benchmarkDomain", "excludeWork", "sharedDatasets"].includes(key) && value);
+}
+
+function pairAdvancedTitle(scope) {
+  const count = pairAdvancedKeys.filter(key => scope[key]).length;
+  return "Protocol, table settings and quality checks" + (count ? ` (${count} active)` : "");
+}
+
+function readPairDraft() {
+  const left = content.querySelector('[data-pair-select="left"]').value;
+  const right = content.querySelector('[data-pair-select="right"]').value;
+  const scope = Object.fromEntries([...content.querySelectorAll("[data-pair-filter]")].map(select => [select.dataset.pairFilter, select.value]));
+  scope.excludeWork = activePair.scope.excludeWork;
+  scope.sharedDatasets = activePair.scope.sharedDatasets;
+  return {left, right, scope};
+}
+
+function pairDraftRows(left, right) {
+  if (left === activePair.left && right === activePair.right) return activePair.allRows;
+  if (activePair.draftEvidence?.left !== left || activePair.draftEvidence?.right !== right) {
+    activePair.draftEvidence = {left, right, rows: pairEvidence(left, right)};
+  }
+  return activePair.draftEvidence.rows;
+}
+
+function setPairExportAvailability() {
+  for (const button of content.querySelectorAll('[data-action="copy-pair-link"], [data-action="export-pair"], [data-action="export-evidence"], [data-action="export-recall"], [data-action="copy-latex"], [data-action="copy-evidence-latex"]')) {
+    button.disabled = Boolean(activePair?.pending);
+  }
+}
+
+function pairScopeChanged(scope) {
+  return Object.entries(scope).some(([key, value]) => (value || "") !== (activePair.scope[key] || ""));
+}
+
+function updatePairDraft() {
+  const {left, right, scope} = readPairDraft();
+  const changed = left !== activePair.left || right !== activePair.right || pairScopeChanged(scope);
+  activePair.pending = changed;
+  const data = preparePairData(left, right, scope, pairDraftRows(left, right));
+  for (const select of content.querySelectorAll("[data-pair-filter]")) {
+    const key = select.dataset.pairFilter;
+    if (!pairFacetKeys.includes(key)) continue;
+    select.innerHTML = pairFilterOptions(key, select.value, data.facets[key], select.options[0].textContent);
+    select.parentElement.setChoices(null);
+    select.parentElement.sync();
+  }
+  const visible = {setting: data.facets.setting.length || scope.setting, reuse: data.repeated.size || scope.reuse,
+    prefix: data.alerts.size || scope.prefix, population: data.populationCount || scope.population};
+  for (const label of content.querySelectorAll("[data-pair-optional]")) label.hidden = !visible[label.dataset.pairOptional];
+  content.querySelector(".pair-advanced summary").textContent = pairAdvancedTitle(scope);
+  content.querySelector('[data-action="discard-pair-draft"]').hidden = !changed;
+  content.querySelector('[data-action="swap-pair"]').disabled = !left || !right || left === right;
+  content.querySelector('[data-action="clear-pair-filters"]').hidden = !pairHasFilters(scope);
+  const feedback = content.querySelector("#pair-feedback");
+  feedback.hidden = !changed;
+  const papers = new Set(data.rows.map(row => row.paper.id)).size, blocks = data.rows.length;
+  feedback.textContent = !changed ? "" : left === right ? "Choose two different models to compare." :
+    `Draft: ${papers.toLocaleString("en")} ${papers === 1 ? "paper" : "papers"}, ${blocks.toLocaleString("en")} ${blocks === 1 ? "block" : "blocks"}. Select Compare to apply. Results below still use the applied selection.`;
+  setPairExportAvailability();
+}
+
+function submitPairDraft(clear = false) {
+  const {left, right, scope: draft} = readPairDraft();
+  if (left === right) {
+    const feedback = content.querySelector("#pair-feedback");
+    feedback.hidden = false;
+    feedback.textContent = "Choose two different models to compare.";
+    content.querySelector('[data-pair-select="right"]').closest("arena-picker").querySelector("input").focus();
+    return;
+  }
+  const reversed = left === activePair.right && right === activePair.left;
+  if (reversed && !clear && !pairScopeChanged(draft)) {
+    applyPairLink(swappedPairLink());
+    return;
+  }
+  const scope = clear ? {benchmarkDomain: draft.benchmarkDomain, excludeWork: draft.excludeWork, sharedDatasets: draft.sharedDatasets} : draft;
+  if (!clear && content.querySelector(".recall-ranges[open]")) scope.ranges = "1";
+  if (reversed || (left === activePair.left && right === activePair.right)) {
+    scope.evidence = activePair.evidenceQuery;
+    scope.paperQuery = activePair.paperQuery;
+    scope.paperOutcome = reversed ? reversePaperOutcome(activePair.paperOutcome) : activePair.paperOutcome;
+  }
+  applyPairLink(pairUrl(left, right, scope));
+}
+
+function swapPairModels() {
+  const {left, right} = readPairDraft();
+  if (!left || !right || left === right) return;
+  if (!activePair.pending) {
+    applyPairLink(swappedPairLink(), '[data-action="swap-pair"]');
+    return;
+  }
+  for (const [side, value] of [["left", right], ["right", left]]) {
+    const select = content.querySelector(`[data-pair-select="${side}"]`);
+    select.replaceChildren(new Option(value, value, true, true));
+    select.parentElement.sync();
+  }
+  updatePairDraft();
+}
+
 function renderPairs() {
   const names = searchableModels().map(item => item.name);
   const query = new URLSearchParams(location.hash.split("?")[1] ?? "");
   const [first, second] = domainExamples[filters.benchmarkDomain];
-  // Links from another corpus edition can name methods that are absent here.
-  // Do not substitute an unrelated pair and display its scores as the answer.
-  const requested = ["left", "right"].map(key => query.get(key) || "");
-  const missing = requested.filter(name => name && !names.includes(canonicalModel(name)));
-  if (missing.length || names.length < 2 || (requested.every(Boolean) &&
-      canonicalModel(requested[0]) === canonicalModel(requested[1]))) {
+  if (names.length < 2) {
     activePair = null;
-    const reason = missing.length ? `This edition has no results for ${missing.map(esc).join(", ")}.` :
-      names.length < 2 ? "This edition has fewer than two eligible models." : "These names refer to the same model.";
-    content.innerHTML = `<section class="panel empty" role="status"><h2>Comparison unavailable</h2>
-      <p>${reason} <a href="#rankings">Choose two models in Rankings</a></p></section>`;
+    content.innerHTML = '<section class="panel empty" role="status"><h2>Comparison unavailable</h2><p>This edition has fewer than two eligible models.</p></section>';
     return;
   }
-  let left = canonicalModel(query.get("left") || "") || (names.includes(first) ? first : names[0]);
-  let right = canonicalModel(query.get("right") || "") || (names.includes(second) ? second : names.find(name => name !== left));
-  if (!names.includes(left)) left = names[0];
-  if (!names.includes(right) || right === left) right = names.find(name => name !== left);
-  const allRows = pairEvidence(left, right);
+  const [requestedLeft, requestedRight] = ["left", "right"].map(key => {
+    const name = query.get(key) || "";
+    return canonicalModel(name) || name;
+  });
+  const left = requestedLeft || (names.includes(first) && first !== requestedRight ? first : names.find(name => name !== requestedRight));
+  const right = requestedRight || (names.includes(second) && second !== left ? second : names.find(name => name !== left));
+  const missing = unique([requestedLeft, requestedRight].filter(name => name && !names.includes(name)));
+  const unavailable = missing.length ? `This edition has no results for ${missing.map(esc).join(", ")}.` :
+    left === right ? "These names refer to the same model." : "";
+  const allRows = unavailable ? [] : pairEvidence(left, right);
   const excludeQuery = (query.get("excludeWork") || "").trim();
   const excludeWork = paperWorkId(excludeQuery && (paperIdentifier(excludeQuery) || excludeQuery));
-  const sources = excludeWork ? allRows.filter(row => paperWorkId(row.paper.id) !== excludeWork) : allRows;
   const scope = Object.fromEntries(["benchmarkDomain", "task", "dataset", "preprocessing", "evalProtocol", "protocol", "metric"]
     .map(key => [key, query.get(key) || ""]));
   scope.dataset = canonicalDataset(scope.dataset);
@@ -983,43 +1218,35 @@ function renderPairs() {
   scope.benchmarkDomain = Object.hasOwn(domainExamples, scope.benchmarkDomain)
     ? scope.benchmarkDomain : pairDomain(domains, filters.benchmarkDomain) || filters.benchmarkDomain;
   selectDomain(scope.benchmarkDomain);
+  const sharedDatasets = excludeWork && query.get("sharedDatasets") === "1" ? "1" : "";
   const setting = query.get("setting") || "";
-  const facetScope = {...scope, setting};
-  const repeated = repeatedPanels(sources);
   const reuse = query.get("reuse") || "";
   const retention = query.get("retention") || "";
   const namesMode = ["literal", "cited"].includes(query.get("names")) ? query.get("names") : "";
   const prefix = ["omit","only"].includes(query.get("prefix")) ? query.get("prefix") : "";
   const population = ["flagged", "unflagged"].includes(query.get("population")) ? query.get("population") : "";
-
-  const beforeRetention = reuse === "unique" ? sources.filter(row => !repeated.has(row)) : sources;
-  const retained = filterRetention(beforeRetention, retention);
-  const named = filterNames(retained, left, right, namesMode);
-  const warnings = pairWarnings(named, left, right);
-  const screened = prefix ? named.filter(row => warnings.has(row) === (prefix === "only")) : named;
-  const available = population ? screened.filter(row => row.experiment.population === population) : screened;
-
-  const scopedRows = sources.filter(({experiment}) => matchesPairScope(experiment, facetScope));
-  const inScope = new Set(scopedRows);
-  const rows = available.filter(row => inScope.has(row));
-  const alerts = new Map([...warnings].filter(([row]) => inScope.has(row)));
-  const populationCount = screened.filter(row => inScope.has(row) && row.experiment.populationFlag).length;
-  const facets = Object.fromEntries(["task", "dataset", "preprocessing", "evalProtocol", "protocol", "metric", "setting"].map(key =>
-    [key, pairFacetOptions(available, facetScope, key)]));
-  const linkScope = {...scope, benchmarkDomain: scope.benchmarkDomain || filters.benchmarkDomain,
-    setting, reuse, retention, names: namesMode, prefix, population, excludeWork};
-  const hasFilters = Object.entries(linkScope).some(([key, value]) => key !== "benchmarkDomain" && key !== "excludeWork" && value);
+  const linkScope = {...scope, setting, reuse, retention, names: namesMode, prefix, population, excludeWork, sharedDatasets};
+  const {matchingDatasetLabels, sources, repeated, beforeRetention, retained, named, screened, scopedRows,
+    inScope, rows, alerts, populationCount, facets} = preparePairData(left, right, linkScope, allRows);
+  const hasFilters = pairHasFilters(linkScope);
   const evidenceQuery = query.get("evidence") || "";
+  const paperQuery = query.get("paperQuery") || "";
+  const paperOutcome = ["left", "right", "tie"].includes(query.get("paperOutcome")) ? query.get("paperOutcome") : "";
+  const requestedPaperPage = Number(query.get("paperPage"));
+  const paperPage = Number.isSafeInteger(requestedPaperPage) && requestedPaperPage > 1 ? requestedPaperPage - 1 : 0;
   const excludedPaper = excludeWork && (published.find(paper => paper.id === excludeWork) ||
     published.find(paper => paperWorkId(paper.id) === excludeWork));
   const includeWorkLink = excludeWork ? pairUrl(left, right, {
-    ...linkScope, excludeWork: "", evidence: evidenceQuery, ranges: query.get("ranges") === "1" ? "1" : "",
+    ...linkScope, excludeWork: "", sharedDatasets: "", evidence: evidenceQuery, paperQuery, paperOutcome, ranges: query.get("ranges") === "1" ? "1" : "",
+  }) : "";
+  const allDatasetLink = sharedDatasets ? pairUrl(left, right, {
+    ...linkScope, sharedDatasets:"", evidence:evidenceQuery, paperQuery, paperOutcome, ranges: query.get("ranges") === "1" ? "1" : "",
   }) : "";
   const requestedPage = Number(query.get("evidencePage"));
   const evidencePage = Number.isSafeInteger(requestedPage) && requestedPage > 1 ? requestedPage - 1 : 0;
-  activePair = {left, right, scope: linkScope, rows, repeated, namesMode, alerts, prefix, population,
-    ranges: recallRanges(rows), evidenceQuery, evidencePage};
-  const canFindSource = evidenceQuery || rows.length > pairEvidencePageSize || rows.some(row => row.source !== rows[0].source);
+  activePair = {left, right, scope: linkScope, allRows, rows, repeated, namesMode, alerts, prefix, population, pending: false,
+    ranges: recallRanges(rows), evidenceQuery, evidencePage, paperQuery, paperOutcome, paperPage};
+  const canSearchEvidence = evidenceQuery || rows.length > 0;
   const papers = new Set(rows.map(row => row.paper.id));
   const leftWins = rows.filter(row => row.outcome === left).length;
   const rightWins = rows.filter(row => row.outcome === right).length;
@@ -1032,6 +1259,7 @@ function renderPairs() {
       conditions: new Set(sourceRows.map(row => JSON.stringify([...pairCondition(row.experiment), panelSetting(row.experiment)]))).size,
       direction: leftCount === rightCount ? "Mixed / tied" : leftCount > rightCount ? left : right};
   });
+  activePair.paperSummary = paperSummary;
   const stability = pairInfluence(paperSummary);
   const paperWeightedLeft = paperSummary.reduce((sum, row) => sum + (row.leftCount + (row.blocks - row.leftCount - row.rightCount) * .5) / row.blocks, 0);
   const paperWeightedRight = paperSummary.reduce((sum, row) => sum + (row.rightCount + (row.blocks - row.leftCount - row.rightCount) * .5) / row.blocks, 0);
@@ -1041,25 +1269,26 @@ function renderPairs() {
     {name: right, share: pairTotal ? paperWeightedRight / pairTotal : 0, wins: rightWins},
   ];
   if (stability.baseline[2] < 0) pairRanking.reverse();
-  const advanced = [scope.preprocessing, scope.evalProtocol, scope.protocol, setting, namesMode,
-    retention, reuse, prefix, population].filter(Boolean).length;
+  const advanced = pairAdvancedKeys.some(key => linkScope[key]);
   const otherDomain = domains.find(domain => domain !== scope.benchmarkDomain && sources.some(row => row.experiment.benchmarkDomain === domain));
   const inDomain = sources.some(row => row.experiment.benchmarkDomain === scope.benchmarkDomain);
   content.innerHTML = `<section class="panel pair-hero">
-    <div class="panel-heading"><div><h2>${esc(left)} vs ${esc(right)}</h2><p>Only results from tables that report both models.</p></div>
-      <button class="secondary" data-action="copy-pair-link">Copy link</button></div>
+    <div class="panel-heading"><div><h2>${unavailable ? "Comparison unavailable" : esc(left) + " vs " + esc(right)}</h2>${unavailable ?
+      `<p role="status">${unavailable} Choose another model and select Compare.</p>` :
+      "<p>Only results from tables that report both models.</p>"}</div>
+      <div class="panel-actions"><button class="secondary" data-action="swap-pair" ${left === right ? "disabled" : ""}>Swap models</button><button class="secondary" data-action="copy-pair-link">Copy link</button></div></div>
     <div class="pair-picker">${pairSelect("Left", left)}${pairSelect("Right", right)}
       <label class="filter">Domain<arena-picker><select data-pair-filter="benchmarkDomain">${filterOptions("benchmarkDomain", Object.keys(domainExamples), scope.benchmarkDomain)}</select></arena-picker></label>
       ${pairFilterSelect("task", "Task", scope.task, facets.task, "All tasks")}
       ${pairFilterSelect("dataset", "Dataset", scope.dataset, facets.dataset, "All datasets")}
       ${pairFilterSelect("metric", "Metric", scope.metric, facets.metric, "All metrics")}
       <details class="pair-advanced" ${advanced ? "open" : ""}>
-      <summary>Protocol, table settings and quality checks${advanced ? ` (${advanced} active)` : ""}</summary>
+      <summary>${pairAdvancedTitle(linkScope)}</summary>
       <div class="advanced-fields">
       ${pairFilterSelect("preprocessing", "Preprocessing", scope.preprocessing, facets.preprocessing, "All preprocessing")}
       ${pairFilterSelect("evalProtocol", "Evaluation split", scope.evalProtocol, facets.evalProtocol, "All evaluation splits")}
       ${pairFilterSelect("protocol", "Candidate set", scope.protocol, facets.protocol, "All candidate sets")}
-      ${facets.setting.length || setting ? pairFilterSelect("setting", "Table setting", setting, facets.setting, "All table settings") : ""}
+      ${pairFilterSelect("setting", "Table setting", setting, facets.setting, "All table settings", facets.setting.length || setting)}
       <label class="filter">Method labels<arena-picker><select data-pair-filter="names">
         <option value="">All mapped names</option>
         <option value="cited" ${namesMode === "cited" ? "selected" : ""}>Allow citation numbers</option>
@@ -1070,27 +1299,31 @@ function renderPairs() {
         <option value="best" ${retention === "best" ? "selected" : ""}>Best score retained</option>
         <option value="allRows" ${retention === "allRows" ? "selected" : ""}>All scores retained</option>
       </select></arena-picker></label>
-      ${repeated.size || reuse ? `<label class="filter">Matching results<arena-picker><select data-pair-filter="reuse"><option value="">All publications</option><option value="unique" ${reuse === "unique" ? "selected" : ""}>Count matching cells once</option></select></arena-picker></label>` : ""}
-      ${alerts.size || prefix ? `<label class="filter">Recall and HR checks<arena-picker><select data-pair-filter="prefix">
+      <label class="filter" data-pair-optional="reuse" ${repeated.size || reuse ? "" : "hidden"}>Matching results<arena-picker><select data-pair-filter="reuse"><option value="">All publications</option><option value="unique" ${reuse === "unique" ? "selected" : ""}>Count matching cells once</option></select></arena-picker></label>
+      <label class="filter" data-pair-optional="prefix" ${alerts.size || prefix ? "" : "hidden"}>Recall and HR checks<arena-picker><select data-pair-filter="prefix">
         <option value="">All comparisons</option>
         <option value="omit" ${prefix === "omit" ? "selected" : ""}>Omit flagged scores</option>
         <option value="only" ${prefix === "only" ? "selected" : ""}>Flagged scores only</option>
-      </select></arena-picker></label>` : ""}
-      ${populationCount || population ? populationFilter(population, true) : ""}
+      </select></arena-picker></label>
+      ${populationFilter(population, true, populationCount || population)}
       </div></details>
       <div class="compare-actions">
-        ${hasFilters ? '<button class="text-button" data-action="clear-pair-filters">Clear filters</button>' : ""}
+        <button class="text-button" data-action="clear-pair-filters" ${hasFilters ? "" : "hidden"}>Clear filters</button>
+        <button class="secondary" data-action="discard-pair-draft" hidden>Discard changes</button>
         <button class="secondary confirm" data-action="open-pair">Compare</button>
       </div></div>
-    <p class="pair-note">Option counts are source papers with the other filters applied.</p>
+    ${unavailable ? "" : '<p class="pair-note">Option counts are source papers with the other filters applied.</p>'}
     <p class="pair-note" id="pair-feedback" role="status" hidden></p>
     ${excludeWork ? `<p class="pair-note"><strong>External comparisons</strong> · Excluding ${esc(excludedPaper?.short || excludeWork)}.
       <a class="text-button" href="${esc(includeWorkLink)}">Include audited work</a></p>` : ""}
-    ${rows.length ? pairOverview(left, right, paperSummary, stability.baseline) :
+    ${sharedDatasets ? `<p class="pair-note"><strong>Shared dataset labels</strong> · Only datasets also reported for this pair in the audited work (${matchingDatasetLabels.size}).
+      <a class="text-button" href="${esc(allDatasetLink)}">Remove dataset match</a></p>` : ""}
+    ${unavailable ? "" : rows.length ? pairOverview(left, right, paperSummary, stability.baseline) :
       `<div class="empty" role="status">${inDomain ? "No comparisons match these filters." :
+        sharedDatasets ? "No external comparisons on shared dataset labels." :
         `No direct comparisons in ${esc(scope.benchmarkDomain)} for this pair.`}
         ${!inDomain && otherDomain ? `<a href="${esc(pairUrl(left, right, {benchmarkDomain: otherDomain, excludeWork}))}">See ${esc(otherDomain)} results</a>` : ""}</div>`}
-    <div class="stats pair-stats">${stat("Source papers", papers.size)}${stat("Experiment blocks", rows.length)}${stat(esc(left) + " wins", leftWins)}${stat(esc(right) + " wins", rightWins)}</div>
+    ${unavailable ? "" : `<div class="stats pair-stats">${stat("Source papers", papers.size)}${stat("Experiment blocks", rows.length)}${stat(esc(left) + " wins", leftWins)}${stat(esc(right) + " wins", rightWins)}</div>`}
     ${populationCount || population ? `<p class="pair-note"><strong>Evaluation population · ${populationCount} of ${screened.filter(row => inScope.has(row)).length} blocks flagged before this filter.</strong> Methods may be evaluated on different users or queries. Unflagged blocks have no guarantee of a common population.</p>` : ""}
     ${setting ? '<p class="pair-note">This view omits rows without a recorded table setting.</p>' : ""}
     ${retention === "best" || retention === "allRows" ? `<p class="pair-note">Stored scores · ${retained.filter(row => inScope.has(row)).length} of ${beforeRetention.filter(row => inScope.has(row)).length} blocks retained. This filter compares stored and ranked rows. Missing PDF rows cannot be detected here.</p>` : ""}
@@ -1098,28 +1331,75 @@ function renderPairs() {
     ${scopedRows.some(row => repeated.has(row)) ? `<p class="pair-note">Both scores recur under matching conditions in ${scopedRows.filter(row => repeated.has(row)).length} of these blocks. This alone cannot establish reuse. ${reuse === "unique" ? "Repeated scores are excluded." : "Use Matching results to count them once."}</p>` : ""}
     ${alerts.size || prefix ? `<p class="pair-note"><strong>Recall and HR checks · ${alerts.size} of ${named.filter(row => inScope.has(row)).length} blocks flagged before this filter.</strong>
       Under nested rankings with fixed targets, weights and denominators, Recall and hit rate should not decrease. Mean per-query Recall should not exceed the share of queries with a hit. Check the original definitions. Flags use both cutoffs even when one is hidden. Terra drafts are unchecked.</p>` : ""}
-    ${rows.length ? `<div class="pair-actions"><button class="secondary" data-action="view-pair-evidence">See source rows ↓</button>${canFindSource ? '<button class="secondary" data-action="find-pair-evidence">Find a paper</button>' : ""}<button class="secondary" data-action="export-pair">Download CSV</button><button class="secondary" data-action="copy-latex">Copy LaTeX table</button></div>` : ""}
+    ${rows.length ? `<div class="pair-actions"><button class="secondary" data-action="view-paper-outcomes">See paper outcomes ↓</button><button class="secondary" data-action="view-pair-evidence">See source rows ↓</button>${canSearchEvidence ? '<button class="secondary" data-action="find-pair-evidence">Search source rows</button>' : ""}<button class="secondary" data-action="export-pair">Download comparison CSV</button><button class="secondary" data-action="copy-latex">Copy comparison LaTeX</button></div>` : ""}
   </section>
   ${rows.length ? `<section class="panel ranking-panel pair-results"><div class="panel-heading"><div><h2>Average win share</h2><p>A narrow win and a sweep each get one paper vote above. Here we average the fraction of blocks won in each paper, giving ties half credit. Papers can share authors or results.</p></div></div>
     <div class="scroll"><table><thead><tr><th>Rank</th><th>Model</th><th>Paper-weighted score</th><th>Raw block wins</th><th>Source papers</th><th>Conditions</th></tr></thead><tbody>${pairRanking.map((row, rank) => `<tr><td><span class="rank top-rank">${stability.baseline[2] ? rank + 1 : 1}</span></td><td><button class="text-button model-name" data-model="${esc(row.name)}">${esc(row.name)}</button></td><td><div class="score"><strong>${(100 * row.share).toFixed(1)}%</strong><span><i style="width:${(100 * row.share).toFixed(1)}%"></i></span></div></td><td>${row.wins}</td><td>${papers.size}</td><td>${conditions.length}</td></tr>`).join("")}</tbody></table></div>
     ${renderPairInfluence(stability, left, right)}
     ${renderRecallRanges(activePair, query.get("ranges") === "1")}
   </section>
-  <section class="panel pair-results"><div class="panel-heading"><div><h2>Paper-level outcomes</h2><p>Each source counts once here, regardless of how many metrics it reports.</p></div></div><div class="scroll"><table><thead><tr><th>Source paper</th><th>Conditions</th><th>Blocks</th><th>${esc(left)} wins</th><th>${esc(right)} wins</th><th>Majority direction</th></tr></thead><tbody>${paperSummary.map(row => `<tr><td><button class="text-button model-name" data-paper="${esc(row.paper.id)}">${esc(row.paper.short)}</button><small>${row.paper.venue} ${row.paper.year}</small></td><td>${row.conditions}</td><td>${row.blocks}</td><td>${row.leftCount}</td><td>${row.rightCount}</td><td><strong>${esc(row.direction)}</strong></td></tr>`).join("")}</tbody></table></div></section>
-  <section class="panel pair-results"><div class="panel-heading"><div><h2 id="evidence-heading" tabindex="-1">Direct evidence</h2><p>${conditions.length} distinct evaluation condition${conditions.length === 1 ? "" : "s"}. Follow a table link to check the published scores.</p></div></div>
-    ${canFindSource ? `<label class="filter pair-evidence-search">Search this evidence
-      <input id="pair-evidence-search" type="search" placeholder="Paper title, DOI or arXiv ID" value="${esc(evidenceQuery)}" aria-controls="pair-evidence-results"></label>` : ""}
+  <section class="panel pair-results"><div class="panel-heading"><div><h2 id="paper-outcomes-heading" tabindex="-1">Paper-level outcomes</h2><p>Each work counts once here, regardless of how many versions or metrics it reports.</p></div></div>
+    <div class="coverage-filters"><label class="filter">Search papers<input id="pair-paper-search" type="search" placeholder="Paper title, DOI or arXiv ID" value="${esc(paperQuery)}" aria-controls="pair-paper-results"></label>
+      <div class="outcome-buttons" role="group" aria-label="Paper majority outcome">${pairPaperOutcomeButtons(activePair)}</div></div>
+    <div id="pair-paper-results">${pairPaperSummaryPage(activePair)}</div></section>
+  <section class="panel pair-results"><div class="panel-heading"><div><h2 id="evidence-heading" tabindex="-1">Direct evidence</h2><p>${conditions.length} distinct evaluation condition${conditions.length === 1 ? "" : "s"}. Follow a table link to check the published scores.</p></div><div class="panel-actions"><button class="secondary" data-action="view-paper-outcomes">Paper outcomes ↑</button></div></div>
+    ${canSearchEvidence ? `<label class="filter pair-evidence-search">Search this evidence
+      <input id="pair-evidence-search" type="search" placeholder="Paper, DOI, dataset, metric or table" value="${esc(evidenceQuery)}" aria-controls="pair-evidence-results"></label>` : ""}
     <div id="pair-evidence-results">${pairEvidencePage(activePair)}</div>
   </section>` : ""}`;
   supplyPickerChoices("[data-pair-select]", names);
 }
 
 const pairEvidencePageSize = 40;
+const pairPaperPageSize = 20;
 
-function findPairEvidence(rows, query) {
+function paperMajority(row) {
+  return row.leftCount > row.rightCount ? "left" : row.leftCount < row.rightCount ? "right" : "tie";
+}
+
+function pairPaperOutcomeButtons(pair) {
+  const options = [["", "All", pair.paperSummary.length],
+    ...[["left", pair.left], ["right", pair.right], ["tie", "Mixed / tied"]].map(([value, label]) =>
+      [value, label, pair.paperSummary.filter(row => paperMajority(row) === value).length])];
+  return options.map(([value, label, count]) =>
+    `<button type="button" class="secondary" data-pair-paper-outcome="${value || "all"}" aria-pressed="${pair.paperOutcome === value}">${esc(label)} (${count})</button>`).join("");
+}
+
+function pairPaperSummaryPage(pair) {
+  const ids = pair.paperQuery.trim() ? new Set(findPaperEvidence(pair.rows, pair.paperQuery).map(row => row.paper.id)) : null;
+  const matching = pair.paperSummary.filter(row => (!ids || ids.has(row.paper.id)) &&
+    (!pair.paperOutcome || paperMajority(row) === pair.paperOutcome));
+  if (!matching.length) {
+    pair.paperPage = 0;
+    return '<p class="empty" role="status">No papers match this outcome and search.</p>';
+  }
+  const pages = Math.ceil(matching.length / pairPaperPageSize);
+  pair.paperPage = Math.max(0, Math.min(pair.paperPage, pages - 1));
+  const start = pair.paperPage * pairPaperPageSize;
+  const shown = matching.slice(start, start + pairPaperPageSize);
+  const range = shown.length === 1 ? start + 1 : `${start + 1}–${start + shown.length}`;
+  return `<div class="coverage-pages"><span role="status">${range} of ${matching.length.toLocaleString("en")} ${matching.length === 1 ? "paper" : "papers"}${matching.length !== pair.paperSummary.length ? ` · ${pair.paperSummary.length.toLocaleString("en")} in comparison` : ""}</span>
+    ${pages > 1 ? `<button type="button" class="secondary" data-pair-paper-page="-1" ${start === 0 ? "disabled" : ""}>Previous papers</button>
+    <button type="button" class="secondary" data-pair-paper-page="1" ${pair.paperPage + 1 === pages ? "disabled" : ""}>Next papers</button>` : ""}</div>
+    <div class="scroll"><table><thead><tr><th>Source paper</th><th>Conditions</th><th>Blocks</th><th>${esc(pair.left)} wins</th><th>${esc(pair.right)} wins</th><th>Majority direction</th></tr></thead><tbody>${shown.map(row => `<tr><td><button class="text-button model-name" data-paper="${esc(row.paper.id)}">${esc(row.paper.short)}</button><small>${esc(row.paper.venue)} ${esc(row.paper.year)}</small></td><td>${row.conditions}</td><td><button class="text-button" data-pair-paper-evidence="${esc(row.paper.id)}" aria-label="View ${row.blocks} comparison ${row.blocks === 1 ? "block" : "blocks"} for ${esc(row.paper.short || row.paper.id)}">${row.blocks} ↘</button></td><td>${row.leftCount}</td><td>${row.rightCount}</td><td><strong>${esc(row.direction)}</strong></td></tr>`).join("")}</tbody></table></div>`;
+}
+
+function updatePairPaperSummary() {
+  content.querySelector("#pair-paper-results").innerHTML = pairPaperSummaryPage(activePair);
+  for (const button of content.querySelectorAll("[data-pair-paper-outcome]")) {
+    button.setAttribute("aria-pressed", String(button.dataset.pairPaperOutcome === (activePair.paperOutcome || "all")));
+  }
+  if (window.history?.replaceState) history.replaceState(null, "", pairShareUrl());
+}
+
+function findPaperEvidence(rows, query, conditionText = null) {
   if (!query.trim()) return rows;
+  const exactId = query.trim().toLowerCase();
+  const exact = rows.filter(({paper, source}) => [paper.id, source.id].some(id => id?.toLowerCase() === exactId));
+  if (exact.length) return exact;
   const identifier = paperIdentifier(query);
-  const words = paperSearchText(query).split(" ").filter(Boolean);
+  const phrase = paperSearchText(query);
+  const words = phrase.split(" ").filter(Boolean);
   if (!identifier && !words.length) return rows;
   const papers = new Map();
   const searchRecord = paper => {
@@ -1132,19 +1412,37 @@ function findPairEvidence(rows, query) {
     }
     return papers.get(paper);
   };
-  return rows.filter(({paper, source}) => {
-    const work = searchRecord(paper), version = searchRecord(source);
+  return rows.filter(row => {
+    const work = searchRecord(row.paper), version = searchRecord(row.source);
     if (identifier) return work.ids.includes(identifier) || version.ids.includes(identifier);
-    return words.every(word => work.text.includes(word) || version.text.includes(word));
+    if (words.every(word => work.text.includes(word) || version.text.includes(word))) return true;
+    if (!conditionText) return false;
+    const text = conditionText(row);
+    // Keep an explicit numeric cutoff or table number distinct from a longer number.
+    return /\d$/.test(phrase) ? ` ${text} `.includes(` ${phrase} `) : text.includes(phrase);
   });
+}
+
+function pairEvidenceSearchText({experiment: e}) {
+  return paperSearchText([
+    e.dataset, e.metric, e.table, e.page && "p. " + e.page,
+    e.reportedDataset, e.reportedMetric || e.metric, e.page && "page " + e.page,
+    e.task, e.reportedTask, e.preprocessing, e.reportedPreprocessing,
+    e.evalProtocol, e.reportedEvalProtocol, e.protocol, e.reportedProtocol,
+    panelSetting(e), e.backbone, e.language, e.trainingCondition,
+  ].filter(Boolean).join(" "));
+}
+
+function pairEvidenceExport(pair) {
+  return {...pair, rows: findPaperEvidence(pair.rows, pair.evidenceQuery, pairEvidenceSearchText)};
 }
 
 function pairEvidencePage(pair) {
   if (!pair.rows.length) return '<div class="empty">No comparisons match this selection. Try wider filters or another pair.</div>';
-  const matching = findPairEvidence(pair.rows, pair.evidenceQuery);
+  const matching = pairEvidenceExport(pair).rows;
   if (!matching.length) {
     pair.evidencePage = 0;
-    return '<div class="empty" role="status">No papers match this search.</div>';
+    return '<div class="empty" role="status">No evidence blocks match this search.</div>';
   }
   const pages = Math.ceil(matching.length / pairEvidencePageSize);
   pair.evidencePage = Math.min(pair.evidencePage, pages - 1);
@@ -1153,14 +1451,15 @@ function pairEvidencePage(pair) {
   const {left, right, alerts, repeated} = pair;
   const range = rows.length === 1 ? start + 1 : `${start + 1}–${start + rows.length}`;
   const count = `${range} of ${matching.length.toLocaleString("en")} ${matching.length === 1 ? "block" : "blocks"}`;
-  const controls = `<div class="coverage-pages"><span role="status">${count}</span>
+  const controls = `<div class="coverage-pages"><span role="status">${count}${pair.evidenceQuery.trim() && matching.length !== pair.rows.length ? ` · ${pair.rows.length.toLocaleString("en")} blocks in comparison` : ""}</span>
     ${pages > 1 ? `<button type="button" class="secondary" data-pair-evidence-page="-1" ${start === 0 ? "disabled" : ""}>Previous blocks</button>
-    <button type="button" class="secondary" data-pair-evidence-page="1" ${pair.evidencePage + 1 === pages ? "disabled" : ""}>Next blocks</button>` : ""}</div>`;
+    <button type="button" class="secondary" data-pair-evidence-page="1" ${pair.evidencePage + 1 === pages ? "disabled" : ""}>Next blocks</button>` : ""}
+    ${pair.evidenceQuery.trim() ? '<button class="secondary" data-action="export-evidence">Download matching CSV</button><button class="secondary" data-action="copy-evidence-latex">Copy matching LaTeX</button>' : ""}</div>`;
   return controls + `<div class="scroll"><table><thead><tr><th>Paper</th><th>Conditions</th><th>${esc(left)}</th><th>${esc(right)}</th><th>Effect</th><th>Source</th></tr></thead><tbody>${rows.map(row => {
     const e = row.experiment;
     const probe = pairProbe(row.source, e, left, right), preprint = preprintPair(row, left, right);
     const cells = pairCells(row.source, e, left, right);
-    return `<tr><td><button class="text-button model-name" data-paper="${esc(row.source.id)}">${esc(row.source.short)}</button><small>${row.source.year}</small>${row.source.terraDraft ? '<small class="terra-source">Terra · Needs review</small>' : ""}</td>
+    return `<tr><td><button class="text-button model-name" data-paper="${esc(row.source.id)}" ${Number.isInteger(row.index) && row.index >= 0 ? `data-paper-block="${row.index}"` : ""}>${esc(row.source.short)}</button><small>${row.source.year}</small>${row.source.terraDraft ? '<small class="terra-source">Terra · Needs review</small>' : ""}</td>
       <td><strong>${esc(e.dataset)} · ${esc(e.metric)}</strong><small>${e.reportedDataset !== e.dataset ? "Reported as " + esc(e.reportedDataset) + " · " : ""}${esc(e.task)}${[e.language, e.backbone, e.trainingCondition].filter(Boolean).map(v => " · " + esc(v)).join("")} · ${esc(e.preprocessing)} · ${esc(e.evalProtocol)} · ${esc(e.protocol)}</small>${populationWarning(e)}${probeNote(probe)}</td>
       <td>${linkedScore(e, row.leftResult, left)}</td><td>${linkedScore(e, row.rightResult, right)}</td><td><strong>${esc(row.outcome === "Tie" ? "Tie" : row.outcome + " wins")}</strong>${editionNote(preprint)}${revisionNote(revisionPairs(row, left, right))}${alerts.has(row) ?
         '<small class="pair-quality caution">Check metric definition</small>' + alerts.get(row).map(note => `<small>${esc(note)}</small>`).join("") : ""}</td>
@@ -1170,13 +1469,14 @@ function pairEvidencePage(pair) {
 
 function updatePairEvidence() {
   content.querySelector("#pair-evidence-results").innerHTML = pairEvidencePage(activePair);
+  setPairExportAvailability();
   if (window.history?.replaceState) history.replaceState(null, "", pairShareUrl());
 }
 
 function exportedExperimentId(source, experiment) {
   const keys = window.arenaExperimentKeys?.[source.id];
   if (!keys) return undefined;
-  return keys[source.experiments.findIndex(raw => raw.results === experiment.results)];
+  return keys[sourceExperimentIndex(source, experiment)];
 }
 function pairProbe(source, experiment, left, right) {
   if (source.terraDraft) return null;
@@ -1549,8 +1849,40 @@ function graphLayout(nodes, edges) {
   }
   return positions;
 }
-function readGraphLink() {
-  const params = new URLSearchParams(location.hash.split("?")[1]);
+function positionGraphLabels(svg, nodes, positions, focus) {
+  const byName = new Map(nodes.map(node => [node.name, node]));
+  const placed = nodes.map(node => {
+    const {x,y} = positions.get(node.name), radius = graphNodeRadius(node) + 3;
+    return {left:x-radius, right:x+radius, top:y-radius, bottom:y+radius};
+  });
+  const overlaps = (a,b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+  const labels = [...svg.querySelectorAll(".graph-node text")].map(text => {
+    const node = byName.get(text.parentElement.dataset.graphModel);
+    return {text, node, box:text.getBBox()};
+  }).sort((a,b) => Number(b.node.name === focus) - Number(a.node.name === focus) ||
+    b.node.papers - a.node.papers || a.node.name.localeCompare(b.node.name));
+  const {width,height} = svg.viewBox.baseVal;
+  const directions = [[0,1],[0,-1],[1,0],[-1,0],[1,1],[-1,1],[1,-1],[-1,-1]];
+  for (const {text, node, box} of labels) {
+    const point = positions.get(node.name), radius = graphNodeRadius(node) + 5;
+    const halfWidth = box.width / 2 + 4, halfHeight = box.height / 2 + 4;
+    const gaps = node.name === focus ? [0,14,30] : [0];
+    const candidates = gaps.flatMap(gap => directions.map(([dx,dy]) => {
+      const x = point.x + dx * (radius + gap + halfWidth);
+      const y = point.y + dy * (radius + gap + halfHeight);
+      return {x,y,left:x-halfWidth,right:x+halfWidth,top:y-halfHeight,bottom:y+halfHeight};
+    }));
+    const spot = candidates.find(rect => rect.left >= 0 && rect.right <= width && rect.top >= 0 &&
+      rect.bottom <= height && !placed.some(other => overlaps(rect,other)));
+    if (!spot) { text.setAttribute("display","none"); continue; }
+    text.setAttribute("x",(spot.x - point.x - box.x - box.width / 2).toFixed(1));
+    text.setAttribute("y",(spot.y - point.y - box.y - box.height / 2).toFixed(1));
+    placed.push(spot);
+  }
+}
+
+function readGraphLink(hash = location.hash) {
+  const params = new URLSearchParams(hash.split("?")[1]);
   const domain = params.get("benchmarkDomain");
   selectDomain(Object.hasOwn(domainExamples, domain) ? domain : defaultGraph.domain);
   const mode = params.get("view"), models = Number(params.get("models"));
@@ -1559,12 +1891,16 @@ function readGraphLink() {
   graphNodeLimit = graphLimits.includes(models) ? models : defaultGraph.limit;
   graphMinimumPapers = Number.isSafeInteger(papers) && papers >= 1 && papers <= maxSharedPapers ? papers : defaultGraph.minPapers;
   graphFocus = canonicalModel((params.get("focus") || "").trim());
+  graphOpponentQuery = graphFocus ? params.get("opponent") || "" : "";
 }
 function graphLink() {
   const params = new URLSearchParams({
     benchmarkDomain: graphDomain, view: graphMode, models: graphNodeLimit, minPapers: graphMinimumPapers,
   });
-  if (graphFocus) params.set("focus", graphFocus);
+  if (graphFocus) {
+    params.set("focus", graphFocus);
+    if (graphOpponentQuery.trim()) params.set("opponent", graphOpponentQuery.trim());
+  }
   return "#graph?" + params;
 }
 function writeGraphLink() {
@@ -1578,28 +1914,50 @@ function graphConnections(focus, edges, domain) {
   const related = edges.map(edge => {
     const opponent = edge.a === focus ? edge.b : edge.a;
     const link = pairUrl(focus, opponent, {benchmarkDomain: domain});
-    return `<li><a class="secondary" href="${esc(link)}">${esc(opponent)} <small>${edge.papers} ${edge.papers === 1 ? "paper" : "papers"}</small></a></li>`;
+    return `<li data-graph-opponent="${esc(opponent)}"><a class="secondary" href="${esc(link)}">${esc(opponent)} <small>${edge.papers} ${edge.papers === 1 ? "paper" : "papers"}</small></a></li>`;
   }).join("");
   return `<section class="graph-connections" aria-labelledby="graph-connections-title">
-    <h3 id="graph-connections-title">Visible comparisons for ${esc(focus)}</h3>
-    ${related ? `<ul class="graph-connection-list">${related}</ul>` : '<p>This view contains 0 connections for the selected model.</p>'}
+    <h3 id="graph-connections-title" tabindex="-1">Visible comparisons for ${esc(focus)}</h3>
+    ${edges.length > 4 || graphOpponentQuery ? `<div class="graph-connection-controls">
+      <label class="filter">Search linked models<input id="graph-opponent-search" type="search" placeholder="Model name or alias"
+        value="${esc(graphOpponentQuery)}" aria-controls="graph-connection-list"></label>
+      <span id="graph-opponent-count" role="status"></span></div>` : ""}
+    ${related ? `<ul class="graph-connection-list" id="graph-connection-list">${related}</ul>` : '<p>This view contains 0 connections for the selected model.</p>'}
+    <p id="graph-opponent-empty" class="empty" hidden>No linked models match this search.</p>
   </section>`;
 }
+
+function updateGraphConnections() {
+  const section = content.querySelector?.(".graph-connections");
+  const count = section?.querySelector("#graph-opponent-count");
+  if (!count) return;
+  const items = [...section.querySelectorAll("[data-graph-opponent]")];
+  const matching = graphOpponentQuery.trim() ? new Set(findModels(graphOpponentQuery)) : null;
+  let visible = 0;
+  for (const item of items) {
+    item.hidden = Boolean(matching && !matching.has(item.dataset.graphOpponent));
+    if (!item.hidden) visible++;
+  }
+  count.textContent = `${visible} of ${items.length} comparison${items.length === 1 ? "" : "s"}`;
+  section.querySelector("#graph-opponent-empty").hidden = visible > 0 || !items.length;
+}
+
 async function renderGraph() {
   writeGraphLink();
-  if (!window.precomputedGraphCache) {
-    content.innerHTML = '<div class="panel empty">Loading the comparison graph…</div>';
+  const signature = currentCorpusSignature();
+  if (window.precomputedGraphCache?.signature !== signature) {
+    content.innerHTML = '<div class="panel empty" role="status">Loading the comparison graph…</div>';
     try {
-      await loadGraphCache();
+      await loadGraphCache(signature);
     } catch {
       if (location.hash.split("?")[0] === "#graph") {
-        content.innerHTML = '<div class="panel empty">Could not load the comparison graph. <button class="secondary" data-action="retry-graph">Try again</button></div>';
+        content.innerHTML = '<div class="panel empty" role="status">Could not load the comparison graph. <button class="secondary" data-action="retry-graph">Try again</button></div>';
       }
       return;
     }
     if (location.hash.split("?")[0] !== "#graph") return;
   }
-  const graph = window.precomputedGraphCache?.signature === currentCorpusSignature() && window.precomputedGraphCache.graph?.[graphDomain];
+  const graph = window.precomputedGraphCache?.signature === signature && window.precomputedGraphCache.graph?.[graphDomain];
   if (!graph) { content.innerHTML = '<div class="panel empty">The comparison graph is unavailable for this corpus.</div>'; return; }
   const modelColor = name => {
     const palette = ["#2563eb", "#e06c3b", "#13a477", "#8b5cf6", "#d23f77", "#1688a8", "#b67a12", "#5969c7"];
@@ -1643,10 +2001,10 @@ async function renderGraph() {
     const title = `${edge.a}: ${edge.paperA} papers · ties: ${edge.paperTies} · ${edge.b}: ${edge.paperB} · contradiction ${Math.round(edge.contradiction * 100)}%`;
     return `<g class="graph-edge-group">${segment(a,b,0,shareA,modelColor(edge.a),width,faded)}${shareTie ? segment(a,b,shareA,shareA+shareTie,"#a7b0bf",width,faded) : ""}${segment(a,b,shareA+shareTie,1,modelColor(edge.b),width,faded)}<line class="graph-edge-hit ${faded ? "faded" : ""}" x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}" data-graph-left="${esc(edge.a)}" data-graph-right="${esc(edge.b)}"><title>${esc(title)}</title></line></g>`;
   }).join("");
-  const nodeMarkup = nodes.map((node, index) => {
+  const nodeMarkup = nodes.map(node => {
     const point = positions.get(node.name), radius = graphNodeRadius(node);
     const faded = focus && !neighbors.has(node.name);
-    return `<g class="graph-node ${faded ? "faded" : ""} ${node.name === focus ? "focused" : ""}" data-graph-model="${esc(node.name)}" transform="translate(${point.x.toFixed(1)} ${point.y.toFixed(1)})" tabindex="0" role="button" aria-label="Focus ${esc(node.name)}" aria-pressed="${node.name === focus}"><circle r="${radius.toFixed(1)}" fill="${modelColor(node.name)}"></circle><title>${esc(node.name)} · conservative ${node.conservative.toFixed(0)} · ${node.papers} papers</title>${index < 32 || node.name === focus ? `<text y="${(radius + 14).toFixed(1)}">${esc(node.name)}</text>` : ""}</g>`;
+    return `<g class="graph-node ${faded ? "faded" : ""} ${node.name === focus ? "focused" : ""}" data-graph-model="${esc(node.name)}" transform="translate(${point.x.toFixed(1)} ${point.y.toFixed(1)})" tabindex="0" role="button" aria-label="Focus ${esc(node.name)}" aria-pressed="${node.name === focus}"><circle r="${radius.toFixed(1)}" fill="${modelColor(node.name)}"></circle><title>${esc(node.name)} · conservative ${node.conservative.toFixed(0)} · ${node.papers} papers</title>${!focus || neighbors.has(node.name) ? `<text>${esc(node.name)}</text>` : ""}</g>`;
   }).join("");
   const controversial = [...decorated].filter(edge => edge.paperA && edge.paperB).sort((a,b) => b.contradiction * Math.log1p(b.papers) - a.contradiction * Math.log1p(a.papers))[0];
   const consensus = [...decorated].filter(edge => Math.max(edge.paperA, edge.paperB) > 0).sort((a,b) => b.papers * b.consensus - a.papers * a.consensus)[0];
@@ -1665,21 +2023,24 @@ async function renderGraph() {
     <div class="graph-legend"><span><i class="legend-split"><b></b><b></b><b></b></i>Colored segments show wins and ties</span><span><i class="legend-line"></i>Thicker = more source papers</span><span>Open an edge or focus a model to find its comparisons</span></div>
     ${nodes.length || graphFocus ? `<div class="graph-focus-controls"><label class="filter">Focus model<arena-picker><select data-graph-control="focus"><option value="">All visible models</option>${filterOptions("model", focusOptions, graphFocus)}</select></arena-picker></label>
       ${graphFocus ? '<button class="secondary" data-action="clear-graph-focus">Clear focus</button>' : ""}
+      ${focusedEdges.length ? `<button class="secondary" data-action="view-graph-connections">View ${focusedEdges.length} comparison${focusedEdges.length === 1 ? "" : "s"} ↓</button>` : ""}
       ${focusOutsideView ? `<p class="dialog-meta" role="status">${esc(graphFocus)} is outside this view.</p>` : ""}</div>` : ""}
-    ${graphConnections(focus, focusedEdges, graphDomain)}
-    <div class="graph-stage">${nodes.length ? `<svg viewBox="0 0 1000 650" role="group" aria-label="Interactive model comparison graph">${edgeMarkup}${nodeMarkup}</svg>` : '<p class="empty">No model pairs meet this evidence threshold.</p>'}</div></section>`;
+    <div class="graph-stage">${nodes.length ? `<svg viewBox="0 0 1000 650" role="group" aria-label="Interactive model comparison graph">${edgeMarkup}${nodeMarkup}</svg>` : '<p class="empty">No model pairs meet this evidence threshold.</p>'}</div>
+    ${graphConnections(focus, focusedEdges, graphDomain)}</section>`;
+  const svg = content.querySelector?.(".graph-stage svg");
+  if (svg) positionGraphLabels(svg, nodes, positions, focus);
+  updateGraphConnections();
 }
 function domainEntries(domain = analysisDomain) {
   return entries().filter(({experiment}) => experiment.benchmarkDomain === domain);
 }
 function analyzeModel(name) {
   if (modelAnalysisMemo.has(name)) return modelAnalysisMemo.get(name);
-  const paperOpponents = new Map(), domains = new Map(), sourcePapers = new Set();
+  const paperOpponents = new Map(), sourcePapers = new Set();
   for (const {paper, source, experiment} of domainEntries()) {
     const resultMap = comparisonRows(source, experiment);
     const selected = resultMap.get(name); if (!selected) continue;
     sourcePapers.add(paper.id);
-    domains.set(experiment.benchmarkDomain, (domains.get(experiment.benchmarkDomain) ?? 0) + 1);
     for (const [opponent, row] of resultMap) {
       if (opponent === name) continue;
       const point = comparisonPoint(experiment, selected, row); if (point === null) continue;
@@ -1698,20 +2059,66 @@ function analyzeModel(name) {
   }
   const rivals = [...opponents.values()].map(row => ({...row, paperCount: row.papers.size, contradiction: row.wins + row.losses + row.ties ? 1 - Math.abs(row.wins - row.losses) / (row.wins + row.losses + row.ties) : 0}));
   const totals = rivals.reduce((sum, row) => ({wins: sum.wins + row.wins, losses: sum.losses + row.losses, ties: sum.ties + row.ties}), {wins: 0, losses: 0, ties: 0});
-  const result = {name, sourcePapers: sourcePapers.size, opponents: rivals.length, domains: [...domains], totals,
-    beaters: [...rivals].filter(row => row.losses).sort((a,b) => b.losses - a.losses || b.paperCount - a.paperCount).slice(0, 15),
-    beaten: [...rivals].filter(row => row.wins).sort((a,b) => b.wins - a.wins || b.paperCount - a.paperCount).slice(0, 15),
-    disputed: [...rivals].filter(row => row.wins && row.losses).sort((a,b) => b.contradiction - a.contradiction || b.paperCount - a.paperCount).slice(0, 10)};
+  const result = {name, sourcePapers: sourcePapers.size, opponents: rivals.length, rivals, totals};
   modelAnalysisMemo.set(name, result); return result;
 }
+
+function resetModelReportTable() {
+  Object.assign(modelReportTable, {query: "", mode: "", page: 0});
+}
+
+function modelOpponentMatches(row, mode) {
+  if (mode === "wins") return row.wins > 0;
+  if (mode === "losses") return row.losses > 0;
+  if (mode === "disputed") return row.wins > 0 && row.losses > 0;
+  return true;
+}
+
+function modelReportOutcomeButtons(report) {
+  return [["", "All"], ["losses", "Losses"], ["wins", "Wins"], ["disputed", "Disputed"]].map(([value,label]) => {
+    const count = report.rivals.filter(row => modelOpponentMatches(row, value)).length;
+    return `<button type="button" class="secondary" data-analysis-opponent-mode="${value || "all"}" aria-pressed="${modelReportTable.mode === value}">${label} (${count.toLocaleString("en")})</button>`;
+  }).join("");
+}
+
+function modelReportOpponentPage(report) {
+  const {query, mode} = modelReportTable;
+  const names = query.trim() ? new Set(findModels(query)) : null;
+  const matching = report.rivals.filter(row => (!names || names.has(row.name)) && modelOpponentMatches(row, mode));
+  if (!matching.length) {
+    modelReportTable.page = 0;
+    return '<p class="empty" role="status">No opponents match this search and outcome.</p>';
+  }
+  const primary = mode === "disputed" ? "contradiction" : mode || "paperCount";
+  matching.sort((a,b) => b[primary] - a[primary] || b.paperCount - a.paperCount || a.name.localeCompare(b.name));
+  const pages = Math.ceil(matching.length / modelReportPageSize);
+  modelReportTable.page = Math.max(0, Math.min(modelReportTable.page, pages - 1));
+  const start = modelReportTable.page * modelReportPageSize;
+  const shown = matching.slice(start, start + modelReportPageSize);
+  const range = shown.length === 1 ? start + 1 : `${start + 1}–${start + shown.length}`;
+  return `<div class="coverage-pages"><span role="status">${range} of ${matching.length.toLocaleString("en")} ${matching.length === 1 ? "opponent" : "opponents"}${matching.length !== report.opponents ? ` · ${report.opponents.toLocaleString("en")} in report` : ""}</span>
+    ${pages > 1 ? `<button type="button" class="secondary" data-analysis-opponent-page="-1" ${start === 0 ? "disabled" : ""}>Previous opponents</button>
+    <button type="button" class="secondary" data-analysis-opponent-page="1" ${modelReportTable.page + 1 === pages ? "disabled" : ""}>Next opponents</button>` : ""}</div>
+    <div class="scroll"><table><thead><tr><th>Opponent</th><th>Wins</th><th>Losses</th><th>Ties</th><th>Papers</th><th>Datasets</th></tr></thead><tbody>${shown.map(row => `<tr><td><a class="model-name" href="${esc(pairUrl(report.name, row.name, {benchmarkDomain: analysisDomain}))}">${esc(row.name)}</a></td><td>${row.wins}</td><td>${row.losses}</td><td>${row.ties}</td><td>${row.paperCount}</td><td>${row.datasets.size}</td></tr>`).join("")}</tbody></table></div>`;
+}
+
+function updateModelReportPage() {
+  content.querySelector("#analysis-opponent-results").innerHTML = modelReportOpponentPage(analyzeModel(analysisModelName));
+  for (const button of content.querySelectorAll("[data-analysis-opponent-mode]")) {
+    button.setAttribute("aria-pressed", String(button.dataset.analysisOpponentMode === (modelReportTable.mode || "all")));
+  }
+  analysisSection = "";
+  if (window.history?.replaceState) history.replaceState(null, "", analysisLink());
+}
+
 function modelAnalysisHtml(name) {
   const report = analyzeModel(name), total = report.totals.wins + report.totals.losses + report.totals.ties;
   const winRate = total ? Math.round(100 * (report.totals.wins + .5 * report.totals.ties) / total) : 0;
-  const rows = (items, lossView) => items.length ? items.map(row => `<tr><td><button class="text-button model-name" data-graph-left="${esc(name)}" data-graph-right="${esc(row.name)}">${esc(row.name)}</button></td><td><strong>${lossView ? row.losses : row.wins}</strong></td><td>${lossView ? row.wins : row.losses}</td><td>${row.ties}</td><td>${row.paperCount}</td><td>${row.datasets.size}</td></tr>`).join("") : '<tr><td colspan="6">No direct evidence.</td></tr>';
-  return `<div class="stats analysis-stats">${stat("Source papers", report.sourcePapers)}${stat("Direct opponents", report.opponents)}${stat("Paper-pair score", winRate + "%")}${stat("Domains", report.domains.map(([domain]) => domain).join(" + ") || "None")}</div>
-    <div class="analysis-grid"><section class="panel analysis-result"><div class="panel-heading"><div><h3>Models that beat ${esc(name)}</h3><p>Sorted by the number of source papers whose aggregate direction favors the opponent.</p></div></div><div class="scroll"><table><thead><tr><th>Opponent</th><th>Losses</th><th>Wins</th><th>Ties</th><th>Papers</th><th>Datasets</th></tr></thead><tbody>${rows(report.beaters, true)}</tbody></table></div></section>
-    <section class="panel analysis-result"><div class="panel-heading"><div><h3>Models beaten by ${esc(name)}</h3><p>Every source paper contributes at most one direction per opponent.</p></div></div><div class="scroll"><table><thead><tr><th>Opponent</th><th>Wins</th><th>Losses</th><th>Ties</th><th>Papers</th><th>Datasets</th></tr></thead><tbody>${rows(report.beaten, false)}</tbody></table></div></section></div>
-    ${report.disputed.length ? `<section class="panel analysis-result disputed-list"><div class="panel-heading"><div><h3>Most disputed rivals</h3><p>Pairs with repeated wins in both directions.</p></div></div><div class="opponent-list">${report.disputed.map(row => `<button class="secondary" data-graph-left="${esc(name)}" data-graph-right="${esc(row.name)}">${esc(row.name)} <small>${row.wins}-${row.losses}-${row.ties} · ${row.paperCount} papers</small></button>`).join("")}</div></section>` : ""}`;
+  return `<div class="stats analysis-stats">${stat("Source papers", report.sourcePapers)}${stat("Direct opponents", report.opponents)}${stat("Paper-pair score", winRate + "%")}${stat("Paper-level votes", total.toLocaleString("en"))}</div>
+    <section class="panel analysis-result"><div class="panel-heading"><div><h3>Direct opponents of ${esc(name)}</h3><p>Wins, losses and ties are from ${esc(name)}'s perspective. Each work counts once per opponent. Disputed pairs have wins in both directions.</p></div><div class="panel-actions"><button class="secondary" data-model="${esc(name)}">View model papers</button></div></div>
+      <div class="coverage-filters"><label class="filter">Search opponents<input id="analysis-opponent-search" type="search" placeholder="Model name or alias" value="${esc(modelReportTable.query)}" aria-controls="analysis-opponent-results"></label>
+        <div class="outcome-buttons" role="group" aria-label="Model report outcome">${modelReportOutcomeButtons(report)}</div></div>
+      <div id="analysis-opponent-results">${modelReportOpponentPage(report)}</div></section>`;
 }
 function paperPairKey(a, b) { return a.localeCompare(b) <= 0 ? a + "\u0000" + b : b + "\u0000" + a; }
 function summarizePaperDirections(papers) {
@@ -1765,13 +2172,18 @@ function auditPaper(paperId) {
   const result = {paper, rows, overall: score("external","status"), same: score("same","sameStatus")}; paperAuditMemo.set(paperId,result); return result;
 }
 function resetAuditTable() {
-  Object.assign(auditTable, {query: "", assessment: "", page: 0});
+  Object.assign(auditTable, {query: "", assessment: "", sameAssessment: "", page: 0});
 }
 
 function paperAuditPage(audit) {
   const words = auditTable.query ? paperSearchText(auditTable.query).split(" ").filter(Boolean) : [];
   const matching = audit.rows.filter(row => {
     if (!row.external.papers || (auditTable.assessment && row.status !== auditTable.assessment)) return false;
+    const same = auditTable.sameAssessment;
+    if (same === "no_match") {
+      if (row.same.papers) return false;
+    } else if (same && (!row.same.papers ||
+        (same === "changed" ? row.sameStatus === row.status : row.sameStatus !== same))) return false;
     if (!words.length) return true;
     const label = paperSearchText(row.a + " vs " + row.b);
     return words.every(word => label.includes(word));
@@ -1793,12 +2205,14 @@ function paperAuditPage(audit) {
   const controls = `<div class="coverage-pages"><span role="status">${count}</span>
     ${pages > 1 ? `<button type="button" class="secondary" data-audit-page="-1" ${start === 0 ? "disabled" : ""}>Previous pairs</button>
     <button type="button" class="secondary" data-audit-page="1" ${auditTable.page + 1 === pages ? "disabled" : ""}>Next pairs</button>` : ""}</div>`;
-  const externalLink = row => {
-    const href = pairUrl(row.a, row.b, {benchmarkDomain: analysisDomain, excludeWork: paperWorkId(audit.paper.id)});
-    const label = `View ${row.external.papers} external ${row.external.papers === 1 ? "paper" : "papers"} for ${row.a} vs ${row.b}`;
-    return `<a class="text-button" href="${esc(href)}" aria-label="${esc(label)}">${row.external.papers}</a>`;
+  const externalLink = (row, sameDataset = false) => {
+    const count = (sameDataset ? row.same : row.external).papers;
+    const href = pairUrl(row.a, row.b, {benchmarkDomain: analysisDomain, excludeWork: paperWorkId(audit.paper.id),
+      sharedDatasets: sameDataset ? "1" : ""});
+    const label = `View ${count} external ${count === 1 ? "paper" : "papers"}${sameDataset ? " with shared dataset labels" : ""} for ${row.a} vs ${row.b}`;
+    return `<a class="text-button" href="${esc(href)}" aria-label="${esc(label)}">${count}</a>`;
   };
-  return controls + `<div class="scroll"><table><thead><tr><th>Model pair</th><th>This paper</th><th>External majority</th><th>External papers</th><th>Shared dataset labels</th><th>Assessment</th></tr></thead><tbody>${shown.map(row => `<tr class="audit-${row.status}"><td><button class="text-button model-name" data-graph-left="${esc(row.a)}" data-graph-right="${esc(row.b)}">${esc(row.a)} vs ${esc(row.b)}</button></td><td>${esc(direction(row,row.selectedDirection))}</td><td>${esc(direction(row,row.external.direction))}<small>${votes(row.external)}</small></td><td>${externalLink(row)}</td><td>${row.same.papers ? `${esc(direction(row,row.same.direction))}<small>${votes(row.same)} · ${row.same.papers} ${row.same.papers === 1 ? "paper" : "papers"}</small>` : "No match"}</td><td><span class="audit-status ${row.status}">${auditAssessments[row.status]}</span></td></tr>`).join("")}</tbody></table></div>`;
+  return controls + `<div class="scroll"><table><thead><tr><th>Model pair</th><th>This paper</th><th>External majority</th><th>External papers</th><th>Shared dataset labels</th><th>External assessment</th></tr></thead><tbody>${shown.map(row => `<tr class="audit-${row.status}"><td><button class="text-button model-name" data-graph-left="${esc(row.a)}" data-graph-right="${esc(row.b)}">${esc(row.a)} vs ${esc(row.b)}</button></td><td>${esc(direction(row,row.selectedDirection))}</td><td>${esc(direction(row,row.external.direction))}<small>${votes(row.external)}</small></td><td>${externalLink(row)}</td><td>${row.same.papers ? `${esc(direction(row,row.same.direction))}<small>${votes(row.same)} · ${externalLink(row,true)} ${row.same.papers === 1 ? "paper" : "papers"}</small><span class="audit-status ${row.sameStatus}">${auditAssessments[row.sameStatus]}</span>` : "No match"}</td><td><span class="audit-status ${row.status}">${auditAssessments[row.status]}</span></td></tr>`).join("")}</tbody></table></div>`;
 }
 
 function paperAuditTargets(paperId) {
@@ -1818,7 +2232,7 @@ function paperAuditSources(paperId, domain) {
 }
 function paperAuditActions(id) {
   const targets = paperAuditTargets(id);
-  const fromAudit = location.hash.startsWith("#analysis?") && targets.get(analysisDomain) === analysisPaperId;
+  const fromAudit = location.hash.startsWith("#analysis?") && analysisSection === "paper" && targets.get(analysisDomain) === analysisPaperId;
   const links = Object.keys(domainExamples).filter(domain => targets.has(domain) && (!fromAudit || domain !== analysisDomain)).map(domain => {
     const params = new URLSearchParams({benchmarkDomain: domain, paper: targets.get(domain), section: "paper"});
     return `<a class="secondary" href="#analysis?${esc(params)}">Audit in ${domain}</a>`;
@@ -1841,9 +2255,12 @@ function paperAuditHtml(paperId) {
       <div class="panel-actions">${sourceLink(paperSources(audit.paper).landingUrl,"Open paper")}${evidenceButtons}<button class="secondary" data-action="copy-analysis-link" data-analysis-section="paper">Copy audit link</button></div></div>
       ${withEvidence ? `<div class="coverage-filters"><label class="filter">Search model pairs
         <input id="audit-pair-search" type="search" placeholder="Model names" value="${esc(auditTable.query)}" aria-controls="audit-pair-results"></label>
-        <label class="filter">Assessment<arena-picker><select data-audit-assessment><option value="">All assessments</option>
+        <label class="filter">External assessment<arena-picker><select data-audit-assessment><option value="">All assessments</option>
           ${Object.entries(auditAssessments).map(([value,label]) =>
-            `<option value="${value}" ${value === auditTable.assessment ? "selected" : ""}>${label}</option>`).join("")}</select></arena-picker></label></div>` : ""}
+            `<option value="${value}" ${value === auditTable.assessment ? "selected" : ""}>${label}</option>`).join("")}</select></arena-picker></label>
+        <label class="filter">Same-dataset assessment<arena-picker><select data-audit-same-assessment><option value="">All assessments</option>
+          ${Object.entries(sameAuditAssessments).map(([value,label]) =>
+            `<option value="${value}" ${value === auditTable.sameAssessment ? "selected" : ""}>${label}</option>`).join("")}</select></arena-picker></label></div>` : ""}
       <div id="audit-pair-results">${paperAuditPage(audit)}</div>
     </section>`;
 }
@@ -1855,59 +2272,98 @@ function updatePaperAuditPage() {
 
 function analysisLink(section = analysisSection) {
   const params = new URLSearchParams({benchmarkDomain: analysisDomain});
-  if (analysisModelName) params.set("model", analysisModelName);
+  if (analysisModelName) {
+    params.set("model", analysisModelName);
+    if (modelReportTable.query) params.set("opponentQuery", modelReportTable.query);
+    if (modelReportTable.mode) params.set("opponentMode", modelReportTable.mode);
+    if (modelReportTable.page > 0) params.set("opponentPage", modelReportTable.page + 1);
+  }
+  if (analysisPaperId) params.set("paper", analysisPaperId);
+  if (section === "paper") params.set("section", "paper");
+  else if (analysisPaperId) params.set("section", "model");
   if (analysisPaperId) {
-    params.set("paper", analysisPaperId);
-    if (section === "paper") params.set("section", section);
     if (auditTable.query) params.set("auditQuery", auditTable.query);
     if (auditTable.assessment) params.set("assessment", auditTable.assessment);
+    if (auditTable.sameAssessment) params.set("sameAssessment", auditTable.sameAssessment);
     if (auditTable.page > 0) params.set("auditPage", auditTable.page + 1);
   }
   return "#analysis?" + params;
 }
 
-function readAnalysisLink() {
-  const params = new URLSearchParams(location.hash.split("?")[1]);
+function readAnalysisLink(hash = location.hash) {
+  const params = new URLSearchParams(hash.split("?")[1]);
   analysisModelName = modelName({model: params.get("model") || ""});
+  modelReportTable.query = params.get("opponentQuery") || "";
+  const opponentMode = params.get("opponentMode"), opponentPage = Number(params.get("opponentPage"));
+  modelReportTable.mode = ["losses", "wins", "disputed"].includes(opponentMode) ? opponentMode : "";
+  modelReportTable.page = Number.isSafeInteger(opponentPage) && opponentPage > 1 ? opponentPage - 1 : 0;
   analysisPaperId = params.get("paper") || "";
-  analysisSection = params.get("section") === "paper" ? "paper" : "";
+  const section = params.get("section");
+  analysisSection = section === "paper" || (section !== "model" && analysisPaperId) ? "paper" : "";
   auditTable.query = params.get("auditQuery") || "";
   const assessment = params.get("assessment"), page = Number(params.get("auditPage"));
   auditTable.assessment = Object.hasOwn(auditAssessments, assessment) ? assessment : "";
+  const sameAssessment = params.get("sameAssessment");
+  auditTable.sameAssessment = Object.hasOwn(sameAuditAssessments, sameAssessment) ? sameAssessment : "";
   auditTable.page = Number.isSafeInteger(page) && page > 1 ? page - 1 : 0;
 }
 
 function renderAnalysis(navigate = false) {
   const analysisEntries = domainEntries();
-  const names = unique(analysisEntries.flatMap(({source,experiment}) => [...comparisonRows(source, experiment).keys()])).filter(Boolean);
-  const eligiblePaperIds = new Set(analysisEntries.map(entry => entry.paper.id));
-  const papers = published.filter(paper => eligiblePaperIds.has(paper.id));
-  if (!names.includes(analysisModelName)) {
-    const fallback = analysisDomain === "Search" ? "BM25" : "SASRec";
-    analysisModelName = names.includes(fallback) ? fallback : names[0] || "";
+  const isAudit = analysisSection === "paper";
+  const unavailable = name => `<div class="panel empty" role="status">${esc(name)} has no ranked comparisons in ${esc(analysisDomain)}. Choose another domain or search for a different entry above.</div>`;
+  let picker, result, choices, selector;
+  if (isAudit) {
+    const eligiblePaperIds = new Set(analysisEntries.map(entry => entry.paper.id));
+    const papers = published.filter(paper => eligiblePaperIds.has(paper.id));
+    if (analysisPaperId && !eligiblePaperIds.has(analysisPaperId)) {
+      const workId = paperWorkId(analysisPaperId);
+      const version = papers.find(paper => paperWorkId(paper.id) === workId);
+      if (version) analysisPaperId = version.id;
+    }
+    const identifiersByWork = new Map();
+    for (const [version, work] of Object.entries(publicationWorkAliases)) {
+      if (!eligiblePaperIds.has(work)) continue;
+      if (!identifiersByWork.has(work)) identifiersByWork.set(work, []);
+      identifiersByWork.get(work).push(version);
+    }
+    choices = [{value: "", label: "Choose a paper"}, ...papers.map(paper => ({
+      value: paper.id, label: paper.short + " — " + paper.title,
+      aliases: identifiersByWork.get(paper.id) || [],
+    }))];
+    const selected = choices.find(choice => choice.value === analysisPaperId) || choices[0];
+    selector = "[data-analysis-paper]";
+    picker = `<label class="filter">Paper<arena-picker><select data-analysis-paper><option value="${esc(selected.value)}">${esc(selected.label)}</option></select></arena-picker></label><button class="secondary confirm" data-action="analyze-paper">Audit paper</button>`;
+    const body = selected.value ? paperAuditHtml(selected.value) : analysisPaperId ? unavailable(analysisPaperId) :
+      '<div class="panel empty analysis-prompt">Choose a paper to calculate its agreement with external evidence.</div>';
+    result = `<div id="paper-analysis-result" tabindex="-1">${body}</div>`;
+  } else {
+    choices = unique(analysisEntries.flatMap(({source,experiment}) => [...comparisonRows(source, experiment).keys()])).filter(Boolean);
+    if (!analysisModelName) {
+      const fallback = analysisDomain === "Search" ? "BM25" : "SASRec";
+      analysisModelName = choices.includes(fallback) ? fallback : choices[0] || "";
+    }
+    selector = "[data-analysis-model]";
+    picker = `<label class="filter">Model<arena-picker><select data-analysis-model>${filterOptions("model", analysisModelName ? [analysisModelName] : [], analysisModelName)}</select></arena-picker></label><button class="secondary confirm" data-action="analyze-model">Analyze model</button>`;
+    const body = choices.includes(analysisModelName) ? modelAnalysisHtml(analysisModelName) :
+      analysisModelName ? unavailable(analysisModelName) : '<div class="panel empty">Choose a model to analyze.</div>';
+    result = `<div id="model-analysis-result" tabindex="-1">${body}</div>`;
   }
-  if (analysisPaperId && !eligiblePaperIds.has(analysisPaperId)) {
-    const workId = publicationWorkAliases[analysisPaperId] || analysisPaperId;
-    analysisPaperId = papers.find(paper => (publicationWorkAliases[paper.id] || paper.id) === workId)?.id || "";
-  }
-  const paperChoices = [{value: "", label: "Choose a paper"}, ...papers.map(paper => ({
-    value: paper.id, label: paper.short + " — " + paper.title,
-  }))];
-  const selectedPaper = paperChoices.find(choice => choice.value === analysisPaperId) || paperChoices[0];
-  const paperResult = analysisPaperId ? paperAuditHtml(analysisPaperId) :
-    '<div class="panel empty analysis-prompt">Choose a paper to calculate its agreement with external evidence.</div>';
   const link = analysisLink();
   const updateHistory = navigate ? "pushState" : "replaceState";
   if (location.hash.split("?")[0] === "#analysis" && location.hash !== link) {
     window.history?.[updateHistory](null, "", link);
   }
   content.innerHTML = `<section class="panel analysis-picker">
-    <label class="filter">Domain<arena-picker><select data-analysis-domain>${filterOptions("benchmarkDomain", ["Recommendation", "Search"], analysisDomain)}</select></arena-picker></label><div class="panel-heading"><div><h2>Model report</h2><p>Enter a canonical model name to see its direct record across source papers.</p></div><button class="secondary" data-action="copy-analysis-link">Copy link</button></div><div class="analysis-form"><label class="filter">Model<arena-picker><select data-analysis-model>${filterOptions("model", analysisModelName ? [analysisModelName] : [], analysisModelName)}</select></arena-picker></label><button class="secondary confirm" data-action="analyze-model">Analyze model</button></div></section>
-    <div id="model-analysis-result" tabindex="-1">${modelAnalysisHtml(analysisModelName)}</div>
-    <section class="panel analysis-picker paper-audit-picker"><div class="panel-heading"><div><h2>Paper consistency audit</h2><p>Compare every eligible pair in one paper with the direction reported by the rest of the corpus.</p></div></div><div class="analysis-form"><label class="filter">Paper<arena-picker><select data-analysis-paper><option value="${esc(selectedPaper.value)}">${esc(selectedPaper.label)}</option></select></arena-picker></label><button class="secondary confirm" data-action="analyze-paper">Audit paper</button></div></section>
-    <div id="paper-analysis-result" tabindex="-1">${paperResult}</div>`;
-  supplyPickerChoices("[data-analysis-model]", names);
-  supplyPickerChoices("[data-analysis-paper]", paperChoices);
+    <div class="analysis-mode-bar"><div class="outcome-buttons" role="group" aria-label="Analysis view">
+      <button type="button" class="secondary" data-analysis-view="model" aria-pressed="${!isAudit}">Model report</button>
+      <button type="button" class="secondary" data-analysis-view="paper" aria-pressed="${isAudit}">Paper audit</button>
+    </div><button class="secondary" data-action="copy-analysis-link" data-analysis-section="${isAudit ? "paper" : ""}">Copy link</button></div>
+    <h2 class="sr-only">${isAudit ? "Paper consistency audit" : "Model report"}</h2>
+    <div class="analysis-form"><label class="filter">Domain<arena-picker><select data-analysis-domain>${filterOptions("benchmarkDomain", ["Recommendation", "Search"], analysisDomain)}</select></arena-picker></label>
+      ${picker}</div></section>
+    ${result}`;
+  supplyPickerChoices(selector, choices);
 }
 function renderMethodology() {
   content.innerHTML = `<section class="panel prose">
@@ -1929,8 +2385,8 @@ function renderMethodology() {
     <p>${sourceLink(kdd.url, kdd.title)} · KDD 2026</p>
   </section>`;
 }
-function readRankingLink() {
-  const params = new URLSearchParams(location.hash.split("?")[1]);
+function readRankingLink(hash = location.hash) {
+  const params = new URLSearchParams(hash.split("?")[1]);
   const domain = params.get("benchmarkDomain");
   filters.benchmarkDomain = Object.hasOwn(domainExamples, domain) ? domain : "Recommendation";
   for (const field of ["task", "dataset", "preprocessing", "evalProtocol", "protocol", "metric", "population"]) {
@@ -1943,6 +2399,13 @@ function readRankingLink() {
   rankingQuery = params.get("q") || "";
   const page = Number(params.get("page"));
   rankingPage = Number.isSafeInteger(page) && page > 1 ? page - 1 : 0;
+  rankingSourceQuery = params.get("paperQuery") || "";
+  const sourcePage = Number(params.get("paperPage"));
+  rankingSourcePage = Number.isSafeInteger(sourcePage) && sourcePage > 1 ? sourcePage - 1 : 0;
+  comparisonSelection.clear();
+  for (const name of params.getAll("compare").map(value => modelName({model: value})).filter(Boolean).slice(0, 2)) {
+    comparisonSelection.add(name);
+  }
 }
 function rankingLink() {
   const params = new URLSearchParams(Object.entries(filters).filter(([, value]) => value));
@@ -1950,15 +2413,70 @@ function rankingLink() {
   if (rankingSort !== "conservative") params.set("sort", rankingSort);
   if (rankingQuery) params.set("q", rankingQuery);
   if (rankingPage > 0) params.set("page", rankingPage + 1);
+  if (rankingSourceQuery) params.set("paperQuery", rankingSourceQuery);
+  if (rankingSourcePage > 0) params.set("paperPage", rankingSourcePage + 1);
+  for (const name of comparisonSelection) params.append("compare", name);
   return "#rankings?" + params;
 }
 function writeRankingLink() {
   if (window.history?.replaceState) history.replaceState(null, "", rankingLink());
 }
+function viewFromHash(hash) {
+  const page = hash.slice(1).split("?")[0];
+  return Object.hasOwn(labels, page) ? page : "rankings";
+}
+
+function rememberedViewLink(view, domain = filters.benchmarkDomain) {
+  return lastViewLinks.get(domainViews.has(view) ? view + ":" + domain : view);
+}
+
+function restoreViewLinks() {
+  try {
+    const storage = window.sessionStorage;
+    if (!storage) return;
+    viewStorageKey = "recsearch-arena-view-links:v1:" + location.pathname + ":" + currentCorpusSignature();
+    const state = JSON.parse(storage.getItem(viewStorageKey) || "null");
+    if (!state || !Array.isArray(state.links)) return;
+    for (const entry of state.links) {
+      if (!Array.isArray(entry) || entry.length !== 2) continue;
+      const [key, hash] = entry;
+      if (typeof hash !== "string" || !hash.startsWith("#")) continue;
+      const view = hash.slice(1).split("?")[0];
+      if (!Object.hasOwn(labels, view)) continue;
+      const domain = new URLSearchParams(hash.split("?")[1]).get("benchmarkDomain");
+      if (domainViews.has(view) && !Object.hasOwn(domainExamples, domain)) continue;
+      if (key === (domainViews.has(view) ? view + ":" + domain : view)) lastViewLinks.set(key, hash);
+    }
+    const explicit = domainViews.has(viewFromHash(location.hash)) &&
+      Object.hasOwn(domainExamples, new URLSearchParams(location.hash.split("?")[1]).get("benchmarkDomain"));
+    if (!explicit && Object.hasOwn(domainExamples, state.domain)) selectDomain(state.domain);
+  } catch {
+    // The in-memory view links still work when browser storage is unavailable.
+  }
+}
+
+function persistViewLinks() {
+  if (!viewStorageKey) return;
+  try {
+    window.sessionStorage.setItem(viewStorageKey, JSON.stringify({domain: filters.benchmarkDomain, links: [...lastViewLinks]}));
+  } catch {
+    // Storage can be blocked or full. Navigation does not depend on it.
+  }
+}
+
+function rememberViewLink(view, hash = location.hash) {
+  const canonical = {rankings: rankingLink, graph: graphLink, analysis: analysisLink,
+    pairs: () => activePair ? new URL(pairShareUrl()).hash : hash};
+  const link = canonical[view]?.() || hash || "#" + view;
+  const domain = new URLSearchParams(link.split("?")[1]).get("benchmarkDomain");
+  if (domainViews.has(view) && !Object.hasOwn(domainExamples, domain)) return;
+  lastViewLinks.set(domainViews.has(view) ? view + ":" + domain : view, link);
+  persistViewLinks();
+}
+
 function render() {
   if (dialog.open) dialog.close();
-  const page = location.hash.slice(1).split("?")[0];
-  const view = Object.hasOwn(labels, page) ? page : "rankings";
+  const view = viewFromHash(location.hash);
   if (view === "graph" && location.hash.startsWith("#graph?")) readGraphLink();
   else if (["rankings", "pairs", "analysis"].includes(view)) {
     selectDomain(new URLSearchParams(location.hash.split("?")[1]).get("benchmarkDomain"));
@@ -1992,6 +2510,7 @@ dialog.addEventListener?.("close", () => {
   dialogRequest++;
   modelCard = null;
   returnToModel = null;
+  paperSelection = null;
 });
 const reviewLabels = {extracted: "Extracted", excluded: "Excluded", needs_review: "Needs review"};
 function reviewNote(item) {
@@ -2003,7 +2522,7 @@ function tableInventoryHtml(paper) {
     `<li>${sourceLink((t.pdfUrl || paper.pdfUrl) + "#page=" + t.page, t.table + " · p. " + t.page)} · ${esc(reviewLabels[t.decision])}${t.reason ? " · " + esc(t.reason) : ""}</li>`
   ).join("")}</ul></details>`;
 }
-function experimentBlock(paper, index, currentModel = "", expanded = false) {
+function experimentBlock(paper, index, currentModel = "", expanded = false, inSelection = null) {
   const experiment = experimentDimensions(paper.experiments[index], paper.id);
   const search = paperSearchText([experiment.dataset, experiment.reportedDataset, experiment.metric, experiment.table,
     experiment.task, experiment.evalProtocol, experiment.preprocessing, experiment.protocol, experiment.language,
@@ -2015,7 +2534,7 @@ function experimentBlock(paper, index, currentModel = "", expanded = false) {
     experiment.printedPage && "Printed p. " + experiment.printedPage,
   ].filter(Boolean).map(esc).join(" · ");
   return `<details class="evidence" data-experiment-index="${index}" data-experiment-paper="${esc(paper.id)}"
-    ${currentModel ? `data-experiment-model="${esc(currentModel)}"` : ""} data-experiment-search="${esc(search)}" ${expanded ? "open" : ""}><summary><strong>${esc(experiment.dataset)} · ${esc(experiment.metric)}</strong>
+    ${currentModel ? `data-experiment-model="${esc(currentModel)}"` : ""} data-experiment-search="${esc(search)}" ${inSelection === null ? "" : `data-in-selection="${inSelection}" ${inSelection ? "" : "hidden"}`} ${expanded ? "open" : ""}><summary><strong>${esc(experiment.dataset)} · ${esc(experiment.metric)}</strong>
       <span>${conditions}</span></summary>
     <div data-experiment-results>${expanded ? experimentTable(paper.experiments[index], currentModel, paper) : ""}</div></details>`;
 }
@@ -2052,22 +2571,44 @@ function experimentTable(experiment, currentModel, paper) {
   }).join("")}</tbody></table></div>`;
 }
 
-function paperBlockList(paper) {
+function paperBlockList(paper, selection = null) {
   const count = paper.experiments.length;
   if (!count) return '<p>No result blocks are available for this version.</p>';
+  const matching = selection?.indices.size ?? count;
+  const restrict = matching < count;
   return `<section aria-label="Result blocks">
-    ${count > 5 ? `<label class="filter">Filter result blocks<input id="paper-block-search" type="search" placeholder="Dataset, metric or table"></label>
-      <p class="dialog-meta" role="status" id="paper-block-count">${count} of ${count} blocks</p>` : ""}
-    ${paper.experiments.map((_, index) => experimentBlock(paper, index, "", count === 1)).join("")}
+    ${selection ? `<p class="dialog-meta">${esc(selection.label)} · ${matching} of ${count} blocks</p>` : ""}
+    ${restrict ? '<label class="paper-slice-toggle"><input type="checkbox" id="paper-slice-only" checked> Show only selected blocks</label>' : ""}
+    ${count > 5 || restrict ? `<label class="filter">Filter result blocks<input id="paper-block-search" type="search" placeholder="Dataset, metric or table"></label>
+      <p class="dialog-meta" role="status" id="paper-block-count">${matching} of ${count} blocks</p>` : ""}
+    ${paper.experiments.map((_, index) => {
+      const selected = selection ? selection.indices.has(index) : null;
+      return experimentBlock(paper, index, "", count === 1 || (matching === 1 && selected), selected);
+    }).join("")}
   </section>`;
 }
 
-async function showPaper(id, back = null) {
+function updatePaperBlockVisibility() {
+  const query = dialogBody.querySelector("#paper-block-search")?.value || "";
+  const words = paperSearchText(query).split(" ").filter(Boolean);
+  const onlySelected = dialogBody.querySelector("#paper-slice-only")?.checked;
+  const blocks = dialogBody.querySelectorAll("details[data-experiment-search]");
+  let visible = 0;
+  for (const block of blocks) {
+    block.hidden = (onlySelected && block.dataset.inSelection === "false") ||
+      !words.every(word => block.dataset.experimentSearch.includes(word));
+    if (!block.hidden) visible++;
+  }
+  dialogBody.querySelector("#paper-block-count").textContent = `${visible} of ${blocks.length} blocks`;
+}
+
+async function showPaper(id, back = null, selection = null) {
   const paper = published.find(item => item.id === id);
   if (!paper) return;
   const request = ++dialogRequest, route = location.hash;
   const sources = paperSources(paper);
   returnToModel = back;
+  paperSelection = selection;
   if (!back) modelCard = null;
   openDialog(paper.short, `${back ? '<button class="secondary" data-action="back-to-model">Back to model</button>' : ""}<p class="dialog-meta">${esc(paper.venue)} ${paper.year}${paper.track ? " · " + esc(paper.track) : ""} · ${sourceLink(sources.landingUrl, "Public landing page")} · ${sourceLink(sources.pdfUrl, "Public PDF")}</p><p><strong>${esc(paper.title)}</strong></p>
     ${paper.terraDraft ? '<p class="terra-source">Terra · Pending source review</p>' : ""}
@@ -2081,27 +2622,42 @@ async function showPaper(id, back = null) {
     ${paper.sourceVersion ? `<p>PDF version · ${esc(paper.sourceVersion)} (${esc(paper.sourceVersionBasis)})</p>` : ""}
     ${paper.pdfSha256 ? `<p>Reviewed PDF SHA-256 · <code>${esc(paper.pdfSha256)}</code></p>` : ""}
     ${tableInventoryHtml(paper)}
-    ${paperBlockList(paper)}`;
+    ${paperBlockList(paper, selection)}`;
 }
 
 const modelAppearancePageSize = 10;
 
-function buildModelCard(name, rankingScope = null) {
+function buildModelCard(name, rankingScope = null, scopeLabel = "this ranking") {
+  const rankingBySource = new Map();
+  if (rankingScope) {
+    for (const {source, experiment, index} of entries()) {
+      if (!matchesRankingScope(experiment, rankingScope) || !comparisonRows(source, experiment).has(name) || index < 0) continue;
+      if (!rankingBySource.has(source.id)) rankingBySource.set(source.id, []);
+      rankingBySource.get(source.id).push(index);
+    }
+  }
   const papers = modelAppearances(name).map(paper => {
     const experiments = [];
     paper.experiments.forEach((experiment, index) => {
       if (experiment.results.some(row => modelName(row) === name)) experiments.push(index);
     });
     const {landingUrl, pdfUrl} = paperSources(paper);
-    return {paper, experiments,
+    return {paper, experiments, rankingExperiments: rankingBySource.get(paper.id) || [],
       identifiers: [paper.id, landingUrl, pdfUrl].map(paperIdentifier).filter(Boolean),
       search: paperSearchText([paper.id, paper.short, paper.title].join(" "))};
   });
-  return {name, papers, opponents: commonOpponents(name, rankingScope), rankingScope, query: "", page: 0};
+  return {name, papers, opponents: commonOpponents(name, rankingScope), rankingScope,
+    onlyRanking: Boolean(rankingScope), scopeLabel, query: "", page: 0};
 }
 
-function renderModelCardPapers() {
-  const {query, papers} = modelCard;
+function modelCardPapers(card) {
+  return card.onlyRanking ? card.papers.filter(item => item.rankingExperiments.length)
+    .map(item => ({...item, experiments: item.rankingExperiments})) : card.papers;
+}
+
+function renderModelCardPapers(openTables = new Map()) {
+  const {query} = modelCard;
+  const papers = modelCardPapers(modelCard);
   const identifier = paperIdentifier(query);
   const words = paperSearchText(query).split(" ").filter(Boolean);
   const matched = papers.filter(item => identifier ? item.identifiers.includes(identifier) :
@@ -2116,11 +2672,15 @@ function renderModelCardPapers() {
     (pages > 1 ? `<div class="coverage-pages"><span>Page ${modelCard.page + 1} of ${pages}</span>
       <button class="secondary" data-model-card-page="-1" ${modelCard.page === 0 ? "disabled" : ""}>Previous</button>
       <button class="secondary" data-model-card-page="1" ${modelCard.page + 1 >= pages ? "disabled" : ""}>Next</button></div>` : "") +
-    (visible.length ? visible.map(({paper, experiments}) =>
-      `<section class="model-section"><button class="text-button model-name" data-paper="${esc(paper.id)}">${esc(paper.short)} · ${paper.year}</button>
+    (visible.length ? visible.map(({paper, experiments}) => {
+      const openBlocks = openTables.get(paper.id);
+      const tables = openBlocks ? experiments.map(index =>
+        experimentBlock(paper, index, modelCard.name, openBlocks.has(index))).join("") : "";
+      return `<section class="model-section"><button class="text-button model-name" data-paper="${esc(paper.id)}">${esc(paper.short)} · ${paper.year}</button>
         ${paper.title ? `<p>${esc(paper.title)}</p>` : ""}
-        <details class="evidence" data-model-paper="${esc(paper.id)}"><summary>Results (${experiments.length} ${experiments.length === 1 ? "block" : "blocks"})</summary><div data-model-tables></div></details>
-      </section>`).join("") : '<p class="empty">No papers match this search.</p>');
+        <details class="evidence" data-model-paper="${esc(paper.id)}" ${openBlocks ? "open" : ""}><summary>Results (${experiments.length} ${experiments.length === 1 ? "block" : "blocks"})</summary><div data-model-tables ${openBlocks ? 'data-loaded="true"' : ""}>${tables}</div></details>
+      </section>`;
+    }).join("") : '<p class="empty">No papers match this search.</p>');
 }
 
 function modelOpponentLinks({name, opponents, rankingScope}) {
@@ -2142,16 +2702,18 @@ function modelOpponentLinks({name, opponents, rankingScope}) {
 }
 
 function renderModelCard(restore = null) {
-  const {name, papers, query} = modelCard;
+  const {name, papers, query, rankingScope, onlyRanking, scopeLabel} = modelCard;
+  const rankedSources = papers.filter(item => item.rankingExperiments.length).length;
   const item = catalogByName.get(name);
   openDialog(name, `<p class="dialog-meta">${modelProvenance(name)}</p>
     ${item?.aliasNotes?.length ? `<p>Names in context: ${item.aliasNotes.map(esc).join(" · ")}</p>` : ""}
     ${item?.aliases.length ? `<p>Registered aliases: ${item.aliases.map(esc).join(", ")}</p>` : ""}
     ${modelOpponentLinks(modelCard)}
     <h3>Benchmark appearances (${papers.length})</h3>
+    ${rankingScope ? `<label class="paper-slice-toggle"><input type="checkbox" id="model-ranking-only" ${onlyRanking ? "checked" : ""}> Only evidence in ${esc(scopeLabel)} (${rankedSources} of ${papers.length} source records)</label>` : ""}
     <label class="filter search">Filter papers<input id="model-paper-search" type="search" placeholder="Title, DOI or arXiv ID" value="${esc(query)}"></label>
     <p id="model-card-count" class="dialog-meta" role="status"></p><div id="model-card-papers"></div>`);
-  renderModelCardPapers();
+  renderModelCardPapers(restore?.openTables);
   if (restore) {
     dialog.scrollTop = restore.scrollTop;
     [...dialogBody.querySelectorAll("button[data-paper]")].find(button => button.dataset.paper === restore.id)
@@ -2159,10 +2721,10 @@ function renderModelCard(restore = null) {
   }
 }
 
-function showModel(name, rankingScope = null) {
+function showModel(name, rankingScope = null, scopeLabel) {
   dialogRequest++;
   returnToModel = null;
-  modelCard = buildModelCard(name, rankingScope);
+  modelCard = buildModelCard(name, rankingScope, scopeLabel);
   renderModelCard();
 }
 
@@ -2180,8 +2742,8 @@ document.addEventListener("toggle", async event => {
   if (!modelCard || !details.matches("details[data-model-paper]")) return;
   const target = details.querySelector("[data-model-tables]");
   if (target.dataset.loaded) return;
-  const {name, papers} = modelCard;
-  const item = papers.find(candidate => candidate.paper.id === details.dataset.modelPaper);
+  const {name} = modelCard;
+  const item = modelCardPapers(modelCard).find(candidate => candidate.paper.id === details.dataset.modelPaper);
   if (!item) return;
   target.dataset.loaded = "true";
   target.textContent = "Loading tables…";
@@ -2197,8 +2759,9 @@ function download(fileName, data) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 document.addEventListener("change", event => {
-  if (event.target.matches("[data-audit-assessment]")) {
-    auditTable.assessment = event.target.value;
+  if (event.target.matches("[data-audit-assessment], [data-audit-same-assessment]")) {
+    const key = event.target.hasAttribute("data-audit-same-assessment") ? "sameAssessment" : "assessment";
+    auditTable[key] = event.target.value;
     auditTable.page = 0;
     updatePaperAuditPage();
     return;
@@ -2219,15 +2782,16 @@ document.addEventListener("change", event => {
     return;
   }
   if (event.target.matches("[data-pair-select], [data-pair-filter]")) {
-    const feedback = content.querySelector("#pair-feedback");
-    const changed = [...content.querySelectorAll("[data-pair-select], [data-pair-filter]")].some(input =>
-      input.value !== (input.dataset.pairSelect ? activePair[input.dataset.pairSelect] : activePair.scope[input.dataset.pairFilter] || ""));
-    feedback.hidden = !changed;
-    feedback.textContent = "Choose Compare to update the results and exports below.";
+    updatePairDraft();
     return;
   }
   if (event.target.matches("[data-analysis-domain]")) {
+    const section = analysisSection;
+    rememberViewLink("analysis");
+    const saved = rememberedViewLink("analysis", event.target.value);
     selectDomain(event.target.value);
+    if (saved) readAnalysisLink(saved);
+    analysisSection = section;
     modelAnalysisMemo.clear();
     paperAuditMemo.clear();
     renderAnalysis(true);
@@ -2247,10 +2811,15 @@ document.addEventListener("change", event => {
   if (graphControl) {
     const focusedSlider = graphControl === "papers" && event.target === document.activeElement;
     if (graphControl === "mode") graphMode = event.target.value;
-    if (graphControl === "domain") selectDomain(event.target.value);
+    if (graphControl === "domain") {
+      rememberViewLink("graph");
+      const saved = rememberedViewLink("graph", event.target.value);
+      selectDomain(event.target.value);
+      if (saved) readGraphLink(saved);
+    }
     if (graphControl === "limit") graphNodeLimit = Number(event.target.value);
     if (graphControl === "papers") graphMinimumPapers = Number(event.target.value);
-    if (graphControl === "focus") graphFocus = event.target.value;
+    if (graphControl === "focus") setGraphFocus(event.target.value);
     renderGraph();
     const control = content.querySelector(`[data-graph-control="${graphControl}"]`);
     if (focusedSlider) control?.focus({preventScroll:true});
@@ -2272,21 +2841,46 @@ document.addEventListener("change", event => {
   });
   filters[key] = event.target.value;
   rankingPage = 0;
+  rankingSourcePage = 0;
   renderRankings();
   writeRankingLink();
   content.querySelector(`[data-filter="${key}"]`)?.closest("arena-picker")?.querySelector("input")?.focus();
 });
 document.addEventListener("input", event => {
+  if (event.target.id === "graph-opponent-search") {
+    graphOpponentQuery = event.target.value;
+    updateGraphConnections();
+    writeGraphLink();
+    return;
+  }
+  if (event.target.id === "ranking-source-search") {
+    rankingSourceQuery = event.target.value;
+    rankingSourcePage = 0;
+    updateRankingSources();
+    return;
+  }
   if (event.target.id === "ranking-model-search") {
     rankingQuery = event.target.value;
     rankingPage = 0;
     updateRankingRows();
     return;
   }
+  if (event.target.id === "analysis-opponent-search") {
+    modelReportTable.query = event.target.value;
+    modelReportTable.page = 0;
+    updateModelReportPage();
+    return;
+  }
   if (event.target.id === "audit-pair-search") {
     auditTable.query = event.target.value;
     auditTable.page = 0;
     updatePaperAuditPage();
+    return;
+  }
+  if (event.target.id === "pair-paper-search" && activePair) {
+    activePair.paperQuery = event.target.value;
+    activePair.paperPage = 0;
+    updatePairPaperSummary();
     return;
   }
   if (event.target.id === "pair-evidence-search" && activePair) {
@@ -2301,15 +2895,14 @@ document.addEventListener("input", event => {
   if (event.target.matches("[data-min-papers]")) {
     content.querySelector('[data-threshold-number="rank"]').value = event.target.value;
   }
-  if (event.target.id === "paper-block-search") {
-    const words = paperSearchText(event.target.value).split(" ").filter(Boolean);
-    const blocks = dialogBody.querySelectorAll("details[data-experiment-search]");
-    let visible = 0;
-    for (const block of blocks) {
-      block.hidden = !words.every(word => block.dataset.experimentSearch.includes(word));
-      if (!block.hidden) visible++;
-    }
-    dialogBody.querySelector("#paper-block-count").textContent = `${visible} of ${blocks.length} blocks`;
+  if (event.target.id === "paper-block-search" || event.target.id === "paper-slice-only") {
+    updatePaperBlockVisibility();
+    return;
+  }
+  if (event.target.id === "model-ranking-only" && modelCard) {
+    modelCard.onlyRanking = event.target.checked;
+    modelCard.page = 0;
+    renderModelCardPapers();
     return;
   }
   if (event.target.id === "model-paper-search" && modelCard) {
@@ -2323,8 +2916,13 @@ document.addEventListener("input", event => {
     renderModelResults();
   }
 });
-function focusGraphModel(name, keepKeyboardFocus = false) {
+function setGraphFocus(name) {
+  if (graphFocus !== name) graphOpponentQuery = "";
   graphFocus = name;
+}
+
+function focusGraphModel(name, keepKeyboardFocus = false) {
+  setGraphFocus(name);
   renderGraph();
   if (keepKeyboardFocus) {
     const nodes = [...content.querySelectorAll(".graph-node")];
@@ -2343,10 +2941,23 @@ document.addEventListener("click", event => {
   const tab = event.target.closest("[data-ranking-domain]");
   if (tab) {
     if (tab.dataset.rankingDomain === filters.benchmarkDomain) return;
+    rememberViewLink("rankings");
+    const saved = rememberedViewLink("rankings", tab.dataset.rankingDomain);
     selectDomain(tab.dataset.rankingDomain);
+    if (saved) readRankingLink(saved);
     writeRankingLink();
     renderRankings();
     content.querySelector('[data-ranking-domain][aria-pressed=true]')?.focus({preventScroll:true});
+    return;
+  }
+  const analysisTab = event.target.closest("[data-analysis-view]");
+  if (analysisTab) {
+    const section = analysisTab.dataset.analysisView === "paper" ? "paper" : "";
+    if (section !== analysisSection) {
+      analysisSection = section;
+      renderAnalysis(true);
+      content.querySelector('[data-analysis-view][aria-pressed="true"]')?.focus({preventScroll:true});
+    }
     return;
   }
   const graphNode = event.target.closest("[data-graph-model]");
@@ -2365,6 +2976,21 @@ document.addEventListener("click", event => {
     (content.querySelector("[data-remove-model]") || content.querySelector("#ranking-model-search")).focus({preventScroll:true});
     return;
   }
+  if (button.dataset.analysisOpponentMode) {
+    modelReportTable.mode = button.dataset.analysisOpponentMode === "all" ? "" : button.dataset.analysisOpponentMode;
+    modelReportTable.page = 0;
+    updateModelReportPage();
+    return;
+  }
+  if (button.dataset.analysisOpponentPage) {
+    const direction = button.dataset.analysisOpponentPage;
+    modelReportTable.page += Number(direction);
+    updateModelReportPage();
+    const next = content.querySelector(`[data-analysis-opponent-page="${direction}"]:not(:disabled)`)
+      || content.querySelector("[data-analysis-opponent-page]:not(:disabled)");
+    next?.focus({preventScroll:true});
+    return;
+  }
   if (button.dataset.auditPage && analysisPaperId) {
     const direction = button.dataset.auditPage;
     auditTable.page += Number(direction);
@@ -2372,6 +2998,30 @@ document.addEventListener("click", event => {
     const next = content.querySelector(`[data-audit-page="${direction}"]:not(:disabled)`)
       || content.querySelector("[data-audit-page]:not(:disabled)");
     next?.focus({preventScroll: true});
+    return;
+  }
+  if (button.dataset.pairPaperOutcome && activePair) {
+    activePair.paperOutcome = button.dataset.pairPaperOutcome === "all" ? "" : button.dataset.pairPaperOutcome;
+    activePair.paperPage = 0;
+    updatePairPaperSummary();
+    return;
+  }
+  if (button.dataset.pairPaperPage && activePair) {
+    const direction = button.dataset.pairPaperPage;
+    activePair.paperPage += Number(direction);
+    updatePairPaperSummary();
+    const next = content.querySelector(`[data-pair-paper-page="${direction}"]:not(:disabled)`)
+      || content.querySelector("[data-pair-paper-page]:not(:disabled)");
+    next?.focus({preventScroll: true});
+    return;
+  }
+  if (button.dataset.pairPaperEvidence && activePair) {
+    activePair.evidenceQuery = button.dataset.pairPaperEvidence;
+    activePair.evidencePage = 0;
+    const search = content.querySelector("#pair-evidence-search");
+    if (search) search.value = activePair.evidenceQuery;
+    updatePairEvidence();
+    focusSectionHeading("#evidence-heading");
     return;
   }
   if (button.dataset.pairEvidencePage && activePair) {
@@ -2384,7 +3034,7 @@ document.addEventListener("click", event => {
     return;
   }
   if (button.dataset.retryPaper) {
-    showPaper(button.dataset.retryPaper, returnToModel);
+    showPaper(button.dataset.retryPaper, returnToModel, paperSelection);
     return;
   }
   if (button.dataset.modelCardPage && modelCard) {
@@ -2402,6 +3052,15 @@ document.addEventListener("click", event => {
     renderModelResults();
     const next = content.querySelector(`[data-model-page="${direction}"]:not(:disabled)`)
       || content.querySelector("[data-model-page]:not(:disabled)");
+    next?.focus({preventScroll: true});
+    return;
+  }
+  if (button.dataset.rankingSourcePage) {
+    const direction = button.dataset.rankingSourcePage;
+    rankingSourcePage += Number(direction);
+    updateRankingSources();
+    const next = content.querySelector(`[data-ranking-source-page="${direction}"]:not(:disabled)`)
+      || content.querySelector("[data-ranking-source-page]:not(:disabled)");
     next?.focus({preventScroll: true});
     return;
   }
@@ -2433,19 +3092,46 @@ document.addEventListener("click", event => {
   if (action === "copy-ranking-link") {
     copyOrShow(button, new URL(rankingLink(), location.href).href, "ranking link", "Link copied");
   }
-  if (model) showModel(model, button.closest("#ranking-results") ? {...filters} : null);
-  if (paper) showPaper(paper, modelCard && button.closest("#model-card-papers") ?
-    {id: paper, scrollTop: dialog.scrollTop} : null);
+  if (model) {
+    const inAnalysis = button.closest("#model-analysis-result");
+    const scope = button.closest("#ranking-results") ? {...filters} : inAnalysis ? {benchmarkDomain: analysisDomain} : null;
+    showModel(model, scope, inAnalysis ? "this analysis domain" : "this ranking");
+  }
+  if (paper) {
+    const fromModel = modelCard && button.closest("#model-card-papers");
+    const openTables = fromModel ? new Map(
+      [...fromModel.querySelectorAll("details[data-model-paper][open]")].map(details => [
+        details.dataset.modelPaper,
+        new Set([...details.querySelectorAll("details[data-experiment-index][open]")]
+          .map(block => Number(block.dataset.experimentIndex))),
+      ])
+    ) : null;
+    let selection = null;
+    if (button.closest("#ranking-source-results")) {
+      const record = rankingSourceRows.find(row => row.source.id === paper);
+      if (record && record.indices.size === record.blocks) selection = {indices: record.indices, label: "Blocks contributing to this ranking view"};
+    } else if (button.hasAttribute("data-paper-block")) {
+      selection = {indices: new Set([Number(button.dataset.paperBlock)]), label: "Selected comparison block"};
+    } else if (fromModel && modelCard.onlyRanking) {
+      const item = modelCardPapers(modelCard).find(candidate => candidate.paper.id === paper);
+      if (item) selection = {indices: new Set(item.experiments), label: modelCard.name + " · Blocks contributing to " + modelCard.scopeLabel};
+    }
+    showPaper(paper, openTables ? {id: paper, scrollTop: dialog.scrollTop, openTables} : null, selection);
+  }
   if (action === "back-to-model" && modelCard && returnToModel) {
     const restore = returnToModel;
     returnToModel = null;
     renderModelCard(restore);
   }
   if (action === "close") dialog.close();
-  if (action === "retry-graph") renderGraph();
+  if (action === "retry-graph") renderGraph().then(() => {
+    if (location.hash.split("?")[0] !== "#graph" || document.activeElement !== document.body) return;
+    content.querySelector('[data-action="retry-graph"], .graph-controls arena-picker input')?.focus({preventScroll:true});
+  });
   if (action === "copy-graph-link") {
     copyOrShow(button, new URL(graphLink(), location.href).href, "graph link", "Link copied");
   }
+  if (action === "view-graph-connections") focusSectionHeading("#graph-connections-title");
   if (action === "clear-graph-focus") {
     focusGraphModel("");
     const input = content.querySelector('[data-graph-control="focus"]')?.closest("arena-picker")?.querySelector("input");
@@ -2460,7 +3146,11 @@ document.addEventListener("click", event => {
   if (action === "analyze-model") {
     analysisSection = "";
     const name = content.querySelector("[data-analysis-model]").value;
-    if (name) { analysisModelName = name; renderAnalysis(true); }
+    if (name) {
+      if (name !== analysisModelName) resetModelReportTable();
+      analysisModelName = name;
+      renderAnalysis(true);
+    }
     else content.querySelector("#model-analysis-result").innerHTML = '<div class="panel empty">Choose a model to analyze.</div>';
     content.querySelector("#model-analysis-result").focus();
   }
@@ -2468,7 +3158,7 @@ document.addEventListener("click", event => {
     const id = content.querySelector("[data-analysis-paper]").value;
     if (id !== analysisPaperId) resetAuditTable();
     analysisPaperId = id;
-    analysisSection = id ? "paper" : "";
+    analysisSection = "paper";
     renderAnalysis(true);
     content.querySelector("#paper-analysis-result").focus();
   }
@@ -2479,47 +3169,37 @@ document.addEventListener("click", event => {
     minimumPapers = 1;
     rankingQuery = "";
     rankingPage = 0;
+    rankingSourceQuery = "";
+    rankingSourcePage = 0;
     renderRankings();
     writeRankingLink();
     content.querySelector('[data-action="reset"]').focus();
   }
   if (action === "export") loadPaperDetails().then(() => download("recsearch-arena-corpus.json", {papers: published.map(paper => ({...paper, ...paperSources(paper), experiments: paper.experiments.map(experiment => ({...experimentDimensions(experiment, paper.id), sourceTableUrl: sourceTableUrl(paper, experiment)}))})), models: catalog}));
   if (action === "find-pair-evidence") content.querySelector("#pair-evidence-search")?.focus();
-  if (action === "view-pair-evidence") {
-    const heading = content.querySelector("#evidence-heading");
-    heading.focus({preventScroll:true});
-    heading.scrollIntoView({block:"start"});
+  if (action === "view-pair-evidence") focusSectionHeading("#evidence-heading");
+  if (action === "view-paper-outcomes") focusSectionHeading("#paper-outcomes-heading");
+  if (action === "discard-pair-draft" && activePair) {
+    renderPairs();
+    content.querySelector('[data-action="open-pair"]')?.focus({preventScroll:true});
   }
-  if (action === "clear-pair-filters" && activePair) {
-    const {left, right, scope, evidenceQuery} = activePair;
-    applyPairLink(pairUrl(left, right, {benchmarkDomain: scope.benchmarkDomain, evidence: evidenceQuery, excludeWork: scope.excludeWork}));
-  }
-  if (action === "open-pair") {
-    const left = content.querySelector('[data-pair-select="left"]').value;
-    const rightInput = content.querySelector('[data-pair-select="right"]');
-    const right = rightInput.value;
-    if (left === right) {
-      const feedback = content.querySelector("#pair-feedback");
-      feedback.hidden = false;
-      feedback.textContent = "Choose two different models to compare.";
-      rightInput.closest("arena-picker").querySelector("input").focus();
-      return;
-    }
-    const scope = Object.fromEntries([...content.querySelectorAll("[data-pair-filter]")].map(select => [select.dataset.pairFilter, select.value]));
-    if (content.querySelector(".recall-ranges[open]")) scope.ranges = "1";
-    if (activePair?.scope.excludeWork) scope.excludeWork = activePair.scope.excludeWork;
-    if (left === activePair?.left && right === activePair.right) scope.evidence = activePair.evidenceQuery;
-    applyPairLink(pairUrl(left, right, scope));
-  }
-  if ((action === "export-pair" || action === "export-recall") && activePair) {
+  if (action === "swap-pair" && activePair) swapPairModels();
+  if ((action === "clear-pair-filters" || action === "open-pair") && activePair) submitPairDraft(action === "clear-pair-filters");
+  if ((action === "export-pair" || action === "export-evidence" || action === "export-recall") && activePair && !activePair.pending) {
     const ranges = action === "export-recall";
+    const matching = action === "export-evidence";
+    const pair = matching ? pairEvidenceExport(activePair) : activePair;
+    const suffix = ranges ? "-ranks" : matching ? "-matching-evidence" : "";
     const link = document.createElement("a");
-    link.href = URL.createObjectURL(new Blob([ranges ? recallCsv(activePair) : pairCsv(activePair)], {type: "text/csv"}));
-    link.download = `${activePair.left}-vs-${activePair.right}${ranges ? "-ranks" : ""}.csv`.replaceAll(/[^a-z0-9.-]+/gi, "-"); link.click();
+    link.href = URL.createObjectURL(new Blob([ranges ? recallCsv(pair) : pairCsv(pair)], {type: "text/csv"}));
+    link.download = `${pair.left}-vs-${pair.right}${suffix}.csv`.replaceAll(/[^a-z0-9.-]+/gi, "-"); link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
   }
-  if (action === "copy-latex" && activePair) copyOrShow(button, pairLatex(activePair), "LaTeX table", "LaTeX copied");
-  if (action === "copy-pair-link" && activePair) copyOrShow(button, pairShareUrl(), "comparison link", "Link copied");
+  if ((action === "copy-latex" || action === "copy-evidence-latex") && activePair && !activePair.pending) {
+    const pair = action === "copy-evidence-latex" ? pairEvidenceExport(activePair) : activePair;
+    copyOrShow(button, pairLatex(pair), "LaTeX table", "LaTeX copied");
+  }
+  if (action === "copy-pair-link" && activePair && !activePair.pending) copyOrShow(button, pairShareUrl(), "comparison link", "Link copied");
 });
 function loadTerraAsset(file) {
   return new Promise((resolve, reject) => {
@@ -2531,7 +3211,27 @@ function loadTerraAsset(file) {
   });
 }
 
+function focusSectionHeading(selector) {
+  const heading = content.querySelector(selector);
+  if (!heading) return false;
+  heading.focus({preventScroll:true});
+  heading.scrollIntoView({block:"start"});
+  return true;
+}
+
+function focusLinkedEvidence(previousHash = "") {
+  if (location.hash.split("?")[0] !== "#pairs") return false;
+  const query = new URLSearchParams(location.hash.split("?")[1]);
+  const previous = new URLSearchParams(previousHash.split("?")[1]);
+  const search = query.get("evidence");
+  const page = Number(query.get("evidencePage"));
+  const changedSearch = search?.trim() && search !== previous.get("evidence");
+  const changedPage = Number.isSafeInteger(page) && page > 1 && page !== Number(previous.get("evidencePage"));
+  return Boolean(changedSearch || changedPage) && focusSectionHeading("#evidence-heading");
+}
+
 function startArena() {
+  restoreViewLinks();
   let headingTarget = null;
   const focusHeading = () => {
     document.querySelector("#page-title").focus({preventScroll:true});
@@ -2541,19 +3241,33 @@ function startArena() {
     if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     const link = event.target.closest('nav a[href^="#"], footer a[href^="#"], .brand[href^="#"]');
     if (!link) return;
-    if (link.hash === location.hash) focusHeading();
-    else headingTarget = link.hash;
+    const targetView = viewFromHash(link.hash);
+    const target = link.hash.includes("?") ? link.hash : rememberedViewLink(targetView) || link.hash;
+    event.preventDefault();
+    if ((!link.hash.includes("?") && targetView === viewFromHash(location.hash)) || target === location.hash) {
+      focusHeading();
+      return;
+    }
+    headingTarget = target;
+    location.hash = target;
   });
   window.addEventListener("hashchange", event => {
+    const previous = new URL(event.oldURL).hash;
+    rememberViewLink(viewFromHash(previous), previous);
     const focusView = headingTarget === location.hash;
     headingTarget = null;
     render();
+    persistViewLinks();
     if (focusView) focusHeading();
-    else if (location.hash.startsWith("#pairs") && !new URL(event.oldURL).hash.startsWith("#pairs")) {
-      window.scrollTo(0, 0);
+    else if (location.hash.split("?")[0] === "#pairs") {
+      const entering = previous.split("?")[0] !== "#pairs";
+      if (!focusLinkedEvidence(entering ? "" : previous) && entering) window.scrollTo(0, 0);
     }
   });
+  window.addEventListener("pagehide", () => rememberViewLink(viewFromHash(location.hash)));
   render();
+  persistViewLinks();
+  focusLinkedEvidence();
 }
 
 if (document.documentElement?.hasAttribute("data-terra-default")) {

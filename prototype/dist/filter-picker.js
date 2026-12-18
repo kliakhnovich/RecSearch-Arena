@@ -1,7 +1,6 @@
 // The native select owns the committed value. Searching only changes the list of choices.
 const pickerPageSize = 60;
 let pickerSequence = 0;
-const searchText = value => String(value).normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().trim();
 
 class ArenaPicker extends HTMLElement {
   connectedCallback() {
@@ -34,10 +33,16 @@ class ArenaPicker extends HTMLElement {
       // Typing an unambiguous choice and tabbing out or clicking Compare also applies it.
       if (this.popup && this.query && this.autoChoice >= 0) this.commit(this.autoChoice);
       else this.close();
+      this.input.scrollLeft = 0;
     });
   }
   disconnectedCallback() { this.close(); }
-  sync() { this.input.value = this.selectControl.selectedOptions[0]?.textContent.trim() || ""; }
+  sync() {
+    const option = this.selectControl.selectedOptions[0];
+    const label = option?.textContent.trim() || "";
+    this.input.value = option?.dataset.display || label;
+    this.input.title = label;
+  }
 
   setChoices(options) {
     this.options = options;
@@ -50,18 +55,25 @@ class ArenaPicker extends HTMLElement {
     const options = this.options ?? Array.from(this.selectControl.options, option => ({
       value: option.value,
       label: option.textContent.trim(),
+      display: option.dataset.display,
       group: option.parentElement.tagName === "OPTGROUP" ? option.parentElement.label : "",
     }));
     return options.map(option => {
-      const {value, label = value, group = ""} = typeof option === "string" ? {value: option} : option;
-      const valueKey = searchText(value), labelKey = searchText(label);
-      const keys = [valueKey, labelKey, ...Array.from(filterAliases(key, value), searchText)];
-      return {value, label, group, valueKey, labelKey, keys, searchable: [searchText(group), ...keys].join(" ")};
+      const {value, label = value, display = label, group = "", aliases = []} = typeof option === "string" ? {value: option} : option;
+      const valueKey = normalizeSearchText(value), labelKey = normalizeSearchText(label), displayKey = normalizeSearchText(display);
+      const keys = [valueKey, labelKey, displayKey, ...aliases.map(normalizeSearchText), ...Array.from(filterAliases(key, value), normalizeSearchText)];
+      const searchable = [normalizeSearchText(group), ...keys].join(" ");
+      return {value, label, display, group, valueKey, labelKey, displayKey, keys, searchable,
+        separated: separatedSearchText(searchable), compactKeys: keys.map(compactSearchText)};
     });
   }
 
   open(query = "") {
     this.choices ||= this.searchChoices();
+    // Keep the popup wide enough for long labels even when the filter itself is small.
+    this.preferredWidth = Math.min(520, this.choices.reduce((width, choice) =>
+      Math.max(width, 36 + 8 * Math.max(choice.label.length, choice.group.length)), 0));
+    this.input.removeAttribute("title");
     this.popup = document.createElement("div");
     this.popup.className = "picker-list";
     this.popup.innerHTML = `<div class="picker-options" role="listbox"></div>
@@ -94,22 +106,41 @@ class ArenaPicker extends HTMLElement {
   }
   position() {
     const rect = this.input.getBoundingClientRect();
+    const width = Math.min(window.innerWidth - 8, Math.max(rect.width, this.preferredWidth));
     const below = window.innerHeight - rect.bottom - 8;
     const above = below < 160 && rect.top > below;
     Object.assign(this.popup.style, {
-      left: Math.max(4, Math.min(rect.left, window.innerWidth - rect.width - 4)) + "px",
-      width: rect.width + "px", maxHeight: Math.max(40, Math.min(320, above ? rect.top - 8 : below)) + "px",
+      left: Math.max(4, Math.min(rect.left, window.innerWidth - width - 4)) + "px",
+      width: width + "px", maxHeight: Math.max(40, Math.min(320, above ? rect.top - 8 : below)) + "px",
       top: above ? "auto" : rect.bottom + 3 + "px", bottom: above ? window.innerHeight - rect.top + 3 + "px" : "auto",
     });
   }
   filter(query) {
-    const key = this.query = searchText(query), words = key.split(/\s+/).filter(Boolean);
-    this.matches = key ? this.choices.filter(choice => words.every(word => choice.searchable.includes(word))) : this.choices;
+    const identifier = this.selectControl.hasAttribute("data-analysis-paper") && paperIdentifier(query);
+    const key = this.query = normalizeSearchText(identifier || query);
+    const words = key.split(/\s+/).filter(Boolean);
+    const separated = separatedSearchText(key).split(" ").filter(Boolean);
+    const compact = compactSearchText(key);
+    const data = this.selectControl.dataset;
+    const metric = data.filter === "metric" || data.pairFilter === "metric";
+    const cutoff = metric && /\p{L}/u.test(compact) && /\d$/.test(compact);
+
+    this.matches = !key ? this.choices : this.choices.filter(choice => {
+      if (identifier) return choice.keys.includes(key);
+      if (cutoff) return choice.compactKeys.some(label => label.split(compact).slice(1).some(suffix => !/^\d/.test(suffix)));
+      return words.every(word => choice.searchable.includes(word)) ||
+        (separated.length && separated.every(word => choice.separated.includes(word))) ||
+        (compact && choice.compactKeys.some(label => label.includes(compact)));
+    });
     // A reported alias can designate several editions. Only an unambiguous
     // alias or a single match should commit automatically on blur.
-    const canonical = key ? this.matches.findIndex(choice => choice.valueKey === key || choice.labelKey === key) : -1;
+    const canonical = key ? this.matches.findIndex(choice => choice.valueKey === key || choice.labelKey === key || choice.displayKey === key) : -1;
     const exact = key && canonical < 0 ? this.matches.filter(choice => choice.keys.includes(key)) : [];
-    this.autoChoice = canonical >= 0 ? canonical : exact.length === 1 ? this.matches.indexOf(exact[0]) : this.matches.length === 1 ? 0 : -1;
+    const spellings = compact && !identifier && canonical < 0 && !exact.length ?
+      this.matches.filter(choice => choice.compactKeys.includes(compact)) : [];
+    const unambiguous = exact.length ? exact : spellings;
+    this.autoChoice = canonical >= 0 ? canonical : unambiguous.length === 1 ? this.matches.indexOf(unambiguous[0]) :
+      this.matches.length === 1 ? 0 : -1;
     const index = key ? this.autoChoice : this.matches.findIndex(choice => choice.value === this.selectControl.value);
     this.start = -1;
     this.highlight(Math.max(0, index));
@@ -202,8 +233,11 @@ class ArenaPicker extends HTMLElement {
   commit(index) {
     const choice = this.matches[index];
     const changed = choice.value !== this.selectControl.value;
-    if (changed && this.options) this.selectControl.replaceChildren(new Option(choice.label, choice.value, true, true));
-    else this.selectControl.value = choice.value;
+    if (changed && this.options) {
+      const option = new Option(choice.label, choice.value, true, true);
+      if (choice.display !== choice.label) option.dataset.display = choice.display;
+      this.selectControl.replaceChildren(option);
+    } else this.selectControl.value = choice.value;
     this.close();
     this.input.select();
     if (changed) this.selectControl.dispatchEvent(new Event("change", {bubbles: true}));

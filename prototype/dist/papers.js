@@ -3,11 +3,14 @@ const coverageLabels = {
   no_eligible_results: "No eligible results", needs_review: "Needs review", version_review: "Check versions",
   partial_review: "Extracted with open reviews",
 };
-const coverageFilters = {query: "", venue: "", year: "", status: "", collection: ""};
+const coverageRankingLabels = {ranked: "In ranking", Search: "Search", Recommendation: "Recommendation", not_ranked: "Not in ranking"};
+const coverageFilters = {query: "", venue: "", year: "", status: "", ranking: "", collection: ""};
+const coverageFacetTitles = {venue:"Source", year:"Year", status:"Status", ranking:"Ranking", collection:"Collection"};
 const workPageSize = 40;
 let coveragePage = 0;
 let coverageRows;
 let coverageLoading;
+let coverageLoadAttempt = 0;
 let filteredWorks = [];
 
 function workStatus(work) {
@@ -44,27 +47,79 @@ function paperIdentifier(value) {
 
 function prepareCoverage() {
   const library = new Set(published.map(p => p.id));
-  const ranked = new Set(entries().filter(({source, experiment}) =>
-    comparisonRows(source, experiment).size >= 2
-  ).map(({source}) => source.id));
+  const rankingBySource = new Map();
+  for (const {paper, source, experiment} of entries()) {
+    if (!rankingBySource.has(source.id)) rankingBySource.set(source.id, new Map());
+    rankingBySource.get(source.id).set(experiment.benchmarkDomain, paper.id);
+  }
   return window.paperWorkIndex.map(work => {
     const versions = work.versions.map(v => {
       const terraDraft = terraEvidenceDigest && v.status === "queued" ? globalThis.terraEvidence?.coverage[v.id] : null;
+      const rankingTargets = [...(rankingBySource.get(v.libraryId || v.id) || [])]
+        .map(([domain, paper]) => ({domain, paper}));
       return {...v, ...(terraDraft ? {status: "needs_review", terraDraft} : {}),
-        library: library.has(v.libraryId || v.id)};
+        library: library.has(v.libraryId || v.id), rankingTargets};
     });
+    const rankingDomains = [...new Set(versions.flatMap(v => v.rankingTargets.map(target => target.domain)))].sort();
     return {...work, versions, title: versions[0].title, status: workStatus({...work, versions}),
-      ranked: versions.some(v => ranked.has(v.libraryId || v.id)),
-      terraRanked: versions.some(v => v.terraDraft && ranked.has(v.libraryId || v.id)),
+      ranked: rankingDomains.length > 0, rankingDomains,
+      terraRanked: versions.some(v => v.terraDraft && v.rankingTargets.length),
       identifiers: new Set([work.id, ...versions.flatMap(v => [v.id, v.url])].map(paperIdentifier).filter(Boolean)),
       searchTitle: paperSearchText(versions[0].title),
       search: paperSearchText([work.id, ...versions.flatMap(v => [v.id, v.title, v.url])].join(" "))};
   }).sort((a, b) => a.title.localeCompare(b.title) || a.id.localeCompare(b.id));
 }
 
-function coverageSelect(key, label, options) {
-  return `<label class="filter">${label}<arena-picker><select aria-label="${esc(label)}" data-coverage="${key}"><option value="">All</option>${options.map(([id, name]) =>
-    `<option value="${esc(id)}" ${coverageFilters[key] === id ? "selected" : ""}>${esc(name)}</option>`).join("")}</select></arena-picker></label>`;
+function coverageSelect(key, label) {
+  return `<label class="filter">${label}<arena-picker><select aria-label="${label}" data-coverage="${key}"><option value="">All</option></select></arena-picker></label>`;
+}
+
+function matchesCoverageVersion(version, omitted) {
+  return (omitted === "venue" || !coverageFilters.venue || version.venue === coverageFilters.venue) &&
+    (omitted === "year" || !coverageFilters.year || String(version.year) === coverageFilters.year) &&
+    (omitted === "collection" || !coverageFilters.collection || version.matchedBy?.length > 0);
+}
+
+function matchesCoverageRanking(work) {
+  const value = coverageFilters.ranking;
+  if (!value) return true;
+  if (value === "ranked") return work.ranked;
+  if (value === "not_ranked") return !work.ranked;
+  return work.rankingDomains.includes(value);
+}
+
+function coverageFacet(works, key) {
+  const counts = new Map();
+  for (const work of works) {
+    if (key !== "status" && coverageFilters.status && work.status !== coverageFilters.status) continue;
+    if (key !== "ranking" && !matchesCoverageRanking(work)) continue;
+    const versions = work.versions.filter(version => matchesCoverageVersion(version, key));
+    if (!versions.length) continue;
+    const values = key === "status" ? [work.status] : key === "ranking" ?
+      (work.ranked ? ["ranked", ...work.rankingDomains] : ["not_ranked"]) : new Set(versions.map(version =>
+      key === "venue" ? version.venue : key === "year" ? String(version.year || "") :
+      version.matchedBy?.length ? "screened" : ""));
+    for (const value of values) if (value) counts.set(value, (counts.get(value) || 0) + 1);
+  }
+  return counts;
+}
+
+function renderCoverageFacets(works) {
+  for (const select of document.querySelectorAll("[data-coverage]")) {
+    const key = select.dataset.coverage;
+    const counts = coverageFacet(works, key);
+    const selected = coverageFilters[key];
+    if (selected && !counts.has(selected)) counts.set(selected, 0);
+    const values = key === "ranking" ? Object.keys(coverageRankingLabels).filter(value => counts.has(value)) :
+      [...counts.keys()].sort((a,b) => key === "year" ? b.localeCompare(a) : a.localeCompare(b));
+    select.innerHTML = '<option value="">All</option>' + values.map(value => {
+      const label = key === "status" ? coverageLabels[value] : key === "ranking" ? coverageRankingLabels[value] :
+        key === "collection" ? "arXiv recommendation candidates" : value;
+      return `<option value="${esc(value)}" ${selected === value ? "selected" : ""} data-display="${esc(label)}">${esc(label)} (${counts.get(value).toLocaleString("en")})</option>`;
+    }).join("");
+    select.parentElement.setChoices(null);
+    select.parentElement.sync();
+  }
 }
 
 function readCoverageLink() {
@@ -92,12 +147,14 @@ function writeCoverageLink() {
 async function renderPapers() {
   if (!coverageRows) {
     content.innerHTML = '<p class="empty" role="status">Loading paper index…</p>';
-    if (!coverageLoading && window.paperWorkIndex) coverageLoading = Promise.resolve();
+    if (!coverageLoading && Array.isArray(window.paperWorkIndex)) coverageLoading = Promise.resolve();
     if (!coverageLoading) coverageLoading = new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = "paper-index.js?v=20261215a";
-      script.onload = resolve;
-      script.onerror = () => { script.remove(); reject(new Error("Index unavailable")); };
+      const retry = coverageLoadAttempt ? `&retry=${coverageLoadAttempt}` : "";
+      script.src = `paper-index.js?v=20261215a${retry}`;
+      const unavailable = () => { script.remove(); reject(new Error("Index unavailable")); };
+      script.onload = () => Array.isArray(window.paperWorkIndex) ? resolve() : unavailable();
+      script.onerror = unavailable;
       document.head.append(script);
     });
     try {
@@ -105,7 +162,8 @@ async function renderPapers() {
       coverageRows = prepareCoverage();
     } catch {
       coverageLoading = null;
-      if (location.hash.split("?")[0] === "#papers") content.innerHTML = '<p class="empty">Could not load the index. <button data-coverage-retry>Retry</button></p>';
+      coverageLoadAttempt++;
+      if (location.hash.split("?")[0] === "#papers") content.innerHTML = '<p class="empty" role="status">Could not load the index. <button class="secondary" data-coverage-retry>Retry</button></p>';
       return;
     }
   }
@@ -113,18 +171,17 @@ async function renderPapers() {
   const versions = coverageRows.flatMap(w => w.versions);
   const venues = unique(versions.map(v => v.venue));
   const years = unique(versions.map(v => String(v.year))).reverse();
-  const statuses = Object.entries(coverageLabels);
   readCoverageLink();
   if (!venues.includes(coverageFilters.venue)) coverageFilters.venue = "";
   if (!years.includes(coverageFilters.year)) coverageFilters.year = "";
   if (!Object.hasOwn(coverageLabels, coverageFilters.status)) coverageFilters.status = "";
+  if (!Object.hasOwn(coverageRankingLabels, coverageFilters.ranking)) coverageFilters.ranking = "";
   if (coverageFilters.collection !== "screened") coverageFilters.collection = "";
   const venueStats = conferenceStats().map(row => `<tr><th>${esc(row.label)}</th><td>${row.total}</td><td>${row.ranking}</td><td>${row.evidenceOnly}</td></tr>`).join("");
-  content.innerHTML = `<section class="panel library"><div class="panel-heading"><div><h2>Paper index</h2><p>${coverageRows.length.toLocaleString()} works · ${versions.length.toLocaleString()} source records</p></div>
+  content.innerHTML = `<section class="panel library coverage-library"><div class="panel-heading"><div><h2>Paper index</h2><p>${coverageRows.length.toLocaleString()} works · ${versions.length.toLocaleString()} source records</p></div>
     <div class="library-actions"><button class="secondary" data-coverage-csv>Export filtered CSV</button><button class="secondary" data-action="export">Export corpus JSON</button><a class="secondary" href="recsys-2026-index.json" download>RecSys 2026 index</a></div></div>
     <div class="coverage-filters"><label class="filter">Search<input type="search" id="coverage-search" placeholder="Title, DOI or arXiv ID" value="${esc(coverageFilters.query)}"></label>
-    ${coverageSelect("venue", "Source", venues.map(x => [x, x]))}${coverageSelect("year", "Year", years.map(x => [x, x]))}${coverageSelect("status", "Status", statuses)}
-    ${coverageSelect("collection", "Collection", [["screened", "arXiv recommendation candidates"]])}
+    ${Object.entries(coverageFacetTitles).map(([key, label]) => coverageSelect(key, label)).join("")}
     <button class="secondary" type="button" data-coverage-clear>Clear filters</button></div>
     <div id="coverage-results"></div></section>
     <details class="panel coverage-summary"><summary>Coverage of the published corpus</summary><div class="scroll"><table>
@@ -163,19 +220,22 @@ function versionRow(v) {
   const analysis = window.arenaPublicRelease ? "" : v.terraDraft ? " · " + sourceLink("./" + v.terraDraft.path, "Terra review file")
     : v.extraction ? ` · <a href="${esc(coverageLink(v.extraction))}" target="_blank" rel="noopener">Extraction JSON</a>` : "";
   const tables = v.library ? ` · <button class="text-button" data-paper="${esc(v.libraryId || v.id)}">View evidence</button>` : "";
-  return `<div class="coverage-version">${sourceLink(v.url, v.venue + " " + v.year) || esc(v.venue + " " + v.year)} · ${esc(v.id)} · ${esc(v.status === "queued" ? "No extraction for this version" : coverageLabels[v.scopedReview ? "partial_review" : v.status] || v.status)}${analysis}${tables}${sourceInventory(v.id)}
+  const ranking = v.rankingTargets?.length ? " · Ranked: " + v.rankingTargets.map(({domain, paper}) => {
+    const params = new URLSearchParams({benchmarkDomain: domain, paper, section: "paper"});
+    return `<a href="#analysis?${esc(params)}" aria-label="Audit in ${esc(domain)}">${esc(domain)} audit</a>`;
+  }).join(" / ") : v.library ? " · Evidence only" : "";
+  return `<div class="coverage-version">${sourceLink(v.url, v.venue + " " + v.year) || esc(v.venue + " " + v.year)} · ${esc(v.id)} · ${esc(v.status === "queued" ? "No extraction for this version" : coverageLabels[v.scopedReview ? "partial_review" : v.status] || v.status)}${analysis}${tables}${ranking}${sourceInventory(v.id)}
     ${v.possibleVersions?.length ? `<small>Possible matches: ${v.possibleVersions.map(id => esc(id)).join(", ")}</small>` : ""}</div>`;
 }
 
 function renderCoverageResults() {
   const identifier = paperIdentifier(coverageFilters.query);
   const words = paperSearchText(coverageFilters.query).split(" ").filter(Boolean);
-  filteredWorks = coverageRows.filter(w => (identifier ? w.identifiers.has(identifier) :
-    words.every(word => w.search.includes(word))) &&
-    (!coverageFilters.status || w.status === coverageFilters.status) &&
-    w.versions.some(v => (!coverageFilters.venue || v.venue === coverageFilters.venue) &&
-      (!coverageFilters.year || String(v.year) === coverageFilters.year) &&
-      (!coverageFilters.collection || v.matchedBy?.length)));
+  const matches = coverageRows.filter(work => identifier ? work.identifiers.has(identifier) :
+    words.every(word => work.search.includes(word)));
+  filteredWorks = matches.filter(work => (!coverageFilters.status || work.status === coverageFilters.status) &&
+    matchesCoverageRanking(work) && work.versions.some(version => matchesCoverageVersion(version)));
+  renderCoverageFacets(matches);
   if (!identifier && words.length > 1) {
     const phrase = words.join(" ");
     const matchesTitle = work => Number(work.searchTitle.includes(phrase));
@@ -187,7 +247,7 @@ function renderCoverageResults() {
   document.querySelector("[data-coverage-clear]").disabled = !Object.values(coverageFilters).some(Boolean);
   const page = filteredWorks.slice(coveragePage * workPageSize, (coveragePage + 1) * workPageSize);
   const rows = page.map(w => `<tr><td><strong>${esc(w.title)}</strong>${w.versions.map(versionRow).join("")}</td>
-    <td>${esc(coverageLabels[w.status])}</td><td>${w.issue ? sourceLink(w.issue, w.owner) : "—"}</td><td>${w.terraRanked ? "Yes · Terra" : w.ranked ? "Yes" : "No"}</td></tr>`).join("");
+    <td>${esc(coverageLabels[w.status])}</td><td>${w.issue ? sourceLink(w.issue, w.owner) : "—"}</td><td>${w.ranked ? esc(w.rankingDomains.join(" / ")) + (w.terraRanked ? " · Terra" : "") : "No"}</td></tr>`).join("");
   document.querySelector("#coverage-results").innerHTML = `<div class="coverage-pages"><span role="status">${filteredWorks.length.toLocaleString()} matching ${filteredWorks.length === 1 ? "work" : "works"} · Page ${coveragePage + 1} of ${pages}</span>
     <button class="secondary" data-coverage-page="-1" ${coveragePage === 0 ? "disabled" : ""}>Previous</button>
     <button class="secondary" data-coverage-page="1" ${coveragePage + 1 >= pages ? "disabled" : ""}>Next</button></div>
@@ -195,10 +255,12 @@ function renderCoverageResults() {
 }
 
 function coverageCsv(works) {
-  const rows = [["work_id", "title", "versions", "sources", "years", "status", "owner", "issue", "in_ranking", "extractions"]];
+  const rows = [["work_id", "title", "versions", "sources", "years", "status", "owner", "issue", "in_ranking", "extractions", "ranking_domains", "ranked_versions"]];
   for (const w of works) rows.push([w.id, w.title, w.versions.map(v => v.id).join(" | "),
     w.versions.map(v => v.venue).join(" | "), w.versions.map(v => v.year).join(" | "), w.status, w.owner || "", w.issue || "",
-    w.ranked, w.versions.map(v => v.extraction || v.terraDraft?.path).filter(Boolean).join(" | ")]);
+    w.ranked, w.versions.map(v => v.extraction || v.terraDraft?.path).filter(Boolean).join(" | "),
+    w.rankingDomains.join(" | "), w.versions.filter(v => v.rankingTargets.length)
+      .map(v => v.id + " (" + v.rankingTargets.map(target => target.domain).join(", ") + ")").join(" | ")]);
   return rows.map(row => row.map(value => {
     const text = String(value).replace(/^([=+@\-\t\r])/, "'$1");
     return '"' + text.replaceAll('"', '""') + '"';
@@ -221,7 +283,10 @@ document.addEventListener("change", event => {
 document.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button) return;
-  if (button.hasAttribute("data-coverage-retry")) renderPapers();
+  if (button.hasAttribute("data-coverage-retry")) renderPapers().then(() => {
+    if (location.hash.split("?")[0] !== "#papers" || document.activeElement !== document.body) return;
+    document.querySelector("#coverage-search, [data-coverage-retry]")?.focus({preventScroll:true});
+  });
   if (button.hasAttribute("data-coverage-clear")) {
     for (const key of Object.keys(coverageFilters)) coverageFilters[key] = "";
     coveragePage = 0;
