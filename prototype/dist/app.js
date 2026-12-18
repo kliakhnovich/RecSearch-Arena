@@ -2366,6 +2366,7 @@ function renderAnalysis(navigate = false) {
   supplyPickerChoices(selector, choices);
 }
 function renderMethodology() {
+  const study = "https://github.com/kliakhnovich/RecSearch-Arena";
   content.innerHTML = `<section class="panel prose">
     <h2>From paper tables to rankings</h2>
     <p>A paper is a tournament made up of separate experimental blocks. Pairwise comparisons come from the same block: one source table, task, dataset, preprocessing, evaluation split, candidate set, and metric. The score uses the reported ordering, with equal reported values counting as half a win for each side.</p>
@@ -2381,6 +2382,10 @@ function renderMethodology() {
     <p>The general view summarizes reported comparisons in this corpus. Task, preprocessing, temporal split, candidate set, repeated runs, and metric choice all affect comparability and can be filtered independently. Inferred fields are flagged in the evidence view. A version from a source manifest identifies a snapshot and does not verify the original extraction. Exact setup details live with paper evidence. Evidence-only papers are visible in the library but held out of the fit while baseline provenance is checked. Scores use reported point estimates.</p>
     <h3>Model identity</h3>
     <p>The registry links explicit aliases to a canonical model and founding paper. Variants remain distinct. Unresolved labels stay as written and display a pending origin.</p>
+    <h3>Reproduce the study</h3>
+    <p>Use the ${sourceLink(study + "/releases/tag/v1.0.2-www2027", "v1.0.2 study archive")} to repeat the analysis on the same data.
+    The ${sourceLink(study + "/tree/study-checks-v1", "reproduction guide")} shows how to check the published comparisons and the effect of changing the evaluation cutoff.
+    The ${sourceLink(study + "/tree/manual-validation-v1", "manual check of 20 pairs")} includes the original readings and follow-up decisions.</p>
     <h3>Reference</h3>
     <p>${sourceLink(kdd.url, kdd.title)} · KDD 2026</p>
   </section>`;
